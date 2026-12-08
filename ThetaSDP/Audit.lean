@@ -5,6 +5,8 @@ public import ThetaSDP.WeakDuality
 public import ThetaSDP.Separation
 public import ThetaSDP.StrongDuality
 public import ThetaSDP.Bounds
+public import ThetaSDP.GeneralObjective
+public import ThetaSDP.RobustPSD
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -21,3 +23,12 @@ public import ThetaSDP.Bounds
 #print axioms ThetaSDP.posSemidef_allOnes
 #print axioms ThetaSDP.objective_allOnes
 #print axioms ThetaSDP.theta_le_card
+
+#print axioms ThetaSDP.exists_matrixOpt_maximizer
+#print axioms ThetaSDP.exists_weighted_edge_support
+#print axioms ThetaSDP.matrixOpt_le_of_dual_certificate
+#print axioms ThetaSDP.exists_matrix_dual_certificate
+#print axioms ThetaSDP.matrixOpt_isLeast_dual
+#print axioms ThetaSDP.matrixOpt_allOnes
+#print axioms ThetaSDP.robust_diagonal_psd_iff
+#print axioms ThetaSDP.edge_box_psd_iff

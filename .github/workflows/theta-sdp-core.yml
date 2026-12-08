@@ -1,7 +1,7 @@
 name: Independent theta SDP core
 on:
   push:
-    branches: [sdp-library-v4.36]
+    branches: [sdp-research-note]
   workflow_dispatch:
 permissions:
   contents: read
@@ -44,7 +44,7 @@ jobs:
           import re
           s=open('axiom-audit.log').read()
           rows=re.findall(r"depends on axioms: \[([^\]]*)\]",s)
-          assert len(rows) == 13, (len(rows),s)
+          assert len(rows) == 21, (len(rows),s)
           allowed={'propext','Classical.choice','Quot.sound'}
           for r in rows:
               assert set(x.strip() for x in r.split(',') if x.strip()) <= allowed, r
