@@ -32,6 +32,7 @@ public import ThetaSDP.TwoHubAdaptive
 public import ThetaSDP.BipartiteReserves
 public import ThetaSDP.TwoHubExact
 public import ThetaSDP.ChordalCompletion
+public import ThetaSDP.SplitCompletion
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -204,3 +205,7 @@ public import ThetaSDP.ChordalCompletion
 #print axioms ThetaSDP.partial_completion_of_cliques
 #print axioms ThetaSDP.elimination_weighted_reserve
 #print axioms ThetaSDP.simplicialElimination_of_order
+
+#print axioms ThetaSDP.diagonal_sub_ones_psd_iff
+#print axioms ThetaSDP.completeSplit_negative_trace_lower
+#print axioms ThetaSDP.completeSplit_reserved_upper

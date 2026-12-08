@@ -285,3 +285,7 @@ The English manuscript incorporates the reviewer’s weighted chordal extension:
 A direct PSD pivot residual is obtained by projecting Gram columns orthogonally to a pivot column. Sparse elimination on an active finite set uses a simplicial vertex and gives a nonnegative pairing with any matrix PSD on each clique. The induced-subgraph simplicial-vertex property is the graph hypothesis; no cross-toolchain import of the registered chordal library. Candidate 140-query audit. Full verification required.
 
 Candidate clique completion and weighted reserve theorem added over simplicial elimination, plus the order-to-elimination adapter. Audit target 143. No publication change.
+
+## Complete-split and reciprocal clique constraints (OPEN)
+
+Candidate direct PSD proof for diag(a)-J iff sum 1/a<=1 for positive a. For a complete-split graph, all-negative request forces squared norm of summed hub Gram vectors A=H-k(k-1), and leaf trace L satisfies A L>=m k^2. AM-GM yields exact lower k(k-1)+2k sqrt(m). Upper construction adds the robust clique diagonal k-1 and indexed cross-star reserves which do not touch hub edges. Target 146 queries. Pending CI.
