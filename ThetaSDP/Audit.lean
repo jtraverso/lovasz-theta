@@ -29,6 +29,7 @@ public import ThetaSDP.ReservedDuality
 public import ThetaSDP.ForestReserves
 public import ThetaSDP.TwoHubPatterns
 public import ThetaSDP.TwoHubAdaptive
+public import ThetaSDP.BipartiteReserves
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -182,3 +183,8 @@ public import ThetaSDP.TwoHubAdaptive
 #print axioms ThetaSDP.twoHubCompletionSet_convex
 #print axioms ThetaSDP.twoHub_adaptive_upper
 #print axioms ThetaSDP.twoHub_adaptive_exact_of_balanced
+
+#print axioms ThetaSDP.bipartite_reserved_upper
+#print axioms ThetaSDP.twoHub_mixed_pair_budget
+#print axioms ThetaSDP.twoHub_reserved_lower
+#print axioms ThetaSDP.twoHub_reserved_exact

@@ -252,3 +252,7 @@ Fixed diagonal polarity passed at 3e3164df7612d6d31c674400db4d38144aa2b032 (110 
 Use mathlib convexHull_pi / mem_convexHull_pi to pass from sign corners to the full real unit box. Sign switching normalizes the first hub row without changing trace. The exact integer balanced bound is derived from k*l<=floor(m/2)*ceil(m/2), with a supplied balanced partition yielding the reverse inequality. Seven declarations, 128 target. Fin m balanced partition existence and common-diagonal lower bound are next.
 
 CI 48084195665 built ForestReserves; TwoHubPatterns failed only on sum/multiplication normalization and an unavailable Bool-univ lemma. The repairs expand the multiplication before simplification and use a decidable explicit enumeration of Bool. Combined audit pending.
+
+## Exact reserved two-hub budget (OPEN)
+
+General indexed compatible stars give B_res(K_p,q)<=2p sqrt(q) directly. For two hubs, a mixed pair of prescribed sign columns and the same Cauchy--Schwarz argument give H+(m/2)(d_j+d_k)>=4 sqrt(m), where H is the reserved hub diagonal sum. Average over distinct ordered pairs, obtaining the same bound for H+sum_j d_j without assuming a uniform diagonal. This proves the exact common-diagonal budget for m>=2. Four new declarations, target 132. Requires full CI.
