@@ -256,3 +256,7 @@ CI 48084195665 built ForestReserves; TwoHubPatterns failed only on sum/multiplic
 ## Exact reserved two-hub budget (OPEN)
 
 General indexed compatible stars give B_res(K_p,q)<=2p sqrt(q) directly. For two hubs, a mixed pair of prescribed sign columns and the same Cauchy--Schwarz argument give H+(m/2)(d_j+d_k)>=4 sqrt(m), where H is the reserved hub diagonal sum. Average over distinct ordered pairs, obtaining the same bound for H+sum_j d_j without assuming a uniform diagonal. This proves the exact common-diagonal budget for m>=2. Four new declarations, target 132. Requires full CI.
+
+## Two-hub exact parity separation (OPEN)
+
+Existence of a balanced sign partition follows from Finset.exists_subset_card_eq. The exact adaptive budget is then unconditional. The sum-of-squares comparison gives equality with 4 sqrt(m) iff m is even, and strict inequality iff odd. Combined with twoHub_reserved_exact this proves the gap for all m>=2 once the build passes. Five added queries, target 137.

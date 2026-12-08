@@ -30,6 +30,7 @@ public import ThetaSDP.ForestReserves
 public import ThetaSDP.TwoHubPatterns
 public import ThetaSDP.TwoHubAdaptive
 public import ThetaSDP.BipartiteReserves
+public import ThetaSDP.TwoHubExact
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -188,3 +189,9 @@ public import ThetaSDP.BipartiteReserves
 #print axioms ThetaSDP.twoHub_mixed_pair_budget
 #print axioms ThetaSDP.twoHub_reserved_lower
 #print axioms ThetaSDP.twoHub_reserved_exact
+
+#print axioms ThetaSDP.exists_twoHub_balanced_partition
+#print axioms ThetaSDP.twoHub_adaptive_exact
+#print axioms ThetaSDP.twoHubCost_le_reserve
+#print axioms ThetaSDP.twoHubCost_eq_reserve_iff_even
+#print axioms ThetaSDP.twoHubCost_lt_reserve_iff_odd
