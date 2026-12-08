@@ -1,3 +1,3 @@
-# ThetaSDP research note — draft 0.1
+# ThetaSDP research note — English draft 0.2
 
-Author review only. English and Spanish canonical Markdown in 01_manuscript. The exact published bilingual preambles and render script are in 03_reproducibility. All 21 audit outputs are in 04_integrity. The formal companion maps theorems to the certified immutable Lean revision. See 02_validation for novelty, provenance and pending editorial checks. Do not release or reserve a DOI before the author approves.
+[Current manuscript](01_manuscript/theta-sdp-note-en.md). The manuscript is self-contained: Appendix A contains the theorem map, all 21 axiom queries, the exact Lean revision and reproduction instructions. The previous bilingual draft and its companion are preserved in Git history at 320971b28fc9837ef8af2096dafb729fdd8b6251. Only the English Markdown is the current manuscript; translation, LaTeX and PDF production are deferred until author approval. The Lean source and verified Mycielski dependency are unchanged.
