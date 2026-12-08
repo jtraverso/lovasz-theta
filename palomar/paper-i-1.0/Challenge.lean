@@ -120,6 +120,7 @@ theorem adaptive_budget_iff_sparse_l1 [Nonempty V] [DecidableEq V]
         ∑ i, ∑ j, |Y i j| ≤ B) := by
   sorry
 
+open Classical in
 /-- **Theorem 10.2 (reserved diagonal).** A diagonal `d` with positive sum permits every
 unit edge request a PSD completion with diagonal `d` if and only if
 `∑_i d_i S_ii ≥ ∑_{ij ∈ E} |S_ij|` (both orientations) for every PSD `S` supported on the

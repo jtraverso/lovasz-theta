@@ -193,6 +193,7 @@ theorem adaptive_budget_iff_sparse_l1 [Nonempty V] [DecidableEq V]
         ∑ i, ∑ j, |Y i j| ≤ B) :=
   ThetaSDP.free_completion_budget_iff_sparse_l1 G B hB
 
+open Classical in
 theorem reserved_diagonal_iff_sparse_psd [Nonempty V]
     (G : SimpleGraph V) (d : V → ℝ) (hd : 0 < ∑ i, d i) :
     (∀ T : Matrix V V ℝ, T.IsHermitian →
