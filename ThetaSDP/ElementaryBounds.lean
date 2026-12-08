@@ -191,7 +191,7 @@ theorem twice_edges_le_card_spectralRadius (G : SimpleGraph V) [DecidableRel G.A
   let ρ := graphSpectralRadius G
   have hp : (ρ • (1 : Matrix V V ℝ)-A).PosSemidef := by
     have h := (nonneg_envelope_psd_iff_radius A (graphAdjacency_hermitian G)
-      (graphAdjacency_nonneg G) ρ 1 zero_le_one).mpr (by simp [ρ,graphSpectralRadius])
+      (graphAdjacency_nonneg G) ρ 1 zero_le_one).mpr (by change 1 * ρ ≤ ρ; simp)
     simpa using h
   have hh := objective_nonneg hp
   rw [show ρ • (1 : Matrix V V ℝ)-A = ρ • 1 + (-1 : ℝ) • A by
@@ -212,7 +212,7 @@ theorem regular_of_twice_edges_eq_card_spectralRadius (G : SimpleGraph V)
   let S : Matrix V V ℝ := ρ • 1-A
   have hp : S.PosSemidef := by
     have h := (nonneg_envelope_psd_iff_radius A (graphAdjacency_hermitian G)
-      (graphAdjacency_nonneg G) ρ 1 zero_le_one).mpr (by simp [ρ,graphSpectralRadius])
+      (graphAdjacency_nonneg G) ρ 1 zero_le_one).mpr (by change 1 * ρ ≤ ρ; simp)
     simpa [S] using h
   have hobj : objective S = 0 := by
     change objective (ρ • (1 : Matrix V V ℝ)-A) = 0
