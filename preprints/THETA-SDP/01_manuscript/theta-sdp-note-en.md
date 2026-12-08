@@ -5,13 +5,13 @@ Independent researcher, Santiago, Chile
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com)  
 ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
-**Research note · Draft 0.5 · December 8, 2026**  
+**Research note · Draft 0.6 · December 8, 2026**  
 **Reserved DOI:** [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117)  
 **Repository:** https://github.com/jtraverso/lovasz-theta
 
 ## Abstract
 
-We formalize attained conic duality in Lean for a compact equality-constrained section of a convex cone with a strictly feasible point. The proof separates a hypograph of attainable perturbations at the primal optimum and obtains a supporting functional with positive objective coefficient. Restricting the equality map to its range allows redundant constraints. We specialize the theorem to real symmetric positive semidefinite matrices and use it for the Lovász theta program with an arbitrary symmetric objective and for the Goemans–Williamson relaxation of Max-Cut. We also bound optimal multipliers when a whole box of right-hand-side perturbations is feasible. For theta, a scalar-center interval criterion of Rohn gives the largest radius of the box realized by a particular perturbation of $I/n$, namely $1/(n\rho(A_G))$ for a graph with an edge. Every optimal edge-supported dual correction then has entrywise $\ell^1$ norm at most $n\rho(A_G)\vartheta(G)$. The conic theorem, both applications, the spectral radius formula, and the multiplier estimates are verified in Lean.
+We formalize attained conic duality in Lean for a compact equality-constrained section of a convex cone with a strictly feasible point. The proof separates a hypograph of attainable perturbations at the primal optimum and obtains a supporting functional with positive objective coefficient. Restricting the equality map to its range allows redundant constraints. We specialize the theorem to real symmetric positive semidefinite matrices and use it for the Lovász theta program with an arbitrary symmetric objective and for the Goemans–Williamson relaxation of Max-Cut. We also bound optimal multipliers when a whole box of right-hand-side perturbations is feasible. For the theta program, a scalar-center interval criterion of Rohn gives the largest radius of the box realized by a particular perturbation of $I/n$, namely $1/(n\rho(A_G))$ for a graph with an edge. The multiplier estimates distinguish local objective lower bounds from global ones: in particular, every optimal edge-supported correction for the usual theta objective has entrywise $\ell^1$ norm at most $2|E(G)|\vartheta(G)$. The conic theorem, both applications, the spectral radius formula, and the multiplier estimates are verified in Lean.
 
 **2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 90C25, 05C50, 15B48, 65G40.
 
@@ -19,7 +19,7 @@ We formalize attained conic duality in Lean for a compact equality-constrained s
 
 ## 1. Introduction
 
-Lovász [1, Theorem 4] expresses the theta number of a graph as the maximum of the sum of the entries of a positive semidefinite matrix with trace one and zeros on the edges. Its dual replaces the edge constraints by free coefficients, and the dual minimum is attained by [1, Theorem 3]. Lovász's proof of Theorem 4 uses separation in a space whose coordinates are edge products and an objective value, all obtained from rank-one matrices. The same semidefinite program appears in [3, Section 18.3.3].
+Lovász [1, Theorem 4] expresses the theta number of a graph as the maximum of the sum of the entries of a positive semidefinite matrix with trace one and zeros on the edges. Its dual replaces the edge constraints by free coefficients, and the dual minimum is attained by [1, Theorem 3]. Lovász's proof of Theorem 4 uses separation in a space whose coordinates are edge products and an objective value, all obtained from rank-one matrices. The same semidefinite program appears in [3, Section 18.3.3 (Section 3.3 in the author version)].
 
 We needed a formal proof of the attained certificate while studying the theta number of generalized Mycielski graphs [8], where the certificate supplies an optimal strict vector coloring. Jinshan Mu's library [7] uses geometric Hahn–Banach separation and rank-one tests in `approx_dual` to construct a certificate for each $t>\vartheta(G)$, and then takes a convergent subsequence of the corresponding matrices in `exists_dual_certificate`. We instead separate at the optimum, using a neighborhood of feasible perturbations to ensure that the coefficient of the objective is positive.
 
@@ -48,16 +48,16 @@ $$
 
 Both extrema are attained. No linear independence of the matrices $D_i$ is required.
 
-This is a classical consequence of conic duality under Slater's condition. The compactness assumption ensures primal attainment as well as finiteness; more general versions of Slater's theorem do not require the whole feasible set to be compact. Related formalizations include the complex Hermitian SDP development in Qatlib [15] and the generalized conic Slater theorem in Chen's development [16]. Our purpose is to give the argument for finite-dimensional real cones in a form that can be instantiated with mathlib matrices, including deliberately redundant equality systems. In particular, the two orientations of an edge can both be used in the theta program.
+This is a classical consequence of conic duality under Slater's condition. The compactness assumption ensures primal attainment as well as finiteness; more general versions of Slater's theorem do not require the whole feasible set to be compact. Qatlib [15] formalizes dual attainment for complex Hermitian SDPs under primal Slater feasibility and a finite primal supremum, without requiring a compact feasible section. Chen [16] treats convex conic inequality programs under generalized Slater, with linearly independent affine equality rows. Our aim is to give a proof for finite-dimensional real cones that can be instantiated with mathlib matrices and does not require independence of the equality rows. In particular, both orientations of each edge may be retained in the theta program.
 
-Section 2 proves the conic result. Section 3 passes to symmetric matrices, and Sections 4 and 5 apply the same theorem to theta and Max-Cut. The size of the perturbation neighborhood becomes relevant when we want bounds on the dual coefficients rather than only their existence. Section 6 gives those bounds, including a spectral estimate for theta derived from Rohn's interval-matrix criterion [4]. Appendix A identifies the Lean declarations.
+Section 2 proves the conic result. Section 3 passes to symmetric matrices, and Sections 4 and 5 apply the same theorem to the theta program and Max-Cut. The size of the perturbation neighborhood becomes relevant when we want bounds on the dual coefficients rather than only their existence. Section 6 determines the radius of the graph perturbation using Rohn's interval-matrix criterion [4] and compares the resulting bounds with elementary entrywise estimates. Appendix A identifies the Lean declarations.
 
 ## 2. Separation at an attained optimum
 
-Let $M$ and $E$ be real vector spaces, with $E$ normed, and let $K\subseteq M$ be a convex cone containing zero. We use only the facts that $K$ is convex and that $rX\in K$ for $X\in K$ and $r\ge0$. Let $A:M\to E$ and $c:M\to\mathbb R$ be linear. For a right-hand side $b\in E$, suppose that the primal problem
+Let $M$ and $F$ be real vector spaces, with $F$ normed, and let $K\subseteq M$ be a convex cone containing zero. We use only the facts that $K$ is convex and that $rX\in K$ for $X\in K$ and $r\ge0$. Let $T:M\to F$ and $c:M\to\mathbb R$ be linear. For a right-hand side $b\in F$, suppose that the primal problem
 
 $$
-p=\max\{c(X):X\in K,\ A(X)=b\}
+p=\max\{c(X):X\in K,\ T(X)=b\}
 \tag{2.1}
 $$
 
@@ -65,7 +65,7 @@ has a maximizer $X_*$.
 
 ### 2.1. A supporting functional with positive objective coefficient
 
-**Lemma 2.1 (nondegenerate support).** Let $\mathcal S\subseteq E\times\mathbb R$ be convex with nonempty interior. Suppose $(0,q)\notin\operatorname{int}\mathcal S$, $(0,q-1)\in\mathcal S$, and for each $u\in E$ there is an $a>0$ with $(au,0)\in\mathcal S$. There is a continuous linear functional
+**Lemma 2.1 (nondegenerate support).** Let $\mathcal S\subseteq F\times\mathbb R$ be convex with nonempty interior. Suppose $(0,q)\notin\operatorname{int}\mathcal S$, $(0,q-1)\in\mathcal S$, and for each $u\in F$ there is an $a>0$ with $(au,0)\in\mathcal S$. There is a continuous linear functional
 
 $$
 f(u,z)=\ell(u)+\beta z,\qquad \beta>0,
@@ -85,16 +85,16 @@ Assume there are $\varepsilon>0$ and $L\in\mathbb R$ such that
 $$
 \|u\|<\varepsilon
 \ \Longrightarrow\
-\exists X\in K:\quad A(X)=b+u,\quad c(X)\ge L .
+\exists X\in K:\quad T(X)=b+u,\quad c(X)\ge L .
 \tag{2.3}
 $$
 
 This hypothesis concerns a neighborhood of the right-hand side. It does not require compactness of the perturbed sections or a bound on their optimal values.
 
-**Theorem 2.2 (duality from a local lift).** Under (2.1) and (2.3), there is a linear functional $y:E\to\mathbb R$ such that
+**Theorem 2.2 (duality from a local lift).** Under (2.1) and (2.3), there is a linear functional $y:F\to\mathbb R$ such that
 
 $$
-y(b)=p,\qquad c(X)\le y(A(X))\quad(X\in K).
+y(b)=p,\qquad c(X)\le y(T(X))\quad(X\in K).
 \tag{2.4}
 $$
 
@@ -104,50 +104,50 @@ In particular, the dual minimum is attained.
 
 $$
 \mathcal H=\{(u,z):\exists X\in K,\ 
- A(X)=b+u,\ z\le c(X)-L\}.
+ T(X)=b+u,\ z\le c(X)-L\}.
 \tag{2.5}
 $$
 
-If $X$ and $X'$ witness two points of $\mathcal H$, then their convex combination witnesses the corresponding combination of the points, since $A$ and $c$ are linear. Thus $\mathcal H$ is convex. By (2.3) it contains the open set $B(0,\varepsilon)\times(-\infty,0)$. If $(0,z)\in\mathcal H$, the witnessing $X$ is feasible for (2.1), and $z\le c(X)-L\le p-L$. On the other hand the maximizer $X_*$ witnesses $(0,p-L)$ and $(0,p-L-1)$. The first point is not interior: arbitrarily close points directly above it have second coordinate greater than $p-L$ and are not in $\mathcal H$.
+If $X$ and $X'$ witness two points of $\mathcal H$, then their convex combination witnesses the corresponding combination of the points, since $T$ and $c$ are linear. Thus $\mathcal H$ is convex. By (2.3) it contains the open set $B(0,\varepsilon)\times(-\infty,0)$. If $(0,z)\in\mathcal H$, the witnessing $X$ is feasible for (2.1), and $z\le c(X)-L\le p-L$. On the other hand the maximizer $X_*$ witnesses $(0,p-L)$ and $(0,p-L-1)$. The first point is not interior: arbitrarily close points directly above it have second coordinate greater than $p-L$ and are not in $\mathcal H$.
 
-For each $u\in E$ choose $a>0$ sufficiently small that $\|au\|<\varepsilon$. The local lift implies $(au,0)\in\mathcal H$. Lemma 2.1 now gives a supporting functional with $\beta>0$ at $(0,p-L)$. For any $X\in K$, the point $(A(X)-b,c(X)-L)$ is in $\mathcal H$, so
+For each $u\in F$ choose $a>0$ sufficiently small that $\|au\|<\varepsilon$. The local lift implies $(au,0)\in\mathcal H$. Lemma 2.1 now gives a supporting functional with $\beta>0$ at $(0,p-L)$. For any $X\in K$, the point $(T(X)-b,c(X)-L)$ is in $\mathcal H$, so
 
 $$
-\ell(A(X)-b)+\beta(c(X)-L)\le\beta(p-L).
+\ell(T(X)-b)+\beta(c(X)-L)\le\beta(p-L).
 $$
 
 Canceling the common term $-\beta L$, dividing by $\beta$, and setting $y=-\ell/\beta$ gives
 
 $$
-c(X)-y(A(X))\le p-y(b)\qquad(X\in K).
+c(X)-y(T(X))\le p-y(b)\qquad(X\in K).
 \tag{2.6}
 $$
 
-For any $r\ge0$, $rX\in K$. By linearity (2.6) implies $r(c(X)-y(A(X)))\le p-y(b)$. If the expression in parentheses were positive, the left side would exceed the fixed right side for large enough $r$. Therefore $c(X)\le y(A(X))$ on $K$.
+For any $r\ge0$, $rX\in K$. By linearity (2.6) implies $r(c(X)-y(T(X)))\le p-y(b)$. If the expression in parentheses were positive, the left side would exceed the fixed right side for large enough $r$. Therefore $c(X)\le y(T(X))$ on $K$.
 
-Taking $X=0$ in (2.6) yields $y(b)\le p$. At $X_*$ the inequality just proved gives $p=c(X_*)\le y(A(X_*))=y(b)$. This proves (2.4). For any other dual feasible $y'$ the same inequality at $X_*$ gives $y'(b)\ge p$, so $y$ minimizes the dual objective. $\square$
+Taking $X=0$ in (2.6) yields $y(b)\le p$. At $X_*$ the inequality just proved gives $p=c(X_*)\le y(T(X_*))=y(b)$. This proves (2.4). For any other dual feasible $y'$ the same inequality at $X_*$ gives $y'(b)\ge p$, so $y$ minimizes the dual objective. $\square$
 
 ### 2.3. Slater's condition and redundant equalities
 
-**Theorem 2.3 (attained conic duality).** Suppose now that $M$ and $E$ are finite-dimensional real normed spaces. Let $K$, $A$, and $c$ be as above. If the section $\{X\in K:A(X)=b\}$ is compact and contains a point $X_0\in\operatorname{int}K$, then there exist $X_*\in K$ and $y:E\to\mathbb R$ linear with
+**Theorem 2.3 (attained conic duality).** Suppose now that $M$ and $F$ are finite-dimensional real normed spaces. Let $K$, $T$, and $c$ be as above. If the section $\{X\in K:T(X)=b\}$ is compact and contains a point $X_0\in\operatorname{int}K$, then there exist $X_*\in K$ and $y:F\to\mathbb R$ linear with
 
 $$
-A(X_*)=b,\qquad c(X_*)=y(b),\qquad
-c(X)\le y(A(X))\quad(X\in K).
+T(X_*)=b,\qquad c(X_*)=y(b),\qquad
+c(X)\le y(T(X))\quad(X\in K).
 \tag{2.7}
 $$
 
 **Proof.** The feasible section is nonempty, and a linear functional is continuous in finite dimension. Compactness therefore gives a maximizer $X_*$ with value $p=c(X_*)$.
 
-First suppose $A$ is onto. Choose a basis $(e_i)$ of $E$, and for each basis vector choose $v_i\in M$ with $A(v_i)=e_i$. The map $B:E\to M$ determined by $B(e_i)=v_i$ is a linear right inverse of $A$ and is continuous. Put $L=c(X_0)-1$. The set
+First suppose $T$ is onto. Choose a basis $(e_i)$ of $F$, and for each basis vector choose $v_i\in M$ with $T(v_i)=e_i$. The map $P:F\to M$ determined by $P(e_i)=v_i$ is a linear right inverse of $T$ and is continuous. Put $L=c(X_0)-1$. The set
 
 $$
-\{u:X_0+B(u)\in\operatorname{int}K,\quad c(X_0+B(u))>L\}
+\{u:X_0+P(u)\in\operatorname{int}K,\quad c(X_0+P(u))>L\}
 $$
 
-is open and contains zero, since $B(0)=0$. Hence it contains some ball $B(0,\varepsilon)$. For $u$ in this ball, the point $X=X_0+B(u)$ belongs to $K$, satisfies $A(X)=b+u$, and has $c(X)>L$. This proves (2.3), and Theorem 2.2 gives the required dual functional.
+is open and contains zero, since $P(0)=0$. Hence it contains some ball $B(0,\varepsilon)$. For $u$ in this ball, the point $X=X_0+P(u)$ belongs to $K$, satisfies $T(X)=b+u$, and has $c(X)>L$. This proves (2.3), and Theorem 2.2 gives the required dual functional.
 
-If $A$ is not onto, take $R=\operatorname{range}A$ as a subspace of $E$. Since $b=A(X_0)$, it lies in $R$. Regarding $A$ as a map into $R$ leaves the feasible section unchanged and gives an onto map. The first part of the proof therefore supplies a functional $y_R:R\to\mathbb R$ with $y_R(b)=p$ and $c(X)\le y_R(A(X))$ on $K$. Extend a basis of $R$ to a basis of $E$, and extend $y_R$ linearly by assigning value zero to the added basis vectors. The resulting $y$ agrees with $y_R$ on $R$, so all the equalities and inequalities in (2.7) are preserved. $\square$
+If $T$ is not onto, take $R=\operatorname{range}T$ as a subspace of $F$. Since $b=T(X_0)$, it lies in $R$. Regarding $T$ as a map into $R$ leaves the feasible section unchanged and gives an onto map. The first part of the proof therefore supplies a functional $y_R:R\to\mathbb R$ with $y_R(b)=p$ and $c(X)\le y_R(T(X))$ on $K$. Extend a basis of $R$ to a basis of $F$, and extend $y_R$ linearly by assigning value zero to the added basis vectors. The resulting $y$ agrees with $y_R$ on $R$, so all the equalities and inequalities in (2.7) are preserved. $\square$
 
 The proof does not require the image of the cone under a linear map to be closed. In the local-lift theorem we assume primal attainment directly; in Theorem 2.3 compactness supplies it. If equality rows are redundant, a perturbation in the original coordinate space need not be feasible, so it is important that the local lift is constructed in the range.
 
@@ -180,7 +180,7 @@ It follows that $X_0+Z=(X_0-\eta I)+(\eta I+Z)$ is positive semidefinite. Thus $
 
 ### 3.2. The matrix dual certificate
 
-**Proof of Theorem 1.1.** The cone $K=\{X\in\mathbb S^V:X\succeq0\}$ is convex, contains zero, and is closed under multiplication by nonnegative scalars. By Section 3.1 the hypothesis $X_0\succ0$ places the feasible point in its interior. Theorem 2.3 with $A=\mathcal A$ and $c(X)=\langle C,X\rangle$ gives $X_*$ and a linear functional on $\mathbb R^{I_0}$. Evaluating the functional on the coordinate basis identifies it with a vector $y$. Its value on $u$ is $\sum_i y_i u_i$, so (2.7) reads
+**Proof of Theorem 1.1.** The cone $K=\{X\in\mathbb S^V:X\succeq0\}$ is convex, contains zero, and is closed under multiplication by nonnegative scalars. By Section 3.1 the hypothesis $X_0\succ0$ places the feasible point in its interior. Theorem 2.3 with $T=\mathcal A$ and $c(X)=\langle C,X\rangle$ gives $X_*$ and a linear functional on $\mathbb R^{I_0}$. Evaluating the functional on the coordinate basis identifies it with a vector $y$. Its value on $u$ is $\sum_i y_i u_i$, so (2.7) reads
 
 $$
 \begin{aligned}
@@ -299,10 +299,10 @@ with attainment on both sides.
 
 **Proof.** The elliptope is closed. By (3.4), every entry lies in $[-1,1]$, so the set is compact. Equivalently, one may first scale each feasible matrix by $1/n$ to use the trace-one bound. The identity matrix is strictly feasible. Take the equality rows $D_i=E^{ii}$ and $b_i=1$; their pairing with $X$ gives $X_{ii}$, and their adjoint sum is $\operatorname{diag}(y)$. Theorem 1.1 gives an attained primal optimizer and a dual vector with $\operatorname{diag}(y)-C\succeq0$ and $\sum_i y_i=q_C$. $\square$
 
-In particular, let $W=(w_{ij})$ be a symmetric matrix of nonnegative edge weights, with zero entries for missing edges. Its weighted Laplacian is $L_W=\operatorname{diag}(\sum_j w_{ij})-W$. For a sign vector $s\in\{-1,1\}^V$,
+In particular, let $W=(w_{ij})$ be a symmetric matrix of nonnegative edge weights, with zero entries for missing edges. Its weighted Laplacian is $\mathcal L_W=\operatorname{diag}(\sum_j w_{ij})-W$. For a sign vector $s\in\{-1,1\}^V$,
 
 $$
-\left\langle\frac14L_W,ss^T\right\rangle
+\left\langle\frac14\mathcal L_W,ss^T\right\rangle
 =\frac14\sum_{i,j}w_{ij}(1-s_i s_j)
 =\sum_{\substack{\{i,j\}\subseteq V\\s_i\ne s_j}}w_{ij}.
 \tag{5.3}
@@ -312,15 +312,15 @@ The last sum is over unordered pairs. Each crossing edge contributes twice to th
 
 $$
 \max_{\substack{X\succeq0\\X_{ii}=1}}
-\left\langle\frac14 L_W,X\right\rangle
+\left\langle\frac14 \mathcal L_W,X\right\rangle
 =
-\min_{\operatorname{diag}(y)-L_W/4\succeq0}\sum_i y_i,
+\min_{\operatorname{diag}(y)-\mathcal L_W/4\succeq0}\sum_i y_i,
 \tag{5.4}
 $$
 
 and the two optimizers exist. The Lean theorem holds for arbitrary symmetric real $W$; nonnegative edge weights are used here for the usual Max-Cut interpretation. We do not formalize randomized rounding or its approximation ratio in this note.
 
-For example, take the triangle with unit edge weights. Here $L_W=3I-J$, and
+For example, take the triangle with unit edge weights. Here $\mathcal L_W=3I-J$, and
 
 $$
 X=\frac32 I-\frac12J,\qquad y_i=\frac34\quad(i\in V)
@@ -334,7 +334,7 @@ The two graph programs use different equality maps, but the same matrix Slater t
 |---|---|---|---|
 | Theta, arbitrary symmetric objective $C$ | $I/n$ | Trace and all ordered edge coordinates | $tI-C+Y$ |
 | Elliptope, arbitrary symmetric objective $C$ | $I$ | Diagonal coordinates | $\operatorname{diag}(y)-C$ |
-| Weighted Max-Cut relaxation | $I$ | Diagonal coordinates | $\operatorname{diag}(y)-L_W/4$ |
+| Weighted Max-Cut relaxation | $I$ | Diagonal coordinates | $\operatorname{diag}(y)-\mathcal L_W/4$ |
 
 *Table 1. The same attained matrix duality theorem applied to the trace-one and unit-diagonal sections.*
 
@@ -344,14 +344,14 @@ The neighborhood used to prove dual attainment also gives information about the 
 
 ### 6.1. A box bounds the multipliers
 
-**Theorem 6.1 (multiplier bound).** Let $A:M\to\mathbb R^{I_0}$ and $c:M\to\mathbb R$ be linear, with $I_0$ finite, and let $K\subseteq M$. Suppose $\delta>0$ and that for every $u$ with $|u_i|\le\delta$ there is an $X\in K$ with
+**Theorem 6.1 (multiplier bound).** Let $T:M\to\mathbb R^{I_0}$ and $c:M\to\mathbb R$ be linear, with $I_0$ finite, and let $K\subseteq M$. Suppose $\delta>0$ and that for every $u$ with $|u_i|\le\delta$ there is an $X\in K$ with
 
 $$
-A(X)=b+u,\qquad c(X)\ge L.
+T(X)=b+u,\qquad c(X)\ge L.
 \tag{6.1}
 $$
 
-If a vector $y$ satisfies $c(X)\le\sum_i y_i A(X)_i$ for all $X\in K$ and $\sum_i y_i b_i=p$, then
+If a vector $y$ satisfies $c(X)\le\sum_i y_i T(X)_i$ for all $X\in K$ and $\sum_i y_i b_i=p$, then
 
 $$
 \|y\|_1=\sum_i|y_i|\le\frac{p-L}{\delta}.
@@ -452,30 +452,22 @@ $$
 \delta_G\ge\frac1{n(n-1)}>\frac1{n^2}.
 $$
 
-The smaller radius $1/n^2$ is sufficient for a direct proof of graph duality without any spectral theory, by (3.1). In fact, our original graph-specific formalization separates the hypograph of trace-one positive semidefinite matrices with edge entries $(u_{ij}+u_{ji})/2$, shifting the objective by a common lower bound on the compact trace-one slice. The argument of Lemma 2.1 gives $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$, with $\beta>0$, for every such witness $X$. Set $B_{ij}=\ell(E^{ij})$ on the edges and zero off them. For a symmetric trace-one positive semidefinite $X$, take $u$ equal to $X$ on the edges and zero elsewhere; then $\ell(u)=\langle B,X\rangle$. Consequently
+The smaller radius $1/n^2$ is sufficient for a direct proof of graph duality without spectral theory, by (3.1). The original graph-specific proof using this radius is described in Appendix A.
+
+### 6.4. Local and global bounds on edge corrections
+
+Let $C$ be symmetric and suppose $S=tI-C+Y\succeq0$ with $Y$ supported on $E_G$. Since $S$ and $C$ are symmetric, so is $Y$. Let $m=|E_G|$ be the number of unordered edges, and write $\|Y\|_1=\sum_{i,j}|Y_{ij}|$ for the sum over ordered entries, not the induced matrix norm.
+
+**Theorem 6.4 (local box bound).** Suppose $\delta>0$ and $\delta\rho(A_G)\le1/n$. For every array $u$ with $|u_{ij}|\le\delta$, put $X(u)=I/n+S_G(u)$. If $\langle C,X(u)\rangle\ge L$ throughout this box, then every supported correction at the feasible dual value $t$ satisfies
 
 $$
-\langle C,X\rangle+\frac{\langle B,X\rangle}{\beta}\le p_C(G).
-$$
-
-The symmetric edge-supported correction $Y=-(B+B^T)/(2\beta)$ gives $\langle p_C(G)I-C+Y,X\rangle\ge0$ for every trace-one positive semidefinite $X$. Testing normalized rank-one matrices proves the desired dual feasibility. The general Slater proof in Section 4 now recovers the same conclusion from the equality map (4.3).
-
-### 6.4. An entrywise norm bound for theta certificates
-
-Let $C$ be symmetric and suppose $S=tI-C+Y\succeq0$ with $Y$ supported on $E_G$. In particular, $Y$ is symmetric. Fix a real $L$ such that $\langle C,X\rangle\ge L$ for every trace-one positive semidefinite $X$; such a lower bound exists by compactness. Let $\delta>0$ satisfy $\delta\rho(A_G)\le1/n$.
-
-**Theorem 6.4 (edge correction bound).** Every such dual certificate satisfies
-
-$$
-\|Y\|_1:=\sum_{i,j}|Y_{ij}|\le\frac{t-L}{\delta}.
+\|Y\|_1\le\frac{t-L}{\delta}.
 \tag{6.8}
 $$
 
-Here the norm is the sum over ordered entries, not the induced matrix norm.
+**Proof.** Choose $u_{ij}=-\delta$ when $Y_{ij}\ge0$ and $u_{ij}=\delta$ otherwise. The array is symmetric and satisfies the box constraints. By (6.6), $X=X(u)\succeq0$, with trace one. For an edge $ij$ we have $X_{ij}=u_{ij}$, so $Y_{ij}X_{ij}=-\delta|Y_{ij}|$; off the edges the same identity holds because $Y_{ij}=0$. Hence $\langle Y,X\rangle=-\delta\|Y\|_1$.
 
-**Proof.** Take $u_{ij}=-\delta$ when $Y_{ij}\ge0$ and $u_{ij}=\delta$ otherwise. The array is symmetric and satisfies the box constraints. By (6.6), $X=I/n+S_G(u)\succeq0$, with trace one. For an edge $ij$, the diagonal part vanishes and $X_{ij}=u_{ij}$, so $Y_{ij}X_{ij}=-\delta|Y_{ij}|$. For a nonedge the same identity holds because $Y_{ij}=0$. Summing gives $\langle Y,X\rangle=-\delta\|Y\|_1$.
-
-Applying the Schur product argument to the two positive semidefinite matrices $S$ and $X$ now yields
+The Schur product argument gives
 
 $$
 0\le\langle S,X\rangle
@@ -483,26 +475,90 @@ $$
 \le t-L-\delta\|Y\|_1.
 $$
 
-Since $\delta>0$, (6.8) follows. $\square$
+Division by $\delta$ gives (6.8). $\square$
 
-**Corollary 6.5 (spectral bound for theta).** For a graph with at least one edge there is an attained dual certificate
+The lower bound in Theorem 6.4 is needed only on the explicit family of perturbations. A convenient choice, by expanding the pairing and using $|S_G(u)_{ij}|\le\delta$ on edges, is
+
+$$
+L=\frac{\operatorname{tr}C}{n}
+-\delta\sum_{(i,j):\,ij\in E_G}|C_{ij}|.
+$$
+
+In contrast, a lower bound on the entire trace-one positive semidefinite slice also permits an elementary argument.
+
+**Proposition 6.5 (entrywise bounds).** On every edge $ij$,
+
+$$
+|Y_{ij}|\le |C_{ij}|+t-\frac{C_{ii}+C_{jj}}2 .
+\tag{6.9}
+$$
+
+If, in addition, $L$ is a global lower bound, meaning $\langle C,X\rangle\ge L$ for all $X\succeq0$ with $\operatorname{tr}X=1$, then
+
+$$
+|Y_{ij}|\le t-L\quad(ij\in E_G),\qquad
+\|Y\|_1\le2m(t-L).
+\tag{6.10}
+$$
+
+**Proof.** The absence of loops gives $S_{ii}=t-C_{ii}$, and on an edge $S_{ij}=Y_{ij}-C_{ij}$. Applying (3.4) to $S$ gives
+
+$$
+|Y_{ij}-C_{ij}|\le
+t-\frac{C_{ii}+C_{jj}}2,
+$$
+
+and the triangle inequality proves (6.9).
+
+For the global bound, test the hypothesis on $X=vv^T/(v^Tv)$ for every nonzero $v$. It gives $v^T(C-LI)v\ge0$, so $C-LI\succeq0$. Adding this matrix to the dual slack gives
+
+$$
+S+(C-LI)=(t-L)I+Y\succeq0.
+$$
+
+The diagonal of this matrix is constant, equal to $t-L$, and its entries on edges equal those of $Y$. In particular, $t-L\ge0$. Applying (3.4) again yields $|Y_{ij}|\le t-L$ on each edge. The entries off the edges vanish, and each of the $m$ edges contributes two ordered entries, proving (6.10). $\square$
+
+**Proposition 6.6 (comparison with the spectral estimate).** Every finite nonempty graph satisfies
+
+$$
+2m\le n\rho(A_G),
+\tag{6.11}
+$$
+
+with equality if and only if the graph is regular. Consequently, when $L$ is a global lower bound, the estimate (6.10) is no worse than the estimate (6.8) at the largest radius (6.7).
+
+**Proof.** By (6.4), $P=\rho(A_G)I-A_G\succeq0$. Evaluating its quadratic form on the vector of ones gives
+
+$$
+0\le\boldsymbol 1^TP\boldsymbol 1
+=n\rho(A_G)-\sum_{i,j}(A_G)_{ij}
+=n\rho(A_G)-2m.
+$$
+
+If equality holds, a Gram factorization $P=R^TR$ gives $R\boldsymbol 1=0$, and hence $P\boldsymbol 1=0$. Therefore $A_G\boldsymbol 1=\rho(A_G)\boldsymbol 1$, which says that every vertex has the same degree. Conversely, if the common degree is $d$, then $2m=nd$ and the maximum-degree bound in Section 6.3 gives $\rho(A_G)\le d$. Equation (6.11) gives the reverse inequality. This proves the characterization.
+
+For a graph with an edge, substitute $\delta=\delta_G$ in (6.8) to obtain $n\rho(A_G)(t-L)$. Since $t-L\ge0$, (6.11) gives the comparison. If the graph is edgeless, $Y=0$. $\square$
+
+**Corollary 6.7 (theta certificate bound).** Every finite nonempty graph has an attained dual certificate, and every such certificate satisfies
 
 $$
 \vartheta(G)I-J+Y\succeq0,\qquad
 Y_{ij}=0\quad(ij\notin E_G),\qquad
-\|Y\|_1\le n\rho(A_G)\vartheta(G).
-\tag{6.9}
+\|Y\|_1\le2m\vartheta(G).
+\tag{6.12}
 $$
 
-**Proof.** Corollary 4.1 supplies an attained certificate at $t=\vartheta(G)$. For every $X\succeq0$, $\langle J,X\rangle=\boldsymbol 1^TX\boldsymbol 1\ge0$, so we can take $L=0$. Apply Theorem 6.4 with the largest radius $\delta_G$ from (6.7). This gives (6.9); the proof in fact bounds every optimal edge-supported correction. On an edgeless graph the correction is zero. $\square$
+**Proof.** Corollary 4.1 supplies an attained certificate for $C=J$ at $t=\vartheta(G)$. For every $X\succeq0$, $\langle J,X\rangle=\boldsymbol 1^TX\boldsymbol 1\ge0$, so (6.10) applies with $L=0$. Alternatively, (6.9) gives $|Y_{ij}|\le1+\vartheta(G)-1=\vartheta(G)$ on the edges. Summing gives the same result for every optimal correction. $\square$
 
-Although the radius in Corollary 6.3 is sharp for this lift, we do not assert that the resulting estimate on the multiplier norm is itself optimal. Its usefulness is that it gives a finite bound from graph data and the objective value alone.
+For the usual theta objective, the elementary estimate is thus at least as strong as $n\rho(A_G)\vartheta(G)$, and is strictly stronger for nonregular graphs, since $\vartheta(G)\ge1$ by a feasible single-vertex diagonal matrix. For example, the star $K_{1,3}$ gives factors $6$ and $4\sqrt3$, respectively. The radius (6.7) is still sharp for the specified lift; that does not make the resulting bound on the correction optimal.
+
+The distinction between local and global lower bounds matters for other objectives. For example, on the complete graph with $n\ge2$ and $C=\operatorname{diag}(1,0,\ldots,0)$, the primal value is one and the best global lower bound is zero. Throughout the perturbation box the diagonal is $1/n$, so the local lower bound is $1/n$. At $\delta_G=1/[n(n-1)]$ the local estimate is $(n-1)^2$, compared with the global uniform bound $n(n-1)$. This example illustrates the benefit of using a lower bound only on the family of witnesses. It does not assert that the local estimate improves all estimates using the individual diagonal entries of the dual slack.
 
 ## 7. Reuse of the formal proof
 
 The conic argument uses the standard geometric separation theorem in mathlib. Its local-lift form needs an attained primal optimum and an explicit feasible neighborhood of the right-hand side; the compact Slater form produces both from a strictly feasible point. The linear-algebraic passage to the range removes the independence requirement on the equality rows. The matrix specialization adds only the interior argument and the test of the dual slack on rank-one matrices.
 
-The same declaration for matrix Slater is invoked by the formalizations of Corollaries 4.1 and 5.1. Their separate work is to establish the compactness and feasibility hypotheses and to identify the adjoint sum of their particular equality rows. For the theta program, the resulting certificate can also be bounded by the interval-matrix argument in Section 6. The proofs use mathlib rather than the external libraries discussed in the introduction.
+The same declaration for matrix Slater is invoked by the formalizations of Corollaries 4.1 and 5.1. Their separate work is to establish the compactness and feasibility hypotheses and to identify the adjoint sum of their particular equality rows. For the theta program, Section 6 determines the largest perturbation box and derives the elementary bound on the dual correction; the local-box estimate remains available for other objectives. The proofs use mathlib rather than the external libraries discussed in the introduction.
 
 The motivation for this organization is to make the components available for other graph programs with linear equality constraints and a strictly feasible matrix. Additional inequality constraints, such as entrywise nonnegativity in variants of theta, require their own cone or feasibility arguments. We leave those applications, tensor-product identities for theta, and the verification of numerical SDP certificates to future work.
 
@@ -510,9 +566,11 @@ The motivation for this organization is to make the components available for oth
 
 The source [10] is written in Lean 4.36.0 [5] with [mathlib revision fc4f59e577feb1a4956671bc04ac18aaaf8cd842](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). The supporting-point separation theorem used in Lemma 2.1 is in [`Mathlib/Analysis/LocallyConvex/Separation.lean`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/LocallyConvex/Separation.lean#L149-L192).
 
-Theorem 2.2 is `attained_conic_dual_of_local_lift`, and Theorem 2.3 is `attained_conic_dual`. The latter restricts the equality map to its range and extends a linear functional to the original codomain. Theorem 1.1 is `attained_matrix_slater`, which works in the submodule of real symmetric matrices, with a positive definite feasible point and a compact feasible section. Corollaries 4.1 and 5.1 are `graph_dual_via_slater` and `elliptope_attained_dual`; the specialized Laplacian objective is checked in `maxCut_sdp_attained`. The formal statement of Theorem 6.4 uses the equivalent matrix condition in (6.6); `edge_box_sharp_radius` and `exists_theta_dual_spectral_bound` express the radius and the bound entirely in terms of the graph spectral radius. The triangle computation in Section 5 and the elementary extension of (6.3) to arbitrary diagonal centers are explanatory observations rather than separate Lean declarations.
+Theorem 2.2 is `attained_conic_dual_of_local_lift`, and Theorem 2.3 is `attained_conic_dual`. The latter restricts the equality map to its range and extends a linear functional to the original codomain. Theorem 1.1 is `attained_matrix_slater`, which works in the submodule of real symmetric matrices, with a positive definite feasible point and a compact feasible section. Corollaries 4.1 and 5.1 are `graph_dual_via_slater` and `elliptope_attained_dual`; the specialized Laplacian objective is checked in `maxCut_sdp_attained`. The formal statement of Theorem 6.4 is `edge_dual_l1_bound_local`, with the equivalent matrix condition in (6.6) as its hypothesis on the radius. The two bounds in Proposition 6.5 are `edge_dual_abs_entry_le` and `edge_dual_l1_bound_global_elementary`, with `edgeCorrection_abs_le_of_global_lower` giving the uniform entry bound. The mean-degree inequality and its equality-implies-regular direction in Proposition 6.6 are `twice_edges_le_card_spectralRadius` and `regular_of_twice_edges_eq_card_spectralRadius`; the converse follows from the elementary maximum-degree argument in Section 6.3. Corollary 6.7 corresponds to `theta_dual_l1_edge_count` and `exists_theta_dual_edge_count_bound`. The exact spectral radius of the box is formalized in `edge_box_sharp_radius`. The older global box estimate remains available as `exists_theta_dual_spectral_bound`. The triangle computation in Section 5, the diagonal-center observation following (6.3), and the illustrative estimates for the star and diagonal objective in Section 6 are mathematical explanations rather than separate Lean declarations.
 
-Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all forty-five declarations checked by `ThetaSDP/Audit.lean`.
+The library also retains the original graph-specific separation proof. It uses the box of radius $1/n^2$ and the compact trace-one slice to shift the objective by a common lower bound. Applying Lemma 2.1 to the hypograph of attainable symmetric edge averages yields $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$ with $\beta>0$. If $H_{ij}=\ell(E^{ij})$ on edges and is zero otherwise, taking $u_{ij}=X_{ij}$ on edges and zero elsewhere gives $\langle C,X\rangle+\langle H,X\rangle/\beta\le p_C(G)$ for every trace-one positive semidefinite $X$. The correction $Y=-(H+H^T)/(2\beta)$ is supported on edges, and the normalized rank-one test proves its dual feasibility. The declarations `exists_weighted_edge_support` and `exists_matrix_dual_certificate` check this argument. Corollary 4.1 now gives a separate route through the abstract Slater theorem.
+
+Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all fifty-seven declarations checked by `ThetaSDP/Audit.lean`.
 
 | Statement or ingredient | Lean declarations | Axioms |
 |---|---|---|
@@ -541,7 +599,13 @@ Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qu
 | Spectral shift and interval test | `scalar_sub_smul_psd_iff`, `nonneg_envelope_psd_iff_radius` | $\mathcal A_0$ |
 | Positive graph spectral radius | `graphSpectralRadius_pos_of_edge` | $\mathcal A_0$ |
 | Exact spectral box and radius | `edge_box_psd_iff_spectralRadius`, `edge_box_sharp_radius` | $\mathcal A_0$ |
-| Spectral theta certificate bound | `exists_theta_dual_spectral_bound` | $\mathcal A_0$ |
+| Earlier spectral theta certificate bound | `exists_theta_dual_spectral_bound` | $\mathcal A_0$ |
+| PSD entry bound and entrywise dual estimate | `psd_abs_entry_le_diag_mean`, `edge_dual_abs_entry_le` | $\mathcal A_0$ |
+| Global objective lower bound and PSD correction | `edgeCorrection_psd_of_global_lower`, `edgeCorrection_abs_le_of_global_lower` | $\mathcal A_0$ |
+| Oriented-edge counting and global norm bound | `supported_l1_le_edge_count`, `edge_dual_l1_bound_global_elementary` | $\mathcal A_0$ |
+| Elementary theta certificate bounds | `theta_dual_l1_edge_count`, `exists_theta_dual_edge_count_bound` | $\mathcal A_0$ |
+| Mean-degree spectral comparison and equality | `twice_edges_le_card_spectralRadius`, `regular_of_twice_edges_eq_card_spectralRadius`, `global_elementary_le_spectral` | $\mathcal A_0$ |
+| Localized graph perturbation estimate | `edge_dual_l1_bound_local` | $\mathcal A_0$ |
 
 *Table A.1. Declarations and their axiom dependencies.*
 
@@ -550,23 +614,23 @@ To reproduce the verification with the toolchain pinned in `lean-toolchain`, run
 ~~~sh
 git clone https://github.com/jtraverso/lovasz-theta.git
 cd lovasz-theta
-git checkout 85b0293af886f92526d6a1ad1b881678538b447c
+git checkout 983de49d28fa22916d2d4923854ed8a03c193dbb
 lake exe cache get
 lake build ThetaSDP
 lake env lean ThetaSDP/Audit.lean
 ~~~
 
-The full build and all forty-five axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48062293623). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
+The full build and all fifty-seven axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48068021072). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
 
 The strict vector coloring application of Section 4 was also used in the generalized Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9), which imports the earlier theta specialization at [revision a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary verification of the independently stated order and equality theorems. The expanded conic and matrix results in the present note are checked by the Lean build at [10].
 
 ## Acknowledgments
 
-The author is deeply grateful to his wife María Paz and his children Lucas, Juan Cristóbal, Francisca, Raimundo and Benjamín for their love, patience and support.
+The author is deeply grateful to his wife María Paz and his children Lucas, Juan Cristóbal, Francisca, Raimundo, and Benjamín for their love, patience, and support.
 
 ## Use of artificial intelligence and computational tools
 
-ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the Lean formalization, and the preparation and revision of this manuscript. Claude Opus 5.5 (Anthropic) assisted with checking the mathematical results and reviewing earlier versions of this manuscript. Lean and mathlib were used to verify the results listed in Appendix A. The author remains responsible for the mathematical arguments, references, code, and presentation. No AI system is listed as an author.
+ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the Lean formalization, and the preparation of the manuscript, while Claude Opus 5.5 (Anthropic) helped check the mathematical results and review earlier drafts. Lean and mathlib were used to verify the results listed in Appendix A. The author remains responsible for the mathematical arguments, references, code, and presentation. No AI system is listed as an author.
 
 ## References
 
@@ -588,7 +652,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 9. J. P. Traverso Gianini. *Lovász's bound on the Shannon capacity*. Lean formalization, 2026. [Source](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7).
 
-10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 85b0293af886f92526d6a1ad1b881678538b447c](https://github.com/jtraverso/lovasz-theta/tree/85b0293af886f92526d6a1ad1b881678538b447c).
+10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 983de49d28fa22916d2d4923854ed8a03c193dbb](https://github.com/jtraverso/lovasz-theta/tree/983de49d28fa22916d2d4923854ed8a03c193dbb).
 
 11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
