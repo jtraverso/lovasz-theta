@@ -1,69 +1,13 @@
-# Lovász's bound on the Shannon capacity in Lean 4
+# ThetaSDP — reusable Lovász theta semidefinite library
 
-Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see `LICENSE`).
+Author and maintainer: Juan Pablo Traverso Gianini. Apache-2.0 (LICENSE).
 
-The *strong power* `G^⊠k` (`ShannonCapacity.strongPow G k`) has vertex set `Fin k → V`, two
-distinct tuples being adjacent when every coordinate is equal or adjacent in `G`. An *orthonormal
-representation* of `G` in `ℝ^d` (`ShannonCapacity.IsOrthonormalRep`) assigns unit vectors to the
-vertices so that distinct non-adjacent vertices get orthogonal vectors. The *Shannon capacity* is
-`Θ(G) = sup_{k ≥ 1} α(G^⊠k)^{1/k}` (`ShannonCapacity.shannonCapacity`), with `α` Mathlib's
-`SimpleGraph.indepNum`. All statements are in the namespace `ShannonCapacity`:
+This branch is a **library-only distribution** of the independently developed real trace-one SDP, including primal attainment, weak and attained strong duality, quantitative PSD perturbation, and supporting-functional separation. Its ThetaSDP Lean source tree is byte-identical to the certified commit [4c1348a](https://github.com/jtraverso/lovasz-theta/tree/4c1348ac923434e5f783338a85e6f704577c8b0e) ([CI PASS and 13 distinct axiom audits](https://github.com/jtraverso/lovasz-theta/actions/runs/48040045634)). Every audited theorem uses only propext, Classical.choice, Quot.sound.
 
-1. `indepNum_le`, **Lovász (1979)**. If `u` is an orthonormal representation, `c` a unit vector
-   and `1 ≤ t (c · uᵢ)²` for every vertex (with `t ≥ 0`), then `α(G) ≤ t`.
-2. `indepNum_strongPow_le`, **multiplicativity**. Under the same hypotheses `α(G^⊠k) ≤ t^k`.
-3. `indepNum_strongPow_cycle_five`. For the 5-cycle, `α(C₅^⊠k)² ≤ 5^k` for every `k`.
-4. `indepNum_strongPow_cycle_five_two`, **Shannon (1956)**. `α(C₅^⊠2) = 5`.
-5. `shannonCapacity_cycle_five`, **Lovász (1979)**. The Shannon capacity of the pentagon is `√5`.
+The historical Shannon-capacity formalization and its Challenge/Solution are preserved in [main](https://github.com/jtraverso/lovasz-theta/tree/main) and the development history. They are deliberately excluded from this distribution to avoid top-level module shadowing in downstream Palomar submissions. No theorem source is altered.
 
-The definitions are stated in `Challenge.lean`; `comparator.json` selects only the theorems, and
-the definitions enter the check only as part of the theorem statements that use them. Mathlib has
-independence numbers and the cycle graphs, but neither strong products nor the Shannon capacity.
+Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The manifest pins the complete dependency graph. Use the package from its repository root, with no subDir.
 
-## Files
+Build: `lake exe cache get`, `lake build`, `lake env lean ThetaSDP/Audit.lean`.
 
-- [`Challenge.lean`](Challenge.lean): the definitions and the audited statements. It imports only
-  Mathlib.
-- [`Solution.lean`](Solution.lean) and [`ThetaLib/`](ThetaLib): the proofs.
-- [`comparator.json`](comparator.json): the theorems that are compared.
-- [`MATHLIB_DEFINITIONS.md`](MATHLIB_DEFINITIONS.md): verbatim copies of the Mathlib definitions
-  used.
-- [`formalization.yaml`](formalization.yaml): provenance, sources and process.
-
-## How the proofs go
-
-* **The bound.** The vectors of a maximum independent set are orthonormal, so by Bessel's
-  inequality (proved directly from `0 ≤ ‖c − Σ (c·uᵢ) uᵢ‖²`) the squares `(c·uᵢ)²` sum to at most
-  `‖c‖² = 1`; each is at least `1/t`.
-* **Multiplicativity.** The tensor products of the vectors, indexed by `Fin k → Fin d`, form an
-  orthonormal representation of the strong power with handle `c^{⊗k}`, because the dot product of
-  tensors is the product of the coordinate dot products and two distinct non-adjacent tuples
-  differ in a coordinate where they are distinct and non-adjacent.
-* **The pentagon.** Lovász's umbrella `uᵢ = (s cos(2πi/5), s sin(2πi/5), h)` with `h² = 1/√5`,
-  `s² = 1 − 1/√5` and handle `(0, 0, 1)` is an orthonormal representation of `C₅` (orthogonality
-  uses `cos(4π/5) = −(1 + √5)/4`), with `t = √5`. Shannon's independent set `{(i, 2i)}` of
-  `C₅ ⊠ C₅` gives `α(C₅^⊠2) ≥ 5`, so every term of the supremum is at most `√5` and the term
-  `k = 2` equals `√5`.
-
-## Sources
-
-* L. Lovász, *On the Shannon capacity of a graph*, IEEE Trans. Inform. Theory 25 (1979) 1–7,
-  doi:10.1109/TIT.1979.1055985.
-* C. E. Shannon, *The zero error capacity of a noisy channel*, IRE Trans. Inform. Theory 2 (1956)
-  8–19, doi:10.1109/TIT.1956.1056798.
-
-## Authorship and use of AI
-
-The author chose the result. The statements and proof plan were written with Claude in Claude
-Code (the umbrella's orthogonality was first checked numerically). Harmonic's Aristotle produced
-the proofs, which were audited and rebuilt locally. Lean checks everything mechanically. See
-`formalization.yaml`.
-
-## Building
-
-Lean `v4.35.0-rc3`, Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e`:
-
-```bash
-lake exe cache get
-lake build
-```
+See SDP_CHECKPOINT.md for the proof architecture, prior provenance and certified source revision. The original Mycielski preprint used Jinshan Mu's LovaszTheta library; this library is independently implemented over Mathlib, without copying that source. Packaging-only changes require fresh CI verification.

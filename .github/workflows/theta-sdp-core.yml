@@ -1,7 +1,7 @@
 name: Independent theta SDP core
 on:
   push:
-    branches: [sdp-core-v4.36]
+    branches: [sdp-library-v4.36]
   workflow_dispatch:
 permissions:
   contents: read
