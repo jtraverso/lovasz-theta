@@ -16,6 +16,8 @@ open scoped BigOperators Matrix.Norms.Elementwise
 
 namespace ThetaSDP
 
+attribute [local instance] Classical.propDecidable
+
 variable {V : Type*} [Fintype V] [DecidableEq V] [Nonempty V]
 
 def entryRow (i j : V) : Matrix V V ℝ :=
@@ -56,10 +58,12 @@ theorem graphEqualityRow_hermitian (G : SimpleGraph V) (r : Option (V × V)) :
     rw [star_trivial]
     by_cases he : G.Adj i j
     · simp only [graphEqualityRow,he,if_true,Matrix.smul_apply,smul_eq_mul,
-        Matrix.add_apply,entryRow]
-      by_cases h₁ : a=i <;> by_cases h₂ : a=j <;>
-        by_cases h₃ : b=i <;> by_cases h₄ : b=j <;>
-        simp [h₁,h₂,h₃,h₄] <;> ring
+        Matrix.add_apply]
+      have h₁ : entryRow i j b a = entryRow j i a b := by
+        simp [entryRow,and_comm]
+      have h₂ : entryRow j i b a = entryRow i j a b := by
+        simp [entryRow,and_comm]
+      rw [h₁,h₂,add_comm]
     · simp [graphEqualityRow,he]
 
 theorem graphEqualityRow_pairing (G : SimpleGraph V) (X : symmetricSpace V)
