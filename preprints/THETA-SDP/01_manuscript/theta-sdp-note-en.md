@@ -1,21 +1,21 @@
-# Attained semidefinite duality in Lean, with applications to graph optimization
+# Robust positive semidefinite completion: compatible reserves and attained duality in Lean
 
 **Juan Pablo Traverso Gianini**  
 Independent researcher, Santiago, Chile  
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com)  
 ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
-**Research note · Draft 0.7 · December 8, 2026**  
+**Research article · Draft 0.8 · December 8, 2026**  
 **Reserved DOI:** [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117)  
 **Repository:** https://github.com/jtraverso/lovasz-theta
 
 ## Abstract
 
-We formalize attained conic duality in Lean under Slater's condition and a finite primal supremum, without assuming primal attainment or compactness. Only the equality-coordinate space needs to be finite-dimensional; restricting the equality map to its range also allows redundant constraints. The proof separates a hypograph of feasible perturbations at the supremum, and a local lift forces a positive objective coefficient. Its matrix specialization gives the attained duals of the Lovász theta program and the Max-Cut relaxation. We then determine how much trace must be reserved before a perturbation is known. For a symmetric nonnegative entrywise envelope, the optimal diagonal budget is the sum of its entries. On a graph with $m>0$ edges this gives a uniform radius $1/(2m)$ if nonedge entries remain zero; on a star, free completion of the nonedge entries permits radius $1/(2\sqrt m)$ with the entire diagonal fixed in advance. Independent neighborhoods and fractional vertex covers also give bounds on the entrywise norm of optimal theta certificates. These results are verified in Lean.
+For a finite graph, consider symmetric partial matrices with prescribed edge entries in the unit interval and free nonedge entries. We compare two trace budgets for positive semidefinite completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. We construct common diagonals by composing compatible star completions, allocating each edge between its endpoints and minimizing a sum of Euclidean row norms. The same allocations bound sparse positive semidefinite corrections and improve earlier fractional vertex-cover estimates for the Lovász theta program. The budgets coincide on forests, whereas for the complete bipartite graph $K_{2,m}$, $m\ge2$, they differ exactly when $m$ is odd. We also relate the complete bipartite problem to trace and max norms of sign matrices. The underlying Lean development establishes conic Slater duality at a finite primal supremum, permits redundant equality rows, and includes applications to theta and Max-Cut. The formal verification of the completion results is specified in Appendix A.
 
 **2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 90C25, 05C50, 15B48, 65G40.
 
-**Keywords.** Conic duality, Slater's condition, semidefinite programming, Lovász theta number, Max-Cut, interval matrices, Lean.
+**Keywords.** Positive semidefinite completion, robust trace budgets, sparse PSD cones, conic duality, Lovász theta number, fractional covers, Lean.
 
 ## 1. Introduction
 
@@ -50,7 +50,9 @@ The dual minimum is attained. If $\mathcal F$ is compact, the primal supremum is
 
 This is a classical consequence of conic duality under Slater's condition. Qatlib [15] formalizes dual attainment for complex Hermitian SDPs under primal Slater feasibility and a finite primal supremum. Chen [16] treats convex conic inequality programs under generalized Slater, with linearly independent affine equality rows. The conic theorem below works over a real normed primal space with a finite-dimensional space of equality coordinates, and permits redundant equality rows. Neither linear map needs to be assumed continuous on the whole primal space. The compact feasible sections in the two graph applications also give primal attainment. We work directly with mathlib matrices and keep both orientations of each edge in the theta program.
 
-Section 2 proves the conic result, Section 3 passes to symmetric matrices, and Sections 4 and 5 apply the same theorem to the theta program and Max-Cut. Section 6 uses Rohn's interval criterion [4] to study feasible perturbations and bound the dual coefficients. Section 7 optimizes the trace budget, distinguishing fixed diagonal perturbations from completions in which some entries are free. Section 8 improves the norm estimates using the neighborhoods of the graph. Appendix A identifies the Lean declarations.
+The perturbation argument leads to a second question. How much trace must be reserved to realize an entire box of edge coordinates when the remaining entries can be completed freely? More specifically, does the cost increase when the diagonal must be fixed before the request? Sections 9–11 formulate this question as two graph parameters, give their exact dual characterizations, and compare them on forests and complete bipartite graphs. The relevant antecedents are the classical completion and sparse PSD cones [19, 20, 23] and the factorization descriptions of trace and max norms [22]. The results below use these classical ideas alongside a constructive method of composing compatible local reserves.
+
+Section 2 proves the conic result, Section 3 passes to symmetric matrices, and Sections 4 and 5 apply the same theorem to the theta program and Max-Cut. Sections 6–8 study perturbation budgets and quantitative certificates. Sections 9–11 develop the robust completion problem and Section 12 discusses the scope of the results. Appendix A identifies the Lean declarations.
 
 ## 2. Separation at the primal supremum
 
@@ -713,7 +715,7 @@ $$
 
 This is the same order of choices that motivates the reserve in refined absorption: the reserved object is fixed before the residual is determined. For the graph-decomposition setting, see Postle [17, Sections 2 and 4.3] and the uniform terminal reserve in [18, Section 5.1]. Here the resource is diagonal mass, and the completion is a positive semidefinite matrix rather than a decomposition of a graph. The analogy concerns the construction and its quantifiers; no combinatorial absorption theorem is used in the proof.
 
-The zero-nonedge budget is additive over the entries of the envelope. With free completion on a star, the squared requests share a single central coordinate and the cost is instead proportional to their Euclidean norm. This suggests combining compatible local completions, with reserves fixed before the residual, on graphs with more complicated supports. In such an extension the local matrices must not change each other's prescribed coordinates. We do not assert an optimal completion radius for arbitrary graphs.
+The zero-nonedge budget is additive over the entries of the envelope. With free completion on a star, the squared requests share a single central coordinate and the cost is instead proportional to their Euclidean norm. This suggests combining compatible local completions, with reserves fixed before the residual, on graphs with more complicated supports. In such an extension the local matrices must not change each other's prescribed coordinates. Section 9 gives a sufficient budget from compatible local completions; Section 10 characterizes the optimum by duality.
 
 ## 8. Bounds from the structure of the support
 
@@ -793,13 +795,281 @@ One can choose $u$ by minimizing $\sum_i u_i\sqrt{d_G(i)}$ subject to $u_i\ge0$ 
 
 For a star with $m$ leaves, put $u_i=1$ at the center and zero elsewhere. The factor multiplying $\vartheta(G)$ in (8.4) is $2\sqrt m$, whereas the edge-count factor is $2m$. This gives a factor $\sqrt m$ between the two certified upper bounds, without asserting that either is the exact maximum norm of all dual corrections. For a regular triangle-free graph the choice $u_i=1/2$ instead gives the factor $n\sqrt d$. These are examples of bounds on actual certificates rather than numerical approximations to the theta number.
 
-## 9. Reuse of the formal proof
+## 9. Composing compatible reserves
 
-The local-lift theorem separates the analytic part of the argument from the particular equality rows. The conic Slater theorem chooses the local lift in a finite-dimensional range, and the matrix theorem adds the positive definite neighborhood argument and the rank-one test. The original compact primal-attainment versions remain available and give the two graph applications. Their distinct work consists of verifying the feasible sections and identifying the matrix adjoint.
+### 9.1. A local construction with a common diagonal
 
-The quantitative results make a different separation. A local box supplies a multiplier bound; a global lower objective bound permits an elementary PSD estimate; and a fixed trace reserve or an independent neighborhood can be used more efficiently when the graph supplies the appropriate structure. The exact diagonal budget, star completion, and fractional cover estimates illustrate these different mechanisms. The LP experiments in the reproducibility directory use feasible covers as certificates, not as assumptions about universal optimization results. All the general inequalities are established by the accompanying Lean proofs.
+Fix a simple graph $G=(V,E_G)$ with $V$ finite and nonempty. Let $\mathcal P$ be a finite index set of patches, and let $c_p\in V$ be the center of patch $p$. Its directed envelope is a family $w_{pj}\ge0$ with $w_{p,c_p}=0$. Assume the active leaves $\{j:w_{pj}>0\}$ form an independent set in $G$. We may use several patches with the same center, and different patches may share vertices. For the edge-allocation problem we take every active leaf to be adjacent to its center.
 
-Additional inequality constraints, such as the entrywise nonnegativity conditions in variants of theta, require their own feasibility arguments. Compositional bounds for general completion supports, tensor-product identities for theta, and the verification of numerical SDP certificates are directions for further work.
+Put
+
+$$
+a_p=\left(\sum_j w_{pj}^2\right)^{1/2},
+\qquad d_j^{(p)}=
+\begin{cases}
+a_p,&j=c_p,\\
+w_{pj}^2/a_p,&j\ne c_p.
+\end{cases}
+\tag{9.1}
+$$
+
+If $a_p=0$, the entire patch and its reserve are zero.
+
+**Theorem 9.1 (composition of compatible reserves).** Fix $d=\sum_{p\in\mathcal P}d^{(p)}$ before any request is known. For every family of local requests $r_{pj}$ with $|r_{pj}|\le w_{pj}$ there is a PSD matrix $X$ with diagonal $d$ and, on each edge $ij$,
+
+$$
+X_{ij}=\sum_{p:c_p=i}r_{pj}+\sum_{p:c_p=j}r_{pi}.
+\tag{9.2}
+$$
+
+The trace budget is
+
+$$
+B=2\sum_{p\in\mathcal P}\left(\sum_j w_{pj}^2\right)^{1/2}.
+\tag{9.3}
+$$
+
+**Proof.** For a nonzero patch, define $v_{c_p}=1$ and $v_j=r_{pj}/a_p$ for $j\ne c_p$. The matrix $R_p=a_pvv^T$ is PSD and realizes the required incident entries. Its diagonal is bounded by $d^{(p)}$ because $r_{pj}^2\le w_{pj}^2$. Add the nonnegative diagonal $d^{(p)}-\operatorname{diag}(R_p)$ to obtain a PSD matrix with the reserved diagonal. On any edge not incident to $c_p$, at least one of its two leaf coordinates is zero by independence of the active leaves. Thus this patch contributes zero to every other prescribed edge. For a zero patch take the zero matrix.
+
+The sum of the resulting matrices is PSD. Its diagonal is the sum of the reserved diagonals, and the incident contributions give (9.2). For each nonzero patch, the trace equals $a_p+\sum_j w_{pj}^2/a_p=2a_p$. Summing, including the zero patches, gives (9.3). $\square$
+
+The construction uses the order of choices from Section 7.3, but the resources are now shared by several patches. The independence condition concerns the active leaves of each patch, not the whole graph. In particular, singleton-leaf patches always work.
+
+### 9.2. Optimizing the allocations on triangle-free graphs
+
+If $G$ is triangle-free, we can use one patch per vertex with all its neighbors as possible leaves. Allocate each unordered edge between its endpoints, writing
+
+$$
+\alpha_{ij}\ge0,\qquad
+\alpha_{ij}+\alpha_{ji}=1\quad(ij\in E_G),
+\qquad
+\alpha_{ij}=0\quad(ij\notin E_G).
+\tag{9.4}
+$$
+
+For a symmetric request $T$ with $|T_{ij}|\le1$ on the edges, prescribe $r_{ij}=\alpha_{ij}T_{ij}$ in the patch centered at $i$. The contribution of the two endpoint patches is $T_{ij}$. Define
+
+$$
+\kappa(G)=\min_{\alpha\text{ satisfying (9.4)}}
+\sum_i\left(\sum_j\alpha_{ij}^2\right)^{1/2}.
+\tag{9.5}
+$$
+
+The minimum exists by compactness of the split variables and continuity. Theorem 9.1 gives a common diagonal for the whole unit box with trace $2\kappa(G)$. For a nonempty edge set, rescaling gives a trace-one radius at least $1/(2\kappa(G))$. The problem (9.5) is a second-order cone program: introduce a bound on the Euclidean norm of each row and minimize their sum. As an optimization problem it is a special case of the latent overlapping-group norm of Obozinski, Jacob, and Vert [21]. Here its groups are incident edges, and the Euclidean row costs are realized by PSD reserves.
+
+The new bound is no worse than the fractional cover bound (8.4). Given a fractional vertex cover $u$, use $\alpha_{ij}=u_i/(u_i+u_j)$ on edges. The denominator is at least one, so $\alpha_{ij}\le u_i$ and the row norm is at most $u_i\sqrt{d_G(i)}$. Therefore
+
+$$
+2\kappa(G)\le 2\sum_i u_i\sqrt{d_G(i)}.
+\tag{9.6}
+$$
+
+For the path $P_4$, assign the two end edges entirely to the two inner vertices and split the middle edge equally. This gives $2\kappa(P_4)\le2\sqrt5$. To see equality, give the three edges weights $(2,1,2)/\sqrt5$. At every vertex the sum of the squares of its incident weights is at most one. Pairing the weights with any split and applying Cauchy–Schwarz in each row gives $\kappa(P_4)\ge\sqrt5$. In contrast, the best fractional cover factor is $2+2\sqrt2$. Indeed, if the inner weights are $u_2,u_3\in[0,1]$, the end weights can be chosen as $1-u_2,1-u_3$. Their weighted cost is $2+(\sqrt2-1)(u_2+u_3)$, minimized when $u_2+u_3=1$.
+
+| Graph | Edge-count factor | Best fractional cover factor | Compatible split factor |
+|---|---:|---:|---:|
+| $K_{1,m}$ | $2m$ | $2\sqrt m$ | $2\sqrt m$ |
+| $P_4$ | $6$ | $2+2\sqrt2$ | $2\sqrt5$ |
+| $K_{2,8}$ | $32$ | $8\sqrt2$ | $8\sqrt2$ |
+
+*Table 3. Upper bounds on the trace budget and the corresponding normalized sparse correction norm. The split factors in the table are attained by feasible allocations.*
+
+The last row follows by assigning the edges to the side of size two. In all three cases the displayed allocations can be checked exactly. The split construction need not minimize the trace over all PSD completions; the path example in Section 11 will exhibit a strict difference.
+
+## 10. Exact adaptive and reserved budgets
+
+### 10.1. Two orders of choice
+
+A unit request is a symmetric matrix of prescribed edge entries $t_{ij}\in[-1,1]$. Other entries, including the diagonal unless explicitly fixed, may be chosen freely. Write $B_{\mathrm{ad}}(G)$ for the smallest trace budget allowing every request a PSD completion, and $B_{\mathrm{res}}(G)$ for the smallest budget allowing a single common diagonal for all requests. In the first problem the diagonal can depend on the request, while in the second it is chosen first. For a graph with edges,
+
+$$
+0<B_{\mathrm{ad}}(G)\le B_{\mathrm{res}}(G),
+\qquad
+\mathcal R(G)=\frac{B_{\mathrm{res}}(G)}{B_{\mathrm{ad}}(G)}.
+\tag{10.1}
+$$
+
+For an edgeless graph both budgets are zero; we leave the ratio undefined. The budgets are attained. Indeed, the edge box is the convex hull of finitely many sign corners. A fixed-diagonal completion of all corners extends by convex combinations to every request. The same argument applies to adaptive completions at a common trace bound. With a bounded trace, the PSD entry estimates (3.5) bound all entries, so minimizing over the finitely many corner witnesses gives a compact optimization problem. Feasibility follows from Corollary 7.2, and positivity for graphs with an edge follows from the two-by-two entry bound. A smaller trace may be padded to an exact budget by adding nonnegative diagonal mass; a common diagonal can be padded for all requests at once.
+
+### 10.2. Adaptive completion and normalized sparse corrections
+
+**Theorem 10.1 (adaptive budget).** For every finite nonempty graph,
+
+$$
+B_{\mathrm{ad}}(G)=
+\max\left\{
+\|Y\|_1:\ I+Y\succeq0,\ 
+Y_{ij}=0\text{ if }ij\notin E_G
+\right\}.
+\tag{10.2}
+$$
+
+**Proof.** If every unit request has a PSD completion $X$ of trace $B$, take the request $t_{ij}=-\operatorname{sgn}(Y_{ij})$ on edges (either sign can be used at a zero entry). The Schur product argument yields $0\le\langle I+Y,X\rangle=B-\|Y\|_1$. Thus the displayed maximum is at most $B$. It exists because the admissible set is closed and its entries are bounded by one, using (3.5) and the diagonal of $I+Y$.
+
+For the converse, suppose $B>0$ bounds the norm of all admissible $Y$. Let $\pi_E$ retain the ordered edge coordinates and set all other entries to zero. The projection of the trace-one PSD slice under $\pi_E$ is compact and convex. If a unit request $T$ had no PSD completion of trace $B$, its projection $\pi_E(T/B)$ would lie outside this compact convex set. Geometric separation gives a linear functional with bound $u$ strictly below its value at the excluded point. Expand the functional in coordinates, discard the nonedge coefficients, and average the coefficient matrix with its transpose to obtain a symmetric edge-supported matrix $D$. For all PSD $X$ with trace one we then have $\langle D,X\rangle<u$, and $\langle D,T/B\rangle>u$. Because a trace-one diagonal matrix has zero edge projection, $u>0$.
+
+The normalized rank-one test of Section 3 gives $uI-D\succeq0$. Hence $Y=-D/u$ satisfies $I+Y\succeq0$ and is supported on edges. Since $|T_{ij}|\le1$ there,
+
+$$
+\langle D,T/B\rangle
+\le \frac{u}{B}\|Y\|_1\le u,
+$$
+
+contradicting separation. This proves the reverse bound for positive budgets. If the graph has no edges both sides of (10.2) are zero; otherwise positivity follows by prescribing a unit entry on any edge. $\square$
+
+Combining Theorems 9.1 and 10.1 shows that on triangle-free graphs
+
+$$
+B_{\mathrm{ad}}(G)\le B_{\mathrm{res}}(G)\le 2\kappa(G).
+\tag{10.3}
+$$
+
+For a supported correction $aI+Y\succeq0$ with $a>0$, rescale by $1/a$ in (10.2); the case $a=0$ follows from (3.5). In particular, an optimal theta certificate satisfies $\vartheta(G)I+Y\succeq0$, as in Section 8. Thus
+
+$$
+\|Y\|_1\le \vartheta(G) B_{\mathrm{ad}}(G)
+\le 2\vartheta(G)\kappa(G).
+\tag{10.4}
+$$
+
+The formal split bound does not require an optimizer of (9.5): any feasible allocation gives the corresponding trace and norm certificates.
+
+### 10.3. A common diagonal and the sparse PSD cone
+
+Let $S$ be supported on the diagonal and the edges, meaning $S_{ij}=0$ for distinct nonadjacent vertices. The polarity of the PSD-completion and sparse PSD cones is classical [19, 20]. We use a compact-slice version of that argument to get a criterion for the entire edge box.
+
+**Theorem 10.2 (reserved diagonal).** Let $d$ have positive sum $B$. The diagonal $d$ permits every unit edge request a PSD completion if and only if
+
+$$
+\sum_i d_i S_{ii}\ge \sum_{(i,j):\,ij\in E_G}|S_{ij}|
+\quad\text{for every supported }S\succeq0.
+\tag{10.5}
+$$
+
+The sum on the right uses both orientations.
+
+**Proof.** Necessity follows by completing the opposite-sign request for $S$ with diagonal $d$. Nonnegativity of $\langle S,X\rangle$ gives (10.5).
+
+For sufficiency, a preliminary observation is that a symmetric partial matrix $T$ with positive diagonal sum $B$ has a PSD completion if its pairing with every supported PSD $S$ is nonnegative. To prove this, let $\pi$ retain diagonal and ordered edge entries. If $\pi(T/B)$ lies outside the compact convex set of projections of trace-one PSD matrices, separation and the coordinate expansion used above give a symmetric supported $D$ and a scalar $u$ such that
+
+$$
+\langle D,X\rangle<u<\langle D,T/B\rangle
+\quad(X\succeq0,\ \operatorname{tr}X=1).
+$$
+
+The rank-one test implies $S=uI-D\succeq0$. This matrix is supported, while $\langle S,T\rangle=uB-\langle D,T\rangle<0$, a contradiction. Conversely, a completion yields a nonnegative pairing by the Schur product theorem, since the supported matrix only tests the prescribed entries.
+
+Now take $T$ with diagonal $d$ and an arbitrary edge request. For every supported $S\succeq0$, its pairing with $T$ is at least $\sum_i d_i S_{ii}-\sum_{ij\in E_G}|S_{ij}|$, which is nonnegative by (10.5). The preliminary observation gives the required completion. $\square$
+
+Consequently the reserved budget is the minimum of $\sum_i d_i$ subject to (10.5). The zero-budget edgeless case is separate. In the adaptive characterization the testing matrices have constant diagonal; in the reserved characterization the diagonal of the supported PSD test is arbitrary. This distinction is responsible for the possible difference between the two budgets.
+
+## 11. Families with exact budgets
+
+### 11.1. Forests
+
+**Theorem 11.1 (weighted forests).** Suppose $G$ is a forest and a symmetric envelope $W$ has nonnegative edge entries. If the all-positive edge request $W$ has a PSD completion $A$, then every request $T$ with $|T_{ij}|\le W_{ij}$ on edges has a PSD completion with diagonal $\operatorname{diag}(A)$. In particular,
+
+$$
+B_{\mathrm{res}}(G)=B_{\mathrm{ad}}(G).
+\tag{11.1}
+$$
+
+**Proof.** Every edge $e=uv$ of a forest is a bridge. Delete it and let $\sigma_e(i)$ equal one on the component of $u$ and minus one elsewhere. Its product $\sigma_e(i)\sigma_e(j)$ is minus one on $e$ and one on all other edges. For any number $t_e\in[-1,1]$, the PSD matrix
+
+$$
+C_e=\frac{1+t_e}{2}J+
+    \frac{1-t_e}{2}\sigma_e\sigma_e^T
+\tag{11.2}
+$$
+
+has diagonal one, entry $t_e$ on $e$, and entry one on every other edge. The Schur product of all these matrices is PSD, has diagonal one, and realizes every chosen correlation $t_e$. The empty product is $J$. Take $t_{ij}=T_{ij}/W_{ij}$ where $W_{ij}>0$, and zero where $W_{ij}=0$ (then $T_{ij}=0$). The Schur product of $A$ with this correlation matrix has precisely the requested entries and the original diagonal. Apply the assertion to a minimum-trace completion of the all-positive request, which costs no more than $B_{\mathrm{ad}}(G)$. The reverse inequality is automatic. $\square$
+
+For a forest one can also minimize $\sum_i d_i$ subject to $d_i\ge0$ and $d_i d_j\ge W_{ij}^2$ on its edges. The sufficiency of the two-by-two conditions follows from the chordal completion theorem [19], or by constructing the Gram vectors recursively from each root. In particular, for $P_4$ the two disjoint end edges force trace at least four. The all-ones diagonal works by Theorem 11.1 applied to $J$, so both budgets are four, strictly below the compatible split budget $2\sqrt5$.
+
+### 11.2. Two hubs and an arbitrary number of leaves
+
+The complete bipartite graph $K_{2,m}$ has two hub vertices and $m$ leaves. All hub-to-hub and leaf-to-leaf entries are free. This family separates the two orders of choice.
+
+**Theorem 11.2 (exact two-hub budgets).** For $m\ge2$,
+
+$$
+\begin{aligned}
+B_{\mathrm{ad}}(K_{2,m})&=
+2\sqrt{2\lfloor m/2\rfloor}+2\sqrt{2\lceil m/2\rceil},\\
+B_{\mathrm{res}}(K_{2,m})&=4\sqrt m.
+\end{aligned}
+\tag{11.3}
+$$
+
+The ratio is strictly greater than one if and only if $m$ is odd.
+
+**Proof of the adaptive formula.** It is enough to complete every sign corner of the edge box. Switching each leaf by the sign of its first hub entry normalizes that row to all ones and preserves the trace. The second row then has $k$ positive and $l=m-k$ negative entries.
+
+Write a PSD completion as a Gram matrix with hub vectors $h_0,h_1$ and leaf vectors $v_j$. Let $A=\|h_0+h_1\|^2$, $D=\|h_0-h_1\|^2$, and let $L_+$ and $L_-$ be the sums of squared leaf norms in the two types. Cauchy–Schwarz gives $4\le A\|v_j\|^2$ on positive leaves and $4\le D\|v_j\|^2$ on negative leaves. Summing yields $4k\le AL_+$ and $4l\le DL_-$. Also $A+D=2(\|h_0\|^2+\|h_1\|^2)$. The arithmetic–geometric mean inequality therefore gives
+
+$$
+\operatorname{tr}X=A/2+D/2+L_++L_-
+\ge 2\sqrt{2k}+2\sqrt{2l}.
+\tag{11.4}
+$$
+
+Equality is attainable. For the positive type, if $k>0$, choose a rank-one patch of scale $a=\sqrt{k/2}$ with coordinates one on both hubs, $1/a$ on the positive leaves, and zero on other leaves. Its trace is $2a+k/a=2\sqrt{2k}$, and its hub entries to those leaves are both one. For the negative type use scale $\sqrt{l/2}$, hub coordinates one and minus one, and analogous leaf coordinates. Empty types use the zero patch. Their sum realizes the sign request and attains (11.4). Undo the sign switches and, if needed, add nonnegative diagonal mass to reach the common trace bound.
+
+Since $k+l=m$, the squared sum $(\sqrt k+\sqrt l)^2=m+2\sqrt{kl}$ is largest when $k,l$ differ by at most one. Convexity extends the worst sign-corner bound to every unit request. This proves the first formula. $\square$
+
+**Proof of the reserved formula.** Fix an arbitrary common diagonal, with hub sum $H$ and leaf entries $d_j$. Choose any two distinct leaves $j,k$ and a sign request with $j$ positive-type and $k$ negative-type. Its PSD completion gives, with $A,D$ as above, $4\le A d_j$ and $4\le D d_k$. Applying the same arithmetic–geometric mean inequality after multiplying each leaf diagonal by $m/2$ yields
+
+$$
+4\sqrt m\le H+\frac m2(d_j+d_k).
+\tag{11.5}
+$$
+
+Average (11.5) over the $m(m-1)$ ordered distinct pairs. Each leaf occurs $m-1$ times in each position, so the right side averages to $H+\sum_j d_j$. This proves the necessary trace bound without assuming a uniform diagonal.
+
+For sufficiency reserve $\sqrt m$ on each hub and $2/\sqrt m$ on each leaf. For every request, choose the hubs as orthogonal vectors of squared norm $\sqrt m$. The two requested inner products prescribe each leaf's projection onto their span, whose squared norm is at most $2/\sqrt m$. Add a perpendicular component so its total squared norm equals the reserved diagonal entry. The Gram matrix is PSD and realizes the request. Its trace is $4\sqrt m$. Equivalently, use the two compatible star patches of Theorem 9.1. This proves the second formula. $\square$
+
+Finally, with $k+l=m$, the inequality $(\sqrt k+\sqrt l)^2\le2m$ is strict exactly when $k\ne l$. With the balanced integers in the adaptive formula, strictness occurs precisely for odd $m$. For $m=1$ the graph is a star and both budgets equal $2\sqrt2$ by Corollary 7.4.
+
+For example, $B_{\mathrm{ad}}(K_{2,3})=4+2\sqrt2$, whereas $B_{\mathrm{res}}(K_{2,3})=4\sqrt3$. Their ratio is approximately $1.0146$. These are exact optimal values rather than a comparison of two sufficient constructions.
+
+### 11.3. Complete bipartite graphs and matrix norms
+
+We record the general connection to the trace and max norms [22]. Let $M$ be a requested real $p$ by $q$ cross block on $K_{p,q}$. A PSD completion of the full symmetric block matrix is equivalent to a Gram factorization $M=UV^T$. The minimum trace is $\inf_{UV^T=M}(\|U\|_F^2+\|V\|_F^2)=2\|M\|_*$, where $\|\cdot\|_*$ is the nuclear norm. For the upper bound take the two factors from a singular value decomposition using the square roots of the singular values. The reverse bound is the trace-norm factorization inequality followed by $2ab\le a^2+b^2$. Hence
+
+$$
+B_{\mathrm{ad}}(K_{p,q})=
+2\max_{M\in\{-1,1\}^{p\times q}}\|M\|_*.
+\tag{11.6}
+$$
+
+For the reserved problem, average a common diagonal over the permutations within each part. This preserves feasibility: for each permuted diagonal and request, permute a completion of the inverse-permuted request and then average the resulting matrices. The two partwise constant diagonal values, say $s,t$, permit a cross block precisely when it has a Gram factorization with row norms at most $\sqrt s,\sqrt t$ on the respective sides. Any remaining squared norm can be supplied by perpendicular coordinates. The product of the maximum row norms, minimized over factorizations, is the max-norm $\gamma_2(M)$. By balancing the factor scales, the condition is $\gamma_2(M)\le\sqrt{st}$. Minimizing $ps+qt$ subject to this inequality for all sign corners gives
+
+$$
+B_{\mathrm{res}}(K_{p,q})=
+2\sqrt{pq}\max_{M\in\{-1,1\}^{p\times q}}\gamma_2(M).
+\tag{11.7}
+$$
+
+The sign corners suffice in both formulas by convexity of the corresponding completion sets.
+
+**Proposition 11.3 (a partial Hadamard criterion).** Suppose $p\ge2$ and $q\ge2^{p-1}$. Then $B_{\mathrm{res}}(K_{p,q})=2p\sqrt q$, and the two budgets coincide exactly when there is a sign matrix $H$ with
+
+$$
+HH^T=qI_p.
+\tag{11.8}
+$$
+
+**Proof.** For the lower bound on the reserved budget, use a request containing one representative of every sign column up to an overall sign. We may assume the common diagonal has constant hub mass $s$ and leaf mass $t$, by the averaging argument above. Let $A$ be the Gram matrix of the hubs in the completion of this request. For each sign class representative $z$, the vector $\sum_i z_i h_i$ has inner product $p$ with the corresponding leaf. Thus $p^2\le t z^TAz$. The average of $zz^T$ over the sign classes is $I_p$, so averaging gives $p^2\le t\operatorname{tr} A=pst$. Therefore $ps+qt\ge2\sqrt{pqst}\ge2p\sqrt q$. Orthogonal hubs of squared norm $\sqrt q$ and leaf squared norms $p/\sqrt q$ give the reverse inequality for all requests.
+
+For every sign matrix, $\|M\|_*\le\sqrt p\,\|M\|_F=p\sqrt q$, with equality exactly when its $p$ singular values are equal, that is, $MM^T=qI_p$. There are only finitely many sign matrices. By (11.6), the adaptive budget reaches the reserved value exactly when at least one such matrix exists. $\square$
+
+In particular, an odd number of columns cannot give pairwise orthogonal sign rows when there are at least two rows. The matrix-norm gap itself has classical antecedents [22, 23]. Here it appears as the cost of insisting that the graph completion use a diagonal chosen before its edge entries are known.
+
+## 12. Scope and further directions
+
+The conic Slater argument is classical, and its Lean formulation provides reusable infrastructure for equality-constrained semidefinite programs. The second part of the paper uses completion cone polarity, compatible local constructions, and sparse norm estimates to analyze a separate robust budget problem. The exact characterization (10.2), common-diagonal criterion (10.5), and the comparison of the two orders of choice distinguish this problem from finding a particular PSD completion.
+
+The family in Theorem 11.2 shows that the nonadaptive budget can be strictly greater than the adaptive one. On forests the ratio is one; the partial Hadamard criterion describes equality in the stated range of complete bipartite graphs. It would be useful to characterize other graph classes with ratio one and to bound the largest possible ratio, as well as to find completion constructions beyond compatible stars. The connection to refined absorption concerns the order of reserving and realizing residual data, not an application of a graph-decomposition theorem. We do not claim priority for the classical cone duality, factorization norm identities, or the overlapping group norm.
 
 ## Appendix A. Formal verification in Lean
 
@@ -813,9 +1083,11 @@ For Theorem 7.1, `weighted_diagonal_box_budget_iff` and `diagonal_box_reserve_bu
 
 The nonattainment and triangle examples in Sections 3 and 5, the regularity converse, the numerical tables, and the stated algebraic consequences of the reserve and completion criteria are explanatory mathematics rather than additional separately audited declarations. The connection to refined absorption is conceptual.
 
+Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theorem 10.2 by `fixed_partial_completion_iff` and `reserved_diagonal_iff_sparse_psd`. Theorem 9.1 is `indexed_star_reserve_compose`; `triangleFree_star_box_completion`, `fractional_cover_to_star_split`, and `theta_dual_l1_star_split` give the associated split certificates. The graph-budget optimization and minimum-existence arguments are stated in mathematical form. At the source revision cited here the full 110-query audit covers Sections 9–10. The proofs in Section 11 are included for mathematical review: the forest and two-hub modules have been developed on the same branch, but the extended integral build and audit of their statements have not yet been completed at the cited revision. The general factorization formulas and the partial Hadamard criterion remain mathematical proofs rather than independently audited declarations.
+
 The library also retains the original graph-specific separation proof. It uses the box of radius $1/n^2$ and the compact trace-one slice to shift the objective by a common lower bound. Applying Lemma 2.1 to the hypograph of attainable symmetric edge averages yields $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$ with $\beta>0$. If $H_{ij}=\ell(E^{ij})$ on edges and is zero otherwise, taking $u_{ij}=X_{ij}$ on edges and zero elsewhere gives $\langle C,X\rangle+\langle H,X\rangle/\beta\le p_C(G)$ for every trace-one positive semidefinite $X$. The correction $Y=-(H+H^T)/(2\beta)$ is supported on edges, and the normalized rank-one test proves its dual feasibility. The declarations `exists_weighted_edge_support` and `exists_matrix_dual_certificate` check this argument. Corollary 4.1 now gives a separate route through the abstract Slater theorem.
 
-Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all eighty-seven declarations checked by `ThetaSDP/Audit.lean`.
+Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 110 declarations checked by `ThetaSDP/Audit.lean`.
 
 | Statement or ingredient | Lean declarations | Axioms |
 |---|---|---|
@@ -863,6 +1135,12 @@ Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qu
 | Trace budget with a prescribed diagonal reserve | `diagonal_box_reserve_budget_iff` | $\mathcal A_0$ |
 | Star trace and free-diagonal completion | `star_row_trace_sq_bound`, `star_row_completion_iff`, `star_box_completion_iff`, `uniform_star_completion_iff` | $\mathcal A_0$ |
 | Fixed-diagonal completion before the request | `star_completion_fixed_diagonal`, `star_fixed_diagonal_box_completion_iff` | $\mathcal A_0$ |
+| Compatible reserve costs and local patches | `starReserveDiag_sum`, `starReserveDiag_optimal_cost`, `compatible_star_patch`, `psd_sum_patches` | $\mathcal A_0$ |
+| Composition and edge splitting | `compatible_star_reserve_compose`, `compatible_star_box_completion`, `triangleFree_star_box_completion` | $\mathcal A_0$ |
+| Completion and sparse norm estimates | `correction_l1_of_unit_completion`, `compatible_split_dual_l1`, `triangleFree_split_dual_l1`, `theta_dual_l1_star_split` | $\mathcal A_0$ |
+| Indexed patches and comparison with LP | `indexed_star_reserve_compose`, `fractional_cover_to_star_split` | $\mathcal A_0$ |
+| Adaptive projection and polarity | `completionProjection_compact`, `completionProjection_convex`, `completionMask_functional_pairing`, `free_completion_budget_iff_sparse_l1` | $\mathcal A_0$ |
+| Fixed-diagonal projection and polarity | `completionDiagProjection_compact`, `completionDiagProjection_convex`, `completionDiagMask_functional_pairing`, `fixed_partial_completion_iff`, `supported_pairing_diag_edges`, `reserved_diagonal_iff_sparse_psd` | $\mathcal A_0$ |
 
 *Table A.1. Declarations and their axiom dependencies.*
 
@@ -871,13 +1149,13 @@ To reproduce the verification with the toolchain pinned in `lean-toolchain`, run
 ~~~sh
 git clone https://github.com/jtraverso/lovasz-theta.git
 cd lovasz-theta
-git checkout dc77814a68f5f826a846863b1aa7575efb98370b
+git checkout 3e3164df7612d6d31c674400db4d38144aa2b032
 lake exe cache get
 lake build ThetaSDP
 lake env lean ThetaSDP/Audit.lean
 ~~~
 
-The full build and all eighty-seven axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48074737559). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
+The full build and all 110 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48082856386). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
 
 The strict vector coloring application of Section 4 was also used in the generalized Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9), which imports the earlier theta specialization at [revision a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary verification of the independently stated order and equality theorems. The expanded conic and matrix results in the present note are checked by the Lean build at [10].
 
@@ -887,7 +1165,7 @@ The author is deeply grateful to his wife María Paz and his children Lucas, Jua
 
 ## Use of artificial intelligence and computational tools
 
-ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the Lean formalization, and the preparation of the manuscript, while Claude Opus 5.5 (Anthropic) helped check the mathematical results and review earlier drafts. Lean and mathlib were used to verify the results listed in Appendix A. SciPy/HiGHS was used to explore diagonal budgets and fractional vertex covers; finite numerical and rational checks informed the choice of estimates, while the universal statements were proved mathematically and in Lean. The author remains responsible for the mathematical arguments, references, code, and presentation. No AI system is listed as an author.
+ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the Lean formalization, and the preparation of the manuscript, while Claude Opus 5.5 (Anthropic) helped check the mathematical results and review earlier drafts. Lean and mathlib were used to verify the results listed in Appendix A. SciPy/HiGHS was used to explore diagonal budgets and fractional vertex covers; finite numerical and rational checks informed the choice of estimates. The mathematical statements and the scope of Lean verification are given in the text and Appendix A. The author remains responsible for the mathematical arguments, references, code, and presentation. No AI system is listed as an author.
 
 ## References
 
@@ -909,7 +1187,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 9. J. P. Traverso Gianini. *Lovász's bound on the Shannon capacity*. Lean formalization, 2026. [Source](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7).
 
-10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision dc77814a68f5f826a846863b1aa7575efb98370b](https://github.com/jtraverso/lovasz-theta/tree/dc77814a68f5f826a846863b1aa7575efb98370b).
+10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 3e3164df7612d6d31c674400db4d38144aa2b032](https://github.com/jtraverso/lovasz-theta/tree/3e3164df7612d6d31c674400db4d38144aa2b032).
 
 11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
@@ -928,3 +1206,11 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 18. J. P. Traverso Gianini. *Triangle decompositions III: Physical typed absorption and prescribed statistics*. Preprint 1.0, 2026. [DOI](https://doi.org/10.5281/zenodo.23867836) · [Manuscript](https://aixiv.online/abs/2611.00018) · [Source archive](https://github.com/jtraverso/nash-williams-triangle-decompositions-release/releases/tag/paper-iii-preprint-1.0).
 
 19. R. Grone, C. R. Johnson, E. M. Sá, and H. Wolkowicz. Positive definite completions of partial Hermitian matrices. *Linear Algebra and its Applications* **58** (1984), 109–124. [DOI](https://doi.org/10.1016/0024-3795(84)90207-6).
+
+20. Y. Zheng, G. Fantuzzi, A. Papachristodoulou, P. Goulart, and A. Wynn. Chordal decomposition in operator-splitting methods for sparse semidefinite programs. *Mathematical Programming* **180** (2020), 489–532. [DOI](https://doi.org/10.1007/s10107-019-01366-3).
+
+21. G. Obozinski, L. Jacob, and J.-P. Vert. Group Lasso with Overlaps: the Latent Group Lasso approach. 2011. [arXiv:1110.0413](https://arxiv.org/abs/1110.0413).
+
+22. N. Srebro and A. Shraibman. Rank, trace-norm and max-norm. In *Learning Theory*, COLT 2005, LNAI 3559, Springer, 2005, 545–560. [DOI](https://doi.org/10.1007/11503415_37).
+
+23. G. Nævdal and H. J. Woerdeman. Cone inclusion numbers. *SIAM Journal on Matrix Analysis and Applications* **19**(3) (1998), 613–639. [DOI](https://doi.org/10.1137/S0895479896296908).

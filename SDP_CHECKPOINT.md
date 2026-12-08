@@ -264,3 +264,7 @@ Existence of a balanced sign partition follows from Finset.exists_subset_card_eq
 CI 48084805391 built the forest and exact sign pattern modules. TwoHubAdaptive had two trivial sign-normalization errors, now corrected with simp/norm_num. The full audit includes the reserved two-hub lower bound and exact parity comparison (137 target).
 
 CI 48085526760 built both the exact sign-pattern and adaptive modules. BipartiteReserves reached the two-hub pair averaging; the reported errors were the new Std.Symm/Std.Irrefl structure fields, a local cardinality abbreviation, the cast of one, and 2*2 normalization. Corrected. Full 137-query CI pending.
+
+## Manuscript Draft 0.8
+
+The manuscript is updated in English Markdown, now titled Robust positive semidefinite completion: compatible reserves and attained duality in Lean. The certified immutable source is 3e3164df7612d6d31c674400db4d38144aa2b032; CI 48082856386, 110 distinct declarations, exactly propext, Classical.choice, Quot.sound. The 104- and 110-query closures establish the compatible compositions and the two exact budget criteria. The forest and two-hub extensions are implemented; the combined 137-query CI is still pending or not yet successful. Their prose proofs are included with explicit scope in Appendix A. General complete-bipartite trace/max-norm identities and partial Hadamard criterion remain mathematical proofs. No DOI publication or changes to frozen Mycielski release. Prior Draft 0.7 is preserved in history.
