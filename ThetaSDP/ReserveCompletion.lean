@@ -225,8 +225,9 @@ theorem star_fixed_diagonal_box_completion_iff (i : V) (w : V → ℝ)
   · rintro ⟨d,hd,hbox⟩
     obtain ⟨X,hX,hdiag,hrow⟩ := hbox w (fun j _ => by rw [abs_of_nonneg (hw j)])
     have ht : X.trace=B := by
-      unfold Matrix.trace
-      simpa only [hdiag] using hd
+      change (∑ j : V, X j j) = B
+      simp_rw [hdiag]
+      exact hd
     exact (star_row_completion_iff i w B hB).mp ⟨X,hX,ht,hrow⟩
   · intro h
     let a := B/2

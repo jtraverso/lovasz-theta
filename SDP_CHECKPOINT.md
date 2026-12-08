@@ -200,3 +200,5 @@ The exact weighted trace budget has an additive reserve version: require D+Z-dia
 Strengthen the reserve order: fix the full diagonal for the whole weighted star box before seeing the row. If Q=sum_{j!=i}w_j^2 and Q<=B^2/4, take a=B/2, d_i=B-Q/a>=a and d_j=w_j^2/a. Every requested r is completed by a rank-one witness with central value d_i and nonnegative diagonal residual; hence the same exact radius works with a completely reserved diagonal. Adds two declarations, target 87. Pending CI.
 
 Initial reserve CI 48073769517 reported two sum-notation precedence errors in the additive reserve statement's proof; explicit parentheses added. The first star-completion declarations reported no other errors, but still require the combined audit. Full fixed-diagonal version is in the same branch.
+
+The combined prior build 48074103350 added one trace/diag coercion error in fixed diagonal necessity; explicitly unfold trace to its entry sum. All other proof bodies had no reported errors. Full CI pending.
