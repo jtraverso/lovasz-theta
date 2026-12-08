@@ -16,8 +16,12 @@ namespace ThetaSDP
 variable {V : Type*} [Fintype V]
 
 theorem posSemidef_allOnes : (allOnes : Matrix V V ℝ).PosSemidef := by
-  have h := Matrix.posSemidef_vecMulVec_self_star (fun _ : V => (1 : ℝ))
-  simpa [allOnes, Matrix.vecMulVec] using h
+  have he : (allOnes : Matrix V V ℝ) = Matrix.vecMulVec (fun _ : V => (1 : ℝ)) (star (fun _ : V => (1 : ℝ))) := by
+    ext i j
+    change (1 : ℝ) = 1 * star (1 : ℝ)
+    simp
+  rw [he]
+  exact Matrix.posSemidef_vecMulVec_self_star (fun _ : V => (1 : ℝ))
 
 theorem objective_allOnes : objective (allOnes : Matrix V V ℝ) = (Fintype.card V : ℝ)^2 := by
   simp [objective, allOnes, pow_two]

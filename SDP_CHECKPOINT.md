@@ -98,3 +98,7 @@ All 51 Mycielski modules were scanned for qualified LovaszTheta references. Excl
 ## Second mechanical checkpoint
 
 Run 48038408489 compiled Primal, WeakDuality and Separation successfully under Lean 4.36. Thus G1–G3 kernel-build PASS at 3dc8885; their axiom audit remains pending because MatrixPairing failed to elaborate. This patch unfolds Matrix.of in pairing_vecMulVec and uses the verified Mathlib statement Matrix.posSemidef_iff_dotProduct_mulVec.mpr rather than a namespace-mismatched helper. No proof assumptions or mathematical statements are changed. G4/G5 remain OPEN until the next build.
+
+## Third mechanical checkpoint
+
+Run 48038965526 passed the independent G1–G3 axiom audit: five audited declarations use only propext, Classical.choice, Quot.sound. MatrixPairing and EdgeHypograph also compiled, so G4 kernel-build PASS; G4 audit awaits the complete audit. Bounds and StrongDuality exposed remaining elaboration errors (all-ones matrix coercion; DecidableEq for coordinate singles; nested coordinate sum; pointwise zero and symmetry). This patch corrects those without changing the mathematical proof or theorem conclusions. G5/G6 remain OPEN until verified.

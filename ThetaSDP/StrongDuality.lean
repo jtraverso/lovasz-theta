@@ -17,15 +17,26 @@ namespace ThetaSDP
 variable {V : Type*} [Fintype V]
 
 /-- Coordinate expansion of a linear functional on a real finite matrix space. -/
-theorem functional_matrix_eval
+theorem functional_matrix_eval [DecidableEq V]
     (f : StrongDual ℝ ((V → V → ℝ) × ℝ)) (u : V → V → ℝ) :
     f (u,0) = ∑ i : V, ∑ j : V, f (Pi.single i (Pi.single j (1:ℝ)),0) * u i j := by
   classical
   let ell : (V → V → ℝ) →ₗ[ℝ] ℝ :=
     f.toLinearMap.comp (LinearMap.inl ℝ (V → V → ℝ) ℝ)
   have hu : u = ∑ i : V, ∑ j : V, u i j • Pi.single i (Pi.single j (1:ℝ)) := by
-    ext i j
-    simp [Finset.sum_apply, Pi.single_apply]
+    funext a b
+    simp only [Finset.sum_apply, Pi.smul_apply, smul_eq_mul]
+    rw [Finset.sum_eq_single a]
+    · rw [Finset.sum_eq_single b]
+      · simp [Pi.single_apply]
+      · intro j _ hj
+        simp [Pi.single_apply, hj, Ne.symm hj]
+      · simp
+    · intro i _ hi
+      apply Finset.sum_eq_zero
+      intro j _
+      simp [Pi.single_apply, hi, Ne.symm hi]
+    · simp
   change ell u = _
   conv_lhs => rw [hu]
   simp only [map_sum, map_smul, smul_eq_mul]
@@ -84,20 +95,23 @@ theorem exists_dual_certificate [DecidableEq V] [Nonempty V] (G : SimpleGraph V)
   let Y : Matrix V V ℝ := (-1/(2*β)) • (C + Cᵀ)
   have hYzero (i j : V) (he : ¬ G.Adj i j) : Y i j = 0 := by
     have he' : ¬ G.Adj j i := fun h => he h.symm
-    simp [Y,C,he,he']
+    change (-1/(2*β)) * (C i j + C j i) = 0
+    have hci : C i j = 0 := if_neg he
+    have hcj : C j i = 0 := if_neg he'
+    rw [hci,hcj,add_zero,mul_zero]
   refine ⟨Y,hYzero,?_⟩
   let A : Matrix V V ℝ := theta G • (1 : Matrix V V ℝ) - allOnes + Y
   have hAH : A.IsHermitian := by
     apply Matrix.IsHermitian.ext
     intro i j
-    change star (A j i) = A i j
-    simp only [star_trivial, A, Y, Matrix.add_apply, Matrix.sub_apply,
-      Matrix.smul_apply, smul_eq_mul, Matrix.transpose_apply, allOnes, Matrix.one_apply]
+    rw [star_trivial]
+    change theta G * (1 : Matrix V V ℝ) j i - 1 + (-1/(2*β)) * (C j i + C i j) =
+      theta G * (1 : Matrix V V ℝ) i j - 1 + (-1/(2*β)) * (C i j + C j i)
+    rw [add_comm (C j i) (C i j)]
     by_cases he : i = j
     · subst j
       rfl
-    · simp [he,Ne.symm he]
-      ring
+    · simp [Matrix.one_apply, he, Ne.symm he]
   apply psd_of_nonneg_on_trace_one hAH
   intro X hX htr
   let u : V → V → ℝ := fun i j => if G.Adj i j then X i j else 0
