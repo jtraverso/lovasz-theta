@@ -87,7 +87,7 @@ theorem weighted_diagonal_box_budget_iff [Nonempty V]
       dsimp [r]
       field_simp
     have hd : (∑ i,d i) = B := by
-      change (∑ i : V,(∑ j : V,W i j)+r) = B
+      change (∑ i : V, ((∑ j : V, W i j) + r)) = B
       rw [Finset.sum_add_distrib,Finset.sum_const,Finset.card_univ,nsmul_eq_mul]
       change objective W+n*r = B
       linarith only [hnr]
