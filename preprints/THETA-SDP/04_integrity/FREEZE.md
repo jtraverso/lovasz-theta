@@ -1,27 +1,27 @@
-# Paper I — certified source freeze and editorial review
+# Paper I · Source and edition manifest
 
-Title: Robust positive semidefinite completion: compatible reserves and attained duality in Lean
+*Robust positive semidefinite completion: compatible reserves and attained duality in Lean*. Juan Pablo Traverso Gianini. English preprint 1.0, December 8, 2026.
 
-Current manuscript: Draft 0.13, English Markdown (Preprint 1.0 review candidate).
-Historical source-freeze manuscript: [Draft 0.11](https://github.com/jtraverso/lovasz-theta/tree/4efaef019101ebe39bbe50a04e65be3333d09890/preprints/THETA-SDP).
-Editorial predecessor: [Draft 0.12](https://github.com/jtraverso/lovasz-theta/tree/fc3dc30e889df0e1696c19c3c51885ca06577690/preprints/THETA-SDP).
-Frozen Lean source: 33586aeee4a7133917566e8211d2c3f6302a6051
-Build: https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891
-Lean 4.36.0; mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
-Distinct audited declarations: 153. Every exact axiom set is [propext, Classical.choice, Quot.sound].
-Exact historical output: axiom-audit-153.txt.
-The immutable source freeze and its original audit remain unchanged. Draft 0.13 is an editorial update, not a new formal freeze or a new build.
+## Manuscript
 
-## Formal scope
-Core conic duality, compatible reserves, exact adaptive/reserved polarity, forest and two-hub thresholds, sparse PSD elimination, completion and weighted reserve with the simplicial elimination hypothesis, reciprocal clique criterion, and complete-split lower and upper certificates. The independent-side scalar profile optimization and reciprocal change of variables are included.
+[PDF](../01_manuscript/theta-sdp-preprint-1.0-en.pdf) · [Markdown](../01_manuscript/theta-sdp-note-en.md) · [Typeset source](../01_manuscript/theta-sdp-preprint-1.0-en.tex)
 
-## Mathematical scope outside the kernel audit
-Classical equivalence of chordal and perfect-elimination hypotheses (the separately registered graph-class library uses a different toolchain); enumeration of maximal cliques for a split partition; full general nuclear/max-norm and cone-inclusion identities, partial Hadamard criterion and divisibility obstruction, cycle budget formula, and auxiliary optimization and minimum-existence consequences. These are mathematical arguments in the manuscript, not additional separately audited Lean declarations. The abstract and Appendix A explicitly delimit the verified scope. No claim of exhaustive originality or full-paper mechanical verification.
+This edition follows [Draft 0.13](https://github.com/jtraverso/lovasz-theta/tree/f8e05185e66b4c4171a890851b0bf1ad4007de06/preprints/THETA-SDP). The original formal freeze is documented in [Draft 0.11](https://github.com/jtraverso/lovasz-theta/tree/4efaef019101ebe39bbe50a04e65be3333d09890/preprints/THETA-SDP). The source, PDF, and metadata pertain to Paper I.
 
-## Release gate
-Author approval, final bibliography originality review, actual Pandoc/LaTeX build and PDF inspection, verified Zenodo title/DOI, then version promotion. DOI 10.5281/zenodo.24973117 remains reserved. No GitHub release or Zenodo deposit has been made as part of this revision.
+## Formal source
 
-## Source integrity
+- Verified Lean source at commit `33586aeee4a7133917566e8211d2c3f6302a6051`, tree `83d5c80118e7f6c56c73f802c1a8cf4834666f5f`.
+- Lean 4.36.0 with mathlib at `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+- [Successful verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891) and [exact outputs](axiom-audit-153.txt). Each of the 153 distinct declarations has axiom set `[propext, Classical.choice, Quot.sound]`. Appendix A maps the mathematical statements to these declarations.
+- The certified scope includes conic duality, compatible reserves, adaptive and reserved polarity, forest and two-hub budgets, simplicial elimination, the reciprocal clique criterion, independent-side scalar minimization, and complete-split bounds.
+- The text supplies the general factorization-norm and cone-inclusion identities, the partial Hadamard criterion and divisibility obstruction, the cycle formula, and auxiliary optimization arguments. The chordal/perfect-elimination equivalence is referenced to the separate graph-class library.
 
-Certified source tree: 83d5c80118e7f6c56c73f802c1a8cf4834666f5f.
-Historical full library build: 6994 jobs, success. The 153 exact printed axiom lists match all distinct queries in Audit.lean. The original documentation commit changes only Markdown and the audit log; subsequent editorial revisions change only Markdown. The historical 149-declaration audit is retained for provenance. No new Lean build or audit is claimed for Draft 0.13.
+## Edition integrity
+
+The PDF contains 28 pages, 77 numbered equations, four tables, and 23 references. The DOI reserved for the separate Zenodo deposit is 10.5281/zenodo.24973117.
+
+SHA-256 of the files in `01_manuscript/` follows.
+
+- `theta-sdp-note-en.md` — `31aea27be8f6eb7122487dfd3253f2b7af655a8beae60207eeb783ced9d0f218`
+- `theta-sdp-preprint-1.0-en.tex` — `91089cd2e14337f568e68ea962ac30eb988ba3df3cbbbb5d42d8f23b6cd9e0a7`
+- `theta-sdp-preprint-1.0-en.pdf` — `bfeae726e8f9d42ede58da37c711805a256222a99cc3fd35836c34c20a0b17a0`

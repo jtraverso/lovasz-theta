@@ -1,16 +1,15 @@
-# Draft 0.13 — Paper I preprint review checklist
+# Paper I · Editorial record for Preprint 1.0
 
-- [x] Source pin 33586aeee4a7133917566e8211d2c3f6302a6051; [historical CI PASS](https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891); 153/153 exact classical axiom sets, no sorryAx in the audited dependencies.
-- [x] Clique completion and common-diagonal reserve via sparse PSD elimination; reciprocal constraints; complete-split upper and lower certificates.
-- [x] Independent-side profile minimization and reciprocal coordinate change.
-- [x] Cycle formula and general split profile reduction included with explicit mathematical proof and scope.
-- [x] 77 unique sequentially numbered equations; 26 references; acknowledgments, AI disclosure and Table A.1 preserved.
-- [x] Cycle attribution: Nævdal–Woerdeman [23, Theorem 4.4] applies for n >= 4, and [23, (16)] gives the conversion from the normalized cone inclusion number to the uniform diagonal. The manuscript's direct proof covers n >= 3.
-- [x] Abstract, Appendix A, README and freeze manifest consistently distinguish the certified Lean scope from the remaining mathematical proofs.
-- [x] Paper I only; no PSD–Edmonds development in the manuscript.
-- [ ] Full mechanical formalization of the general matrix-norm and cone-inclusion identities, partial Hadamard criterion, arithmetic obstruction, cycle formula and auxiliary consequences is not claimed; see Appendix A. This is a scope limitation, not a prerequisite for a release with the declared partial-formalization scope.
-- [ ] Exhaustive bibliographic priority review.
-- [ ] Actual Pandoc/LaTeX rendering and inspection of the final PDF.
-- [ ] Verify Zenodo draft/title and reserved DOI, obtain author approval, and promote to Preprint 1.0.
+The English preprint follows the author's review of Draft 0.13. Both parts remain in one manuscript. The introduction follows the perturbation box from a dual multiplier estimate to the problem of completing all edge requests under a trace budget. Section 7.3 keeps the order of the choices on a star. Section 11.1 relates the two extremal signs for forests by switching a bipartition.
 
-No new Lean build was run for this editorial revision. See [freeze manifest](../04_integrity/FREEZE.md). Reserved DOI: 10.5281/zenodo.24973117.
+## Literature checked for this edition
+
+- G. Nævdal and H. J. Woerdeman, [Cone inclusion numbers](https://doi.org/10.1137/S0895479896296908), §4. Equations (15)–(17) appear on p. 623, Corollary 4.2 on p. 625, and Theorem 4.4 on p. 626. The paper distinguishes the real and complex bipartite results and attributes the reserved cycle value for lengths at least four to their theorem.
+- M. Laurent and A. Varvitsiotis, [Computing the Grothendieck constant of some graph classes](https://doi.org/10.1016/j.orl.2011.09.003), §2, identifies the graph elliptope as the edge projection of the correlation elliptope.
+- All 23 numbered bibliographic entries are cited in the manuscript.
+
+## Mathematical and typesetting records
+
+The source and the typeset edition retain all 77 equation labels and the four tables, including the full table of audited Lean declarations. The 28-page PDF was checked after compilation. The Lean audit cited in Appendix A is the historical run on the frozen source. The author's numerical cross-checks supplemented the review of the exact graph-family proofs.
+
+[PDF](../01_manuscript/theta-sdp-preprint-1.0-en.pdf) · [Source and edition manifest](../04_integrity/FREEZE.md)
