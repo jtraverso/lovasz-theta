@@ -2,6 +2,19 @@
 
 Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see `LICENSE`).
 
+## Positive semidefinite completion and graph optimization · Serie de preprints
+
+**Paper I. Robust positive semidefinite completion: compatible reserves and attained duality in Lean** · Preprint 1.0.1 · [DOI](https://doi.org/10.5281/zenodo.24973117)
+
+| Work / Obra | English | Español |
+|---|---|---|
+| Mathematical manuscript / Manuscrito | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/paper-i-en.pdf) | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/paper-i-es.pdf) |
+| Formal companion / Complemento formal | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/companion-en.pdf) | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/companion-es.pdf) |
+
+[Complete edition / Edición completa](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1) · [TeX, Markdown, source, audits, and series index](https://github.com/jtraverso/lovasz-theta/tree/paper-i-v1.0.1/preprints/THETA-SDP). Paper II, *Sparse positive semidefinite cones and matching polytopes*, is in preparation / en preparación.
+
+## The Lovász–Shannon formalization / Formalización de Lovász–Shannon
+
 The *strong power* `G^⊠k` (`ShannonCapacity.strongPow G k`) has vertex set `Fin k → V`, two
 distinct tuples being adjacent when every coordinate is equal or adjacent in `G`. An *orthonormal
 representation* of `G` in `ℝ^d` (`ShannonCapacity.IsOrthonormalRep`) assigns unit vectors to the
