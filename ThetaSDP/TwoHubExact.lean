@@ -16,7 +16,7 @@ theorem exists_twoHub_balanced_partition :
     ∃ s : J → Bool,(plusLeaves s).card=Fintype.card J/2 := by
   classical
   obtain ⟨P,_,hP⟩ := Finset.exists_subset_card_eq
-    (s:=(Finset.univ : Finset J)) (by simp : Fintype.card J/2≤Finset.univ.card)
+    (s:=(Finset.univ : Finset J)) (by rw [Finset.card_univ]; omega : Fintype.card J/2≤Finset.univ.card)
   let s : J → Bool := fun j => decide (j∈P)
   have he : plusLeaves s=P := by
     ext j
