@@ -249,7 +249,8 @@ theorem elimination_weighted_reserve [Nonempty V] (G : SimpleGraph V)
     · have h : T j i=T i j := by simpa using hT.apply i j
       simp [U,he,Ne.symm he,h]
   have hUt : U.trace=A.trace := by
-    simp [Matrix.trace,U]
+    change (∑ i : V,U i i) = ∑ i : V,A i i
+    simp [U]
   have hcl (C : Finset V) (hc : ∀ i∈C,∀ j∈C,i≠j → G.Adj i j) :
       (U.submatrix (fun i : C => i.val) (fun i : C => i.val)).PosSemidef := by
     let D : C → ℝ := fun i => A i.val i.val
@@ -285,6 +286,7 @@ theorem elimination_weighted_reserve [Nonempty V] (G : SimpleGraph V)
         simpa [Z,W',he] using ht i.val j.val (hc _ i.property _ j.property hij)
     have he : Matrix.diagonal D-W'=A.submatrix (fun i : C => i.val) (fun i : C => i.val) := by
       ext i j
+      change (Matrix.diagonal D) i j-W' i j=A i.val j.val
       by_cases h : i=j
       · subst j
         simp [D,W',Matrix.diagonal_apply]
@@ -292,6 +294,7 @@ theorem elimination_weighted_reserve [Nonempty V] (G : SimpleGraph V)
         simp [D,W',Matrix.diagonal_apply,h,hA _ _ (hc _ i.property _ j.property hij)]
     have he' : Matrix.diagonal D+Z=U.submatrix (fun i : C => i.val) (fun i : C => i.val) := by
       ext i j
+      change (Matrix.diagonal D) i j+Z i j=U i.val j.val
       by_cases h : i=j
       · subst j
         simp [D,Z,U,Matrix.diagonal_apply]
