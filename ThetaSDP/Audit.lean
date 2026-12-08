@@ -15,6 +15,7 @@ public import ThetaSDP.QuantitativeEdge
 public import ThetaSDP.GraphSlater
 public import ThetaSDP.SpectralRadius
 public import ThetaSDP.ElementaryBounds
+public import ThetaSDP.RelaxedSlater
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -83,3 +84,10 @@ public import ThetaSDP.ElementaryBounds
 #print axioms ThetaSDP.regular_of_twice_edges_eq_card_spectralRadius
 #print axioms ThetaSDP.global_elementary_le_spectral
 #print axioms ThetaSDP.edge_dual_l1_bound_local
+
+#print axioms ThetaSDP.conic_exists_support_sup
+#print axioms ThetaSDP.attained_conic_dual_of_local_lift_sup
+#print axioms ThetaSDP.conic_slater_local_lift
+#print axioms ThetaSDP.conic_slater_dual_sup
+#print axioms ThetaSDP.conic_slater_dual_bddAbove
+#print axioms ThetaSDP.attained_matrix_slater_bddAbove
