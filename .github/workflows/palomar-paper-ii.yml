@@ -1,0 +1,57 @@
+name: Palomar preflight — Paper II 1.0
+on:
+  push:
+    branches: [palomar/paper-ii]
+    paths:
+      - 'palomar/paper-ii-1.0/**'
+      - '.github/workflows/palomar-paper-ii.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-verify:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: psdedmondsp2
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"palomar/paper-ii-1.0","comparator_config_path":"palomar/paper-ii-1.0/comparator.json","formalization_metadata_path":"palomar/paper-ii-1.0/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+  lean-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: palomar/paper-ii-1.0
+          auto-config: "false"
+          use-mathlib-cache: "true"
+          build: "true"
+          test: "false"
+          lint: "false"
+      - name: Axioms of the compared theorems
+        working-directory: palomar/paper-ii-1.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          {
+            echo 'import PSDEdmondsSolution'
+            python3 -c 'import json;[print("#print axioms "+n) for n in json.load(open("comparator.json"))["theorem_names"]]'
+          } > "$tmp/AxiomCheck.lean"
+          lake env lean "$tmp/AxiomCheck.lean" | tee "$tmp/axioms.log"
+          python3 - "$tmp/axioms.log" <<'PY'
+          import re, sys, json
+          out = open(sys.argv[1]).read()
+          names = json.load(open("comparator.json"))["theorem_names"]
+          rows = dict(re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", out))
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for n in names:
+              assert n in rows, n
+              ax = {a.strip() for a in rows[n].split(",") if a.strip()}
+              assert ax <= allowed, (n, ax)
+          print(f"PASS: {len(names)} theorems, axioms within {sorted(allowed)}")
+          PY

@@ -1,0 +1,28 @@
+{
+  "challenge_module": "PSDEdmondsChallenge",
+  "solution_module": "PSDEdmondsSolution",
+  "theorem_names": [
+    "SparsePSDMatching.moment_bound",
+    "SparsePSDMatching.moment_bound_eq_iff",
+    "SparsePSDMatching.squares_convexHull_eq_iff",
+    "SparsePSDMatching.saturated_odd_set_iff_spectrum",
+    "SparsePSDMatching.saturated_odd_set_cube",
+    "SparsePSDMatching.saturated_odd_set_rank",
+    "SparsePSDMatching.exact_quadratic_optimization",
+    "SparsePSDMatching.max_trace_sq_eq_twice_matching_number",
+    "SparsePSDMatching.powers_convexHull_eq_iff",
+    "SparsePSDMatching.squares_eq_iff_leaf_endpoint",
+    "SparsePSDMatching.entrywise_sum_le"
+  ],
+  "definition_names": [
+    "SparsePSDMatching.squareImage",
+    "SparsePSDMatching.powerImage",
+    "SparsePSDMatching.matchingIncidenceVectors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

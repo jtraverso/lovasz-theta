@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization"
+  description: >-
+    Main results of Paper II (preprint 1.0), stated with Mathlib definitions only, for a finite
+    simple graph G on a finite type V with edge vectors indexed by G.edgeSet. A feasible
+    correction is a real symmetric A with I + A positive semidefinite and A_ij = 0 whenever i, j
+    are not adjacent (so the diagonal vanishes). Q_2(G) is the set of edge vectors (A_ij^2) and
+    Q_r(G) the set of edge vectors (|A_ij|^r) over feasible corrections; the matching polytope
+    is the convex hull of the incidence vectors of the matchings of G. (1) Theorem 1.1:
+    conv Q_2(G) equals the matching polytope iff G is triangle-free. (2) Lemma 2.1: real numbers
+    a_i >= -1 with sum a_i = 0 and sum a_i^3 = 0 satisfy sum a_i^2 <= 2 min(n_+, n_-) (strictly
+    positive and strictly negative counts), with equality iff every a_i is -1, 0 or 1.
+    (3) Proposition 3.1: on a triangle-free graph, for an odd set S with |S| = 2k+1 the odd-set
+    inequality is tight (sum over i, j in S of A_ij^2 = 2k) iff the principal block A[S] has
+    eigenvalues in {-1, 0, 1} with k positive, k negative and one zero; a tight block satisfies
+    A[S]^3 = A[S] and rank(I_S + A[S]) = k + 1. (4) Corollary 5.1: on a triangle-free graph,
+    for every real weight w some matching incidence vector lies in Q_2(G) and maximizes
+    sum_e w_e x_e over matchings and over Q_2(G); equation (5.2): the maximum of tr(A^2) is
+    2 nu(G), attained. (5) Theorem 5.2: for r > 0, conv Q_r(G) equals the matching polytope
+    iff G is triangle-free (r >= 2) or has maximum degree at most one (0 < r < 2).
+    (6) Theorem 5.3: Q_2(G) itself equals the matching polytope iff every edge has an endpoint
+    of degree at most one (star forests). (7) Corollary 6.1: on a triangle-free graph with m
+    edges, sum_{i,j} |A_ij| <= 2 sqrt(m nu(G)) for every feasible correction.
+  authors:
+    - "Juan Pablo Traverso Gianini"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Juan Pablo Traverso Gianini"
+
+classification:
+  arxiv: ["math.CO", "math.OC"]
+  msc2020: ["90C27", "90C22", "05C70", "52B12", "68V20"]
+
+repository:
+  role: "substantive-development"
+
+sources:
+  - title: "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization"
+    authors:
+      - "Juan Pablo Traverso Gianini"
+    id: "doi:10.5281/zenodo.24988172"
+    type: "preprint"
+    location: >-
+      Paper II, Preprint 1.0 (December 8, 2026): Theorem 1.1, Lemma 2.1, Proposition 3.1 and
+      (3.4), Corollary 5.1 and (5.2), Theorem 5.2, Theorem 5.3, Corollary 6.1 (inequality 6.1)
+    relationship: "formalizes"
+    note: >-
+      The author's own preprint; manuscript, formal companion and frozen Lean source in
+      preprints/PSD-EDMONDS-II/ of jtraverso/lovasz-theta (release paper-ii-v1.0). The frozen
+      Lean source is jtraverso/edmonds-matching-polytope@94dd85abf873f58861bb0ab5bd24a83079c7a149.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+
+status:
+  scope: >-
+    Eleven compared statements. Hypotheses and caps: Theorem 1.1, Theorem 5.2 (r > 0) and
+    Theorem 5.3 hold for every finite simple graph; Proposition 3.1, Corollary 5.1, (5.2) and
+    Corollary 6.1 assume triangle-freeness. Theorem 5.3 is stated in the equivalent local form
+    (every edge has an endpoint of degree at most one) rather than with the word "star forest".
+    Proposition 3.1 states tightness as sum over ordered pairs i, j in S of A_ij^2 = 2k, which
+    equals twice the sum over the edges inside S because A is symmetric and vanishes off edges.
+    Corollary 6.1 is the inequality (6.1) only. Not compared: Corollary 2.2 (matrix form of
+    Lemma 2.1), the observation after Proposition 3.1 (nu(G[S]) = k) and the direct minimum-rank
+    argument, the equality criterion (6.2), the complete bipartite, forest and P_4 budget
+    computations of Section 6; these are proved in prose only.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT/Codex (OpenAI)"]
+      framework: "Codex"
+      tool_setup: >-
+        Developed the Paper II modules MatchingPolytope.PSD* (Lean 4.35.0-rc3, Mathlib
+        c55e6e786f49471c72fbddbec5415808896aec1e) on top of the registered Edmonds development,
+        under the direction of the author; certified at
+        jtraverso/edmonds-matching-polytope@94dd85abf873f58861bb0ab5bd24a83079c7a149 with 72
+        audited declarations.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "not tracked"
+      prompting_notes: "Prepared under the direction of the author."
+    - method: "agent"
+      models: ["Claude Opus 5.5"]
+      framework: "Claude Code (Anthropic)"
+      tool_setup: >-
+        Palomar packaging: Mathlib-only restatement of the selected results, thin wrappers in
+        PSDEdmondsSolution.lean (translation of the edge-vector sets, matching incidence vectors,
+        eigenvalue counts and matching sizes into the library's definitions), checked in GitHub
+        Actions (lake build, #print axioms, official Palomar preflight).
+      cost:
+        wall_time: "about two hours"
+        spend_usd: "subscription-based"
+        hardware: "GitHub Actions ubuntu-latest runners"
+      prompting_notes: "Instructions from the author."
+  spend_usd: "not tracked"
+
+fidelity:
+  divergences: >-
+    Edge vectors are functions G.edgeSet -> R; for an edge s(i, j) the coordinate of Q_2(G) is
+    A_ij^2 and that of Q_r(G) is |A_ij|^r, both orientations agreeing by symmetry. Matchings are
+    Mathlib subgraphs with IsMatching and their incidence vectors are indicator functions of the
+    edge set. The matching polytope is taken as the convex hull of these vectors (as in the
+    manuscript); Edmonds' inequality description is used only in the proofs. nu(G) is expressed
+    by exhibiting a maximum matching M and using |M| = M.edgeSet.ncard. The spectrum in
+    Proposition 3.1 is described through Mathlib's IsHermitian.eigenvalues of the principal
+    submatrix indexed by the subtype of S, with counts of strictly positive, strictly negative
+    and zero eigenvalues. Triangle-freeness is written as: no i, j, k with i~j, j~k and k~i.
+
+related_formalizations:
+  - id: "PALOMAR-2026-10-28-000010"
+    relationship: "builds-on"
+    note: >-
+      Edmonds' perfect matching polytope and matching polytope (the author's registered
+      entry). Used through the pinned dependency jtraverso/edmonds-matching-polytope@94dd85a,
+      whose Edmonds modules have the same Git blob IDs as the registered revision 6198b83;
+      MatchingPolytope.edmonds_matching_polytope identifies the matching polytope.
+  - id: "https://github.com/jtraverso/edmonds-matching-polytope/tree/94dd85abf873f58861bb0ab5bd24a83079c7a149"
+    relationship: "builds-on"
+    note: >-
+      Direct pinned dependency (repository root, no subDir): the certified Paper II source,
+      branch research/psd-edmonds-paper-ii, containing the 17 Paper II modules MatchingPolytope.PSD*.
+  - id: "PALOMAR-2026-10-21-000003"
+    relationship: "other"
+    note: >-
+      Author's registered entry on Lovász's bound on the Shannon capacity (orthonormal
+      representations); conceptual background, no code imported.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.5 (AI agent in Claude Code, acting for the author)"
+  notes: >-
+    The agent compared each statement with Paper II 1.0 and its formal companion and checked
+    degenerate cases of the statements (empty and edgeless graphs, where Q_2(G) and the matching
+    polytope are both the single zero vector; k = 0 in Proposition 3.1, a single vertex with
+    spectrum {0}; r < 2 on a perfect matching). The proofs were checked in GitHub Actions with
+    lake build and #print axioms (no sorry; only propext, Classical.choice and Quot.sound) and
+    with the official Palomar preflight. The author wrote the paper and directed the work. No
+    independent human review.
+
+alignment:
+  namespace: "SparsePSDMatching"
+  statements:
+    - source: "Lemma 2.1 (moment bound)"
+      lean: "SparsePSDMatching.moment_bound"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Lemma 2.1 (equality case)"
+      lean: "SparsePSDMatching.moment_bound_eq_iff"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Theorem 1.1 (PSD squares and matchings)"
+      lean: "SparsePSDMatching.squares_convexHull_eq_iff"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Proposition 3.1 (rigidity of a saturated odd set)"
+      lean: "SparsePSDMatching.saturated_odd_set_iff_spectrum"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Proposition 3.1, (3.4): Y[S]^3 = Y[S]"
+      lean: "SparsePSDMatching.saturated_odd_set_cube"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Proposition 3.1, (3.4): rank(I_S + Y[S]) = (|S| + 1)/2"
+      lean: "SparsePSDMatching.saturated_odd_set_rank"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Corollary 5.1 (exact quadratic optimization)"
+      lean: "SparsePSDMatching.exact_quadratic_optimization"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Equation (5.2): max tr(Y^2) = 2 nu(G)"
+      lean: "SparsePSDMatching.max_trace_sq_eq_twice_matching_number"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Theorem 5.2 (all positive powers)"
+      lean: "SparsePSDMatching.powers_convexHull_eq_iff"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Theorem 5.3 (the unconvexified squared image), local form"
+      lean: "SparsePSDMatching.squares_eq_iff_leaf_endpoint"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+    - source: "Corollary 6.1, inequality (6.1)"
+      lean: "SparsePSDMatching.entrywise_sum_le"
+      module: "PSDEdmondsChallenge"
+      status: "proved"
+
+acknowledgements: >-
+  Mathlib and the Lean community.
