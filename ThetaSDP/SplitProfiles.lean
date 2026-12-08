@@ -51,8 +51,10 @@ theorem split_profile_leaf_minimum
       Finset.sum_congr rfl (fun j _ => (reciprocal_leaf_cost_attained (s j) (hs j)).symm)
     rw [he]
   · rintro z ⟨y,hy,hys,rfl⟩
-    exact add_le_add_left (Finset.sum_le_sum (s:=Finset.univ) (fun j _ =>
-      reciprocal_leaf_cost_lower (s j) (y j) (hs j) (hy j) (hys j))) _
+    have he : (∑ j, s j/(1-s j)) ≤ ∑ j, ((y j)⁻¹-1) :=
+      Finset.sum_le_sum (fun j _ =>
+        reciprocal_leaf_cost_lower (s j) (y j) (hs j) (hy j) (hys j))
+    linarith only [he]
 
 /-- Convert a full clique-coordinate solution back to a trace
 diagonal, preserving the coordinatewise objective. -/
