@@ -5,11 +5,12 @@ Independent researcher, Santiago, Chile
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com)  
 ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
-**Research note · Draft 0.2 · December 8, 2026**  
+**Research note · Draft 0.3 · December 8, 2026**  
+**Repository:** https://github.com/jtraverso/lovasz-theta
 
 ## Abstract
 
-The Lovász theta number is the value of a semidefinite program whose dual minimum is attained. We give a direct proof for any real symmetric objective matrix and formalize it in Lean. The argument perturbs $I/n$ inside a box of edge coordinates, separates at the primal optimum, and obtains a dual certificate from the supporting functional without passing to a limit of approximate certificates. We also formalize a one-matrix test for positive semidefiniteness throughout an interval of matrices centered at $cI$, a special case of Rohn's criterion. For a graph with at least one edge, the largest radius of the box realized by this perturbation of $I/n$ is $1/(n\rho(A_G))$, where $A_G$ is its adjacency matrix. The proof uses elementary matrix inequalities and geometric Hahn–Banach separation.
+The Lovász theta number is the value of a semidefinite program whose dual minimum is attained. We give a direct proof for any real symmetric objective on the same graph-constrained feasible set and formalize it in Lean. The argument perturbs $I/n$ inside a box of edge coordinates, separates at the primal optimum, and obtains a dual certificate from the supporting functional without passing to a limit of approximate certificates. We also formalize a one-matrix test for positive semidefiniteness throughout an interval of matrices centered at $cI$, a special case of Rohn's criterion. For a graph with at least one edge, the largest radius of the box realized by this perturbation of $I/n$ is $1/(n\rho(A_G))$, where $A_G$ is its adjacency matrix. The proof uses elementary matrix inequalities and geometric Hahn–Banach separation.
 
 **2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 05C50, 15B48, 65G40.
 
@@ -17,9 +18,9 @@ The Lovász theta number is the value of a semidefinite program whose dual minim
 
 ## 1. Introduction
 
-Lovász [1, Theorem 4] expresses the theta number of a graph as the maximum of the sum of the entries of a positive semidefinite matrix with trace one and zeros on the edges. The dual formulation replaces these zero constraints by free coefficients on the edges. Both formulations are standard in semidefinite optimization [3, Section 18.3.3].
+Lovász [1, Theorem 4] expresses the theta number of a graph as the maximum of the sum of the entries of a positive semidefinite matrix with trace one and zeros on the edges. The dual formulation replaces these zero constraints by free coefficients on the edges [1, Theorem 3]; see also [3, Section 18.3.3]. Lovász's proof of Theorem 4 already uses separation of the convex hull of vectors of edge coordinates and objective values obtained from rank-one matrices.
 
-We needed the dual certificate while formalizing the theta number of generalized Mycielski graphs [8]. Jinshan Mu's library [7] produces a certificate for every $t>\vartheta(G)$ in the lemma `approx_dual` and reaches $\vartheta(G)$ by compactness in `exists_dual_certificate`. For the Mycielski argument, the certificate at the optimum gives a strict vector coloring with the required edge inner products at precisely the theta value, as explained in Section 4. The classical route through Slater's condition gives dual attainment here because $I/n$ is strictly feasible; see [2, Sections 5.2.3 and 5.3.2] and [11, Chapter 4]. We write out the separation argument in a form that can be reused in Lean.
+We needed the dual certificate while formalizing the theta number of generalized Mycielski graphs [8]. Jinshan Mu's library [7] uses geometric Hahn–Banach separation and rank-one tests in `approx_dual` to obtain a certificate for every $t>\vartheta(G)$, and then takes a convergent subsequence of such certificates in `exists_dual_certificate`. In the Mycielski argument it is the attained certificate that supplies an optimal strict vector coloring (Section 4). Here we retain the separation and rank-one arguments but separate at the optimum itself, using a box of edge perturbations to force a positive coefficient of the objective. The classical route through Slater's condition gives dual attainment because $I/n$ is strictly feasible; see [2, Sections 5.2.3, 5.3.2, and 5.9.1] and [11, Section 2.4 and Chapter 4].
 
 Throughout, $G=(V,E)$ is a finite simple graph with $n=|V|\ge1$. Write $ij\in E$ when $i$ and $j$ are adjacent, so $ii\notin E$. All matrices are real and indexed by $V$, and $X\succeq0$ means that $X$ is symmetric and $v^TXv\ge0$ for every real vector $v$. This is also the convention in mathlib. Let $I$ be the identity, $J$ the matrix of ones, and $\langle C,X\rangle=\sum_{i,j}C_{ij}X_{ij}$. For a symmetric matrix $C$, put
 
@@ -48,9 +49,9 @@ To obtain it, we work with all ordered pairs of vertices, constraining only thei
 
 ## 2. A single test for an interval of matrices
 
-Rohn [4] characterizes positive semidefiniteness of the symmetric matrices in an interval with symmetric midpoint $M$ and entrywise nonnegative symmetric radius $W$. His criterion is that $v^TMv-|v|^TW|v|\ge0$ for every real vector $v$, where $|v|$ is taken coordinatewise; see also [12, Theorem 1]. When $M=cI$, this condition simplifies to a test of one matrix. We use the following direct proof.
+Rohn [4] characterizes positive semidefiniteness of the symmetric matrices in an interval with symmetric midpoint $M$ and entrywise nonnegative symmetric radius $W$. His criterion is that $v^TMv-|v|^TW|v|\ge0$ for every real vector $v$, where $|v|$ is taken coordinatewise; see also Theorem 1 of the author version of [12]. When $M=cI$, this condition simplifies to a test of one matrix. We use the following direct proof.
 
-**Theorem 2.1 (interval criterion for a scalar diagonal center; special case of Rohn).** Let $W=W^T$ have nonnegative entries, and let $c\in\mathbb R$. The following conditions are equivalent:
+**Theorem 2.1 (scalar-center interval criterion).** Let $W=W^T$ have nonnegative entries, and let $c\in\mathbb R$. The following conditions are equivalent:
 
 $$
 \begin{aligned}
@@ -147,7 +148,7 @@ $$
 \tag{2.5}
 $$
 
-The second inequality follows from $(|v_i|-|v_j|)^2\ge0$. Taking $\delta=1/n^2$ in (2.5) proves that $I/n+S_G(u)\succeq0$ for every array in this box. This realizes every prescribed symmetric average on the edges, with trace one, for every nonempty graph, including an edgeless graph.
+The second inequality follows from $(|v_i|-|v_j|)^2\ge0$. Taking $\delta=1/n^2$ in (2.5) proves that $I/n+S_G(u)\succeq0$ for every array in this box. The construction realizes its prescribed symmetric averages on the edges with trace one, also when the graph is edgeless.
 
 ## 3. Duality at the optimum
 
@@ -213,7 +214,7 @@ $$
 \tag{3.4}
 $$
 
-**Proof of Lemma 3.1.** Geometric Hahn–Banach separation (the supporting hyperplane argument in [2, Section 2.5]) gives a nonzero continuous linear functional $f$ satisfying $f(x,z)\le f(0,q)$ on $\mathcal S$. Let $\ell(x)=f(x,0)$ and $\beta=f(0,1)$; linearity gives the decomposition in (3.4).
+**Proof of Lemma 3.1.** By geometric Hahn–Banach separation in a real normed space, there is a nonzero continuous linear functional $f$ with $f(x,z)<f(0,q)$ on $\operatorname{int}\mathcal S$. A convex set with nonempty interior is contained in the closure of its interior: if $y$ is interior and $s\in\mathcal S$, then $(1-\alpha)s+\alpha y$ is interior for $0<\alpha\le1$ and tends to $s$ as $\alpha\downarrow0$. Continuity therefore extends the weak inequality $f(x,z)\le f(0,q)$ to all of $\mathcal S$. This is the supporting-point separation theorem `geometric_hahn_banach_of_nonempty_interior_point` in mathlib [6]. Let $\ell(x)=f(x,0)$ and $\beta=f(0,1)$; linearity gives the decomposition in (3.4).
 
 Evaluating at $(0,q-1)$ gives $\beta(q-1)\le\beta q$, so $\beta\ge0$. If $\beta=0$, then $\ell(x)\le0$ on the projection of $\mathcal S$. Given $x\in U$, choose positive $a,b$ such that $(ax,0)$ and $(-bx,0)$ belong to $\mathcal S$. We obtain $a\ell(x)\le0$ and $-b\ell(x)\le0$, which force $\ell(x)=0$. This holds for every $x$, contradicting $f\ne0$. Hence $\beta>0$. $\square$
 
@@ -273,21 +274,21 @@ Multiplying by $v^Tv>0$ gives $v^TSv\ge0$, which also holds at $v=0$. Thus $S\su
 
 ## 4. Application and formalization
 
-To see why attainment matters for generalized Mycielski graphs, let $G$ have an edge and write $t=\vartheta(\overline G)>1$, with $\overline G$ denoting its complement. Applying Theorem 1.1 with $C=J$ to $\overline G$ gives
+Karger, Motwani, and Sudan [13] identify the strict vector chromatic number of a graph with the Lovász theta number of its complement. We recall the certificate that gives an optimal coloring. Let $G$ have an edge and write $t=\vartheta(\overline G)$, with $\overline G$ denoting its complement. Since $\vartheta(\overline G)\ge\omega(G)\ge2$ by Lovász's independence bound [1, Lemma 3], $t>1$. Applying Theorem 1.1 with $C=J$ to $\overline G$ gives
 
 $$
 Z=tI-J+Y\succeq0,\qquad Y_{ij}=0\text{ if }ij\notin E(\overline G).
 $$
 
-On the diagonal, $Z_{ii}=t-1$; on an edge of $G$, $Z_{ij}=-1$. The matrix $Z/(t-1)$ is therefore the Gram matrix of unit vectors whose inner product on each edge of $G$ is $-1/(t-1)$. This is the strict vector coloring at the theta value that enters the compression argument of [8]. The corresponding Lean statement is `MycielskiTheta.theta_strict_vectors`.
+On the diagonal, $Z_{ii}=t-1$; on an edge of $G$, $Z_{ij}=-1$. The matrix $Z/(t-1)$ is therefore the Gram matrix of unit vectors whose inner product on each edge of $G$ is $-1/(t-1)$. Conversely, if $U$ is the Gram matrix of a strict vector $k$-coloring with $k>1$, put $Y=(k-1)U-kI+J$. Its diagonal and its entries on edges of $G$ vanish, and $kI-J+Y=(k-1)U\succeq0$. Weak duality for $\overline G$ gives $t\le k$. Thus the minimum strict vector coloring parameter is attained at $t$. It is this optimal coloring that enters the compression argument of [8]; the two directions appear in `MycielskiTheta.theta_strict_vectors` and `MycielskiTheta.theta_le_of_strict_vectors`.
 
 The proof uses the standard separation and matrix results in mathlib [6], but its organization matters for reuse. The estimate (2.5) applies to arbitrary symmetric perturbations, Lemma 3.1 is independent of matrices, and the final rank-one test characterizes positive semidefiniteness by pairing with trace-one positive semidefinite matrices. Together these lemmas give a route to dual attainment for any symmetric objective on the same graph-constrained feasible set.
 
-The formal development [10] includes the specialization $C=J$, the general matrix objective, and the interval criterion. We used the theta specialization in the formalization of order and equality preservation for generalized Mycielski graphs, keeping the original preprint and its attribution unchanged. Strong duality and Rohn's criterion are classical; the note packages their direct proofs as reusable Lean declarations and illustrates how they fit together in a graph-theoretic application.
+The formal development [10] includes the specialization $C=J$, the general matrix objective, and the interval criterion. We used the theta specialization to formalize order and equality preservation for generalized Mycielski graphs. Strong duality and Rohn's criterion are classical; the note packages their direct proofs as reusable Lean declarations and illustrates how they fit together in a graph-theoretic application.
 
 ## Appendix A. Formal verification in Lean
 
-The source [10] is written in Lean 4.36.0 [5], with [mathlib revision fc4f59e577feb1a4956671bc04ac18aaaf8cd842](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). All declarations in Table A.1 are in the namespace `ThetaSDP`. Theorem 1.1 is formalized by `exists_matrixOpt_maximizer` and `matrixOpt_isLeast_dual`; their statements allow an arbitrary symmetric objective, including objectives with negative entries. The interval theorem and its graph specialization are `robust_diagonal_psd_iff` and `edge_box_psd_iff`. The latter is stated for a general scalar center $cI$; taking $c=1/n$ gives (2.3). Formula (2.4) is the spectral consequence proved in Section 2, and the observation about a general diagonal center is not needed by the Lean development.
+The source [10] is written in Lean 4.36.0 [5], with [mathlib revision fc4f59e577feb1a4956671bc04ac18aaaf8cd842](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). The separation theorem used in Lemma 3.1 is in [`Mathlib/Analysis/LocallyConvex/Separation.lean`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/LocallyConvex/Separation.lean#L149-L191). All declarations in Table A.1 are in the namespace `ThetaSDP`. Theorem 1.1 is formalized by `exists_matrixOpt_maximizer` and `matrixOpt_isLeast_dual`; their statements allow an arbitrary symmetric objective, including objectives with negative entries. The interval theorem and its graph specialization are `robust_diagonal_psd_iff` and `edge_box_psd_iff`. The latter is stated for a general scalar center $cI$; taking $c=1/n$ gives (2.3). Formula (2.4) is the spectral consequence proved in Section 2, and the observation about a general diagonal center is not needed by the Lean development.
 
 For each declaration listed below, $\mathcal A$ denotes the output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table lists all twenty-one declarations checked by `ThetaSDP/Audit.lean`.
 
@@ -300,7 +301,7 @@ For each declaration listed below, $\mathcal A$ denotes the output of `#print ax
 | Perturbation estimate | `psd_diagonal_add_of_entry_bound` | $\mathcal A$ |
 | Theta edge hypograph | `box_mem_hypograph`, `exists_edge_support` | $\mathcal A$ |
 | Rank-one test | `psd_of_nonneg_on_trace_one` | $\mathcal A$ |
-| Theta dual attainment | `exists_dual_certificate` | $\mathcal A$ |
+| Theta dual attainment | `ThetaSDP.exists_dual_certificate` | $\mathcal A$ |
 | All-ones matrix and theta bounds | `posSemidef_allOnes`, `objective_allOnes`, `theta_le_card` | $\mathcal A$ |
 | General primal attainment and separation | `exists_matrixOpt_maximizer`, `exists_weighted_edge_support` | $\mathcal A$ |
 | General duality | `matrixOpt_le_of_dual_certificate`, `exists_matrix_dual_certificate`, `matrixOpt_isLeast_dual` | $\mathcal A$ |
@@ -309,7 +310,7 @@ For each declaration listed below, $\mathcal A$ denotes the output of `#print ax
 
 *Table A.1. Declarations and their axiom dependencies.*
 
-To reproduce the verification, check out the source revision in [10] and run the following commands in its root directory, with the Lean toolchain specified in `lean-toolchain`:
+To reproduce the verification with the toolchain pinned in `lean-toolchain`, run the following commands:
 
 ~~~sh
 git clone https://github.com/jtraverso/lovasz-theta.git
@@ -320,7 +321,7 @@ lake build ThetaSDP
 lake env lean ThetaSDP/Audit.lean
 ~~~
 
-The build and the twenty-one axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48048401286). The earlier formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] remains separate.
+The build and the twenty-one axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48048401286). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
 
 For the application in Section 4, the Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9) imports the theta specialization from the library-only revision [a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary mechanical verification (comparison of the independently stated order and equality theorems and checking by independent kernels). The general objective and interval-matrix extensions in this note are verified by Lean in [10].
 
@@ -356,4 +357,6 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
-12. M. Hladík. Positive semidefiniteness and positive definiteness of a linear parametric interval matrix. In *Constraint Programming and Decision Making: Theory and Applications*, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-61753-4_11) · [arXiv](https://arxiv.org/abs/1704.05782).
+12. M. Hladík. Positive semidefiniteness and positive definiteness of a linear parametric interval matrix. In M. Ceberio and V. Kreinovich (eds.), *Constraint Programming and Decision Making: Theory and Applications*, Studies in Systems, Decision and Control, vol. 100, Springer, Cham, 2018, 77–88. [DOI](https://doi.org/10.1007/978-3-319-61753-4_11) · [Author version](https://arxiv.org/abs/1704.05782).
+
+13. D. R. Karger, R. Motwani, and M. Sudan. Approximate graph coloring by semidefinite programming. *Journal of the ACM* **45**(2) (1998), 246–265. [DOI](https://doi.org/10.1145/274787.274791) · [Author version](https://arxiv.org/abs/cs/9812008).
