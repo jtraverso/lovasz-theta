@@ -31,6 +31,7 @@ public import ThetaSDP.TwoHubPatterns
 public import ThetaSDP.TwoHubAdaptive
 public import ThetaSDP.BipartiteReserves
 public import ThetaSDP.TwoHubExact
+public import ThetaSDP.ChordalCompletion
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -195,3 +196,7 @@ public import ThetaSDP.TwoHubExact
 #print axioms ThetaSDP.twoHubCost_le_reserve
 #print axioms ThetaSDP.twoHubCost_eq_reserve_iff_even
 #print axioms ThetaSDP.twoHubCost_lt_reserve_iff_odd
+
+#print axioms ThetaSDP.psd_pivot_residual
+#print axioms ThetaSDP.clique_vector_pairing_nonneg
+#print axioms ThetaSDP.sparse_psd_pairing_of_cliques
