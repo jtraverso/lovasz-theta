@@ -94,11 +94,11 @@ automation:
       tool_setup: >-
         Palomar packaging: Mathlib-only restatement of the selected theorems, thin wrappers in
         Solution.lean (translation from ThetaSDP's symmetric subspace, weak duality, compactness,
-        padding by a multiple of the identity), checked with lake build and #print axioms.
+        padding by a multiple of the identity), checked in GitHub Actions (lake build, #print axioms, official Palomar preflight).
       cost:
         wall_time: "about two hours"
         spend_usd: "subscription-based"
-        hardware: "local machine"
+        hardware: "GitHub Actions ubuntu-latest runners"
       prompting_notes: "Instructions from the author."
   spend_usd: "not tracked"
 
@@ -140,7 +140,7 @@ review:
   notes: >-
     The agent compared each statement with Paper I 1.0.1 and its formal companion, sanity-checked
     smallest cases (edgeless graphs, m = 0, 1 on K_{2,m}, k = 1, m = 0 and K_2 for the complete
-    split graph) and verified with lake build and #print axioms that the proofs use no sorry and
+    split graph) and verified in GitHub Actions (lake build and #print axioms) that the proofs use no sorry and
     only propext, Classical.choice and Quot.sound. The author wrote the paper and directed the
     work. No independent human review.
 
