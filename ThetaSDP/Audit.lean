@@ -9,6 +9,7 @@ public import ThetaSDP.GeneralObjective
 public import ThetaSDP.RobustPSD
 public import ThetaSDP.ConicSlater
 public import ThetaSDP.QuantitativeSupport
+public import ThetaSDP.MatrixSlater
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -40,3 +41,8 @@ public import ThetaSDP.QuantitativeSupport
 #print axioms ThetaSDP.attained_conic_dual_surjective
 #print axioms ThetaSDP.attained_conic_dual
 #print axioms ThetaSDP.normalized_support_l1_bound
+
+#print axioms ThetaSDP.posDef_has_scalar_margin
+#print axioms ThetaSDP.posDef_mem_symmetricPSD_interior
+#print axioms ThetaSDP.matrixAdjoint_pairing
+#print axioms ThetaSDP.attained_matrix_slater
