@@ -1,0 +1,53 @@
+name: Publish Paper I 1.0.1
+on:
+  push:
+    branches: [preprint/paper-i-1.0.1]
+    paths:
+      - 'preprints/THETA-SDP/**'
+      - 'publication/paper-i-v1.0.1.sha256'
+      - '.github/workflows/paper-i-1.0.1.yml'
+permissions:
+  contents: read
+concurrency:
+  group: publish-paper-i-1.0.1
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Check sealed files, build ZIP, and verify extracted package
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 preprints/THETA-SDP/03_reproducibility/archive_release.py "$RUNNER_TEMP/paper-i"
+          cp publication/paper-i-v1.0.1.sha256 "$RUNNER_TEMP/paper-i/expected"
+          cd "$RUNNER_TEMP/paper-i"
+          sha256sum --check expected
+          python3 -m zipfile -e psd-completion-paper-i-v1.0.1.zip extract
+          python3 extract/psd-completion-paper-i-v1.0.1/03_reproducibility/verify_release.py
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Publish validated release assets
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: paper-i-v1.0.1
+        run: |
+          set -euo pipefail
+          pack=preprints/THETA-SDP
+          python3 "$pack/03_reproducibility/archive_release.py" "$RUNNER_TEMP/assets"
+          cp "$pack"/01_manuscript/paper-i-*.pdf "$pack"/05_formalization/companion-*.pdf "$pack"/05_formalization/theta-sdp-lean-33586ae.zip "$RUNNER_TEMP/assets/"
+          (cd "$RUNNER_TEMP/assets" && sha256sum -c "$GITHUB_WORKSPACE/publication/paper-i-v1.0.1.sha256" && sha256sum theta-sdp-lean-33586ae.zip > theta-sdp-lean-33586ae.zip.sha256)
+          if gh release view "$TAG" >/dev/null 2>&1 || git ls-remote --exit-code --tags origin "refs/tags/$TAG" > /dev/null; then
+            echo "The version exists. Refusing to overwrite a release or tag."
+            exit 1
+          fi
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "Robust positive semidefinite completion — Paper I, Preprint 1.0.1" --notes-file "$pack/RELEASE_NOTES.md" "$RUNNER_TEMP/assets/"*

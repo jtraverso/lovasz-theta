@@ -1,0 +1,216 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+% Layout provenance is recorded in 02_validation; the Markdown is semantic authority.
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{enumitem}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.23em,parsep=0pt}
+\newcommand{\passthrough}[1]{#1}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpost}{0.3\baselineskip}
+\renewcommand{\arraystretch}{1.08}
+\raggedbottom
+\widowpenalty=7000 \clubpenalty=7000
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Formal companion to Robust positive semidefinite completion: compatible reserves and attained duality in Lean}}
+\begin{document}
+\begin{center}{\LARGE\bfseries Formal companion to \emph{Robust positive semidefinite completion: compatible reserves and attained duality in Lean}\par}\vspace{2mm}
+
+\textbf{Juan Pablo Traverso Gianini · Paper I · Preprint 1.0.1 · December 8, 2026}
+
+DOI: \href{https://doi.org/10.5281/zenodo.24973117}{10.5281/zenodo.24973117}.
+
+\end{center}
+
+\section{1. Scope and verification}\label{scope-and-verification}
+
+The Lean development establishes attained conic and matrix duality, the theta and Max-Cut specializations, and dual criteria for adaptive and reserved PSD completion. It also checks the hypotheses and constructions behind the exact forest, complete-split, and two-hub results. Section and theorem numbers below refer to Paper I. Table 1 identifies all 153 declarations in the audit.
+
+The verified source is commit \texttt{33586aee\allowbreak{}e4a71339\allowbreak{}17566e82\allowbreak{}11d2c3f6\allowbreak{}302a6051}, with Lean 4.36.0 {[}1{]} and mathlib {[}2{]} at \texttt{fc4f59e5\allowbreak{}77feb1a4\allowbreak{}956671bc\allowbreak{}04ac18aa\allowbreak{}af8cd842}. The full library build and the 153 axiom queries succeeded in the public verification run. The published transcript gives the exact set \texttt{[propext, Classical.\allowbreak{}choice, Quot.\allowbreak{}sound]} for every declaration. These are propositional extensionality, classical choice, and soundness of quotients. The audit contains zero occurrences of \texttt{sorry\allowbreak{}Ax} in those dependency lists. \href{https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051}{Frozen source} · \href{https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891}{Verification run} · \href{https://github.com/jtraverso/lovasz-theta/blob/33586aeee4a7133917566e8211d2c3f6302a6051/ThetaSDP/Audit.lean}{Audit queries} · \href{https://github.com/jtraverso/lovasz-theta/blob/a2b0e9829f60a3977a6f81e5345c3687c117d8b6/preprints/THETA-SDP/04_integrity/axiom-audit-153.txt}{Printed results}
+
+\subsection{From separation to sparse certificates}\label{from-separation-to-sparse-certificates}
+
+The supporting-point argument in Lemma 2.1 uses mathlib's \texttt{geometric\_\allowbreak{}hahn\_\allowbreak{}banach\_\allowbreak{}of\_\allowbreak{}nonempty\_\allowbreak{}interior\_\allowbreak{}point}. In Theorem 2.2 the finite supremum enters through \texttt{conic\_\allowbreak{}exists\_\allowbreak{}support\_\allowbreak{}sup} and \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}of\_\allowbreak{}local\_\allowbreak{}lift\_\allowbreak{}sup}. For Theorem 2.3, \texttt{conic\_\allowbreak{}slater\_\allowbreak{}local\_\allowbreak{}lift} constructs the perturbations in the range of the equality map. This permits redundant equality coordinates. The separation argument and the extension of the resulting functional give \texttt{conic\_\allowbreak{}slater\_\allowbreak{}dual\_\allowbreak{}bdd\allowbreak{}Above}. \href{https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/LocallyConvex/Separation.lean\#L149-L192}{Supporting-point theorem in mathlib}
+
+The matrix form of the finite-supremum theorem is \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater\_\allowbreak{}bdd\allowbreak{}Above} (Theorem 1.1). Under compactness, \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater} also yields a primal optimizer. Its graph and elliptope instances give Corollaries 4.1 and 5.1. The normalized rank-one test uses \(vv^T/(v^Tv)\) for \(v\ne0\). The weighted Laplacian objective in \texttt{max\allowbreak{}Cut\_\allowbreak{}sdp\_\allowbreak{}attained} permits arbitrary symmetric real weights. The graph-cut interpretation in §5 uses nonnegative weights.
+
+A second route to the theta certificate uses separation on the graph coordinates themselves. A box of radius \(1/n^2\) about the trace-one feasible point and a common lower bound \(L\) for the objective yield a supporting functional \((\ell,\beta)\) with \(\beta>0\). If \(H\) represents its edge coordinates, the matrix \(Y=-(H+H^T)/(2\beta)\) has the prescribed support. The rank-one test gives dual feasibility. The audited declarations are \texttt{exists\_\allowbreak{}weighted\_\allowbreak{}edge\_\allowbreak{}support} and \texttt{exists\_\allowbreak{}matrix\_\allowbreak{}dual\_\allowbreak{}certificate}. Both ordered copies of every edge occur in the theta equality map.
+
+\subsection{Perturbation boxes and compatible reserves}\label{perturbation-boxes-and-compatible-reserves}
+
+The diagonal interval criterion (6.3) is \texttt{robust\_\allowbreak{}diagonal\_\allowbreak{}center\_\allowbreak{}psd\_\allowbreak{}iff}. The local multiplier bound in Theorem 6.4 is \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound\_\allowbreak{}local}. The declarations for Proposition 6.5 give the entrywise and geometric-mean estimates and the resulting global bound. The spectral comparison and its equality-implies-regular direction are \texttt{twice\_\allowbreak{}edges\_\allowbreak{}le\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius} and \texttt{regular\_\allowbreak{}of\_\allowbreak{}twice\_\allowbreak{}edges\_\allowbreak{}eq\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius}. The converse uses the maximum-degree argument in §6.3. Corollary 6.7 specializes the bounds to theta.
+
+For Theorem 7.1, \texttt{weighted\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}budget\_\allowbreak{}iff} and \texttt{diagonal\_\allowbreak{}box\_\allowbreak{}reserve\_\allowbreak{}budget\_\allowbreak{}iff} give the exact thresholds and \texttt{weighted\_\allowbreak{}laplacian\_\allowbreak{}psd} supplies the witness. The equality case is \texttt{diagonal\_\allowbreak{}center\_\allowbreak{}eq\_\allowbreak{}rows\_\allowbreak{}of\_\allowbreak{}full\_\allowbreak{}budget}. Corollary 7.2 gives the exact optimized graph radius. For Theorem 7.3, \texttt{star\_\allowbreak{}completion\_\allowbreak{}fixed\_\allowbreak{}diagonal} constructs a completion with the chosen diagonal, and \texttt{star\_\allowbreak{}fixed\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff} characterizes the whole box. The statements \texttt{star\_\allowbreak{}row\_\allowbreak{}completion\_\allowbreak{}iff} and \texttt{star\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff} allow the diagonal to vary. Formula (7.9) is the positive square-root form of \texttt{uniform\_\allowbreak{}star\_\allowbreak{}completion\_\allowbreak{}iff}.
+
+Lemma 8.1 gives a squared row estimate on an independent neighborhood. The fractional-cover inequality of Corollary 8.3 follows by summing row estimates. In Theorem 9.1, \texttt{indexed\_\allowbreak{}star\_\allowbreak{}reserve\_\allowbreak{}compose} sums compatible local patches. The graph and fractional-cover specializations are \texttt{triangle\allowbreak{}Free\_\allowbreak{}star\_\allowbreak{}box\_\allowbreak{}completion} and \texttt{fractional\_\allowbreak{}cover\_\allowbreak{}to\_\allowbreak{}star\_\allowbreak{}split}. Together with the adaptive budget criterion, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}star\_\allowbreak{}split} gives (10.4).
+
+\subsection{Exact budgets and graph classes}\label{exact-budgets-and-graph-classes}
+
+The adaptive criterion (Theorem 10.1) is \texttt{free\_\allowbreak{}completion\_\allowbreak{}budget\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}l1}. For a fixed diagonal, \texttt{fixed\_\allowbreak{}partial\_\allowbreak{}completion\_\allowbreak{}iff} tests a single request and \texttt{reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}psd} tests the full edge box (Theorem 10.2). The forest case is \texttt{forest\_\allowbreak{}weighted\_\allowbreak{}reserve} together with \texttt{forest\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive}.
+
+For the chordal conclusion (Corollary 11.2), the formal hypothesis is simplicial elimination on induced subgraphs. The PSD pivot, sparse clique pairing, and completion theorems yield \texttt{elimination\_\allowbreak{}weighted\_\allowbreak{}reserve} and \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive}. The adapter \texttt{simplicial\allowbreak{}Elimination\_\allowbreak{}of\_\allowbreak{}order} accepts a perfect elimination order, and \texttt{split\_\allowbreak{}simplicial\allowbreak{}Elimination} supplies the hypothesis for split graphs. The implication from ordinary chordality to the existence of this order uses the classical graph-class theorem. Its separately registered Lean proof {[}7{]} uses another toolchain. Statements with positive trace cover positive budgets. The edgeless graph or the zero envelope has budget zero by direct completion.
+
+For Proposition 11.3, \texttt{diagonal\_\allowbreak{}sub\_\allowbreak{}ones\_\allowbreak{}psd\_\allowbreak{}iff} proves the matrix criterion and \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}reciprocals} applies it to cliques. The change of variables and the independent-side minimization are \texttt{reciprocal\_\allowbreak{}diagonal\_\allowbreak{}change} and \texttt{split\_\allowbreak{}profile\_\allowbreak{}leaf\_\allowbreak{}minimum}. The manuscript identifies the maximal cliques of a split partition. For Proposition 11.4 the code uses the direct lower and upper certificates \texttt{complete\allowbreak{}Split\_\allowbreak{}negative\_\allowbreak{}trace\_\allowbreak{}lower} and \texttt{complete\allowbreak{}Split\_\allowbreak{}reserved\_\allowbreak{}upper}.
+
+In Theorem 11.5 the two-hub graph is encoded by the cross block on \texttt{Bool \ensuremath{\oplus} J}. Two declarations give the exact cost of a sign corner, \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}trace\_\allowbreak{}lower} and \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}attains\_\allowbreak{}cost}. The adaptive threshold \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}exact} uses an upper bound on the trace. Adding nonnegative diagonal mass gives the exact-trace version used in the manuscript. The common-diagonal threshold is \texttt{two\allowbreak{}Hub\_\allowbreak{}reserved\_\allowbreak{}exact}. Strict separation for odd orders of the leaf part is \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}lt\_\allowbreak{}reserve\_\allowbreak{}iff\_\allowbreak{}odd}. The general bipartite upper construction is \texttt{bipartite\_\allowbreak{}reserved\_\allowbreak{}upper}.
+
+The written proofs provide the general nuclear-norm, max-norm, and cone-inclusion identities, the partial Hadamard criterion and its arithmetic obstruction (§11.3), and the cycle formula (§11.4). The auxiliary optimization and minimum-existence conclusions use the arguments given in the manuscript. Table 1 specifies the scope of the Lean audit.
+
+\section{2. Index of audited declarations}\label{index-of-audited-declarations}
+
+All names belong to the namespace \texttt{Theta\allowbreak{}SDP}. In the last column \(\mathcal A_0\) means the exact list \texttt{[propext, Classical.\allowbreak{}choice, Quot.\allowbreak{}sound]}. The fully qualified name \texttt{Theta\allowbreak{}SDP.\allowbreak{}exists\_\allowbreak{}dual\_\allowbreak{}certificate} distinguishes the graph-specific theorem from the corresponding name in Mu's library {[}3{]}.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3300}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5700}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Statement or ingredient
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Lean declarations
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Axioms
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Trace-one entry bound and compactness & \texttt{entry\_\allowbreak{}mem\_\allowbreak{}Icc}, \texttt{feasible\_\allowbreak{}is\allowbreak{}Compact} & \(\mathcal A_0\) \\
+Theta primal attainment and upper certificates & \texttt{exists\_\allowbreak{}theta\_\allowbreak{}maximizer}, \texttt{theta\_\allowbreak{}le\_\allowbreak{}of\_\allowbreak{}majorant} & \(\mathcal A_0\) \\
+Nondegenerate support & \texttt{support\_\allowbreak{}positive\_\allowbreak{}objective} & \(\mathcal A_0\) \\
+Uniform PSD perturbation & \texttt{psd\_\allowbreak{}diagonal\_\allowbreak{}add\_\allowbreak{}of\_\allowbreak{}entry\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Original theta hypograph & \texttt{box\_\allowbreak{}mem\_\allowbreak{}hypograph}, \texttt{exists\_\allowbreak{}edge\_\allowbreak{}support} & \(\mathcal A_0\) \\
+Trace-one rank-one test & \texttt{psd\_\allowbreak{}of\_\allowbreak{}nonneg\_\allowbreak{}on\_\allowbreak{}trace\_\allowbreak{}one} & \(\mathcal A_0\) \\
+Original theta dual attainment & \texttt{Theta\allowbreak{}SDP.\allowbreak{}exists\_\allowbreak{}dual\_\allowbreak{}certificate} & \(\mathcal A_0\) \\
+All-ones matrix and cardinality bounds & \texttt{pos\allowbreak{}Semidef\_\allowbreak{}all\allowbreak{}Ones}, \texttt{objective\_\allowbreak{}all\allowbreak{}Ones}, \texttt{theta\_\allowbreak{}le\_\allowbreak{}card} & \(\mathcal A_0\) \\
+General graph objective: primal attainment and support & \texttt{exists\_\allowbreak{}matrix\allowbreak{}Opt\_\allowbreak{}maximizer}, \texttt{exists\_\allowbreak{}weighted\_\allowbreak{}edge\_\allowbreak{}support} & \(\mathcal A_0\) \\
+General graph objective: original duality proof & \texttt{matrix\allowbreak{}Opt\_\allowbreak{}le\_\allowbreak{}of\_\allowbreak{}dual\_\allowbreak{}certificate}, \texttt{exists\_\allowbreak{}matrix\_\allowbreak{}dual\_\allowbreak{}certificate}, \texttt{matrix\allowbreak{}Opt\_\allowbreak{}is\allowbreak{}Least\_\allowbreak{}dual} & \(\mathcal A_0\) \\
+Theta specialization & \texttt{matrix\allowbreak{}Opt\_\allowbreak{}all\allowbreak{}Ones} & \(\mathcal A_0\) \\
+Interval and graph-box criteria & \texttt{robust\_\allowbreak{}diagonal\_\allowbreak{}psd\_\allowbreak{}iff}, \texttt{edge\_\allowbreak{}box\_\allowbreak{}psd\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Conic hypograph support and local lift & \texttt{conic\_\allowbreak{}exists\_\allowbreak{}support}, \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}of\_\allowbreak{}local\_\allowbreak{}lift} & \(\mathcal A_0\) \\
+Slater, onto and general equality maps & \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}surjective}, \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual} & \(\mathcal A_0\) \\
+Normalized support bound & \texttt{normalized\_\allowbreak{}support\_\allowbreak{}l1\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Positive definite margin and interior & \texttt{pos\allowbreak{}Def\_\allowbreak{}has\_\allowbreak{}scalar\_\allowbreak{}margin}, \texttt{pos\allowbreak{}Def\_\allowbreak{}mem\_\allowbreak{}symmetric\allowbreak{}PSD\_\allowbreak{}interior} & \(\mathcal A_0\) \\
+Matrix adjoint and attained Slater & \texttt{matrix\allowbreak{}Adjoint\_\allowbreak{}pairing}, \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater} & \(\mathcal A_0\) \\
+Compact elliptope and diagonal duality & \texttt{elliptope\_\allowbreak{}is\allowbreak{}Compact}, \texttt{elliptope\_\allowbreak{}attained\_\allowbreak{}dual} & \(\mathcal A_0\) \\
+Max-Cut relaxation & \texttt{max\allowbreak{}Cut\_\allowbreak{}sdp\_\allowbreak{}attained} & \(\mathcal A_0\) \\
+Bounds on dual coefficients & \texttt{optimal\_\allowbreak{}multiplier\_\allowbreak{}l1\_\allowbreak{}of\_\allowbreak{}box}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound}, \texttt{exists\_\allowbreak{}theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Graph equality rows and compactness & \texttt{graph\allowbreak{}Equalities\_\allowbreak{}iff}, \texttt{graph\_\allowbreak{}symmetric\_\allowbreak{}feasible\_\allowbreak{}is\allowbreak{}Compact} & \(\mathcal A_0\) \\
+Graph duality from Slater & \texttt{graph\_\allowbreak{}dual\_\allowbreak{}via\_\allowbreak{}slater} & \(\mathcal A_0\) \\
+Spectral shift and interval test & \texttt{scalar\_\allowbreak{}sub\_\allowbreak{}smul\_\allowbreak{}psd\_\allowbreak{}iff}, \texttt{nonneg\_\allowbreak{}envelope\_\allowbreak{}psd\_\allowbreak{}iff\_\allowbreak{}radius} & \(\mathcal A_0\) \\
+Positive graph spectral radius & \texttt{graph\allowbreak{}Spectral\allowbreak{}Radius\_\allowbreak{}pos\_\allowbreak{}of\_\allowbreak{}edge} & \(\mathcal A_0\) \\
+Exact spectral box and radius & \texttt{edge\_\allowbreak{}box\_\allowbreak{}psd\_\allowbreak{}iff\_\allowbreak{}spectral\allowbreak{}Radius}, \texttt{edge\_\allowbreak{}box\_\allowbreak{}sharp\_\allowbreak{}radius} & \(\mathcal A_0\) \\
+Spectral theta certificate bound & \texttt{exists\_\allowbreak{}theta\_\allowbreak{}dual\_\allowbreak{}spectral\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+PSD entry bound and entrywise dual estimate & \texttt{psd\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}mean}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}le} & \(\mathcal A_0\) \\
+Global objective lower bound and PSD correction & \texttt{edge\allowbreak{}Correction\_\allowbreak{}psd\_\allowbreak{}of\_\allowbreak{}global\_\allowbreak{}lower}, \texttt{edge\allowbreak{}Correction\_\allowbreak{}abs\_\allowbreak{}le\_\allowbreak{}of\_\allowbreak{}global\_\allowbreak{}lower} & \(\mathcal A_0\) \\
+Oriented-edge counting and global norm bound & \texttt{supported\_\allowbreak{}l1\_\allowbreak{}le\_\allowbreak{}edge\_\allowbreak{}count}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound\_\allowbreak{}global\_\allowbreak{}elementary} & \(\mathcal A_0\) \\
+Elementary theta certificate bounds & \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}edge\_\allowbreak{}count}, \texttt{exists\_\allowbreak{}theta\_\allowbreak{}dual\_\allowbreak{}edge\_\allowbreak{}count\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Mean-degree spectral comparison and equality & \texttt{twice\_\allowbreak{}edges\_\allowbreak{}le\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius}, \texttt{regular\_\allowbreak{}of\_\allowbreak{}twice\_\allowbreak{}edges\_\allowbreak{}eq\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius}, \texttt{global\_\allowbreak{}elementary\_\allowbreak{}le\_\allowbreak{}spectral} & \(\mathcal A_0\) \\
+Localized graph perturbation estimate & \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound\_\allowbreak{}local} & \(\mathcal A_0\) \\
+Finite-supremum support and local duality & \texttt{conic\_\allowbreak{}exists\_\allowbreak{}support\_\allowbreak{}sup}, \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}of\_\allowbreak{}local\_\allowbreak{}lift\_\allowbreak{}sup} & \(\mathcal A_0\) \\
+Finite-dimensional range lift and conic Slater & \texttt{conic\_\allowbreak{}slater\_\allowbreak{}local\_\allowbreak{}lift}, \texttt{conic\_\allowbreak{}slater\_\allowbreak{}dual\_\allowbreak{}sup}, \texttt{conic\_\allowbreak{}slater\_\allowbreak{}dual\_\allowbreak{}bdd\allowbreak{}Above} & \(\mathcal A_0\) \\
+Matrix Slater at a finite supremum & \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater\_\allowbreak{}bdd\allowbreak{}Above} & \(\mathcal A_0\) \\
+General diagonal-center interval criterion & \texttt{robust\_\allowbreak{}diagonal\_\allowbreak{}center\_\allowbreak{}psd\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Weighted Laplacian and exact diagonal budget & \texttt{weighted\_\allowbreak{}laplacian\_\allowbreak{}psd}, \texttt{weighted\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}budget\_\allowbreak{}iff}, \texttt{diagonal\_\allowbreak{}center\_\allowbreak{}eq\_\allowbreak{}rows\_\allowbreak{}of\_\allowbreak{}full\_\allowbreak{}budget} & \(\mathcal A_0\) \\
+Optimized graph radius and comparison & \texttt{graph\_\allowbreak{}adaptive\_\allowbreak{}box\_\allowbreak{}iff}, \texttt{graph\_\allowbreak{}adaptive\_\allowbreak{}sharp\_\allowbreak{}radius}, \texttt{scalar\_\allowbreak{}radius\_\allowbreak{}le\_\allowbreak{}adaptive\_\allowbreak{}radius} & \(\mathcal A_0\) \\
+PSD squared and geometric entry bounds & \texttt{psd\_\allowbreak{}entry\_\allowbreak{}sq\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}product}, \texttt{psd\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}geom}, \texttt{diag\_\allowbreak{}geom\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}mean}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}geometric} & \(\mathcal A_0\) \\
+Independent neighborhood row estimates & \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}row\_\allowbreak{}sq\_\allowbreak{}le}, \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}row\_\allowbreak{}l1\_\allowbreak{}le}, \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}l1\_\allowbreak{}le\_\allowbreak{}sqrt\_\allowbreak{}degrees}, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}triangle\allowbreak{}Free} & \(\mathcal A_0\) \\
+Fractional vertex cover estimates & \texttt{supported\_\allowbreak{}symm\_\allowbreak{}l1\_\allowbreak{}le\_\allowbreak{}fractional\_\allowbreak{}cover}, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}fractional\_\allowbreak{}cover} & \(\mathcal A_0\) \\
+Trace budget with a prescribed diagonal reserve & \texttt{diagonal\_\allowbreak{}box\_\allowbreak{}reserve\_\allowbreak{}budget\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Star trace and free-diagonal completion & \texttt{star\_\allowbreak{}row\_\allowbreak{}trace\_\allowbreak{}sq\_\allowbreak{}bound}, \texttt{star\_\allowbreak{}row\_\allowbreak{}completion\_\allowbreak{}iff}, \texttt{star\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff}, \texttt{uniform\_\allowbreak{}star\_\allowbreak{}completion\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Fixed-diagonal completion before the request & \texttt{star\_\allowbreak{}completion\_\allowbreak{}fixed\_\allowbreak{}diagonal}, \texttt{star\_\allowbreak{}fixed\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Compatible reserve costs and local patches & \texttt{star\allowbreak{}Reserve\allowbreak{}Diag\_\allowbreak{}sum}, \texttt{star\allowbreak{}Reserve\allowbreak{}Diag\_\allowbreak{}optimal\_\allowbreak{}cost}, \texttt{compatible\_\allowbreak{}star\_\allowbreak{}patch}, \texttt{psd\_\allowbreak{}sum\_\allowbreak{}patches} & \(\mathcal A_0\) \\
+Composition and edge splitting & \texttt{compatible\_\allowbreak{}star\_\allowbreak{}reserve\_\allowbreak{}compose}, \texttt{compatible\_\allowbreak{}star\_\allowbreak{}box\_\allowbreak{}completion}, \texttt{triangle\allowbreak{}Free\_\allowbreak{}star\_\allowbreak{}box\_\allowbreak{}completion} & \(\mathcal A_0\) \\
+Completion and sparse norm estimates & \texttt{correction\_\allowbreak{}l1\_\allowbreak{}of\_\allowbreak{}unit\_\allowbreak{}completion}, \texttt{compatible\_\allowbreak{}split\_\allowbreak{}dual\_\allowbreak{}l1}, \texttt{triangle\allowbreak{}Free\_\allowbreak{}split\_\allowbreak{}dual\_\allowbreak{}l1}, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}star\_\allowbreak{}split} & \(\mathcal A_0\) \\
+Indexed patches and comparison with LP & \texttt{indexed\_\allowbreak{}star\_\allowbreak{}reserve\_\allowbreak{}compose}, \texttt{fractional\_\allowbreak{}cover\_\allowbreak{}to\_\allowbreak{}star\_\allowbreak{}split} & \(\mathcal A_0\) \\
+Adaptive projection and polarity & \texttt{completion\allowbreak{}Projection\_\allowbreak{}compact}, \texttt{completion\allowbreak{}Projection\_\allowbreak{}convex}, \texttt{completion\allowbreak{}Mask\_\allowbreak{}functional\_\allowbreak{}pairing}, \texttt{free\_\allowbreak{}completion\_\allowbreak{}budget\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}l1} & \(\mathcal A_0\) \\
+Fixed-diagonal projection and polarity & \texttt{completion\allowbreak{}Diag\allowbreak{}Projection\_\allowbreak{}compact}, \texttt{completion\allowbreak{}Diag\allowbreak{}Projection\_\allowbreak{}convex}, \texttt{completion\allowbreak{}Diag\allowbreak{}Mask\_\allowbreak{}functional\_\allowbreak{}pairing}, \texttt{fixed\_\allowbreak{}partial\_\allowbreak{}completion\_\allowbreak{}iff}, \texttt{supported\_\allowbreak{}pairing\_\allowbreak{}diag\_\allowbreak{}edges}, \texttt{reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}psd} & \(\mathcal A_0\) \\
+Forest bridge correlations & \texttt{bridge\_\allowbreak{}cut\_\allowbreak{}sign}, \texttt{bridge\_\allowbreak{}correlation\_\allowbreak{}patch}, \texttt{psd\_\allowbreak{}entry\_\allowbreak{}product}, \texttt{forest\_\allowbreak{}unit\_\allowbreak{}correlation} & \(\mathcal A_0\) \\
+Weighted forest reserves & \texttt{forest\_\allowbreak{}weighted\_\allowbreak{}reserve}, \texttt{forest\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive} & \(\mathcal A_0\) \\
+Exact two-hub corner trace & \texttt{two\allowbreak{}Hub\_\allowbreak{}partition}, \texttt{twice\_\allowbreak{}sqrt\_\allowbreak{}le\_\allowbreak{}half\_\allowbreak{}add}, \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}trace\_\allowbreak{}lower}, \texttt{two\allowbreak{}Hub\_\allowbreak{}type\_\allowbreak{}patch}, \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}attains\_\allowbreak{}cost} & \(\mathcal A_0\) \\
+Convex box and balanced cost & \texttt{unit\_\allowbreak{}box\_\allowbreak{}of\_\allowbreak{}corners}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}le\_\allowbreak{}balanced}, \texttt{sign\_\allowbreak{}switch\_\allowbreak{}psd}, \texttt{two\allowbreak{}Hub\_\allowbreak{}sign\_\allowbreak{}completion\_\allowbreak{}upper}, \texttt{two\allowbreak{}Hub\allowbreak{}Completion\allowbreak{}Set\_\allowbreak{}convex}, \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}upper}, \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}exact\_\allowbreak{}of\_\allowbreak{}balanced} & \(\mathcal A_0\) \\
+Common bipartite reserve & \texttt{bipartite\_\allowbreak{}reserved\_\allowbreak{}upper}, \texttt{two\allowbreak{}Hub\_\allowbreak{}mixed\_\allowbreak{}pair\_\allowbreak{}budget}, \texttt{two\allowbreak{}Hub\_\allowbreak{}reserved\_\allowbreak{}lower}, \texttt{two\allowbreak{}Hub\_\allowbreak{}reserved\_\allowbreak{}exact} & \(\mathcal A_0\) \\
+Exact adaptive threshold and parity & \texttt{exists\_\allowbreak{}two\allowbreak{}Hub\_\allowbreak{}balanced\_\allowbreak{}partition}, \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}exact}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}le\_\allowbreak{}reserve}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}eq\_\allowbreak{}reserve\_\allowbreak{}iff\_\allowbreak{}even}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}lt\_\allowbreak{}reserve\_\allowbreak{}iff\_\allowbreak{}odd} & \(\mathcal A_0\) \\
+Sparse PSD pivot and clique tests & \texttt{psd\_\allowbreak{}pivot\_\allowbreak{}residual}, \texttt{clique\_\allowbreak{}vector\_\allowbreak{}pairing\_\allowbreak{}nonneg}, \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}pairing\_\allowbreak{}of\_\allowbreak{}cliques} & \(\mathcal A_0\) \\
+Completion under simplicial elimination & \texttt{partial\_\allowbreak{}completion\_\allowbreak{}of\_\allowbreak{}cliques}, \texttt{elimination\_\allowbreak{}weighted\_\allowbreak{}reserve}, \texttt{simplicial\allowbreak{}Elimination\_\allowbreak{}of\_\allowbreak{}order} & \(\mathcal A_0\) \\
+Reciprocal matrix criterion and complete-split bounds & \texttt{diagonal\_\allowbreak{}sub\_\allowbreak{}ones\_\allowbreak{}psd\_\allowbreak{}iff}, \texttt{complete\allowbreak{}Split\_\allowbreak{}negative\_\allowbreak{}trace\_\allowbreak{}lower}, \texttt{complete\allowbreak{}Split\_\allowbreak{}reserved\_\allowbreak{}upper} & \(\mathcal A_0\) \\
+Elimination for split graphs and reciprocal clique budget & \texttt{split\_\allowbreak{}simplicial\allowbreak{}Elimination}, \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive}, \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}reciprocals} & \(\mathcal A_0\) \\
+Independent-side reciprocal cost and coordinate change & \texttt{reciprocal\_\allowbreak{}leaf\_\allowbreak{}cost\_\allowbreak{}lower}, \texttt{reciprocal\_\allowbreak{}leaf\_\allowbreak{}cost\_\allowbreak{}attained}, \texttt{split\_\allowbreak{}profile\_\allowbreak{}leaf\_\allowbreak{}minimum}, \texttt{reciprocal\_\allowbreak{}diagonal\_\allowbreak{}change} & \(\mathcal A_0\) \\
+\end{longtable}
+
+\emph{Table 1. Audited declarations and their axiom dependencies.}
+
+\section{3. Reproducibility}\label{reproducibility}
+
+From a checkout of the frozen source, use the toolchain specified in \texttt{lean-toolchain}. The following commands build the library and print the declarations' axiom dependencies.
+
+\begin{verbatim}
+git clone https://github.com/jtraverso/lovasz-theta.git theta-sdp
+cd theta-sdp
+git checkout --detach 33586aeee4a7133917566e8211d2c3f6302a6051
+lake exe cache get
+lake build ThetaSDP
+lake env lean ThetaSDP/Audit.lean
+\end{verbatim}
+
+The audit script imports the modules and runs the 153 individual \texttt{\#print axioms} commands. The workflow checks the declaration count and tests that each dependency list is a subset of the three classical axioms. The exact lists reported in Table 1 come from the printed output. The Paper I distribution includes that output in \texttt{04\_\allowbreak{}integrity/\allowbreak{}axiom-audit-153.\allowbreak{}txt}.
+
+\section{4. Attribution and related developments}\label{attribution-and-related-developments}
+
+Mu {[}3{]} obtains certificates for each \(t>\vartheta(G)\) in \texttt{approx\_\allowbreak{}dual} and extracts a convergent subsequence in \texttt{exists\_\allowbreak{}dual\_\allowbreak{}certificate}. The construction audited here uses a supporting functional at the optimum. Qatlib {[}4{]} formalizes dual attainment for complex Hermitian SDPs with primal Slater feasibility and a finite supremum. Chen {[}5{]} treats conic inequalities under generalized Slater with linearly independent affine equality rows. The real conic theorem of Paper I allows redundant equality rows by lifting perturbations in the image of the constraint map.
+
+The orthonormal bound for theta and the capacity of the pentagon have a separate earlier formalization {[}6{]}. The generalized Mycielski development uses the earlier theta specialization at revision \texttt{a5cacd7} for strict vector coloring. Its verification run checked 76 declarations. The 153 declarations in Table 1 belong to the frozen Paper I source. \href{https://github.com/jtraverso/generalized-mycielski-theta/tree/f0464861030c54f1021b1955b4e84526e2f72be9}{Mycielski source} · \href{https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942}{Mycielski verification}
+
+\section{References}\label{references}
+
+\begingroup\small
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  L. de Moura and S. Ullrich. The Lean 4 theorem prover and programming language. In \emph{Automated Deduction --- CADE 28}, LNCS 12699, 2021, 625--635. \href{https://doi.org/10.1007/978-3-030-79876-5_37}{DOI}.
+\item
+  The mathlib Community. The Lean mathematical library. In \emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)}, 367--381. \href{https://doi.org/10.1145/3372885.3373824}{DOI}.
+\item
+  J. Mu. \emph{LovaszTheta}. Lean library, revision 37019ecfa2c34ce22c8a9fe9f54e97efb01c71df. \href{https://github.com/jinshanmu/LovaszTheta/blob/37019ecfa2c34ce22c8a9fe9f54e97efb01c71df/Lean/LovaszTheta/Duality.lean\#L129-L277}{Duality.lean}.
+\item
+  Qatlib project. Semidefinite duality and diamond norm optimization. Lean library documentation, module \texttt{Qatlib.\allowbreak{}Concepts.\allowbreak{}Sdp\allowbreak{}Duality.\allowbreak{}Strong\allowbreak{}Duality.\allowbreak{}Sdp\allowbreak{}Duality}, especially \texttt{Program.\allowbreak{}primal\allowbreak{}Slater\_\allowbreak{}dual\_\allowbreak{}attained}. \href{https://quantum-atlas-ai.github.io/qatlib/docs/Qatlib/Concepts/SdpDuality/StrongDuality/SdpDuality.html}{Documentation} (accessed December 8, 2026).
+\item
+  S. Chen. Conic strong duality under generalized Slater. Prove2Me, August 13, 2026, declaration \texttt{Convex\allowbreak{}Optimization.\allowbreak{}conic\_\allowbreak{}slater\_\allowbreak{}strong\_\allowbreak{}duality}. \href{https://prove2.me/theorems/78641e60-4f5b-4ab6-bcc6-786f0c71b904}{Formalization}.
+\item
+  J. P. Traverso Gianini. \emph{Lovász's bound on the Shannon capacity}. Lean formalization, 2026. \href{https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7}{Source}.
+\item
+  J. P. Traverso Gianini. \emph{Chordal, split, threshold and cograph structure}. Lean formalization of the classical graph-class results, 2026. \href{https://github.com/jtraverso/chordal-split-threshold-graphs/tree/ed65dcdc7339767d3e8e412420abbf54eae65ddb}{Source revision ed65dcd} · \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000006&version=1}{Palomar record}.
+\end{enumerate}
+
+\endgroup
+
+\end{document}

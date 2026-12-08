@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite Paper I, Preprint 1.0.1."
+type: software
+title: "Robust positive semidefinite completion: compatible reserves and attained duality in Lean"
+version: "1.0.1"
+date-released: "2026-12-08"
+repository-code: "https://github.com/jtraverso/lovasz-theta"
+url: "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1"
+authors:
+  - family-names: "Traverso Gianini"
+    given-names: "Juan Pablo"
+    orcid: "https://orcid.org/0009-0003-6068-4096"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "Robust positive semidefinite completion: compatible reserves and attained duality in Lean"
+  authors:
+    - family-names: "Traverso Gianini"
+      given-names: "Juan Pablo"
+      orcid: "https://orcid.org/0009-0003-6068-4096"
+  doi: "10.5281/zenodo.24973117"
+  year: 2026
+  version: "1.0.1"

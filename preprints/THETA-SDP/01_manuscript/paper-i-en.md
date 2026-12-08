@@ -5,15 +5,15 @@ Independent researcher, Santiago, Chile
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com)  
 ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
-**Research article · Preprint 1.0 · December 8, 2026**  
-**Reserved DOI:** [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117)  
+**Research article · Preprint 1.0.1 · December 8, 2026**  
+**DOI:** [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117)  
 **Repository:** https://github.com/jtraverso/lovasz-theta
 
 ## Abstract
 
-Given a finite graph and arbitrary edge entries in $[-1,1]$, how much trace suffices for a positive semidefinite completion? We compare the least trace budget when the diagonal may depend on the requested entries with the least cost of one diagonal that works for every request. We characterize both budgets by duality. The adaptive budget is the maximum entrywise $\ell_1$ norm of a normalized sparse correction. Compatible star completions give a common diagonal and sharpen fractional vertex-cover bounds for Lovász theta certificates. The budgets agree on chordal graphs, where reciprocal coordinates give a convex program and a closed formula for complete split graphs. On $K_{2,m}$ with $m\ge2$, reserving the diagonal costs strictly more exactly when $m$ is odd. On complete bipartite graphs the reserved budget is a rescaling of the real cone inclusion number of Nævdal and Woerdeman. For $p\ge2$ and $q\ge2^{\lceil\log_2p\rceil}$, equality of the budgets on $K_{p,q}$ is equivalent to the existence of a $p$ by $q$ sign matrix with orthogonal rows. On cycles of length $n\ge4$, the adaptive budget equals the reserved value $n/\cos(\pi/n)$ obtained from their cycle theorem. A Lean formalization proves attained conic duality, its applications to theta and Max-Cut, the two budget characterizations, and several exact graph-family results. Appendix A identifies the verified declarations.
+Given a finite graph and arbitrary edge entries in $[-1,1]$, how much trace suffices for a positive semidefinite completion? Two trace budgets arise according to whether the diagonal may depend on the requested entries or must work for every request. Duality characterizes both budgets. The adaptive budget is the maximum entrywise $\ell_1$ norm of a normalized sparse correction. Compatible star completions give a common diagonal and sharpen fractional vertex-cover bounds for Lovász theta certificates. The budgets agree on chordal graphs, where reciprocal coordinates give a convex program and a closed formula for complete split graphs. On $K_{2,m}$ with $m\ge2$, reserving the diagonal costs strictly more exactly when $m$ is odd. On complete bipartite graphs the reserved budget is a rescaling of the real cone inclusion number of Nævdal and Woerdeman. For $p\ge2$ and $q\ge2^{\lceil\log_2p\rceil}$, equality of the budgets on $K_{p,q}$ is equivalent to the existence of a $p$ by $q$ sign matrix with orthogonal rows. On cycles of length $n\ge4$, the adaptive budget equals the reserved value $n/\cos(\pi/n)$ obtained from their cycle theorem.
 
-**2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 90C25, 05C50, 15B48, 65G40.
+**2020 Mathematics Subject Classification.** Primary 15A83, 90C22. Secondary 68V20, 90C25, 05C50, 15B48, 65G40.
 
 **Keywords.** Positive semidefinite completion, robust trace budgets, sparse PSD cones, conic duality, Lovász theta number, fractional covers, Lean.
 
@@ -49,15 +49,15 @@ B_{\mathrm{res}}(K_{2,m})&=4\sqrt m.
 \end{aligned}
 $$
 
-The gap is strict exactly when $m$ is odd. Section 11.3 relates the reserved budget on complete bipartite graphs to the cone inclusion numbers of Nævdal and Woerdeman [21, Section 4] and to the max-norm of the cross block. The adaptive budget involves the nuclear norm instead. For $q\ge 2^{\lceil\log_2 p\rceil}$, $p\ge2$, equality on $K_{p,q}$ is equivalent to the existence of $p$ orthogonal sign rows of length $q$.
+The gap is strict exactly when $m$ is odd. Section 11.3 relates the reserved budget on complete bipartite graphs to the cone inclusion numbers of Nævdal and Woerdeman [17, Section 4] and to the max-norm of the cross block. The adaptive budget involves the nuclear norm instead. For $q\ge 2^{\lceil\log_2 p\rceil}$, $p\ge2$, equality on $K_{p,q}$ is equivalent to the existence of $p$ orthogonal sign rows of length $q$.
 
-The classical completion and sparse PSD cones [17, 18, 21] and the trace- and max-norm factorizations [20] give two descriptions of these budgets. With every diagonal entry fixed to one, the realizable edge vectors form the projection of the elliptope onto the edge coordinates. Laurent and Varvitsiotis use this same projection to study graph Grothendieck constants [23, Section 2]. Here the diagonal itself is a variable, and its trace is the cost.
+The classical completion and sparse PSD cones [13, 14, 17] and the trace- and max-norm factorizations [16] give two descriptions of these budgets. With every diagonal entry fixed to one, the realizable edge vectors form the projection of the elliptope onto the edge coordinates. Laurent and Varvitsiotis use this same projection to study graph Grothendieck constants [18, Section 2]. Here the diagonal itself is a variable, and its trace is the cost.
 
-The problem grew out of formalizing graph optimization in Lean. Lovász [1, Theorem 4] expresses the theta number of a graph as the maximum of the sum of the entries of a positive semidefinite matrix with trace one and zeros on the edges. Its dual replaces the edge constraints by free coefficients, and the dual minimum is attained by [1, Theorem 3]. Lovász's proof of Theorem 4 uses separation in a space whose coordinates are edge products and an objective value, all obtained from rank-one matrices. The same semidefinite program appears in [3, Section 18.3.3 (Section 3.3 in the author version)].
+Lovász [1, Theorem 4] expresses the theta number of a graph as the maximum of the sum of the entries of a positive semidefinite matrix with trace one and zeros on the edges. Its dual replaces the edge constraints by free coefficients, and the dual minimum is attained by [1, Theorem 3]. Lovász's proof of Theorem 4 uses separation in a space whose coordinates are edge products and an objective value, all obtained from rank-one matrices. The same semidefinite program appears in [3, Section 18.3.3 (Section 3.3 in the author version)].
 
-We needed a formal proof of the attained certificate while studying the theta number of generalized Mycielski graphs [8], where the certificate supplies an optimal strict vector coloring. Jinshan Mu's library [7] uses geometric Hahn–Banach separation and rank-one tests in `approx_dual` to construct a certificate for each $t>\vartheta(G)$, and then takes a convergent subsequence of the corresponding matrices in `exists_dual_certificate`. We instead separate at the optimum, using a neighborhood of feasible perturbations to ensure that the coefficient of the objective is positive.
+For generalized Mycielski graphs, an attained theta certificate supplies an optimal strict vector coloring [7]. The proof here separates at the optimum, using a neighborhood of feasible perturbations to ensure that the coefficient of the objective is positive.
 
-There is nothing specific to graphs about this last step. The trace-one program has the strictly feasible matrix $I/n$, and the Max-Cut relaxation has the strictly feasible matrix $I$. In either case, small perturbations of the equality constraints can be realized while keeping the objective bounded below. This is the usual geometric argument behind Slater's condition [2, Sections 5.2.3, 5.3.2, and 5.9.1; 11, Section 2.4]. We first isolate that argument in a conic form and then derive the matrix theorem used in both applications.
+There is nothing specific to graphs about this last step. The trace-one program has the strictly feasible matrix $I/n$, and the Max-Cut relaxation has the strictly feasible matrix $I$. In either case, small perturbations of the equality constraints can be realized while keeping the objective bounded below. This is the usual geometric argument behind Slater's condition [2, Sections 5.2.3, 5.3.2, and 5.9.1; 9, Section 2.4]. We first isolate that argument in a conic form and then derive the matrix theorem used in both applications.
 
 All matrices below are real. For a finite nonempty index set $V$ of cardinality $n$, let $\mathbb S^V$ denote the space of symmetric matrices indexed by $V$. We use the pairing $\langle C,X\rangle=\sum_{i,j\in V}C_{ij}X_{ij}$, which agrees with $\operatorname{tr}(CX)$ on symmetric matrices. Throughout, $X\succeq0$ means that $X$ is symmetric and $v^TXv\ge0$ for all $v$; $X\succ0$ requires strict inequality for every nonzero $v$.
 
@@ -82,9 +82,11 @@ $$
 
 The dual minimum is attained. If $\mathcal F$ is compact, the primal supremum is also a maximum. No linear independence of the matrices $D_i$ is required.
 
-This is a classical consequence of conic duality under Slater's condition. Qatlib [15] formalizes dual attainment for complex Hermitian SDPs under primal Slater feasibility and a finite primal supremum. Chen [16] treats convex conic inequality programs under generalized Slater, with linearly independent affine equality rows. The conic theorem below works over a real normed primal space with a finite-dimensional space of equality coordinates, and permits redundant equality rows. Neither linear map needs to be assumed continuous on the whole primal space. The compact feasible sections in the two graph applications also give primal attainment. We work directly with mathlib matrices and keep both orientations of each edge in the theta program.
+This is a classical consequence of conic duality under Slater's condition. The conic theorem below works over a real normed primal space with a finite-dimensional space of equality coordinates and permits redundant equality rows. The linear maps may be discontinuous on the full primal space. The compact feasible sections in the two graph applications also give primal attainment. The theta program retains both orientations of each edge.
 
-Sections 2–5 prove attained conic duality and apply it to theta and Max-Cut. The link with completion appears in Section 6. A box of realizable perturbations of radius $\delta$ bounds the $\ell_1$ norm of an optimal multiplier by $(p-L)/\delta$, where $p$ is the optimal value and $L$ is a lower bound on the objectives of the witnesses. For edge perturbations, constructing those witnesses is a PSD completion problem. Sections 7–9 ask how much diagonal mass suffices to realize the box. Section 10 identifies the exact budgets, and Section 11 computes them for several graph families. Readers interested primarily in completion can start with the definitions in Section 10.1. Appendix A gives the scope of the Lean formalization.
+Sections 2–5 prove attained conic duality and apply it to theta and Max-Cut. The link with completion appears in Section 6. A box of realizable perturbations of radius $\delta$ bounds the $\ell_1$ norm of an optimal multiplier by $(p-L)/\delta$, where $p$ is the optimal value and $L$ is a lower bound on the objectives of the witnesses. For edge perturbations, constructing those witnesses is a PSD completion problem. Sections 7–9 ask how much diagonal mass suffices to realize the box. Section 10 identifies the exact budgets, and Section 11 computes them for several graph families. Readers interested primarily in completion can start with the definitions in Section 10.1.
+
+The [formal companion](../05_formalization/companion-en.md) documents the Lean 4 and mathlib development [5, 6, 8]. Its 153 audited declarations cover attained duality, the two budget criteria, common-diagonal completion under simplicial elimination, and exact bounds for complete split graphs and two-hub graphs. The general bipartite norm identities, partial Hadamard criterion, and cycle formula are proved in Sections 11.3–11.4.
 
 ## 2. Separation at the primal supremum
 
@@ -108,7 +110,7 @@ f(u,z)=\ell(u)+\beta z,\qquad \beta>0,
 \tag{2.2}
 $$
 
-**Proof.** Geometric Hahn–Banach separation in a real normed space gives a nonzero continuous linear functional $f$ strictly separating the open convex set $\operatorname{int}\mathcal S$ from the point $(0,q)$. Every point of $\mathcal S$ belongs to the closure of its interior. Indeed, if $s\in\mathcal S$ and $v$ is interior, choose a ball of radius $r>0$ about $v$ contained in $\mathcal S$. For $0<a\le1$, convexity puts the ball of radius $ar$ about $(1-a)s+av$ in $\mathcal S$, and these centers tend to $s$ as $a$ tends to zero. Continuity therefore gives $f(u,z)\le f(0,q)$ on $\mathcal S$. In mathlib [6], this is the supporting-point theorem `geometric_hahn_banach_of_nonempty_interior_point`.
+**Proof.** Geometric Hahn–Banach separation in a real normed space gives a nonzero continuous linear functional $f$ strictly separating the open convex set $\operatorname{int}\mathcal S$ from the point $(0,q)$. Every point of $\mathcal S$ belongs to the closure of its interior. Indeed, if $s\in\mathcal S$ and $v$ is interior, choose a ball of radius $r>0$ about $v$ contained in $\mathcal S$. For $0<a\le1$, convexity puts the ball of radius $ar$ about $(1-a)s+av$ in $\mathcal S$, and these centers tend to $s$ as $a$ tends to zero. Continuity therefore gives $f(u,z)\le f(0,q)$ on $\mathcal S$.
 
 Set $\ell(u)=f(u,0)$ and $\beta=f(0,1)$. Linearity gives $f(u,z)=\ell(u)+\beta z$. Evaluating at $(0,q-1)$ yields $\beta(q-1)\le\beta q$, so $\beta\ge0$. If $\beta=0$, then $\ell(u)\le0$ whenever $(u,z)\in\mathcal S$ for some $z$. Apply the hypothesis to both $u$ and $-u$, obtaining positive numbers $a$ and $a'$ such that $(au,0),(-a'u,0)\in\mathcal S$. It follows that $a\ell(u)\le0$ and $-a'\ell(u)\le0$, whence $\ell(u)=0$. This holds for every $u$, contradicting $f\ne0$. Thus $\beta>0$. $\square$
 
@@ -213,7 +215,7 @@ v^T(\eta I+Z)v\ge
 (\eta-n\|Z\|_\infty)\sum_i v_i^2\ge0.
 $$
 
-It follows that $X_0+Z=(X_0-\eta I)+(\eta I+Z)$ is positive semidefinite. Thus $X_0$ is interior to the cone relative to $\mathbb S^V$. The formal proof uses the positive scalar spectral margin and the elementary perturbation estimate (3.1).
+It follows that $X_0+Z=(X_0-\eta I)+(\eta I+Z)$ is positive semidefinite. Thus $X_0$ is interior to the cone relative to $\mathbb S^V$.
 
 ### 3.2. The matrix dual certificate
 
@@ -228,7 +230,7 @@ $$
 \tag{3.2}
 $$
 
-Write $S=\mathcal A^*(y)-C$. This matrix is symmetric because each $D_i$ and $C$ is symmetric. Testing (3.2) on $vv^T$ gives $v^TSv\ge0$, hence $S\succeq0$. Equivalently, it is enough to test the normalized rank-one matrices $vv^T/(v^Tv)$ for $v\ne0$, each of which has trace one. This is the form of the rank-one test used by the Lean library.
+Write $S=\mathcal A^*(y)-C$. This matrix is symmetric because each $D_i$ and $C$ is symmetric. Testing (3.2) on $vv^T$ gives $v^TSv\ge0$, hence $S\succeq0$. Equivalently, it is enough to test the normalized rank-one matrices $vv^T/(v^Tv)$ for $v\ne0$, each of which has trace one.
 
 For weak duality, suppose $\widetilde X\in\mathcal F$ and $\widetilde y$ satisfies $\widetilde S=\mathcal A^*(\widetilde y)-C\succeq0$. The Schur product theorem gives $\widetilde S\odot\widetilde X\succeq0$. Evaluating its quadratic form on the vector of ones yields
 
@@ -314,7 +316,7 @@ For $C=J$, (4.2) is Lovász's attained dual [1, Theorem 3]. In his formulation $
 
 ### 4.2. Why the attained certificate is useful for Mycielski graphs
 
-Karger, Motwani, and Sudan [13] identify the strict vector chromatic number with the Lovász theta number of the complement. Let $G$ have an edge, and put $t=\vartheta(\overline G)$. By [1, Lemma 3], $t\ge\alpha(\overline G)=\omega(G)\ge2$. Apply Corollary 4.1 to $\overline G$ with objective $J$ to get
+Karger, Motwani, and Sudan [11] identify the strict vector chromatic number with the Lovász theta number of the complement. Let $G$ have an edge, and put $t=\vartheta(\overline G)$. By [1, Lemma 3], $t\ge\alpha(\overline G)=\omega(G)\ge2$. Apply Corollary 4.1 to $\overline G$ with objective $J$ to get
 
 $$
 Z=tI-J+Y\succeq0,\qquad Y_{ij}=0\ \text{if }ij\notin E_{\overline G}.
@@ -323,7 +325,7 @@ $$
 
 The diagonal of $Z$ equals $t-1$, since the graph has no loops. On an edge of $G$, which is a nonedge of its complement, $Z_{ij}=-1$. A Gram factorization of $Z/(t-1)$ therefore gives unit vectors whose inner products on the edges of $G$ all equal $-1/(t-1)$.
 
-Conversely, let $Q$ be the Gram matrix of a strict vector $k$-coloring with $k>1$. Then $Q\succeq0$, $Q_{ii}=1$, and $Q_{ij}=-1/(k-1)$ on the edges of $G$. Put $Y=(k-1)Q-kI+J$. Its diagonal and its entries on the edges of $G$ vanish, so it is supported on $E_{\overline G}$. Since $kI-J+Y=(k-1)Q\succeq0$, weak duality for $\overline G$ yields $t\le k$. Hence the minimum coloring parameter is attained at $t$. This is the strict vector coloring that enters the compression argument for generalized Mycielski graphs in [8].
+Conversely, let $Q$ be the Gram matrix of a strict vector $k$-coloring with $k>1$. Then $Q\succeq0$, $Q_{ii}=1$, and $Q_{ij}=-1/(k-1)$ on the edges of $G$. Put $Y=(k-1)Q-kI+J$. Its diagonal and its entries on the edges of $G$ vanish, so it is supported on $E_{\overline G}$. Since $kI-J+Y=(k-1)Q\succeq0$, weak duality for $\overline G$ yields $t\le k$. Hence the minimum coloring parameter is attained at $t$. This is the strict vector coloring that enters the compression argument for generalized Mycielski graphs in [7].
 
 ## 5. The Max-Cut relaxation
 
@@ -355,7 +357,7 @@ $$
 \tag{5.3}
 $$
 
-The last sum is over unordered pairs. Each crossing edge contributes twice to the preceding ordered-pair sum, with $1-s_i s_j=2$ each time. A diagonal weight makes no contribution. Thus dropping the sign-vector restriction and retaining $X\succeq0$ and $X_{ii}=1$ gives the Goemans–Williamson relaxation [14]. Corollary 5.1 proves
+The last sum is over unordered pairs. Each crossing edge contributes twice to the preceding ordered-pair sum, with $1-s_i s_j=2$ each time. A diagonal weight makes no contribution. Thus dropping the sign-vector restriction and retaining $X\succeq0$ and $X_{ii}=1$ gives the Goemans–Williamson relaxation [12]. Corollary 5.1 proves
 
 $$
 \max_{\substack{X\succeq0\\X_{ii}=1}}
@@ -365,7 +367,7 @@ $$
 \tag{5.4}
 $$
 
-and the two optimizers exist. The Lean theorem holds for arbitrary symmetric real $W$; nonnegative edge weights are used here for the usual Max-Cut interpretation. Randomized rounding and its approximation ratio are outside the scope of this article.
+and both optima are attained. The dual identity holds for every real symmetric $W$. Nonnegative edge weights give the usual Max-Cut interpretation.
 
 For example, take the triangle with unit edge weights. Here $\mathcal L_W=3I-J$, and
 
@@ -420,7 +422,7 @@ The same calculation bounds the normalized coefficient of the supporting functio
 
 ### 6.2. A single test for an interval of matrices
 
-Rohn [4] characterizes positive semidefiniteness of all symmetric matrices in an interval with symmetric midpoint $M_0$ and symmetric entrywise nonnegative radius $W$. His criterion is $v^TM_0v-|v|^TW|v|\ge0$ for every real vector $v$; see also Theorem 1 of the author version of [12]. For a diagonal midpoint $D$, this is a test of one matrix.
+Rohn [4] characterizes positive semidefiniteness of all symmetric matrices in an interval with symmetric midpoint $M_0$ and symmetric entrywise nonnegative radius $W$. His criterion is $v^TM_0v-|v|^TW|v|\ge0$ for every real vector $v$; see also Theorem 1 of the author version of [10]. For a diagonal midpoint $D$, this is a test of one matrix.
 
 **Theorem 6.2 (diagonal-center interval criterion).** Let $D$ be real diagonal and let $W=W^T$ have nonnegative entries. Then
 
@@ -498,7 +500,7 @@ $$
 \delta_G\ge\frac1{n(n-1)}>\frac1{n^2}.
 $$
 
-The smaller radius $1/n^2$ is sufficient for a direct proof of graph duality without spectral theory, by (3.1). The original graph-specific proof using this radius is described in Appendix A.
+The smaller radius $1/n^2$ is sufficient for a direct proof of graph duality without spectral theory, by (3.1).
 
 ### 6.4. Local and global bounds on edge corrections
 
@@ -668,7 +670,7 @@ The optimized radius is at least the scalar-center radius (6.7), by (6.12). A un
 
 ### 7.2. Free completion of a star
 
-The diagonal budget in Corollary 7.2 assumes that all leaf-to-leaf entries remain zero when $G$ is a star. This is more restrictive than realizing specified edge coordinates in the theta perturbation problem, where nonedge entries are free. The difference is substantial even for a single star. The following direct construction is a special case of the classical theory of positive semidefinite matrix completion on chordal supports [17], with an optimized trace budget.
+The diagonal budget in Corollary 7.2 assumes that all leaf-to-leaf entries remain zero when $G$ is a star. This is more restrictive than realizing specified edge coordinates in the theta perturbation problem, where nonedge entries are free. The difference is substantial even for a single star. The following direct construction is a special case of the classical theory of positive semidefinite matrix completion on chordal supports [13], with an optimized trace budget.
 
 Fix a center $i\in V$ and nonnegative numbers $w_j$ for $j\ne i$. A request is an off-diagonal row $r$ satisfying $|r_j|\le w_j$. The entries between other vertices are not prescribed. Write
 
@@ -711,7 +713,7 @@ $$
 
 We may therefore add the nonnegative diagonal $\operatorname{diag}(d_j-R_{jj})$ to $R$. The resulting $X$ has the prescribed diagonal, trace $B$, and the requested row. This works for every $r$ with the same $d$. $\square$
 
-The construction also proves the more general fixed-diagonal fact used in the formal library: if $d_i>0$ and $r_j^2\le d_i d_j$ for all $j\ne i$, the same rank-one matrix and diagonal residual give a completion. For one particular requested row, (7.7) and the construction with $w_j=|r_j|$ give the exact trace criterion.
+More generally, if $d_i>0$ and $r_j^2\le d_i d_j$ for all $j\ne i$, the same rank-one matrix and diagonal residual give a completion. For one particular requested row, (7.7) and the construction with $w_j=|r_j|$ give the exact trace criterion.
 
 **Corollary 7.4 (uniform star radius).** Let $G=K_{1,m}$ with $m>0$ leaves. With trace one and all nonedge entries free, the maximum uniform radius is
 
@@ -734,6 +736,12 @@ For comparison, the adjacency matrix of a star has nonzero eigenvalues $\sqrt m$
 | 1000 | $1/(1000\sqrt{999})$ | $1/1998$ | $1/(2\sqrt{999})$ | $500$ |
 
 *Table 2. Three perturbation models on a star. The first two prescribe zero nonedge entries; the third does not.*
+
+Figure 1 gives the two-leaf case of (7.9). Fix the diagonal $(1/2,1/4,1/4)$ and write $(x,y)=2\sqrt{2}(r_1,r_2)$ for the normalized requests on the two edges. With the leaf-to-leaf entry fixed at zero, the Schur complement at the leaves gives $x^2+y^2\le1$. With that entry free, choosing $X_{23}=2r_1r_2$ makes the Schur complement at the center diagonal, so every point of the square $[-1,1]^2$ is feasible. The largest centered request box thus gains a factor of $\sqrt{2}$ in radius with exactly the same diagonal.
+
+![Feasible normalized edge requests on a two-leaf star](figures/star-box.png)
+
+*Figure 1. A two-leaf star with fixed diagonal and trace one. Shading marks feasible requests. The dashed square is the largest centered request box in the disk. The corner $(1,1)$ becomes feasible when the leaf-to-leaf entry is free.*
 
 ### 7.3. The order of the quantifiers
 
@@ -887,7 +895,7 @@ $$
 \tag{9.5}
 $$
 
-The minimum exists by compactness of the split variables and continuity. Theorem 9.1 gives a common diagonal for the whole unit box with trace $2\kappa(G)$. For a nonempty edge set, rescaling gives a trace-one radius at least $1/(2\kappa(G))$. The problem (9.5) is a second-order cone program: introduce a bound on the Euclidean norm of each row and minimize their sum. As an optimization problem it is a special case of the latent overlapping-group norm of Obozinski, Jacob, and Vert [19]. Here its groups are incident edges, and the Euclidean row costs are realized by PSD reserves.
+The minimum exists by compactness of the split variables and continuity. Theorem 9.1 gives a common diagonal for the whole unit box with trace $2\kappa(G)$. For a nonempty edge set, rescaling gives a trace-one radius at least $1/(2\kappa(G))$. The problem (9.5) is a second-order cone program: introduce a bound on the Euclidean norm of each row and minimize their sum. As an optimization problem it is a special case of the latent overlapping-group norm of Obozinski, Jacob, and Vert [15]. Here its groups are incident edges, and the Euclidean row costs are realized by PSD reserves.
 
 The new bound is no worse than the fractional cover bound (8.4). Given a fractional vertex cover $u$, use $\alpha_{ij}=u_i/(u_i+u_j)$ on edges. The denominator is at least one, so $\alpha_{ij}\le u_i$ and the row norm is at most $u_i\sqrt{d_G(i)}$. Therefore
 
@@ -964,11 +972,11 @@ $$
 \tag{10.4}
 $$
 
-The formal split bound does not require an optimizer of (9.5): any feasible allocation gives the corresponding trace and norm certificates.
+Every feasible allocation in (9.5) gives the corresponding trace and norm certificates.
 
 ### 10.3. A common diagonal and the sparse PSD cone
 
-Let $S$ be supported on the diagonal and the edges, meaning $S_{ij}=0$ for distinct nonadjacent vertices. The polarity of the PSD-completion and sparse PSD cones is classical [17, 18]. We use a compact-slice version of that argument to get a criterion for the entire edge box.
+Let $S$ be supported on the diagonal and the edges, meaning $S_{ij}=0$ for distinct nonadjacent vertices. The polarity of the PSD-completion and sparse PSD cones is classical [13, 14]. We use a compact-slice version of that argument to get a criterion for the entire edge box.
 
 **Theorem 10.2 (reserved diagonal).** Let $d$ have positive sum $B$. The diagonal $d$ permits every unit edge request a PSD completion if and only if
 
@@ -1016,7 +1024,7 @@ $$
 
 has diagonal one, entry $t_e$ on $e$, and entry one on every other edge. The Schur product of all these matrices is PSD, has diagonal one, and realizes every chosen correlation $t_e$. The empty product is $J$. Take $t_{ij}=T_{ij}/W_{ij}$ where $W_{ij}>0$, and zero where $W_{ij}=0$ (then $T_{ij}=0$). The Schur product of $A$ with this correlation matrix has precisely the requested entries and the original diagonal. Apply the assertion to a minimum-trace completion of the all-positive request, which costs no more than $B_{\mathrm{ad}}(G)$. The reverse inequality is automatic. $\square$
 
-For a forest one can also minimize $\sum_i d_i$ subject to $d_i\ge0$ and $d_i d_j\ge W_{ij}^2$ on its edges. The sufficiency of the two-by-two conditions follows from the chordal completion theorem [17], or by constructing the Gram vectors recursively from each root. In particular, for $P_4$ the two disjoint end edges force trace at least four. The all-ones diagonal works by Theorem 11.1 applied to $J$, so both budgets are four, strictly below the compatible split budget $2\sqrt5$.
+For a forest one can also minimize $\sum_i d_i$ subject to $d_i\ge0$ and $d_i d_j\ge W_{ij}^2$ on its edges. The sufficiency of the two-by-two conditions follows from the chordal completion theorem [13], or by constructing the Gram vectors recursively from each root. In particular, for $P_4$ the two disjoint end edges force trace at least four. The all-ones diagonal works by Theorem 11.1 applied to $J$, so both budgets are four, strictly below the compatible split budget $2\sqrt5$.
 
 Theorem 11.1 gives an elementary proof of the forest case of Corollary 11.2. The two statements use opposite signs for the extremal request. On a forest, multiplying Gram vectors on one side of a bipartition by $-1$ exchanges $W$ and $-W$ and preserves the diagonal. The chordal argument below uses the completion theorem on maximal cliques.
 
@@ -1029,7 +1037,7 @@ $$
 
 The equality holds also for the weighted versions of the two budgets, where each edge has its own bound $W_{ij}$.
 
-**Proof.** Extend $W$ by zero on the diagonal and on nonedges. For every maximal clique $C$ of $G$, the principal submatrix of $A$ on $C$ is $\operatorname{diag}(d_C)-W_C$ and is PSD. By Theorem 6.2, for any symmetric edge request $T$ within the envelope, the fully specified matrix on that clique, with diagonal $d_C$ and off-diagonal entries $T_{ij}$, is PSD. The PSD form of the chordal completion theorem [17] now supplies a global PSD completion with diagonal $d$ and the requested edge entries. One can obtain the semidefinite version from the positive definite version by adding $\varepsilon I$ to the specified diagonal, taking positive definite completions, and passing to a convergent subsequence as $\varepsilon\downarrow0$. The diagonal bounds keep all entries of the completions bounded by (3.5).
+**Proof.** Extend $W$ by zero on the diagonal and on nonedges. For every maximal clique $C$ of $G$, the principal submatrix of $A$ on $C$ is $\operatorname{diag}(d_C)-W_C$ and is PSD. By Theorem 6.2, for any symmetric edge request $T$ within the envelope, the fully specified matrix on that clique, with diagonal $d_C$ and off-diagonal entries $T_{ij}$, is PSD. The PSD form of the chordal completion theorem [13] now supplies a global PSD completion with diagonal $d$ and the requested edge entries. One can obtain the semidefinite version from the positive definite version by adding $\varepsilon I$ to the specified diagonal, taking positive definite completions, and passing to a convergent subsequence as $\varepsilon\downarrow0$. The diagonal bounds keep all entries of the completions bounded by (3.5).
 
 In the adaptive problem, choose a minimum-trace completion of the request $-W$. Such a completion exists by the compactness argument of Section 10.1, and its trace is no greater than the adaptive budget. Its diagonal works for the entire box by the argument above. Hence the reserved budget is at most the adaptive one; the reverse inequality holds by definition. $\square$
 
@@ -1101,7 +1109,7 @@ $$
 
 The last two terms have product $k^2m$, so their sum is at least $2k\sqrt m$ by AM–GM. Equality occurs at $t=k/(k+\sqrt m)$, giving $x_i=t/k$ on $K$ and $x_j=1-t$ on $I$. The reserved diagonal is $k-1+\sqrt m$ at each hub and $k/\sqrt m$ at each leaf.
 
-There is also a direct pair of certificates. In any PSD completion of the all-negative edge request, let $H$ and $L$ be the sums of squared Gram norms on the hub and leaf parts. The sum of the $k$ hub vectors has squared norm $A=H-k(k-1)\ge0$. Its inner product with each leaf vector is $-k$, whence $AL\ge mk^2$. Therefore $H+L\ge k(k-1)+2k\sqrt m$. For the upper bound, reserve a diagonal of $k-1$ on the clique for its unit edge box by the weighted Laplacian criterion, and independently use one compatible star per hub for the cross block. Each star has cost $2\sqrt m$ and is zero on other prescribed edges, in particular on all hub-to-hub edges. Summing these PSD completions gives the common diagonal and the desired trace. This proof is the one used in the formalization of the complete-split bounds. $\square$
+There is also a direct pair of certificates. In any PSD completion of the all-negative edge request, let $H$ and $L$ be the sums of squared Gram norms on the hub and leaf parts. The sum of the $k$ hub vectors has squared norm $A=H-k(k-1)\ge0$. Its inner product with each leaf vector is $-k$, whence $AL\ge mk^2$. Therefore $H+L\ge k(k-1)+2k\sqrt m$. For the upper bound, reserve a diagonal of $k-1$ on the clique for its unit edge box by the weighted Laplacian criterion, and independently use one compatible star per hub for the cross block. Each star has cost $2\sqrt m$ and is zero on other prescribed edges, in particular on all hub-to-hub edges. Summing these PSD completions gives the common diagonal and the desired trace. $\square$
 
 ### 11.2. Two hubs and an arbitrary number of leaves
 
@@ -1151,7 +1159,7 @@ For example, $B_{\mathrm{ad}}(K_{2,3})=4+2\sqrt2$, whereas $B_{\mathrm{res}}(K_{
 
 ### 11.3. Complete bipartite graphs and matrix norms
 
-We record the general connection to the trace and max norms [20]. Let $M$ be a requested real $p$ by $q$ cross block on $K_{p,q}$. A PSD completion of the full symmetric block matrix is equivalent to a Gram factorization $M=UV^T$. The minimum trace is $\inf_{UV^T=M}(\|U\|_F^2+\|V\|_F^2)=2\|M\|_*$, where $\|\cdot\|_*$ is the nuclear norm. For the upper bound take the two factors from a singular value decomposition using the square roots of the singular values. The reverse bound is the trace-norm factorization inequality followed by $2ab\le a^2+b^2$. Hence
+We record the general connection to the trace and max norms [16]. Let $M$ be a requested real $p$ by $q$ cross block on $K_{p,q}$. A PSD completion of the full symmetric block matrix is equivalent to a Gram factorization $M=UV^T$. The minimum trace is $\inf_{UV^T=M}(\|U\|_F^2+\|V\|_F^2)=2\|M\|_*$, where $\|\cdot\|_*$ is the nuclear norm. For the upper bound take the two factors from a singular value decomposition using the square roots of the singular values. The reverse bound is the trace-norm factorization inequality followed by $2ab\le a^2+b^2$. Hence
 
 $$
 B_{\mathrm{ad}}(K_{p,q})=
@@ -1169,7 +1177,7 @@ $$
 
 The sign corners suffice in both formulas by convexity of the corresponding completion sets.
 
-**Relation to cone inclusion numbers.** The real cone inclusion number $q_{\mathbb R}(P)$ of Nævdal and Woerdeman [21, Section 4, p. 623, (15)–(17)] measures the least uniform diagonal shift required to turn every partial correlation matrix of pattern $P$ into a PSD-completable partial matrix. Here a partial correlation matrix has diagonal one and PSD fully specified principal submatrices. On $K_{p,q}$, for $p,q\ge1$, the clique conditions are precisely $|M_{ij}|\le1$. Consequently $1+q_{\mathbb R}(K_{p,q})$ is the least scalar diagonal value that permits every unit cross block. A factorization of $M$ with both sets of squared row norms bounded by a scalar $\mu$ exists exactly when $\gamma_2(M)\le\mu$: balance the factors by reciprocal positive rescaling and, when necessary, add perpendicular coordinates to fill the diagonal. It follows from (11.12) that
+**Relation to cone inclusion numbers.** The real cone inclusion number $q_{\mathbb R}(P)$ of Nævdal and Woerdeman [17, Section 4, p. 623, (15)–(17)] measures the least uniform diagonal shift required to turn every partial correlation matrix of pattern $P$ into a PSD-completable partial matrix. Here a partial correlation matrix has diagonal one and PSD fully specified principal submatrices. On $K_{p,q}$, for $p,q\ge1$, the clique conditions are precisely $|M_{ij}|\le1$. Consequently $1+q_{\mathbb R}(K_{p,q})$ is the least scalar diagonal value that permits every unit cross block. A factorization of $M$ with both sets of squared row norms bounded by a scalar $\mu$ exists exactly when $\gamma_2(M)\le\mu$: balance the factors by reciprocal positive rescaling and, when necessary, add perpendicular coordinates to fill the diagonal. It follows from (11.12) that
 
 $$
 B_{\mathrm{res}}(K_{p,q})
@@ -1177,7 +1185,7 @@ B_{\mathrm{res}}(K_{p,q})
 \tag{11.13}
 $$
 
-Equivalently, the partwise constant reserved diagonals $s,t$ are feasible when $\sqrt{st}\ge1+q_{\mathbb R}(K_{p,q})$, and the minimizing pair satisfies $ps=qt$. For $p\le q$, Nævdal and Woerdeman [21, Corollary 4.2, p. 625] obtain $q_{\mathbb C}(K_{p,q})=\sqrt p-1$ over the complex field. Over the reals their corollary gives $q_{\mathbb R}(K_{p,p})=\sqrt p-1$ when $p$ is a power of two. Formula (11.13) expresses the reserved trace in their real normalization. Comparing this trace with the adaptive optimum (11.11) gives the following criterion.
+Equivalently, the partwise constant reserved diagonals $s,t$ are feasible when $\sqrt{st}\ge1+q_{\mathbb R}(K_{p,q})$, and the minimizing pair satisfies $ps=qt$. For $p\le q$, Nævdal and Woerdeman [17, Corollary 4.2, p. 625] obtain $q_{\mathbb C}(K_{p,q})=\sqrt p-1$ over the complex field. Over the reals their corollary gives $q_{\mathbb R}(K_{p,p})=\sqrt p-1$ when $p$ is a power of two. Formula (11.13) expresses the reserved trace in their real normalization. Comparing this trace with the adaptive optimum (11.11) gives the following criterion.
 
 **Proposition 11.6 (a partial Hadamard criterion).** Let $p\ge2$ and put $h=2^{\lceil\log_2p\rceil}$. Suppose $q\ge h$. Then $B_{\mathrm{res}}(K_{p,q})=2p\sqrt q$, and the two budgets coincide exactly when there is a sign matrix $H$ with
 
@@ -1232,7 +1240,7 @@ B_{\mathrm{ad}}(C_n)=B_{\mathrm{res}}(C_n)
 \tag{11.17}
 $$
 
-For $n\ge4$, Nævdal and Woerdeman [21, Theorem 4.4, p. 626] obtain $p_{\mathbb R}(C_n)=1-\cos(\pi/n)$ for their normalized cone inclusion number. Their relation $p_{\mathbb R}=q_{\mathbb R}/(1+q_{\mathbb R})$ [21, p. 623, (16)] therefore gives $1+q_{\mathbb R}(C_n)=\sec(\pi/n)$. For these cycles the maximal cliques are edges, so the partial correlation matrices in their setting have exactly the unit edge box considered here. The scalar diagonal threshold is thus $\sec(\pi/n)$. Averaging any feasible reserved diagonal over cyclic rotations preserves feasibility and trace, so the optimal reserved trace is $n\sec(\pi/n)$. The argument below establishes the adaptive equality directly and includes $n=3$, which is outside the range of the cited theorem.
+For $n\ge4$, Nævdal and Woerdeman [17, Theorem 4.4, p. 626] obtain $p_{\mathbb R}(C_n)=1-\cos(\pi/n)$ for their normalized cone inclusion number. Their relation $p_{\mathbb R}=q_{\mathbb R}/(1+q_{\mathbb R})$ [17, p. 623, (16)] therefore gives $1+q_{\mathbb R}(C_n)=\sec(\pi/n)$. For these cycles the maximal cliques are edges, so the partial correlation matrices in their setting have exactly the unit edge box considered here. The scalar diagonal threshold is thus $\sec(\pi/n)$. Averaging any feasible reserved diagonal over cyclic rotations preserves feasibility and trace, so the optimal reserved trace is $n\sec(\pi/n)$. The argument below establishes the adaptive equality directly and includes $n=3$, which is outside the range of the cited theorem.
 
 **Proof.** Label the vertices $0,\ldots,n-1$ in cyclic order and let $c=\cos(\pi/n)>0$. By switching signs at vertices, every sign corner of the edge box can be brought to one with its first $n-1$ edge signs positive and its last edge sign either positive or negative. In the first case, the all-ones matrix realizes the request, and adding $(1/c-1)I$ gives diagonal $1/c$. In the second case, take planar vectors
 
@@ -1257,118 +1265,15 @@ For $n\ge4$ the cycle is not chordal. Equality of the two budgets therefore does
 
 For the theta program, a perturbation of the edge constraints has two interpretations. In the dual argument it bounds the size of an optimal multiplier. In the primal problem it prescribes entries of a PSD matrix whose trace is limited. The adaptive identity (10.2) makes this connection exact for normalized sparse corrections. The common-diagonal criterion (10.5) then determines the price of choosing the diagonal before the perturbation is known.
 
-The budgets agree on chordal graphs and on cycles. The reserved cycle value for $n\ge4$ follows from Nævdal and Woerdeman [21], and Proposition 11.8 shows that a single signed request already attains it. On complete bipartite graphs, (11.13) identifies the reserved value with their cone inclusion number and (11.11) gives the adaptive value as a maximum of nuclear norms. Theorem 11.5 exhibits a strict gap on $K_{2,m}$ for odd $m\ge3$. Which other graphs have ratio one? How large can the ratio become as the number of vertices grows?
-
-## Appendix A. Formal verification in Lean
-
-The source [10] is written in Lean 4.36.0 [5] with [mathlib revision fc4f59e577feb1a4956671bc04ac18aaaf8cd842](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). The supporting-point separation theorem used in Lemma 2.1 is in [`Mathlib/Analysis/LocallyConvex/Separation.lean`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/LocallyConvex/Separation.lean#L149-L192).
-
-Theorem 2.2 is `attained_conic_dual_of_local_lift_sup`, with the supporting argument in `conic_exists_support_sup`. Theorem 2.3 is `conic_slater_dual_bddAbove`; its proof uses `conic_slater_local_lift` and `conic_slater_dual_sup`. The earlier attained versions remain available as specializations. Theorem 1.1 is `attained_matrix_slater_bddAbove`, while `attained_matrix_slater` also gives primal attainment under compactness. Corollaries 4.1 and 5.1 use this compact version in `graph_dual_via_slater` and `elliptope_attained_dual`, respectively. The specialized Laplacian objective is `maxCut_sdp_attained`.
-
-The interval theorem (6.3) is `robust_diagonal_center_psd_iff`, with `robust_diagonal_psd_iff` its scalar specialization. Theorem 6.4 is `edge_dual_l1_bound_local`; Proposition 6.5 is represented by the entrywise, geometric-mean, and global elementary estimates in Table A.1. The mean-degree comparison and its equality-implies-regular direction are `twice_edges_le_card_spectralRadius` and `regular_of_twice_edges_eq_card_spectralRadius`. The converse follows from the maximum-degree argument in Section 6.3. Corollary 6.7 corresponds to `theta_dual_l1_edge_count` and `exists_theta_dual_edge_count_bound`.
-
-For Theorem 7.1, `weighted_diagonal_box_budget_iff` and `diagonal_box_reserve_budget_iff` give the exact trace conditions, `weighted_laplacian_psd` gives the witness, and `diagonal_center_eq_rows_of_full_budget` gives uniqueness after subtracting the reserve. Corollary 7.2 is `graph_adaptive_box_iff` and `graph_adaptive_sharp_radius`. Theorem 7.3 is `star_fixed_diagonal_box_completion_iff`, with `star_completion_fixed_diagonal` providing its completion. The free-diagonal versions are `star_row_completion_iff` and `star_box_completion_iff`. The uniform squared radius condition is `uniform_star_completion_iff`; (7.9) is its positive square-root form. Lemma 8.1 and Corollary 8.3 are `sparse_psd_row_sq_le`, `sparse_psd_row_l1_le`, and `theta_dual_l1_fractional_cover`, with `supported_symm_l1_le_fractional_cover` checking the general cover inequality.
-
-Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theorem 10.2 by `fixed_partial_completion_iff` and `reserved_diagonal_iff_sparse_psd`. Theorem 9.1 is `indexed_star_reserve_compose`, with `triangleFree_star_box_completion` and `fractional_cover_to_star_split` giving the split construction and the comparison with fractional covers. The quantitative split conclusion (10.4) uses `theta_dual_l1_star_split` and the exact adaptive completion criterion. Theorem 11.1 is `forest_weighted_reserve` and `forest_reserved_iff_adaptive`. For Theorem 11.5, `twoHub_pattern_trace_lower` and `twoHub_pattern_attains_cost` establish the exact corner cost; `twoHub_adaptive_exact` gives the adaptive threshold in the trace-at-most formulation, `twoHub_reserved_exact` gives the fixed-diagonal threshold, and `twoHubCost_lt_reserve_iff_odd` checks the parity separation. The graph is represented by the cross block on `Bool ⊕ J`; adding nonnegative diagonal mass identifies the trace-at-most and exact-trace budgets. The general bipartite upper construction is certified by `bipartite_reserved_upper`.
-
-The library also retains the original graph-specific separation proof. It uses the box of radius $1/n^2$ and the compact trace-one slice to shift the objective by a common lower bound. Applying Lemma 2.1 to the hypograph of attainable symmetric edge averages yields $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$ with $\beta>0$. If $H_{ij}=\ell(E^{ij})$ on edges and is zero otherwise, taking $u_{ij}=X_{ij}$ on edges and zero elsewhere gives $\langle C,X\rangle+\langle H,X\rangle/\beta\le p_C(G)$ for every trace-one positive semidefinite $X$. The correction $Y=-(H+H^T)/(2\beta)$ is supported on edges, and the normalized rank-one test proves its dual feasibility. The declarations `exists_weighted_edge_support` and `exists_matrix_dual_certificate` check this argument. Corollary 4.1 now gives a separate route through the abstract Slater theorem.
-
-The clique completion argument in Corollary 11.2 is also checked directly by `psd_pivot_residual`, `sparse_psd_pairing_of_cliques`, and `partial_completion_of_cliques`, and the weighted and unit-box reserve conclusions are `elimination_weighted_reserve` and `elimination_reserved_iff_adaptive`. These statements use the induced-subgraph simplicial elimination property. The adapter `simplicialElimination_of_order` checks the perfect-elimination-order version, and `split_simplicialElimination` checks the split hypothesis directly. The classical equivalence between chordality and perfect elimination is proved independently in the registered graph-class formalization [22]; it is not imported into the present build, since the two libraries use different Lean toolchains. The strictly positive trace formulation suffices for positive budgets; the zero envelope or edgeless case follows directly.
-
-The matrix equivalence and reciprocal clique constraints of Proposition 11.3 are checked by `diagonal_sub_ones_psd_iff` and `elimination_reserved_diagonal_iff_reciprocals`. The coordinate change and scalar elimination in the split program are checked by `reciprocal_diagonal_change` and `split_profile_leaf_minimum`; the maximal-clique enumeration for a split partition is given in the text. The complete-split result uses the matching lower and upper certificates `completeSplit_negative_trace_lower` and `completeSplit_reserved_upper`.
-
-Table A.1 records the scope of the Lean verification. The full general matrix-norm and cone-inclusion identities, the strengthened partial Hadamard criterion and arithmetic obstruction of Section 11.3, the cycle formula in Section 11.4, and the auxiliary optimization and minimum-existence consequences are developed mathematically in the text rather than as separate Lean declarations.
-
-Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 153 declarations checked by `ThetaSDP/Audit.lean`.
-
-| Statement or ingredient | Lean declarations | Axioms |
-|---|---|---|
-| Trace-one entry bound and compactness | `entry_mem_Icc`, `feasible_isCompact` | $\mathcal A_0$ |
-| Theta primal attainment and upper certificates | `exists_theta_maximizer`, `theta_le_of_majorant` | $\mathcal A_0$ |
-| Nondegenerate support | `support_positive_objective` | $\mathcal A_0$ |
-| Uniform PSD perturbation | `psd_diagonal_add_of_entry_bound` | $\mathcal A_0$ |
-| Original theta hypograph | `box_mem_hypograph`, `exists_edge_support` | $\mathcal A_0$ |
-| Trace-one rank-one test | `psd_of_nonneg_on_trace_one` | $\mathcal A_0$ |
-| Original theta dual attainment | `ThetaSDP.exists_dual_certificate` | $\mathcal A_0$ |
-| All-ones matrix and cardinality bounds | `posSemidef_allOnes`, `objective_allOnes`, `theta_le_card` | $\mathcal A_0$ |
-| General graph objective: primal attainment and support | `exists_matrixOpt_maximizer`, `exists_weighted_edge_support` | $\mathcal A_0$ |
-| General graph objective: original duality proof | `matrixOpt_le_of_dual_certificate`, `exists_matrix_dual_certificate`, `matrixOpt_isLeast_dual` | $\mathcal A_0$ |
-| Theta specialization | `matrixOpt_allOnes` | $\mathcal A_0$ |
-| Interval and graph-box criteria | `robust_diagonal_psd_iff`, `edge_box_psd_iff` | $\mathcal A_0$ |
-| Conic hypograph support and local lift | `conic_exists_support`, `attained_conic_dual_of_local_lift` | $\mathcal A_0$ |
-| Slater, onto and general equality maps | `attained_conic_dual_surjective`, `attained_conic_dual` | $\mathcal A_0$ |
-| Normalized support bound | `normalized_support_l1_bound` | $\mathcal A_0$ |
-| Positive definite margin and interior | `posDef_has_scalar_margin`, `posDef_mem_symmetricPSD_interior` | $\mathcal A_0$ |
-| Matrix adjoint and attained Slater | `matrixAdjoint_pairing`, `attained_matrix_slater` | $\mathcal A_0$ |
-| Compact elliptope and diagonal duality | `elliptope_isCompact`, `elliptope_attained_dual` | $\mathcal A_0$ |
-| Max-Cut relaxation | `maxCut_sdp_attained` | $\mathcal A_0$ |
-| Bounds on dual coefficients | `optimal_multiplier_l1_of_box`, `edge_dual_l1_bound`, `exists_theta_dual_l1_bound` | $\mathcal A_0$ |
-| Graph equality rows and compactness | `graphEqualities_iff`, `graph_symmetric_feasible_isCompact` | $\mathcal A_0$ |
-| Graph duality from Slater | `graph_dual_via_slater` | $\mathcal A_0$ |
-| Spectral shift and interval test | `scalar_sub_smul_psd_iff`, `nonneg_envelope_psd_iff_radius` | $\mathcal A_0$ |
-| Positive graph spectral radius | `graphSpectralRadius_pos_of_edge` | $\mathcal A_0$ |
-| Exact spectral box and radius | `edge_box_psd_iff_spectralRadius`, `edge_box_sharp_radius` | $\mathcal A_0$ |
-| Spectral theta certificate bound | `exists_theta_dual_spectral_bound` | $\mathcal A_0$ |
-| PSD entry bound and entrywise dual estimate | `psd_abs_entry_le_diag_mean`, `edge_dual_abs_entry_le` | $\mathcal A_0$ |
-| Global objective lower bound and PSD correction | `edgeCorrection_psd_of_global_lower`, `edgeCorrection_abs_le_of_global_lower` | $\mathcal A_0$ |
-| Oriented-edge counting and global norm bound | `supported_l1_le_edge_count`, `edge_dual_l1_bound_global_elementary` | $\mathcal A_0$ |
-| Elementary theta certificate bounds | `theta_dual_l1_edge_count`, `exists_theta_dual_edge_count_bound` | $\mathcal A_0$ |
-| Mean-degree spectral comparison and equality | `twice_edges_le_card_spectralRadius`, `regular_of_twice_edges_eq_card_spectralRadius`, `global_elementary_le_spectral` | $\mathcal A_0$ |
-| Localized graph perturbation estimate | `edge_dual_l1_bound_local` | $\mathcal A_0$ |
-| Finite-supremum support and local duality | `conic_exists_support_sup`, `attained_conic_dual_of_local_lift_sup` | $\mathcal A_0$ |
-| Finite-dimensional range lift and conic Slater | `conic_slater_local_lift`, `conic_slater_dual_sup`, `conic_slater_dual_bddAbove` | $\mathcal A_0$ |
-| Matrix Slater at a finite supremum | `attained_matrix_slater_bddAbove` | $\mathcal A_0$ |
-| General diagonal-center interval criterion | `robust_diagonal_center_psd_iff` | $\mathcal A_0$ |
-| Weighted Laplacian and exact diagonal budget | `weighted_laplacian_psd`, `weighted_diagonal_box_budget_iff`, `diagonal_center_eq_rows_of_full_budget` | $\mathcal A_0$ |
-| Optimized graph radius and comparison | `graph_adaptive_box_iff`, `graph_adaptive_sharp_radius`, `scalar_radius_le_adaptive_radius` | $\mathcal A_0$ |
-| PSD squared and geometric entry bounds | `psd_entry_sq_le_diag_product`, `psd_abs_entry_le_diag_geom`, `diag_geom_le_diag_mean`, `edge_dual_abs_entry_geometric` | $\mathcal A_0$ |
-| Independent neighborhood row estimates | `sparse_psd_row_sq_le`, `sparse_psd_row_l1_le`, `sparse_psd_l1_le_sqrt_degrees`, `theta_dual_l1_triangleFree` | $\mathcal A_0$ |
-| Fractional vertex cover estimates | `supported_symm_l1_le_fractional_cover`, `theta_dual_l1_fractional_cover` | $\mathcal A_0$ |
-| Trace budget with a prescribed diagonal reserve | `diagonal_box_reserve_budget_iff` | $\mathcal A_0$ |
-| Star trace and free-diagonal completion | `star_row_trace_sq_bound`, `star_row_completion_iff`, `star_box_completion_iff`, `uniform_star_completion_iff` | $\mathcal A_0$ |
-| Fixed-diagonal completion before the request | `star_completion_fixed_diagonal`, `star_fixed_diagonal_box_completion_iff` | $\mathcal A_0$ |
-| Compatible reserve costs and local patches | `starReserveDiag_sum`, `starReserveDiag_optimal_cost`, `compatible_star_patch`, `psd_sum_patches` | $\mathcal A_0$ |
-| Composition and edge splitting | `compatible_star_reserve_compose`, `compatible_star_box_completion`, `triangleFree_star_box_completion` | $\mathcal A_0$ |
-| Completion and sparse norm estimates | `correction_l1_of_unit_completion`, `compatible_split_dual_l1`, `triangleFree_split_dual_l1`, `theta_dual_l1_star_split` | $\mathcal A_0$ |
-| Indexed patches and comparison with LP | `indexed_star_reserve_compose`, `fractional_cover_to_star_split` | $\mathcal A_0$ |
-| Adaptive projection and polarity | `completionProjection_compact`, `completionProjection_convex`, `completionMask_functional_pairing`, `free_completion_budget_iff_sparse_l1` | $\mathcal A_0$ |
-| Fixed-diagonal projection and polarity | `completionDiagProjection_compact`, `completionDiagProjection_convex`, `completionDiagMask_functional_pairing`, `fixed_partial_completion_iff`, `supported_pairing_diag_edges`, `reserved_diagonal_iff_sparse_psd` | $\mathcal A_0$ |
-| Forest bridge correlations | `bridge_cut_sign`, `bridge_correlation_patch`, `psd_entry_product`, `forest_unit_correlation` | $\mathcal A_0$ |
-| Weighted forest reserves | `forest_weighted_reserve`, `forest_reserved_iff_adaptive` | $\mathcal A_0$ |
-| Exact two-hub corner trace | `twoHub_partition`, `twice_sqrt_le_half_add`, `twoHub_pattern_trace_lower`, `twoHub_type_patch`, `twoHub_pattern_attains_cost` | $\mathcal A_0$ |
-| Convex box and balanced cost | `unit_box_of_corners`, `twoHubCost_le_balanced`, `sign_switch_psd`, `twoHub_sign_completion_upper`, `twoHubCompletionSet_convex`, `twoHub_adaptive_upper`, `twoHub_adaptive_exact_of_balanced` | $\mathcal A_0$ |
-| Common bipartite reserve | `bipartite_reserved_upper`, `twoHub_mixed_pair_budget`, `twoHub_reserved_lower`, `twoHub_reserved_exact` | $\mathcal A_0$ |
-| Exact adaptive threshold and parity | `exists_twoHub_balanced_partition`, `twoHub_adaptive_exact`, `twoHubCost_le_reserve`, `twoHubCost_eq_reserve_iff_even`, `twoHubCost_lt_reserve_iff_odd` | $\mathcal A_0$ |
-| Sparse PSD pivot and clique tests | `psd_pivot_residual`, `clique_vector_pairing_nonneg`, `sparse_psd_pairing_of_cliques` | $\mathcal A_0$ |
-| Completion under simplicial elimination | `partial_completion_of_cliques`, `elimination_weighted_reserve`, `simplicialElimination_of_order` | $\mathcal A_0$ |
-| Reciprocal matrix criterion and complete-split bounds | `diagonal_sub_ones_psd_iff`, `completeSplit_negative_trace_lower`, `completeSplit_reserved_upper` | $\mathcal A_0$ |
-| Elimination for split graphs and reciprocal clique budget | `split_simplicialElimination`, `elimination_reserved_iff_adaptive`, `elimination_reserved_diagonal_iff_reciprocals` | $\mathcal A_0$ |
-| Independent-side reciprocal cost and coordinate change | `reciprocal_leaf_cost_lower`, `reciprocal_leaf_cost_attained`, `split_profile_leaf_minimum`, `reciprocal_diagonal_change` | $\mathcal A_0$ |
-
-*Table A.1. Declarations and their axiom dependencies.*
-
-To reproduce the verification with the toolchain pinned in `lean-toolchain`, run the following commands:
-
-~~~sh
-git clone https://github.com/jtraverso/lovasz-theta.git
-cd lovasz-theta
-git checkout 33586aeee4a7133917566e8211d2c3f6302a6051
-lake exe cache get
-lake build ThetaSDP
-lake env lean ThetaSDP/Audit.lean
-~~~
-
-The full build and all 153 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
-
-The strict vector coloring application of Section 4 was also used in the generalized Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9), which imports the earlier theta specialization at [revision a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary verification of the independently stated order and equality theorems. The expanded conic and matrix results in the present paper are checked by the Lean build at [10].
+The budgets agree on chordal graphs and on cycles. The reserved cycle value for $n\ge4$ follows from Nævdal and Woerdeman [17], and Proposition 11.8 shows that a single signed request already attains it. On complete bipartite graphs, (11.13) identifies the reserved value with their cone inclusion number and (11.11) gives the adaptive value as a maximum of nuclear norms. Theorem 11.5 exhibits a strict gap on $K_{2,m}$ for odd $m\ge3$. Which other graphs have ratio one? How large can the ratio become as the number of vertices grows?
 
 ## Acknowledgments
 
-The author is deeply grateful to his wife María Paz and his children Lucas, Juan Cristóbal, Francisca, Raimundo, and Benjamín for their love, patience, and support.
+The author is deeply grateful to his wife María Paz and his children Lucas, Juan Cristóbal, Francisca, Raimundo and Benjamín for their love, patience and support.
 
 ## Use of artificial intelligence and computational tools
 
-ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the Lean formalization, and the preparation of the manuscript, while Claude Opus 5.5 (Anthropic) helped check the mathematical results and review earlier drafts. Lean and mathlib were used to verify the results listed in Appendix A. SciPy/HiGHS was used to explore diagonal budgets and fractional vertex covers; finite numerical and rational checks informed the choice of estimates. The author remains responsible for the mathematical arguments, references, code, and presentation. No AI system is listed as an author.
+ChatGPT/Codex (OpenAI) assisted with developing and checking arguments, the Lean formalization, and preparing the manuscript. Claude Opus 5.5 (Anthropic) assisted with the mathematical audit of the proofs and the editorial review of the manuscript. The author remains responsible for the arguments, citations, code, and presentation. No AI system is listed as an author.
 
 ## References
 
@@ -1384,36 +1289,26 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 6. The mathlib Community. The Lean mathematical library. In *Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)*, 367–381. [DOI](https://doi.org/10.1145/3372885.3373824).
 
-7. J. Mu. *LovaszTheta*. Lean library, revision 37019ecfa2c34ce22c8a9fe9f54e97efb01c71df. [Duality.lean](https://github.com/jinshanmu/LovaszTheta/blob/37019ecfa2c34ce22c8a9fe9f54e97efb01c71df/Lean/LovaszTheta/Duality.lean#L129-L277).
+7. J. P. Traverso Gianini. *The Lovász theta number of generalized Mycielski graphs*. Preprint 1.0, 2026. [Preprint and source archive](https://github.com/jtraverso/generalized-mycielski-theta/releases/tag/v1.0).
 
-8. J. P. Traverso Gianini. *The Lovász theta number of generalized Mycielski graphs*. Preprint 1.0, 2026. [Preprint and source archive](https://github.com/jtraverso/generalized-mycielski-theta/releases/tag/v1.0).
+8. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 33586aeee4a7133917566e8211d2c3f6302a6051](https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051).
 
-9. J. P. Traverso Gianini. *Lovász's bound on the Shannon capacity*. Lean formalization, 2026. [Source](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7).
+9. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
-10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 33586aeee4a7133917566e8211d2c3f6302a6051](https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051).
+10. M. Hladík. Positive semidefiniteness and positive definiteness of a linear parametric interval matrix. In M. Ceberio and V. Kreinovich (eds.), *Constraint Programming and Decision Making: Theory and Applications*, Studies in Systems, Decision and Control, vol. 100, Springer, Cham, 2018, 77–88. [DOI](https://doi.org/10.1007/978-3-319-61753-4_11) · [Author version](https://arxiv.org/abs/1704.05782).
 
-11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
+11. D. R. Karger, R. Motwani, and M. Sudan. Approximate graph coloring by semidefinite programming. *Journal of the ACM* **45**(2) (1998), 246–265. [DOI](https://doi.org/10.1145/274787.274791) · [Author version](https://arxiv.org/abs/cs/9812008).
 
-12. M. Hladík. Positive semidefiniteness and positive definiteness of a linear parametric interval matrix. In M. Ceberio and V. Kreinovich (eds.), *Constraint Programming and Decision Making: Theory and Applications*, Studies in Systems, Decision and Control, vol. 100, Springer, Cham, 2018, 77–88. [DOI](https://doi.org/10.1007/978-3-319-61753-4_11) · [Author version](https://arxiv.org/abs/1704.05782).
+12. M. X. Goemans and D. P. Williamson. Improved approximation algorithms for maximum cut and satisfiability problems using semidefinite programming. *Journal of the ACM* **42**(6) (1995), 1115–1145. [DOI](https://doi.org/10.1145/227683.227684) · [Author version](https://www-math.mit.edu/~goemans/PAPERS/maxcut-jacm.pdf).
 
-13. D. R. Karger, R. Motwani, and M. Sudan. Approximate graph coloring by semidefinite programming. *Journal of the ACM* **45**(2) (1998), 246–265. [DOI](https://doi.org/10.1145/274787.274791) · [Author version](https://arxiv.org/abs/cs/9812008).
+13. R. Grone, C. R. Johnson, E. M. Sá, and H. Wolkowicz. Positive definite completions of partial Hermitian matrices. *Linear Algebra and its Applications* **58** (1984), 109–124. [DOI](https://doi.org/10.1016/0024-3795(84)90207-6).
 
-14. M. X. Goemans and D. P. Williamson. Improved approximation algorithms for maximum cut and satisfiability problems using semidefinite programming. *Journal of the ACM* **42**(6) (1995), 1115–1145. [DOI](https://doi.org/10.1145/227683.227684) · [Author version](https://www-math.mit.edu/~goemans/PAPERS/maxcut-jacm.pdf).
+14. Y. Zheng, G. Fantuzzi, A. Papachristodoulou, P. Goulart, and A. Wynn. Chordal decomposition in operator-splitting methods for sparse semidefinite programs. *Mathematical Programming* **180** (2020), 489–532. [DOI](https://doi.org/10.1007/s10107-019-01366-3).
 
-15. Qatlib project. Semidefinite duality and diamond norm optimization. Lean library documentation, module `Qatlib.Concepts.SdpDuality.StrongDuality.SdpDuality`, especially `Program.primalSlater_dual_attained`. [Documentation](https://quantum-atlas-ai.github.io/qatlib/docs/Qatlib/Concepts/SdpDuality/StrongDuality/SdpDuality.html) (accessed December 8, 2026).
+15. G. Obozinski, L. Jacob, and J.-P. Vert. Group Lasso with Overlaps: the Latent Group Lasso approach. 2011. [arXiv:1110.0413](https://arxiv.org/abs/1110.0413).
 
-16. S. Chen. Conic strong duality under generalized Slater. Prove2Me, August 13, 2026, declaration `ConvexOptimization.conic_slater_strong_duality`. [Formalization](https://prove2.me/theorems/78641e60-4f5b-4ab6-bcc6-786f0c71b904).
+16. N. Srebro and A. Shraibman. Rank, trace-norm and max-norm. In *Learning Theory*, COLT 2005, LNAI 3559, Springer, 2005, 545–560. [DOI](https://doi.org/10.1007/11503415_37).
 
-17. R. Grone, C. R. Johnson, E. M. Sá, and H. Wolkowicz. Positive definite completions of partial Hermitian matrices. *Linear Algebra and its Applications* **58** (1984), 109–124. [DOI](https://doi.org/10.1016/0024-3795(84)90207-6).
+17. G. Nævdal and H. J. Woerdeman. Cone inclusion numbers. *SIAM Journal on Matrix Analysis and Applications* **19**(3) (1998), 613–639. [DOI](https://doi.org/10.1137/S0895479896296908).
 
-18. Y. Zheng, G. Fantuzzi, A. Papachristodoulou, P. Goulart, and A. Wynn. Chordal decomposition in operator-splitting methods for sparse semidefinite programs. *Mathematical Programming* **180** (2020), 489–532. [DOI](https://doi.org/10.1007/s10107-019-01366-3).
-
-19. G. Obozinski, L. Jacob, and J.-P. Vert. Group Lasso with Overlaps: the Latent Group Lasso approach. 2011. [arXiv:1110.0413](https://arxiv.org/abs/1110.0413).
-
-20. N. Srebro and A. Shraibman. Rank, trace-norm and max-norm. In *Learning Theory*, COLT 2005, LNAI 3559, Springer, 2005, 545–560. [DOI](https://doi.org/10.1007/11503415_37).
-
-21. G. Nævdal and H. J. Woerdeman. Cone inclusion numbers. *SIAM Journal on Matrix Analysis and Applications* **19**(3) (1998), 613–639. [DOI](https://doi.org/10.1137/S0895479896296908).
-
-22. J. P. Traverso Gianini. *Chordal, split, threshold and cograph structure*. Lean formalization of the classical graph-class results, 2026. [Source revision ed65dcd](https://github.com/jtraverso/chordal-split-threshold-graphs/tree/ed65dcdc7339767d3e8e412420abbf54eae65ddb) · [Palomar record](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000006&version=1).
-
-23. M. Laurent and A. Varvitsiotis. Computing the Grothendieck constant of some graph classes. *Operations Research Letters* **39**(6) (2011), 452–456. [DOI](https://doi.org/10.1016/j.orl.2011.09.003).
+18. M. Laurent and A. Varvitsiotis. Computing the Grothendieck constant of some graph classes. *Operations Research Letters* **39**(6) (2011), 452–456. [DOI](https://doi.org/10.1016/j.orl.2011.09.003).

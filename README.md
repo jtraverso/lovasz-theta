@@ -1,13 +1,25 @@
-# ThetaSDP — reusable Lovász theta semidefinite library
+# Positive semidefinite completion and graph optimization
 
-Author and maintainer: Juan Pablo Traverso Gianini. Apache-2.0 (LICENSE).
+**Juan Pablo Traverso Gianini · Serie de preprints / Preprint series**
 
-This branch is a **library-only distribution** of the independently developed real trace-one SDP, including primal attainment, weak and attained strong duality, quantitative PSD perturbation, and supporting-functional separation. Its ThetaSDP Lean source tree is byte-identical to the certified commit [4c1348a](https://github.com/jtraverso/lovasz-theta/tree/4c1348ac923434e5f783338a85e6f704577c8b0e) ([CI PASS and 13 distinct axiom audits](https://github.com/jtraverso/lovasz-theta/actions/runs/48040045634)). Every audited theorem uses only propext, Classical.choice, Quot.sound.
+The series studies how the support graph of a matrix controls positive semidefinite completion, optimization, and the combinatorial structure of optimal solutions. La serie estudia cómo el grafo de soporte controla la completación semidefinida positiva, los problemas de optimización asociados y la estructura combinatoria de sus soluciones.
 
-The historical Shannon-capacity formalization and its Challenge/Solution are preserved in [main](https://github.com/jtraverso/lovasz-theta/tree/main) and the development history. They are deliberately excluded from this distribution to avoid top-level module shadowing in downstream Palomar submissions. No theorem source is altered.
+## The mathematical route / Recorrido matemático
 
-Lean v4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The manifest pins the complete dependency graph. Use the package from its repository root, with no subDir.
+| Work / Trabajo | Question / Pregunta | Edition / Edición |
+|---|---|---|
+| I. [Robust positive semidefinite completion](preprints/THETA-SDP/README.md) | What is the price of reserving a diagonal before the requested edge entries are known? | [Preprint 1.0.1](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1) · [DOI](https://doi.org/10.5281/zenodo.24973117) |
+| II. Sparse positive semidefinite cones and matching polytopes | When do squared edge entries recover the matching polytope? | In preparation / En preparación |
 
-Build: `lake exe cache get`, `lake build`, `lake env lean ThetaSDP/Audit.lean`.
+## Paper I · Downloads / Descargas
 
-See SDP_CHECKPOINT.md for the proof architecture, prior provenance and certified source revision. The original Mycielski preprint used Jinshan Mu's LovaszTheta library; this library is independently implemented over Mathlib, without copying that source. Packaging-only changes require fresh CI verification.
+| Work / Obra | English | Español |
+|---|---|---|
+| Mathematical manuscript / Manuscrito | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-en.pdf) · [TeX](preprints/THETA-SDP/01_manuscript/paper-i-en.tex) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-en.md) | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-es.pdf) · [TeX](preprints/THETA-SDP/01_manuscript/paper-i-es.tex) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-es.md) |
+| Formal companion / Complemento formal | [PDF](preprints/THETA-SDP/05_formalization/companion-en.pdf) · [TeX](preprints/THETA-SDP/05_formalization/companion-en.tex) · [MD](preprints/THETA-SDP/05_formalization/companion-en.md) | [PDF](preprints/THETA-SDP/05_formalization/companion-es.pdf) · [TeX](preprints/THETA-SDP/05_formalization/companion-es.tex) · [MD](preprints/THETA-SDP/05_formalization/companion-es.md) |
+
+[Distribution ZIP](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip) · [SHA-256](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip.sha256) · [Release audit](preprints/THETA-SDP/02_validation/AUDIT.md) · [Citation](preprints/THETA-SDP/CITATION.cff) · [Licenses](preprints/THETA-SDP/LICENSE.md)
+
+## Formal library / Biblioteca formal
+
+The Lean 4.36.0 source is frozen at [33586ae](https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051). The [audit transcript](preprints/THETA-SDP/04_integrity/axiom-audit-153.txt) covers 153 declarations. The original [Lovász–Shannon formalization](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7) and the [generalized Mycielski library](https://github.com/jtraverso/generalized-mycielski-theta) remain available at their cited locations.

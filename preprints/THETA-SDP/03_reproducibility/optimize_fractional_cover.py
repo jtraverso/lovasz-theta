@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Exploratory LP for the weighted cover; a feasible cover is the certificate."""
+"""Explore the weighted fractional vertex-cover LP.
+
+The objective has nonnegative coefficients. Replacing u_i by min(u_i, 1)
+preserves u_i + u_j >= 1 on every edge and cannot increase the objective.
+Thus the upper bound 1 preserves the optimal value. Each reported cover
+is checked for feasibility after the half-integral coordinates are recovered.
+"""
 import numpy as np
 from scipy.optimize import linprog
 
