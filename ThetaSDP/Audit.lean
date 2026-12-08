@@ -28,6 +28,7 @@ public import ThetaSDP.CompletionDuality
 public import ThetaSDP.ReservedDuality
 public import ThetaSDP.ForestReserves
 public import ThetaSDP.TwoHubPatterns
+public import ThetaSDP.TwoHubAdaptive
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -173,3 +174,11 @@ public import ThetaSDP.TwoHubPatterns
 #print axioms ThetaSDP.twoHub_pattern_trace_lower
 #print axioms ThetaSDP.twoHub_type_patch
 #print axioms ThetaSDP.twoHub_pattern_attains_cost
+
+#print axioms ThetaSDP.unit_box_of_corners
+#print axioms ThetaSDP.twoHubCost_le_balanced
+#print axioms ThetaSDP.sign_switch_psd
+#print axioms ThetaSDP.twoHub_sign_completion_upper
+#print axioms ThetaSDP.twoHubCompletionSet_convex
+#print axioms ThetaSDP.twoHub_adaptive_upper
+#print axioms ThetaSDP.twoHub_adaptive_exact_of_balanced
