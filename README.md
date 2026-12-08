@@ -13,7 +13,7 @@ Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see
 
 [Complete edition / Edición completa](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1) · [TeX, Markdown, source, audits, and series index](https://github.com/jtraverso/lovasz-theta/tree/paper-i-v1.0.1/preprints/THETA-SDP).
 
-**Paper II. Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization** · Preprint 1.0 · [DOI](https://doi.org/10.5281/zenodo.24988172)
+**Paper II. Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization** · Preprint 1.0 · [DOI](https://doi.org/10.5281/zenodo.24988172) · [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes)
 
 | Work / Obra | English | Español |
 |---|---|---|
