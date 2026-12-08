@@ -289,3 +289,7 @@ Candidate clique completion and weighted reserve theorem added over simplicial e
 ## Complete-split and reciprocal clique constraints (OPEN)
 
 Candidate direct PSD proof for diag(a)-J iff sum 1/a<=1 for positive a. For a complete-split graph, all-negative request forces squared norm of summed hub Gram vectors A=H-k(k-1), and leaf trace L satisfies A L>=m k^2. AM-GM yields exact lower k(k-1)+2k sqrt(m). Upper construction adds the robust clique diagonal k-1 and indexed cross-star reserves which do not touch hub edges. Target 146 queries. Pending CI.
+
+## Clique budgets (OPEN)
+
+Derive split elimination without external graph library. On elimination graphs, exact common-diagonal and adaptive feasibility agree at every positive trace budget. The common diagonal d>=0, sum d>0 is feasible iff every clique has sum_i 1/(d_i+1)<=1. Three further audit queries, target 149.
