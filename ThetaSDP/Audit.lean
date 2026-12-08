@@ -13,6 +13,7 @@ public import ThetaSDP.MatrixSlater
 public import ThetaSDP.MaxCut
 public import ThetaSDP.QuantitativeEdge
 public import ThetaSDP.GraphSlater
+public import ThetaSDP.SpectralRadius
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -61,3 +62,10 @@ public import ThetaSDP.GraphSlater
 #print axioms ThetaSDP.graphEqualities_iff
 #print axioms ThetaSDP.graph_symmetric_feasible_isCompact
 #print axioms ThetaSDP.graph_dual_via_slater
+
+#print axioms ThetaSDP.scalar_sub_smul_psd_iff
+#print axioms ThetaSDP.nonneg_envelope_psd_iff_radius
+#print axioms ThetaSDP.graphSpectralRadius_pos_of_edge
+#print axioms ThetaSDP.edge_box_psd_iff_spectralRadius
+#print axioms ThetaSDP.edge_box_sharp_radius
+#print axioms ThetaSDP.exists_theta_dual_spectral_bound
