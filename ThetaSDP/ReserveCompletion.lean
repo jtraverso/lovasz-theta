@@ -176,4 +176,95 @@ theorem uniform_star_completion_iff (i : V) (δ : ℝ) (hδ : 0≤δ) :
   rw [star_box_completion_iff i (fun _ => δ) 1 one_pos (fun _ => hδ)]
   simp [Finset.card_erase_of_mem (Finset.mem_univ i)]
 
+/-- A positive prescribed central diagonal is enough to complete every
+row satisfying the two-by-two principal-minor constraints. The entire
+diagonal is prescribed, not chosen after seeing the row. -/
+theorem star_completion_fixed_diagonal (i : V) (d r : V → ℝ)
+    (hi : 0<d i) (hminor : ∀ j, j≠i → (r j)^2≤d i*d j) :
+    ∃ X : Matrix V V ℝ, X.PosSemidef ∧
+      (∀ j, X j j=d j) ∧ (∀ j, j≠i → X i j=r j) := by
+  classical
+  let a := d i
+  let v : V → ℝ := fun j => if j=i then 1 else r j/a
+  let R : Matrix V V ℝ := a • Matrix.vecMulVec v v
+  have ha : 0<a := hi
+  have hR : R.PosSemidef := by
+    apply Matrix.PosSemidef.smul _ ha.le
+    simpa using Matrix.posSemidef_vecMulVec_self_star v
+  have hdiag (j : V) : R j j≤d j := by
+    by_cases hj : j=i
+    · subst j
+      simp [R,v,Matrix.vecMulVec,a]
+    · have h : (r j)^2≤a*d j := hminor j hj
+      have he : R j j=(r j)^2/a := by
+        simp [R,v,Matrix.vecMulVec,hj]
+        field_simp
+      rw [he]
+      apply (div_le_iff₀ ha).mpr
+      simpa [mul_comm] using h
+  let e : V → ℝ := fun j => d j-R j j
+  have he : 0≤e := fun j => sub_nonneg.mpr (hdiag j)
+  refine ⟨R+Matrix.diagonal e,hR.add (Matrix.PosSemidef.diagonal he),?_,?_⟩
+  · intro j
+    simp [e,Matrix.diagonal_apply]
+  · intro j hj
+    simp [R,v,Matrix.vecMulVec,Matrix.diagonal_apply,Ne.symm hj,hj]
+    field_simp
+
+/-- Reserve the entire diagonal before the adversarial star row is known.
+The radius is unchanged compared with completely free diagonal completion. -/
+theorem star_fixed_diagonal_box_completion_iff (i : V) (w : V → ℝ)
+    (B : ℝ) (hB : 0<B) (hw : ∀ j, 0≤w j) :
+    (∃ d : V → ℝ, (∑ j,d j)=B ∧
+      ∀ r : V → ℝ, (∀ j, j≠i → |r j|≤w j) →
+        ∃ X : Matrix V V ℝ, X.PosSemidef ∧
+          (∀ j, X j j=d j) ∧ (∀ j, j≠i → X i j=r j)) ↔
+    (∑ j ∈ Finset.univ.erase i,(w j)^2) ≤ B^2/4 := by
+  classical
+  constructor
+  · rintro ⟨d,hd,hbox⟩
+    obtain ⟨X,hX,hdiag,hrow⟩ := hbox w (fun j _ => by rw [abs_of_nonneg (hw j)])
+    have ht : X.trace=B := by
+      unfold Matrix.trace
+      simpa only [hdiag] using hd
+    exact (star_row_completion_iff i w B hB).mp ⟨X,hX,ht,hrow⟩
+  · intro h
+    let a := B/2
+    have ha : 0<a := by dsimp [a]; positivity
+    let Q : ℝ := ∑ j ∈ Finset.univ.erase i,(w j)^2
+    have hQ : Q≤a^2 := by dsimp [Q,a]; nlinarith only [h]
+    have hdiv : Q/a≤a := (div_le_iff₀ ha).mpr (by simpa [pow_two] using hQ)
+    let d : V → ℝ := fun j => if j=i then B-Q/a else (w j)^2/a
+    have hdi : d i=B-Q/a := by simp [d]
+    have hcentral : a≤d i := by
+      rw [hdi]
+      dsimp [a] at hdiv ⊢
+      linarith only [hdiv]
+    have hd : (∑ j,d j)=B := by
+      have hsplit := Finset.sum_erase_add (Finset.univ : Finset V) d
+        (Finset.mem_univ i)
+      have he : (∑ j ∈ Finset.univ.erase i,d j)=Q/a := by
+        unfold Q
+        rw [Finset.sum_div]
+        apply Finset.sum_congr rfl
+        intro j hj
+        simp [d,(Finset.mem_erase.mp hj).1]
+      rw [he,hdi] at hsplit
+      linarith only [hsplit]
+    refine ⟨d,hd,?_⟩
+    intro r hr
+    apply star_completion_fixed_diagonal i d r (ha.trans_le hcentral)
+    intro j hj
+    have hbound := hr j hj
+    have hsq : (r j)^2≤(w j)^2 := by
+      have hm := mul_le_mul hbound hbound (abs_nonneg _) (hw j)
+      simpa [← pow_two,sq_abs] using hm
+    have hjd : d j=(w j)^2/a := by simp [d,hj]
+    have hnn : 0≤d j := by rw [hjd]; positivity
+    have hm := mul_le_mul_of_nonneg_right hcentral hnn
+    have he : a*d j=(w j)^2 := by
+      rw [hjd,mul_div_cancel₀ _ ha.ne']
+    rw [he] at hm
+    exact hsq.trans hm
+
 end ThetaSDP

@@ -122,3 +122,6 @@ public import ThetaSDP.ReserveCompletion
 #print axioms ThetaSDP.star_row_completion_iff
 #print axioms ThetaSDP.star_box_completion_iff
 #print axioms ThetaSDP.uniform_star_completion_iff
+
+#print axioms ThetaSDP.star_completion_fixed_diagonal
+#print axioms ThetaSDP.star_fixed_diagonal_box_completion_iff
