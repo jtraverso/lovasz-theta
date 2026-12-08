@@ -42,26 +42,24 @@ theorem split_profile_leaf_minimum
     (x : P → ℝ) (s : J → ℝ) (hs : ∀ j,s j<1) :
     IsLeast {z : ℝ | ∃ y : J → ℝ,
       (∀ j,0<y j) ∧ (∀ j,y j+s j≤1) ∧
-      z=(∑ i,(x i)⁻¹-1)+(∑ j,(y j)⁻¹-1)}
-      ((∑ i,(x i)⁻¹-1)+(∑ j,s j/(1-s j))) := by
+      z=(∑ i, ((x i)⁻¹-1))+(∑ j, ((y j)⁻¹-1))}
+      ((∑ i, ((x i)⁻¹-1))+(∑ j,s j/(1-s j))) := by
   classical
   constructor
   · refine ⟨fun j => 1-s j,fun j => sub_pos.mpr (hs j),fun j => by ring_nf; norm_num,?_⟩
-    congr 1
-    apply Finset.sum_congr rfl
-    intro j _
-    exact (reciprocal_leaf_cost_attained (s j) (hs j)).symm
+    have he : (∑ j, s j/(1-s j))=∑ j, ((1-s j)⁻¹-1) :=
+      Finset.sum_congr rfl (fun j _ => (reciprocal_leaf_cost_attained (s j) (hs j)).symm)
+    rw [he]
   · rintro z ⟨y,hy,hys,rfl⟩
-    apply add_le_add_left
-    exact Finset.sum_le_sum (fun j _ =>
-      reciprocal_leaf_cost_lower (s j) (y j) (hs j) (hy j) (hys j))
+    exact add_le_add_left (Finset.sum_le_sum (s:=Finset.univ) (fun j _ =>
+      reciprocal_leaf_cost_lower (s j) (y j) (hs j) (hy j) (hys j))) _
 
 /-- Convert a full clique-coordinate solution back to a trace
 diagonal, preserving the coordinatewise objective. -/
 theorem reciprocal_diagonal_change (x : P → ℝ)
     (hx : ∀ i,0<x i) (h1 : ∀ i,x i≤1) :
     ∃ d : P → ℝ, (∀ i,0≤d i) ∧ (∀ i,(d i+1)⁻¹=x i) ∧
-      (∑ i,d i)=∑ i,(x i)⁻¹-1 := by
+      (∑ i,d i)=∑ i, ((x i)⁻¹-1) := by
   refine ⟨fun i => (x i)⁻¹-1,?_,?_,rfl⟩
   · intro i
     have h := one_div_le_one_div_of_le (hx i) (h1 i)
