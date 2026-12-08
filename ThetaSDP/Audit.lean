@@ -21,6 +21,7 @@ public import ThetaSDP.GeometricBounds
 public import ThetaSDP.SparseBounds
 public import ThetaSDP.CoverBounds
 public import ThetaSDP.ReserveCompletion
+public import ThetaSDP.CompatibleReserves
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -125,3 +126,11 @@ public import ThetaSDP.ReserveCompletion
 
 #print axioms ThetaSDP.star_completion_fixed_diagonal
 #print axioms ThetaSDP.star_fixed_diagonal_box_completion_iff
+
+#print axioms ThetaSDP.starReserveDiag_sum
+#print axioms ThetaSDP.starReserveDiag_optimal_cost
+#print axioms ThetaSDP.compatible_star_patch
+#print axioms ThetaSDP.psd_sum_patches
+#print axioms ThetaSDP.compatible_star_reserve_compose
+#print axioms ThetaSDP.compatible_star_box_completion
+#print axioms ThetaSDP.triangleFree_star_box_completion
