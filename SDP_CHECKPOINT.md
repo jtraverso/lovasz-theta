@@ -102,3 +102,11 @@ Run 48038408489 compiled Primal, WeakDuality and Separation successfully under L
 ## Third mechanical checkpoint
 
 Run 48038965526 passed the independent G1–G3 axiom audit: five audited declarations use only propext, Classical.choice, Quot.sound. MatrixPairing and EdgeHypograph also compiled, so G4 kernel-build PASS; G4 audit awaits the complete audit. Bounds and StrongDuality exposed remaining elaboration errors (all-ones matrix coercion; DecidableEq for coordinate singles; nested coordinate sum; pointwise zero and symmetry). This patch corrects those without changing the mathematical proof or theorem conclusions. G5/G6 remain OPEN until verified.
+
+## Certified checkpoint — G1–G5 PASS
+
+Immutable verified source: 4c1348ac923434e5f783338a85e6f704577c8b0e.
+CI: https://github.com/jtraverso/lovasz-theta/actions/runs/48040045634 (success).
+All ThetaSDP modules compiled. The independent five-query core audit and the full thirteen-query audit both passed; all thirteen distinct declarations depend only on propext, Classical.choice, Quot.sound. This includes exists_dual_certificate, exists_theta_maximizer and theta_le_of_majorant. G1–G5 are certified by Lean's kernel and the stated audit. This is not a Palomar registry ID or independent-kernel acceptance.
+
+G6: candidate integration in jtraverso/generalized-mycielski-theta branch palomar-own-sdp, commit 2c1b2c26ea874008913644de1ebedced9bc8b09b. The package pins this verified source at the repository root, with matching Mathlib dependency pins; the historical nested package is removed from the candidate. The 17 affected Lean modules use ThetaSDP. The Challenge, Solution, Comparator and frozen release are unchanged. Official Palomar preflight https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48040518660 was started; full 76-query downstream audit follows only after successful preflight. G6/G7 remain OPEN until verified and registration completed. This documentation-only commit leaves the certified source pin unchanged.
