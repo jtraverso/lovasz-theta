@@ -16,9 +16,25 @@ jobs:
           auto-config: "false"
           use-mathlib-cache: "true"
           build: "true"
-          build-args: ThetaSDP
+          build-args: "+ThetaSDP.Primal +ThetaSDP.WeakDuality +ThetaSDP.Separation"
           test: "false"
           lint: "false"
+      - name: Audit G1–G3 independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean ThetaSDP/CoreAudit.lean | tee core-axiom-audit.log
+          python3 - <<'PY'
+          import re
+          s=open('core-axiom-audit.log').read()
+          rows=re.findall(r"depends on axioms: \[([^\]]*)\]",s)
+          assert len(rows) == 5, (len(rows),s)
+          allowed={'propext','Classical.choice','Quot.sound'}
+          for r in rows:
+              assert set(x.strip() for x in r.split(',') if x.strip()) <= allowed, r
+          PY
+      - name: Build full SDP library
+        run: lake build ThetaSDP
       - name: Audit declared axioms
         shell: bash
         run: |
