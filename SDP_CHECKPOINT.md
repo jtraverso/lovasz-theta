@@ -94,3 +94,7 @@ G4/G5 are **OPEN mechanically**, no placeholders or additional axioms in candida
 ## Downstream interface inventory
 
 All 51 Mycielski modules were scanned for qualified LovaszTheta references. Excluding the module name Duality, the required public symbols are exactly the following 15: theta, Feasible, objective, allOnes, objective_smul, objective_le_theta, one_le_theta, exists_theta_maximizer, theta_le_of_majorant, exists_dual_certificate, theta_le_card, posSemidef_allOnes, objective_allOnes, pairing, pairing_vecMulVec (15 symbols total). Bounds.lean supplies the three extra cardinality/all-ones results. The trace-one SDP and objective definitions are deliberately definitionally equivalent to the independently stated Mycielski Challenge. Pairing convention matches the downstream real dot product (no star on v). Static interface inventory is complete; actual substitution remains OPEN until compilation and axiom audit pass. Audit now contains 13 queries. No third-party source copied.
+
+## Second mechanical checkpoint
+
+Run 48038408489 compiled Primal, WeakDuality and Separation successfully under Lean 4.36. Thus G1–G3 kernel-build PASS at 3dc8885; their axiom audit remains pending because MatrixPairing failed to elaborate. This patch unfolds Matrix.of in pairing_vecMulVec and uses the verified Mathlib statement Matrix.posSemidef_iff_dotProduct_mulVec.mpr rather than a namespace-mismatched helper. No proof assumptions or mathematical statements are changed. G4/G5 remain OPEN until the next build.

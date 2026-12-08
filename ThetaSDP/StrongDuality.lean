@@ -46,7 +46,7 @@ theorem psd_of_nonneg_on_trace_one {A : Matrix V V ℝ} (hA : A.IsHermitian)
     (h : ∀ X : Matrix V V ℝ, X.PosSemidef → X.trace = 1 → 0 ≤ pairing A X) :
     A.PosSemidef := by
   classical
-  apply Matrix.of_dotProduct_mulVec_nonneg hA
+  refine Matrix.posSemidef_iff_dotProduct_mulVec.mpr ⟨hA, ?_⟩
   intro v
   rw [star_trivial, ← pairing_vecMulVec]
   let R := Matrix.vecMulVec v v

@@ -58,7 +58,7 @@ theorem pairing_transpose_left (A X : Matrix V V ℝ) (hX : X.IsHermitian) :
 
 theorem pairing_vecMulVec (A : Matrix V V ℝ) (v : V → ℝ) :
     pairing A (Matrix.vecMulVec v v) = v ⬝ᵥ (A *ᵥ v) := by
-  simp only [pairing, Matrix.vecMulVec, dotProduct, Matrix.mulVec,
+  simp only [pairing, Matrix.vecMulVec, Matrix.of_apply, dotProduct, Matrix.mulVec,
     Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro i _
@@ -81,7 +81,7 @@ theorem psd_diagonal_add_of_entry_bound [DecidableEq V] {c δ : ℝ}
   have hc0 : 0 ≤ c := (mul_nonneg hδ (by positivity)).trans hc
   have hHerm : (c • (1 : Matrix V V ℝ) + Z).IsHermitian :=
     ((Matrix.PosSemidef.one : (1 : Matrix V V ℝ).PosSemidef).smul hc0).isHermitian.add hZ
-  apply Matrix.of_dotProduct_mulVec_nonneg hHerm
+  refine Matrix.posSemidef_iff_dotProduct_mulVec.mpr ⟨hHerm, ?_⟩
   intro v
   rw [star_trivial, ← pairing_vecMulVec, pairing_add_left, pairing_smul_left, pairing_one_left]
   have htrace : (Matrix.vecMulVec v v).trace = ∑ i, v i ^ 2 := by
