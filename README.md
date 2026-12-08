@@ -4,7 +4,7 @@ Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see
 
 ## Positive semidefinite completion and graph optimization · Serie de preprints
 
-**Paper I. Robust positive semidefinite completion: compatible reserves and attained duality in Lean** · Preprint 1.0.1 · [DOI](https://doi.org/10.5281/zenodo.24973117)
+**Paper I. Robust positive semidefinite completion: compatible reserves and attained duality in Lean** · Preprint 1.0.1 · [DOI](https://doi.org/10.5281/zenodo.24973117) · [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean)
 
 | Work / Obra | English | Español |
 |---|---|---|
