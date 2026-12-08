@@ -132,3 +132,7 @@ First extension CI run 48059408005 reached the new modules, with elaboration err
 ## Max-Cut application (OPEN mechanically)
 
 MaxCut.lean defines the elliptope and diagonal rows. Compactness follows by scaling its matrices to trace one. The identity is positive definite and feasible. The new diagonal-duality theorem calls attained_matrix_slater, yielding an attained optimizer and a diagonal PSD certificate; the Goemans--Williamson objective is one quarter of the weighted graph Laplacian. No new separation proof is used. This adds three axiom queries (33 total). Candidate sources only until CI. Formal identification with the sign-vector cut objective and the standard approximation guarantee are not yet claimed.
+
+## Second extension CI
+
+Run 48060068044 compiled ConicSlater and QuantitativeSupport after the preceding fixes. MatrixSlater was blocked only by the elementwise norm coercion from the symmetric submodule. The scalar-margin lemma and the remaining proof bodies elaborated, but a successful full module build is required. This patch makes the subtype coercion explicit. Max-Cut candidate is in the same branch. The full 33-query audit has not yet run successfully.

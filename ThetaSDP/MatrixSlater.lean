@@ -115,7 +115,10 @@ theorem posDef_mem_symmetricPSD_interior [Nonempty V] (X : symmetricSpace V)
   let Z : Matrix V V ℝ := (Y : Matrix V V ℝ) - (X : Matrix V V ℝ)
   have hzH : Z.IsHermitian := (mem_symmetricSpace_iff Z).mp ((symmetricSpace V).sub_mem Y.property X.property)
   have hnorm : ‖Z‖ < ε := by
-    simpa only [Metric.mem_ball,dist_eq_norm] using hY
+    have h := (Metric.mem_ball.mp hY)
+    rw [dist_eq_norm] at h
+    change ‖((Y-X : symmetricSpace V) : Matrix V V ℝ)‖ < ε at h
+    exact h
   have hbound (i j : V) : |Z i j| ≤ ε := by
     have h := Matrix.norm_apply_le_norm Z (i := i) (j := j)
     rw [Real.norm_eq_abs] at h
