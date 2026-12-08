@@ -20,8 +20,8 @@ def crossGraph (P J : Type*) : SimpleGraph (P ⊕ J) where
     | Sum.inl _, Sum.inr _ => True
     | Sum.inr _, Sum.inl _ => True
     | _,_ => False
-  symm := by rintro (i|i) (j|j) <;> simp
-  loopless := by rintro (i|i) <;> simp
+  symm := ⟨by rintro (i|i) (j|j) <;> simp⟩
+  loopless := ⟨by rintro (i|i) <;> simp⟩
 
 /-- Reserve a common diagonal for every complete bipartite cross block. -/
 theorem bipartite_reserved_upper :
@@ -137,7 +137,9 @@ theorem twoHub_reserved_lower (d : Bool⊕J → ℝ)
   let H : ℝ := d (Sum.inl false)+d (Sum.inl true)
   let L : ℝ := ∑ j : J,d (Sum.inr j)
   let c := 4*Real.sqrt m
-  have hm' : 2≤m := by exact_mod_cast hm
+  have hm' : 2≤m := by
+    dsimp [m]
+    exact_mod_cast hm
   have hpair (j k : J) (hne : j≠k) :
       c≤H+(m/2)*(d (Sum.inr j)+d (Sum.inr k)) := by
     let r : Bool×J → ℝ := fun p => if p.1 && decide (p.2=k) then -1 else 1
@@ -156,7 +158,7 @@ theorem twoHub_reserved_lower (d : Bool⊕J → ℝ)
       (fun k hk => hpair j k (Ne.symm (Finset.mem_erase.mp hk).1))
     have hcard : ((Finset.univ.erase j).card:ℝ)=m-1 := by
       rw [Finset.card_erase_of_mem (Finset.mem_univ j),Finset.card_univ,Nat.cast_sub (by omega : 1≤Fintype.card J)]
-      rfl
+      simp [m]
     have hsum : (∑ k∈Finset.univ.erase j,d (Sum.inr k))=L-d (Sum.inr j) := by
       have hh := Finset.sum_erase_add (Finset.univ : Finset J)
         (fun k => d (Sum.inr k)) (Finset.mem_univ j)
@@ -192,7 +194,9 @@ theorem twoHub_reserved_exact (B : ℝ) (hm : 2≤Fintype.card J) :
     rwa [hd] at h'
   · intro hB
     obtain ⟨d,hd,hcomp⟩ := bipartite_reserved_upper (P:=Bool) (J:=J)
-    have hd' : (∑ i,d i)=4*Real.sqrt (Fintype.card J:ℝ) := by simpa using hd
+    have hd' : (∑ i,d i)=4*Real.sqrt (Fintype.card J:ℝ) := by
+      norm_num at hd ⊢
+      exact hd
     let a := B-∑ i,d i
     have ha : 0≤a := by rw [show a=B-∑ i,d i from rfl,hd']; linarith
     let e : Bool⊕J → ℝ := fun i => if i=Sum.inl false then a else 0

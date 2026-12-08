@@ -262,3 +262,5 @@ General indexed compatible stars give B_res(K_p,q)<=2p sqrt(q) directly. For two
 Existence of a balanced sign partition follows from Finset.exists_subset_card_eq. The exact adaptive budget is then unconditional. The sum-of-squares comparison gives equality with 4 sqrt(m) iff m is even, and strict inequality iff odd. Combined with twoHub_reserved_exact this proves the gap for all m>=2 once the build passes. Five added queries, target 137.
 
 CI 48084805391 built the forest and exact sign pattern modules. TwoHubAdaptive had two trivial sign-normalization errors, now corrected with simp/norm_num. The full audit includes the reserved two-hub lower bound and exact parity comparison (137 target).
+
+CI 48085526760 built both the exact sign-pattern and adaptive modules. BipartiteReserves reached the two-hub pair averaging; the reported errors were the new Std.Symm/Std.Irrefl structure fields, a local cardinality abbreviation, the cast of one, and 2*2 normalization. Corrected. Full 137-query CI pending.
