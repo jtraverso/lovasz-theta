@@ -46,25 +46,9 @@ theorem psd_pairing_nonneg {V : Type*} [Fintype V] (A X : Matrix V V ℝ)
     (hA : A.PosSemidef) (hX : X.PosSemidef) :
     0 ≤ ∑ j, ∑ k, A j k * X j k := by
   classical
-  obtain ⟨M, hM⟩ := CStarAlgebra.nonneg_iff_eq_star_mul_self.mp hX.nonneg
-  have he (j k : V) : X j k = ∑ l, M l j * M l k := by
-    rw [hM]
-    simp [Matrix.mul_apply]
-  have hrow (l : V) : 0 ≤ ∑ j, ∑ k, M l j * A j k * M l k := by
-    have h := hA.2 (M l)
-    simp only [star_trivial, dotProduct, mulVec, Finset.mul_sum] at h
-    convert h using 2 with j _ k _
-    ring
-  have hsum : ∑ j, ∑ k, A j k * X j k = ∑ l, ∑ j, ∑ k, M l j * A j k * M l k := by
-    simp_rw [he, Finset.mul_sum]
-    rw [Finset.sum_comm]
-    refine Finset.sum_congr rfl fun j _ => ?_
-    rw [Finset.sum_comm]
-    refine Finset.sum_congr rfl fun k _ => ?_
-    refine Finset.sum_congr rfl fun l _ => ?_
-    ring
-  rw [hsum]
-  exact Finset.sum_nonneg fun l _ => hrow l
+  -- Schur product theorem: the Hadamard product of PSD matrices is PSD, and the sum of
+  -- the entries of a PSD matrix is `1ᵀ M 1 ≥ 0`.
+  exact ThetaSDP.objective_nonneg (hA.hadamard hX)
 
 /-- Weak duality for the matrix program of Theorem 1.1. -/
 theorem weak_duality {V I : Type*} [Fintype V] [Fintype I]
@@ -128,7 +112,8 @@ theorem attained_sdp_duality
   rw [hset] at hval
   refine ⟨⟨y, hy, hval.symm⟩, ?_⟩
   rintro v ⟨y', hy', rfl⟩
-  apply csSup_le ⟨_, X₀, hX₀.posSemidef, hX₀b, rfl⟩
+  have hne : S.Nonempty := ⟨_, X₀, hX₀.posSemidef, hX₀b, rfl⟩
+  refine csSup_le hne ?_
   rintro t ⟨X, hX, hXb, rfl⟩
   exact Aux.weak_duality C D b X hX hXb y' hy'
 
@@ -154,9 +139,8 @@ theorem attained_sdp_duality_of_isCompact
       exact ⟨X, ⟨hX, hXb⟩, rfl⟩
     · rintro ⟨X, ⟨hX, hXb⟩, rfl⟩
       exact ⟨X, hX, hXb, rfl⟩
-  have hcont : Continuous (fun X : Matrix V V ℝ => ∑ j, ∑ k, C j k * X j k) :=
-    continuous_finset_sum _ fun j _ => continuous_finset_sum _ fun k _ =>
-      continuous_const.mul ((continuous_apply k).comp (continuous_apply j))
+  have hcont : Continuous (fun X : Matrix V V ℝ => ∑ j, ∑ k, C j k * X j k) := by
+    fun_prop
   have hScpt : IsCompact S := hS ▸ hcpt.image hcont
   have hne : S.Nonempty := ⟨_, X₀, hX₀.posSemidef, hX₀b, rfl⟩
   refine ⟨sSup S, ⟨hScpt.sSup_mem hne, fun t ht => le_csSup hScpt.bddAbove ht⟩, ?_⟩
