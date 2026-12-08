@@ -140,7 +140,8 @@ theorem completeSplit_negative_trace_lower
   have hH : A=H-k*(k-1) := by
     rw [hsum]
     simp_rw [hrow,Finset.sum_sub_distrib,Finset.sum_const,nsmul_eq_mul,Finset.card_univ]
-    rfl
+    dsimp [k,H]
+    ring
   have hleaf (j : J) : k^2≤A*X (Sum.inr j) (Sum.inr j) := by
     have hc := Finset.sum_mul_sq_le_sq_mul_sq (Finset.univ : Finset (P⊕J))
       z (fun a => M a (Sum.inr j))
@@ -205,6 +206,7 @@ theorem completeSplit_reserved_upper [Nonempty P] :
   have he' : (∑ i,e i)=k*(k-1) := by
     rw [Fintype.sum_sum_type]
     simp [e,k,Finset.sum_const,nsmul_eq_mul]
+    <;> ring
   refine ⟨fun i => d i+e i,?_,?_⟩
   · rw [Finset.sum_add_distrib,hd',he']
     change 2*k*Real.sqrt (Fintype.card J:ℝ)+k*(k-1)=_
@@ -279,6 +281,8 @@ theorem completeSplit_reserved_upper [Nonempty P] :
       have hne := he.ne
       change A i j+(Matrix.diagonal e+Z) i j=T i j
       rw [hAe i j he]
+      change (∑ p, if i=Sum.inl p then R p j else if j=Sum.inl p then R p i else 0)+
+        ((Matrix.diagonal e) i j+Z i j)=T i j
       cases i with
       | inl i =>
         cases j with
