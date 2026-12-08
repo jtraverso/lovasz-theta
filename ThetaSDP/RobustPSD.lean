@@ -18,11 +18,19 @@ variable {V : Type*} [Fintype V] [DecidableEq V]
 
 /-- The lower envelope is the worst case for PSD of a diagonally centered
 symmetric interval matrix. This equivalence includes equality at the radius. -/
-theorem robust_diagonal_psd_iff (c : ℝ) (W : Matrix V V ℝ)
+theorem pairing_diagonal_left (d : V → ℝ) (X : Matrix V V ℝ) :
+    pairing (Matrix.diagonal d) X = ∑ i, d i * X i i := by
+  classical
+  unfold pairing
+  apply Finset.sum_congr rfl
+  intro i _
+  simp [Matrix.diagonal_apply]
+
+theorem robust_diagonal_center_psd_iff (d : V → ℝ) (W : Matrix V V ℝ)
     (hW : W.IsHermitian) (hn : ∀ i j, 0 ≤ W i j) :
     (∀ Z : Matrix V V ℝ, Z.IsHermitian → (∀ i j, |Z i j| ≤ W i j) →
-      (c • (1 : Matrix V V ℝ) + Z).PosSemidef) ↔
-    (c • (1 : Matrix V V ℝ) - W).PosSemidef := by
+      (Matrix.diagonal d + Z).PosSemidef) ↔
+    (Matrix.diagonal d - W).PosSemidef := by
   classical
   constructor
   · intro h
@@ -36,27 +44,30 @@ theorem robust_diagonal_psd_iff (c : ℝ) (W : Matrix V V ℝ)
       rw [abs_neg, abs_of_nonneg (hn i j)]
     simpa [sub_eq_add_neg] using h (-W) hneg hbound
   · intro h Z hZ hbound
-    have hHerm : (c • (1 : Matrix V V ℝ) + Z).IsHermitian := by
+    have hHerm : (Matrix.diagonal d + Z).IsHermitian := by
       apply Matrix.IsHermitian.ext
       intro i j
       rw [star_trivial]
-      change c * (1 : Matrix V V ℝ) j i + Z j i =
-        c * (1 : Matrix V V ℝ) i j + Z i j
       have he : Z j i = Z i j := by simpa using hZ.apply i j
-      rw [he]
-      by_cases hij : i = j
+      by_cases hij : i=j
       · subst j
         rfl
-      · simp [Matrix.one_apply, hij, Ne.symm hij]
+      · simp [Matrix.diagonal_apply,hij,Ne.symm hij,he]
     refine Matrix.posSemidef_iff_dotProduct_mulVec.mpr ⟨hHerm, ?_⟩
     intro v
     let a : V → ℝ := fun i => |v i|
     have hq := h.dotProduct_mulVec_nonneg a
-    rw [star_trivial, ← pairing_vecMulVec, pairing_sub_left, pairing_smul_left,
-      pairing_one_left, trace_vecMulVec] at hq
-    have hsquare : (∑ i : V, a i ^ 2) = ∑ i : V, v i ^ 2 := by
-      simp [a, sq_abs]
-    rw [hsquare] at hq
+    rw [star_trivial, ← pairing_vecMulVec, pairing_sub_left] at hq
+    have hdiag : pairing (Matrix.diagonal d) (Matrix.vecMulVec a a) =
+        pairing (Matrix.diagonal d) (Matrix.vecMulVec v v) := by
+      rw [pairing_diagonal_left, pairing_diagonal_left]
+      apply Finset.sum_congr rfl
+      intro i _
+      simp only [Matrix.vecMulVec, Matrix.of_apply]
+      have ha : a i*a i = v i*v i := by
+        simpa [a,pow_two] using sq_abs (v i)
+      rw [ha]
+    rw [hdiag] at hq
     have hterm (i j : V) : -(W i j * (a i * a j)) ≤ Z i j * (v i * v j) := by
       have hh := mul_le_mul_of_nonneg_right (hbound i j) (abs_nonneg (v i * v j))
       rw [abs_mul] at hh
@@ -69,9 +80,19 @@ theorem robust_diagonal_psd_iff (c : ℝ) (W : Matrix V V ℝ)
         (fun j _ => hterm i j))
     have hsum' : -pairing W (Matrix.vecMulVec a a) ≤ pairing Z (Matrix.vecMulVec v v) := by
       simpa [pairing, Matrix.vecMulVec, Finset.sum_neg_distrib] using hsum
-    rw [star_trivial, ← pairing_vecMulVec, pairing_add_left, pairing_smul_left,
-      pairing_one_left, trace_vecMulVec]
+    rw [star_trivial, ← pairing_vecMulVec, pairing_add_left]
     linarith only [hq, hsum']
+
+/-- Scalar specialization of the general diagonal-center criterion. -/
+theorem robust_diagonal_psd_iff (c : ℝ) (W : Matrix V V ℝ)
+    (hW : W.IsHermitian) (hn : ∀ i j, 0 ≤ W i j) :
+    (∀ Z : Matrix V V ℝ, Z.IsHermitian → (∀ i j, |Z i j| ≤ W i j) →
+      (c • (1 : Matrix V V ℝ) + Z).PosSemidef) ↔
+    (c • (1 : Matrix V V ℝ) - W).PosSemidef := by
+  have hd : Matrix.diagonal (fun _ : V => c) = c • (1 : Matrix V V ℝ) := by
+    ext i j
+    by_cases hij : i=j <;> simp [Matrix.diagonal_apply,Matrix.one_apply,hij]
+  simpa only [hd] using robust_diagonal_center_psd_iff (fun _ : V => c) W hW hn
 
 /-- Nonnegative graph-supported envelope, including the zero diagonal. -/
 def adjacencyEnvelope (G : SimpleGraph V) (δ : ℝ) : Matrix V V ℝ := by

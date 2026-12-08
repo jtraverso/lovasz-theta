@@ -16,6 +16,8 @@ public import ThetaSDP.GraphSlater
 public import ThetaSDP.SpectralRadius
 public import ThetaSDP.ElementaryBounds
 public import ThetaSDP.RelaxedSlater
+public import ThetaSDP.OptimizedBoxes
+public import ThetaSDP.GeometricBounds
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -91,3 +93,15 @@ public import ThetaSDP.RelaxedSlater
 #print axioms ThetaSDP.conic_slater_dual_sup
 #print axioms ThetaSDP.conic_slater_dual_bddAbove
 #print axioms ThetaSDP.attained_matrix_slater_bddAbove
+
+#print axioms ThetaSDP.robust_diagonal_center_psd_iff
+#print axioms ThetaSDP.weighted_laplacian_psd
+#print axioms ThetaSDP.weighted_diagonal_box_budget_iff
+#print axioms ThetaSDP.diagonal_center_eq_rows_of_full_budget
+#print axioms ThetaSDP.graph_adaptive_box_iff
+#print axioms ThetaSDP.graph_adaptive_sharp_radius
+#print axioms ThetaSDP.scalar_radius_le_adaptive_radius
+#print axioms ThetaSDP.psd_entry_sq_le_diag_product
+#print axioms ThetaSDP.psd_abs_entry_le_diag_geom
+#print axioms ThetaSDP.diag_geom_le_diag_mean
+#print axioms ThetaSDP.edge_dual_abs_entry_geometric
