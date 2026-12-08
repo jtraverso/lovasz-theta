@@ -1277,11 +1277,11 @@ The library also retains the original graph-specific separation proof. It uses t
 
 The clique completion argument in Corollary 11.1a is also checked directly by `psd_pivot_residual`, `sparse_psd_pairing_of_cliques` and `partial_completion_of_cliques`, and the weighted and unit-box reserve conclusions are `elimination_weighted_reserve` and `elimination_reserved_iff_adaptive`. These statements use the induced-subgraph simplicial elimination property. The adapter `simplicialElimination_of_order` checks the perfect-elimination-order version, and `split_simplicialElimination` checks the split hypothesis directly. The classical equivalence between chordality and perfect elimination is proved independently in the registered graph-class formalization [26]; it is not imported into the present build, since the two libraries use different Lean toolchains. The strictly positive trace formulation suffices for positive budgets; the zero envelope or edgeless case follows directly.
 
-The matrix equivalence and reciprocal clique constraints of Proposition 11.1b are checked by `diagonal_sub_ones_psd_iff` and `elimination_reserved_diagonal_iff_reciprocals`. The scalar elimination in the split program is proved in the text; it is not counted in this certified revision. The complete-split result uses the matching lower and upper certificates `completeSplit_negative_trace_lower` and `completeSplit_reserved_upper`.
+The matrix equivalence and reciprocal clique constraints of Proposition 11.1b are checked by `diagonal_sub_ones_psd_iff` and `elimination_reserved_diagonal_iff_reciprocals`. The coordinate change and scalar elimination in the split program are checked by `reciprocal_diagonal_change` and `split_profile_leaf_minimum`; the maximal-clique enumeration for a split partition is given in the text. The complete-split result uses the matching lower and upper certificates `completeSplit_negative_trace_lower` and `completeSplit_reserved_upper`.
 
 Table A.1 records the scope of the Lean verification. The full general matrix-norm and cone-inclusion identities, the strengthened partial Hadamard criterion and arithmetic obstruction of Section 11.3, the cycle formula in Section 11.4, and the auxiliary optimization and minimum-existence consequences are developed mathematically in the text rather than independently audited Lean declarations.
 
-Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 149 declarations checked by `ThetaSDP/Audit.lean`.
+Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 153 declarations checked by `ThetaSDP/Audit.lean`.
 
 | Statement or ingredient | Lean declarations | Axioms |
 |---|---|---|
@@ -1345,6 +1345,7 @@ Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qu
 | Completion under simplicial elimination | `partial_completion_of_cliques`, `elimination_weighted_reserve`, `simplicialElimination_of_order` | $\mathcal A_0$ |
 | Reciprocal matrix criterion and complete-split bounds | `diagonal_sub_ones_psd_iff`, `completeSplit_negative_trace_lower`, `completeSplit_reserved_upper` | $\mathcal A_0$ |
 | Elimination for split graphs and reciprocal clique budget | `split_simplicialElimination`, `elimination_reserved_iff_adaptive`, `elimination_reserved_diagonal_iff_reciprocals` | $\mathcal A_0$ |
+| Independent-side reciprocal cost and coordinate change | `reciprocal_leaf_cost_lower`, `reciprocal_leaf_cost_attained`, `split_profile_leaf_minimum`, `reciprocal_diagonal_change` | $\mathcal A_0$ |
 
 *Table A.1. Declarations and their axiom dependencies.*
 
@@ -1353,13 +1354,13 @@ To reproduce the verification with the toolchain pinned in `lean-toolchain`, run
 ~~~sh
 git clone https://github.com/jtraverso/lovasz-theta.git
 cd lovasz-theta
-git checkout 9460d59b70e47223df9cefe4007eb7cf21932eff
+git checkout 33586aeee4a7133917566e8211d2c3f6302a6051
 lake exe cache get
 lake build ThetaSDP
 lake env lean ThetaSDP/Audit.lean
 ~~~
 
-The full build and all 149 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48109226887). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
+The full build and all 153 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
 
 The strict vector coloring application of Section 4 was also used in the generalized Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9), which imports the earlier theta specialization at [revision a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary verification of the independently stated order and equality theorems. The expanded conic and matrix results in the present paper are checked by the Lean build at [10].
 
@@ -1391,7 +1392,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 9. J. P. Traverso Gianini. *Lovász's bound on the Shannon capacity*. Lean formalization, 2026. [Source](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7).
 
-10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 9460d59b70e47223df9cefe4007eb7cf21932eff](https://github.com/jtraverso/lovasz-theta/tree/9460d59b70e47223df9cefe4007eb7cf21932eff).
+10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 33586aeee4a7133917566e8211d2c3f6302a6051](https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051).
 
 11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
