@@ -23,6 +23,7 @@ theorem sparse_psd_row_sq_le (G : SimpleGraph V)
     (i : V) (hind : ∀ j k, G.Adj i j → G.Adj i k → ¬G.Adj j k) :
     (∑ j, (Y i j)^2) ≤ a^2 := by
   classical
+  letI : Nonempty V := ⟨i⟩
   let S : Matrix V V ℝ := a • 1+Y
   have hD (j : V) : S j j = a := by
     simp [S,Matrix.one_apply,hY j j G.irrefl]
@@ -54,6 +55,7 @@ theorem sparse_psd_row_sq_le (G : SimpleGraph V)
       unfold Matrix.mulVec dotProduct
       apply Finset.sum_eq_zero
       intro k _
+      change Y j k*r k=0
       by_cases hk : G.Adj i k
       · rw [hY j k (hind j k hj hk),zero_mul]
       · rw [show r k=0 from hY i k hk,mul_zero]
@@ -120,7 +122,9 @@ theorem sparse_psd_row_l1_le (G : SimpleGraph V) [DecidableRel G.Adj]
   have hle : (∑ j ∈ N,|Y i j|)^2 ≤ (G.degree i : ℝ)*a^2 := by
     calc
       _ ≤ (∑ j ∈ N,(Y i j)^2)*(G.degree i : ℝ) := hcs
-      _ ≤ _ := by rw [mul_comm (a^2)]; exact mul_le_mul_of_nonneg_right (hsub.trans hsq) (by positivity)
+      _ ≤ a^2*(G.degree i : ℝ) :=
+        mul_le_mul_of_nonneg_right (hsub.trans hsq) (by positivity)
+      _ = _ := mul_comm _ _
   have hr := Real.sq_sqrt (show 0 ≤ (G.degree i : ℝ) by positivity)
   have hn : 0 ≤ ∑ j ∈ N, |Y i j| := Finset.sum_nonneg (fun _ _ => abs_nonneg _)
   have hrn : 0 ≤ a*Real.sqrt (G.degree i : ℝ) := mul_nonneg ha (Real.sqrt_nonneg _)
