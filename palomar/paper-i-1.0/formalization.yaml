@@ -1,0 +1,196 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Robust positive semidefinite completion: compatible reserves and attained duality"
+  description: >-
+    Main theorems of Paper I (preprint 1.0.1), stated with Mathlib definitions only, over real
+    matrices indexed by a finite type. (1) Theorem 1.1: if the feasible set
+    {X PSD : <D_i, X> = b_i} of a real SDP with symmetric C and symmetric rows D_i (finitely many,
+    possibly redundant) contains a positive definite matrix and its objective <C, X> is bounded
+    above, then the dual minimum over {y : sum_i y_i D_i - C PSD} is attained and equals the
+    primal supremum (index type nonempty); with a compact feasible set the supremum is also a
+    maximum. (2) Theorem 9.1, triangle-free form: for a nonnegative edge-supported envelope W, one
+    diagonal of total mass 2 sum_i (sum_j W_ij^2)^(1/2), fixed in advance, completes every symmetric
+    request with |T_ij| <= W_ij + W_ji on the edges. (3) Theorem 10.1: for B > 0, every unit edge
+    request (symmetric, |T_ij| <= 1 on edges) has a PSD completion of trace exactly B iff
+    sum_ij |Y_ij| <= B for every edge-supported Y with I + Y PSD. (4) Theorem 10.2: for a diagonal d
+    with sum d > 0, every unit edge request has a PSD completion with diagonal d iff
+    sum over ordered edges |S_ij| <= sum_i d_i S_ii for every PSD S supported on diagonal and edges.
+    (5) Theorem 11.1: on forests, for every real B, a common diagonal of sum B exists iff every
+    unit request has a completion of trace B. (6) Corollary 11.2: the same equivalence on graphs
+    with a perfect elimination order (chordal graphs), for B > 0. (7) Proposition 11.4: on the
+    complete split graph with k >= 1 clique hubs and m independent leaves, a common diagonal of
+    sum B exists iff k(k-1) + 2k sqrt(m) <= B. (8) Theorem 11.5 on K_{2,m}: adaptive completion
+    with trace B for all requests iff 2 sqrt(2 floor(m/2)) + 2 sqrt(2 ceil(m/2)) <= B (all m >= 0);
+    common diagonal of sum B iff 4 sqrt(m) <= B (m >= 2); the adaptive value is strictly smaller
+    iff m is odd (all m >= 0).
+  authors:
+    - "Juan Pablo Traverso Gianini"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Juan Pablo Traverso Gianini"
+
+classification:
+  arxiv: ["math.OC", "math.CO"]
+  msc2020: ["15A83", "90C22", "05C50", "68V20"]
+
+repository:
+  role: "substantive-development"
+
+sources:
+  - title: "Robust positive semidefinite completion: compatible reserves and attained duality in Lean"
+    authors:
+      - "Juan Pablo Traverso Gianini"
+    id: "doi:10.5281/zenodo.24973117"
+    type: "preprint"
+    location: >-
+      Paper I, Preprint 1.0.1 (December 8, 2026): Theorem 1.1, Theorem 9.1 (triangle-free form),
+      Theorems 10.1 and 10.2, Theorem 11.1, Corollary 11.2, Proposition 11.4, Theorem 11.5
+    relationship: "formalizes"
+    note: >-
+      The author's own preprint; manuscript, formal companion and frozen Lean source on branch
+      preprint/paper-i-1.0.1 of jtraverso/lovasz-theta (tag paper-i-v1.0.1).
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+
+status:
+  scope: >-
+    Eleven compared statements. Quantitative caps and hypotheses: Theorem 1.1 assumes symmetric C
+    and D_i, a positive definite feasible matrix, a bounded-above objective (or a compact feasible
+    set for primal attainment) and a nonempty index type. Theorem 10.1 is the characterisation
+    for budgets B > 0 (the edgeless zero-budget case and the existence of the maximum in (10.2)
+    are not separately stated); Theorem 10.2 requires sum d > 0. Corollary 11.2 requires B > 0 and
+    takes a perfect elimination order (injective ord : V -> N whose later neighbours are pairwise
+    adjacent) as hypothesis; the equivalence with chordality is the classical graph-class
+    theorem, not reproved here. Proposition 11.4 is stated for the reserved budget with k >= 1
+    hubs. Theorem 11.5: the adaptive formula and the parity statement hold for all m >= 0, the
+    reserved formula for m >= 2. Theorem 9.1 is compared only in its triangle-free edge-split
+    form. Not compared: the general conic Theorem 2.3, Corollaries 4.1 and 5.1 (theta and
+    Max-Cut), Section 6-8 bounds, the weighted forms of Theorem 11.1/Corollary 11.2, Proposition
+    11.3, and the written-only results of Sections 11.3-11.4 (nuclear/max-norm identities, partial
+    Hadamard criterion, cycle formula), which are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT/Codex (OpenAI)"]
+      framework: "Codex"
+      tool_setup: >-
+        Developed the ThetaSDP library (Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+        under the direction of the author; frozen as the Paper I source at
+        jtraverso/lovasz-theta@33586aeee4a7133917566e8211d2c3f6302a6051 with 153 audited declarations.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "not tracked"
+      prompting_notes: "Prepared under the direction of the author."
+    - method: "agent"
+      models: ["Claude Opus 5.5"]
+      framework: "Claude Code (Anthropic)"
+      tool_setup: >-
+        Palomar packaging: Mathlib-only restatement of the selected theorems, thin wrappers in
+        Solution.lean (translation from ThetaSDP's symmetric subspace, weak duality, compactness,
+        padding by a multiple of the identity), checked with lake build and #print axioms.
+      cost:
+        wall_time: "about two hours"
+        spend_usd: "subscription-based"
+        hardware: "local machine"
+      prompting_notes: "Instructions from the author."
+  spend_usd: "not tracked"
+
+fidelity:
+  divergences: >-
+    Requests are symmetric real matrices T; only their edge entries matter (both orientations
+    are prescribed, as in the manuscript). Budgets are expressed as feasibility of a given B
+    rather than as minima: the adaptive budget B_ad is the least B for which every unit request has
+    a PSD completion of trace B, the reserved budget B_res the least sum of a common diagonal.
+    On K_{2,m} only the hub-leaf entries are prescribed (Bool for the hubs, J for the m leaves),
+    since hub-hub and leaf-leaf entries are free; symmetry of PSD matrices gives the reverse
+    orientation. floor(m/2) and ceil(m/2) appear as the natural-number expressions m / 2 and
+    m - m / 2. The complete split graph is any graph on P ⊕ J with the prescribed adjacency. The
+    pairing <A, X> is the entrywise sum, equal to tr(AX) for symmetric matrices.
+
+related_formalizations:
+  - id: "https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051"
+    relationship: "builds-on"
+    note: >-
+      Direct pinned dependency: the author's ThetaSDP library at the Paper I frozen source
+      (library-only root, Apache-2.0). It extends, by insertions only, the ThetaSDP pin
+      a5cacd79836e585003ecd54e814c4436cb5282cf used by jtraverso/generalized-mycielski-theta.
+  - id: "PALOMAR-2026-10-21-000003"
+    relationship: "other"
+    note: >-
+      Author's earlier registered entry in the same repository (Lovász's bound on the Shannon
+      capacity, ThetaLib); conceptual antecedent, no code imported.
+  - id: "PALOMAR-2026-10-18-000006"
+    relationship: "other"
+    note: >-
+      Author's registered chordal/split/threshold graph-class formalization (other toolchain);
+      supplies the classical equivalence between chordality and perfect elimination orders used
+      to read Corollary 11.2. Not imported.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.5 (AI agent in Claude Code, acting for the author)"
+  notes: >-
+    The agent compared each statement with Paper I 1.0.1 and its formal companion, sanity-checked
+    smallest cases (edgeless graphs, m = 0, 1 on K_{2,m}, k = 1, m = 0 and K_2 for the complete
+    split graph) and verified with lake build and #print axioms that the proofs use no sorry and
+    only propext, Classical.choice and Quot.sound. The author wrote the paper and directed the
+    work. No independent human review.
+
+alignment:
+  namespace: "RobustPSDCompletion"
+  statements:
+    - source: "Theorem 1.1 (attained semidefinite duality)"
+      lean: "RobustPSDCompletion.attained_sdp_duality"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1.1, compact feasible set (primal attainment)"
+      lean: "RobustPSDCompletion.attained_sdp_duality_of_isCompact"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 9.1 (composition of compatible reserves), triangle-free form"
+      lean: "RobustPSDCompletion.triangleFree_compatible_reserve"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 10.1 (adaptive budget)"
+      lean: "RobustPSDCompletion.adaptive_budget_iff_sparse_l1"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 10.2 (reserved diagonal)"
+      lean: "RobustPSDCompletion.reserved_diagonal_iff_sparse_psd"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 11.1 (weighted forests), B_res = B_ad"
+      lean: "RobustPSDCompletion.forest_reserved_iff_adaptive"
+      module: "Challenge"
+      status: "proved"
+    - source: "Corollary 11.2 (chordal graphs), B_res = B_ad"
+      lean: "RobustPSDCompletion.chordal_reserved_iff_adaptive"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 11.4 (complete-split budget), k >= 1"
+      lean: "RobustPSDCompletion.completeSplit_reserved_budget"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 11.5, adaptive budget of K_{2,m}"
+      lean: "RobustPSDCompletion.twoHub_adaptive_budget"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 11.5, reserved budget of K_{2,m} (m >= 2)"
+      lean: "RobustPSDCompletion.twoHub_reserved_budget"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 11.5, strict gap iff m odd"
+      lean: "RobustPSDCompletion.twoHub_gap_iff_odd"
+      module: "Challenge"
+      status: "proved"
+
+acknowledgements: >-
+  Mathlib and the Lean community.

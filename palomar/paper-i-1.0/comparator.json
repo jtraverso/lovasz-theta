@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RobustPSDCompletion.attained_sdp_duality",
+    "RobustPSDCompletion.attained_sdp_duality_of_isCompact",
+    "RobustPSDCompletion.triangleFree_compatible_reserve",
+    "RobustPSDCompletion.adaptive_budget_iff_sparse_l1",
+    "RobustPSDCompletion.reserved_diagonal_iff_sparse_psd",
+    "RobustPSDCompletion.forest_reserved_iff_adaptive",
+    "RobustPSDCompletion.chordal_reserved_iff_adaptive",
+    "RobustPSDCompletion.completeSplit_reserved_budget",
+    "RobustPSDCompletion.twoHub_adaptive_budget",
+    "RobustPSDCompletion.twoHub_reserved_budget",
+    "RobustPSDCompletion.twoHub_gap_iff_odd"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
