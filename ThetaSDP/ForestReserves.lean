@@ -38,7 +38,8 @@ theorem bridge_cut_sign (G : SimpleGraph V) (e : Sym2 V) (hb : G.IsBridge e) :
       ⟨fun h => h.trans ha.reachable,fun h => h.trans ha.symm.reachable⟩
     by_cases hi : H.Reachable u i
     · simp [f,hi,hreach.mp hi]
-    · simp [f,hi,fun h => hi (hreach.mpr h)]
+    · have hj : ¬H.Reachable u j := fun h => hi (hreach.mpr h)
+      simp [f,hi,hj]
 
 /-- The bridge cut can realize any one correlation in [-1,1] while
 leaving every other prescribed edge equal to one. -/
@@ -70,7 +71,9 @@ theorem psd_entry_product {P : Type*} (s : Finset P) (X : P → Matrix V V ℝ)
   classical
   induction s using Finset.induction_on with
   | empty =>
-      simpa [allOnes] using (posSemidef_allOnes : (allOnes : Matrix V V ℝ).PosSemidef)
+      simp only [Finset.prod_empty]
+      change (allOnes : Matrix V V ℝ).PosSemidef
+      exact posSemidef_allOnes
   | @insert p s hp ih =>
       have h1 := h p (Finset.mem_insert_self _ _)
       have h2 := ih (fun q hq => h q (Finset.mem_insert_of_mem hq))

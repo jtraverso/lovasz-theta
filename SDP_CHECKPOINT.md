@@ -244,3 +244,5 @@ Use bridge-cut sign functions, then PSD convex combinations of two rank-one corr
 ## Two-hub exact sign patterns (OPEN)
 
 For normalized sign patterns on Bool ⊕ J, the exact trace cost is 2 sqrt(2k)+2 sqrt(2l), where k,l count the two leaf types. Lower bound via Gram factorization of any PSD completion, Cauchy--Schwarz on sum and difference of hub columns, and AM--GM. Upper bound via two explicit rank-one patches with independent supports in the type coordinates, including empty types. Five additional declarations, 121 target. Robust maximization over sign patterns and common-diagonal optimality remain separate steps.
+
+Fixed diagonal polarity passed at 3e3164df7612d6d31c674400db4d38144aa2b032 (110 queries, run 48082856386). Forest build 48083560781 reported two errors, both repaired by an explicit nonreachability hypothesis and a definitional change for the all-ones empty product. Two-hub exact sign patterns have been added, so next full audit target 121.
