@@ -38,7 +38,7 @@ theorem diagonal_box_reserve_budget_iff [Nonempty V]
     · simp [Matrix.diagonal_apply,he]
   constructor
   · rintro ⟨d,hd,h⟩
-    have he : (∑ i : V,d i-r i)=B-∑ i,r i := by
+    have he : (∑ i : V, (d i - r i)) = B - (∑ i,r i) := by
       rw [Finset.sum_sub_distrib,hd]
     have hb := (weighted_diagonal_box_budget_iff W hW hn (B-∑ i,r i)).mp
       ⟨fun i => d i-r i,he,fun Z hZ hZb => by
@@ -50,7 +50,7 @@ theorem diagonal_box_reserve_budget_iff [Nonempty V]
     obtain ⟨d,hd,hbox⟩ := (weighted_diagonal_box_budget_iff W hW hn _).mpr h'
     let e : V → ℝ := fun i => d i+r i
     refine ⟨e,?_,?_⟩
-    · change (∑ i : V,d i+r i)=B
+    · change (∑ i : V, (d i + r i)) = B
       rw [Finset.sum_add_distrib,hd]
       ring
     · intro Z hZ hZb
