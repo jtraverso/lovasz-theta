@@ -14,6 +14,7 @@ public import ThetaSDP.MaxCut
 public import ThetaSDP.QuantitativeEdge
 public import ThetaSDP.GraphSlater
 public import ThetaSDP.SpectralRadius
+public import ThetaSDP.ElementaryBounds
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -69,3 +70,16 @@ public import ThetaSDP.SpectralRadius
 #print axioms ThetaSDP.edge_box_psd_iff_spectralRadius
 #print axioms ThetaSDP.edge_box_sharp_radius
 #print axioms ThetaSDP.exists_theta_dual_spectral_bound
+
+#print axioms ThetaSDP.psd_abs_entry_le_diag_mean
+#print axioms ThetaSDP.edge_dual_abs_entry_le
+#print axioms ThetaSDP.edgeCorrection_psd_of_global_lower
+#print axioms ThetaSDP.edgeCorrection_abs_le_of_global_lower
+#print axioms ThetaSDP.supported_l1_le_edge_count
+#print axioms ThetaSDP.edge_dual_l1_bound_global_elementary
+#print axioms ThetaSDP.theta_dual_l1_edge_count
+#print axioms ThetaSDP.exists_theta_dual_edge_count_bound
+#print axioms ThetaSDP.twice_edges_le_card_spectralRadius
+#print axioms ThetaSDP.regular_of_twice_edges_eq_card_spectralRadius
+#print axioms ThetaSDP.global_elementary_le_spectral
+#print axioms ThetaSDP.edge_dual_l1_bound_local
