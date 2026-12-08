@@ -13,6 +13,8 @@ open scoped BigOperators MatrixOrder
 
 namespace ThetaSDP
 
+attribute [local instance] Classical.propDecidable
+
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
 /-- The projection retains only the ordered edge coordinates. -/
@@ -29,7 +31,7 @@ theorem completionEdgeMask_continuous (G : SimpleGraph V) :
   intro j
   by_cases he : G.Adj i j
   · simpa [completionEdgeMask,he] using (continuous_id.matrix_elem i j)
-  · simp [completionEdgeMask,he]
+  · simpa [completionEdgeMask,he] using (continuous_const : Continuous (fun _ : Matrix V V ℝ => (0 : ℝ)))
 
 /-- The trace-one projection is compact and convex, including all
 nonedge and diagonal zero coordinates. -/
@@ -141,7 +143,10 @@ theorem free_completion_budget_iff_sparse_l1 [Nonempty V]
         ring
       have hS (i j : V) (he : ¬G.Adj i j) : D i j=0 := by
         have he' : ¬G.Adj j i := fun h => he h.symm
-        simp [D,C,he,he']
+        change (1/2 : ℝ)*(C i j+C j i)=0
+        have hci : C i j=0 := if_neg he
+        have hcj : C j i=0 := if_neg he'
+        rw [hci,hcj,add_zero,mul_zero]
       have hHerm : (u • (1 : Matrix V V ℝ)-D).IsHermitian := by
         apply Matrix.IsHermitian.ext
         intro i j
