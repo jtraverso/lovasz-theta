@@ -1,0 +1,33 @@
+name: Render ThetaSDP research note draft
+on:
+  push:
+    branches: [sdp-research-note]
+    paths: ['preprints/THETA-SDP/**', '.github/workflows/theta-note-render.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Install manuscript render dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-extra texlive-lang-spanish lmodern texlive-fonts-recommended poppler-utils
+      - name: Render bilingual source
+        run: python3 preprints/THETA-SDP/03_reproducibility/build_note.py
+      - name: Inspect render metadata
+        run: |
+          for f in preprints/THETA-SDP/01_manuscript/*.pdf; do pdfinfo "$f"; done
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: theta-sdp-note-draft-0.1
+          path: |
+            preprints/THETA-SDP/01_manuscript/*.md
+            preprints/THETA-SDP/01_manuscript/*.tex
+            preprints/THETA-SDP/01_manuscript/*.pdf
+            preprints/THETA-SDP/03_reproducibility/
+            preprints/THETA-SDP/04_integrity/
+            preprints/THETA-SDP/05_formalization/

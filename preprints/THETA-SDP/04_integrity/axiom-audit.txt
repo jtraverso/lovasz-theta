@@ -1,0 +1,26 @@
+Source: b59078552224526c06b5d43229495ab8034ca3c4
+Run: https://github.com/jtraverso/lovasz-theta/actions/runs/48048401286
+Lean: v4.36.0
+Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+
+'ThetaSDP.entry_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.feasible_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.exists_theta_maximizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.theta_le_of_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.support_positive_objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.psd_diagonal_add_of_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.box_mem_hypograph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.exists_edge_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.psd_of_nonneg_on_trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.exists_dual_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.posSemidef_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.objective_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.theta_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.exists_matrixOpt_maximizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.exists_weighted_edge_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.matrixOpt_le_of_dual_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.exists_matrix_dual_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.matrixOpt_isLeast_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.matrixOpt_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.robust_diagonal_psd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaSDP.edge_box_psd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
