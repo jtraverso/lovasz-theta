@@ -23,6 +23,7 @@ public import ThetaSDP.CoverBounds
 public import ThetaSDP.ReserveCompletion
 public import ThetaSDP.CompatibleReserves
 public import ThetaSDP.SplitBounds
+public import ThetaSDP.IndexedReserves
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -140,3 +141,6 @@ public import ThetaSDP.SplitBounds
 #print axioms ThetaSDP.compatible_split_dual_l1
 #print axioms ThetaSDP.triangleFree_split_dual_l1
 #print axioms ThetaSDP.theta_dual_l1_star_split
+
+#print axioms ThetaSDP.indexed_star_reserve_compose
+#print axioms ThetaSDP.fractional_cover_to_star_split
