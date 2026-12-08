@@ -64,8 +64,21 @@ theorem compatible_split_dual_l1 (G : SimpleGraph V)
     (hp : (a • (1 : Matrix V V ℝ)+Y).PosSemidef)
     (hY : ∀ i j, ¬G.Adj i j → Y i j=0) :
     (∑ i,∑ j,|Y i j|)≤2*a*(∑ i,Real.sqrt (∑ j,(W i j)^2)) := by
-  have hYH : Y.IsHermitian := edgeCorrection_hermitian 0 Y a
-    Matrix.isHermitian_zero (by simpa using hp)
+  have hYH : Y.IsHermitian := by
+    apply Matrix.IsHermitian.ext
+    intro i j
+    rw [star_trivial]
+    have h := hp.isHermitian.apply i j
+    rw [star_trivial] at h
+    change a*(1 : Matrix V V ℝ) j i+Y j i =
+      a*(1 : Matrix V V ℝ) i j+Y i j at h
+    have hI : (1 : Matrix V V ℝ) j i=(1 : Matrix V V ℝ) i j := by
+      by_cases hij : i=j
+      · subst j
+        rfl
+      · simp [Matrix.one_apply,hij,Ne.symm hij]
+    rw [hI] at h
+    linarith
   obtain ⟨d,hd,hcomp⟩ := compatible_star_box_completion G W hW hdiag hcompat
   have hc : ∀ T : Matrix V V ℝ, T.IsHermitian →
       (∀ i j, G.Adj i j → |T i j|≤1) →
