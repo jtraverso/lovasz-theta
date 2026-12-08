@@ -250,3 +250,5 @@ Fixed diagonal polarity passed at 3e3164df7612d6d31c674400db4d38144aa2b032 (110 
 ## Adaptive two-hub budget (OPEN)
 
 Use mathlib convexHull_pi / mem_convexHull_pi to pass from sign corners to the full real unit box. Sign switching normalizes the first hub row without changing trace. The exact integer balanced bound is derived from k*l<=floor(m/2)*ceil(m/2), with a supplied balanced partition yielding the reverse inequality. Seven declarations, 128 target. Fin m balanced partition existence and common-diagonal lower bound are next.
+
+CI 48084195665 built ForestReserves; TwoHubPatterns failed only on sum/multiplication normalization and an unavailable Bool-univ lemma. The repairs expand the multiplication before simplification and use a decidable explicit enumeration of Bool. Combined audit pending.

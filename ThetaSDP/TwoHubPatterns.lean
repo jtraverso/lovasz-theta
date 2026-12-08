@@ -105,10 +105,14 @@ theorem twoHub_pattern_trace_lower (s : J → Bool) (X : Matrix (Bool ⊕ J) (Bo
     exact hq
   have hp' : 4*((plusLeaves s).card:ℝ)≤A*Lp := by
     have h := Finset.sum_le_sum (s:=plusLeaves s) (fun j hj => hplus j hj)
-    simpa [Lp,Finset.mul_sum,mul_comm] using h
+    change 4*((plusLeaves s).card:ℝ)≤A*(∑ j∈plusLeaves s,X (Sum.inr j) (Sum.inr j))
+    rw [Finset.mul_sum]
+    simpa [mul_comm] using h
   have hm' : 4*((minusLeaves s).card:ℝ)≤D*Lm := by
     have h := Finset.sum_le_sum (s:=minusLeaves s) (fun j hj => hminus j hj)
-    simpa [Lm,Finset.mul_sum,mul_comm] using h
+    change 4*((minusLeaves s).card:ℝ)≤D*(∑ j∈minusLeaves s,X (Sum.inr j) (Sum.inr j))
+    rw [Finset.mul_sum]
+    simpa [mul_comm] using h
   have hleaves : Lp+Lm=∑ j : J,X (Sum.inr j) (Sum.inr j) := by
     have h : Disjoint (plusLeaves s) (minusLeaves s) := by
       apply Finset.disjoint_left.mpr
@@ -125,7 +129,8 @@ theorem twoHub_pattern_trace_lower (s : J → Bool) (X : Matrix (Bool ⊕ J) (Bo
       ∑ j : J,X (Sum.inr j) (Sum.inr j) := by
     change (∑ i : Bool ⊕ J,X i i)=_
     rw [Fintype.sum_sum_type]
-    simp [Finset.univ_bool]
+    have hbool : (Finset.univ : Finset Bool)={false,true} := by decide
+    simp [hbool]
     <;> ring
   have ha := twice_sqrt_le_half_add A Lp ((plusLeaves s).card:ℝ) hA hpL (by positivity) hp'
   have hd := twice_sqrt_le_half_add D Lm ((minusLeaves s).card:ℝ) hD hmL (by positivity) hm'
@@ -162,7 +167,8 @@ theorem twoHub_type_patch (P : Finset J) (σ : ℝ) (hσ : σ^2=1) :
         rw [← Finset.sum_filter]
         simp
       rw [h]
-      simp [v,Finset.univ_bool,hσ]
+      have hbool : (Finset.univ : Finset Bool)={false,true} := by decide
+      simp [v,hbool,hσ]
       <;> ring
     change (a • Matrix.vecMulVec v v).trace=_
     rw [Matrix.trace_smul,smul_eq_mul,trace_vecMulVec,hv]
