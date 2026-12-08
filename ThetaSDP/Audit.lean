@@ -19,6 +19,7 @@ public import ThetaSDP.RelaxedSlater
 public import ThetaSDP.OptimizedBoxes
 public import ThetaSDP.GeometricBounds
 public import ThetaSDP.SparseBounds
+public import ThetaSDP.CoverBounds
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -111,3 +112,6 @@ public import ThetaSDP.SparseBounds
 #print axioms ThetaSDP.sparse_psd_row_l1_le
 #print axioms ThetaSDP.sparse_psd_l1_le_sqrt_degrees
 #print axioms ThetaSDP.theta_dual_l1_triangleFree
+
+#print axioms ThetaSDP.supported_symm_l1_le_fractional_cover
+#print axioms ThetaSDP.theta_dual_l1_fractional_cover
