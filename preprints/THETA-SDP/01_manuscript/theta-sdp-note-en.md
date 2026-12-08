@@ -5,13 +5,13 @@ Independent researcher, Santiago, Chile
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com)  
 ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
-**Research article · Draft 0.11 · December 8, 2026**  
+**Research article · Draft 0.12 (Preprint 1.0 review candidate) · December 8, 2026**  
 **Reserved DOI:** [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117)  
 **Repository:** https://github.com/jtraverso/lovasz-theta
 
 ## Abstract
 
-For a finite graph, consider symmetric partial matrices with prescribed edge entries in $[-1,1]$ and free nonedge entries. We compare two trace budgets for positive semidefinite (PSD) completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. Compatible star completions yield a common diagonal whose cost is a sum of Euclidean row norms, sharpening fractional vertex-cover bounds on dual certificates for the Lovász theta program. The budgets agree on chordal graphs and cycles. A reciprocal-coordinate convex program gives an exact formula on split graphs with all cross edges. For $K_{2,m}$, $m\ge2$, they differ exactly when $m$ is odd. On complete bipartite graphs the reserved budget is a scaled cone inclusion number of Nævdal and Woerdeman. For $p\ge2$ and $q\ge2^{\lceil\log_2 p\rceil}$, equality of the two budgets for $K_{p,q}$ is equivalent to the existence of a $p$ by $q$ sign matrix with orthogonal rows. The Lean development verifies the dual characterizations, compatible constructions, forest equality, completion under simplicial elimination, reciprocal clique constraints, the complete-split budget bounds, and exact two-hub separation; it also provides conic Slater duality at a finite primal supremum and its applications to theta and Max-Cut.
+For a finite graph, consider symmetric partial matrices with prescribed edge entries in $[-1,1]$ and free nonedge entries. We compare two trace budgets for positive semidefinite (PSD) completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. Compatible star completions yield a common diagonal whose cost is a sum of Euclidean row norms, sharpening fractional vertex-cover bounds on dual certificates for the Lovász theta program. The budgets agree on chordal graphs and cycles. A reciprocal-coordinate convex program gives an exact formula on split graphs with all cross edges. On $K_{2,m}$ ($m\ge2$), by contrast, the two budgets differ precisely when $m$ is odd. On complete bipartite graphs the reserved budget is a scaled cone inclusion number of Nævdal and Woerdeman. For $p\ge2$ and $q\ge2^{\lceil\log_2 p\rceil}$, equality of the two budgets for $K_{p,q}$ is equivalent to the existence of a $p$ by $q$ sign matrix with orthogonal rows. The Lean development verifies the dual characterizations, compatible constructions, forest equality, completion under simplicial elimination, reciprocal clique constraints, the complete-split budget bounds, and exact two-hub separation; it also provides conic Slater duality at a finite primal supremum and its applications to theta and Max-Cut.
 
 **2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 90C25, 05C50, 15B48, 65G40.
 
@@ -19,7 +19,7 @@ For a finite graph, consider symmetric partial matrices with prescribed edge ent
 
 ## 1. Introduction
 
-Let $G$ be a finite simple graph. Suppose a real number in $[-1,1]$ is prescribed on every edge, symmetrically, and all other entries of a matrix may be chosen to obtain a PSD completion. How much trace suffices for every such request? There are two natural versions of the question: in the adaptive problem the diagonal can depend on the requested entries, whereas in the reserved problem one diagonal must work for all requests. Denote the corresponding optimal trace budgets by $B_{\mathrm{ad}}(G)$ and $B_{\mathrm{res}}(G)$.
+Let $G$ be a finite simple graph. Suppose a real number in $[-1,1]$ is prescribed on every edge, symmetrically, and all other entries of a matrix may be chosen to obtain a positive semidefinite (PSD) completion. How much trace suffices for every such request? There are two natural versions of the question: in the adaptive problem the diagonal can depend on the requested entries, whereas in the reserved problem one diagonal must work for all requests. Denote the corresponding optimal trace budgets by $B_{\mathrm{ad}}(G)$ and $B_{\mathrm{res}}(G)$.
 
 The first main result is an exact dual expression for the adaptive budget (Theorem 10.1):
 
@@ -39,7 +39,7 @@ $$
 
 Minimizing the right side is a second-order cone program. The same allocations bound sparse PSD corrections and improve the fractional vertex-cover estimates of Section 8.
 
-Finally, the two budgets coincide for chordal graphs (Corollary 11.1a), but equality fails in general. On $K_{2,m}$, for $m\ge2$, Theorem 11.2 gives
+Finally, the two budgets coincide for chordal graphs (Corollary 11.2), but equality fails in general. On $K_{2,m}$, for $m\ge2$, Theorem 11.5 gives
 
 $$
 \begin{aligned}
@@ -59,7 +59,7 @@ We needed a formal proof of the attained certificate while studying the theta nu
 
 There is nothing specific to graphs about this last step. The trace-one program has the strictly feasible matrix $I/n$, and the Max-Cut relaxation has the strictly feasible matrix $I$. In either case, small perturbations of the equality constraints can be realized while keeping the objective bounded below. This is the usual geometric argument behind Slater's condition [2, Sections 5.2.3, 5.3.2, and 5.9.1; 11, Section 2.4]. We first isolate that argument in a conic form and then derive the matrix theorem used in both applications.
 
-All matrices below are real. For a finite nonempty index set $V$ of cardinality $n$, let $\mathbb S^V$ denote the space of symmetric matrices indexed by $V$. We use the pairing $\langle C,X\rangle=\sum_{i,j\in V}C_{ij}X_{ij}$, which agrees with $\operatorname{tr}(CX)$ on symmetric matrices. A positive semidefinite (PSD) matrix $X\succeq0$ is symmetric and satisfies $v^TXv\ge0$ for all $v$; $X\succ0$ requires strict inequality for every nonzero $v$.
+All matrices below are real. For a finite nonempty index set $V$ of cardinality $n$, let $\mathbb S^V$ denote the space of symmetric matrices indexed by $V$. We use the pairing $\langle C,X\rangle=\sum_{i,j\in V}C_{ij}X_{ij}$, which agrees with $\operatorname{tr}(CX)$ on symmetric matrices. Throughout, $X\succeq0$ means that $X$ is symmetric and $v^TXv\ge0$ for all $v$; $X\succ0$ requires strict inequality for every nonzero $v$.
 
 Let $I_0$ be a finite set of equality indices, let $D_i\in\mathbb S^V$ for $i\in I_0$, and let $C\in\mathbb S^V$. Define
 
@@ -558,7 +558,7 @@ and the triangle inequality proves (6.9). In fact, the geometric-mean estimate i
 
 $$
 |Y_{ij}|\le |C_{ij}|+\sqrt{(t-C_{ii})(t-C_{jj})}.
-\tag{6.9a}
+\tag{6.11}
 $$
 
 Both diagonal slack entries are nonnegative, so the arithmetic–geometric mean inequality compares this bound directly with (6.9).
@@ -575,7 +575,7 @@ The diagonal of this matrix is constant, equal to $t-L$, and its entries on edge
 
 $$
 2m\le n\rho(A_G),
-\tag{6.11}
+\tag{6.12}
 $$
 
 with equality if and only if the graph is regular. Consequently, when $L$ is a global lower bound, the estimate (6.10) is no worse than the estimate (6.8) at the largest radius (6.7).
@@ -588,9 +588,9 @@ $$
 =n\rho(A_G)-2m.
 $$
 
-If equality holds, a Gram factorization $P=R^TR$ gives $R\boldsymbol 1=0$, and hence $P\boldsymbol 1=0$. Therefore $A_G\boldsymbol 1=\rho(A_G)\boldsymbol 1$, which says that every vertex has the same degree. Conversely, if the common degree is $d$, then $2m=nd$ and the maximum-degree bound in Section 6.3 gives $\rho(A_G)\le d$. Equation (6.11) gives the reverse inequality. This proves the characterization.
+If equality holds, a Gram factorization $P=R^TR$ gives $R\boldsymbol 1=0$, and hence $P\boldsymbol 1=0$. Therefore $A_G\boldsymbol 1=\rho(A_G)\boldsymbol 1$, which says that every vertex has the same degree. Conversely, if the common degree is $d$, then $2m=nd$ and the maximum-degree bound in Section 6.3 gives $\rho(A_G)\le d$. Equation (6.12) gives the reverse inequality. This proves the characterization.
 
-For a graph with an edge, substitute $\delta=\delta_G$ in (6.8) to obtain $n\rho(A_G)(t-L)$. Since $t-L\ge0$, (6.11) gives the comparison. If the graph is edgeless, $Y=0$. $\square$
+For a graph with an edge, substitute $\delta=\delta_G$ in (6.8) to obtain $n\rho(A_G)(t-L)$. Since $t-L\ge0$, (6.12) gives the comparison. If the graph is edgeless, $Y=0$. $\square$
 
 **Corollary 6.7 (theta certificate bound).** Every finite nonempty graph has an attained dual certificate, and every such certificate satisfies
 
@@ -598,7 +598,7 @@ $$
 \vartheta(G)I-J+Y\succeq0,\qquad
 Y_{ij}=0\quad(ij\notin E_G),\qquad
 \|Y\|_1\le2m\vartheta(G).
-\tag{6.12}
+\tag{6.13}
 $$
 
 **Proof.** Corollary 4.1 supplies an attained certificate for $C=J$ at $t=\vartheta(G)$. For every $X\succeq0$, $\langle J,X\rangle=\boldsymbol 1^TX\boldsymbol 1\ge0$, so (6.10) applies with $L=0$. Alternatively, (6.9) gives $|Y_{ij}|\le1+\vartheta(G)-1=\vartheta(G)$ on the edges. Summing gives the same result for every optimal correction. $\square$
@@ -664,7 +664,7 @@ $$
 
 **Proof.** The negative constant array gives $S_G(u)=-\delta A_G$, and every admissible $S_G(u)$ has absolute entries bounded by $\delta A_G$. Hence the condition is exactly Theorem 7.1 with $W=\delta A_G$, $B=1$, and $r=0$. Its envelope sum is $2m\delta$. The equality formula follows from (7.3). $\square$
 
-The optimized radius is at least the scalar-center radius (6.7), by (6.11). A uniform reserve $r_i=\varepsilon/n$, with $0\le\varepsilon<1$, changes the sharp radius in this family to $(1-\varepsilon)/(2m)$. For an edgeless graph the box has no effect and every nonnegative radius is allowed.
+The optimized radius is at least the scalar-center radius (6.7), by (6.12). A uniform reserve $r_i=\varepsilon/n$, with $0\le\varepsilon<1$, changes the sharp radius in this family to $(1-\varepsilon)/(2m)$. For an edgeless graph the box has no effect and every nonnegative radius is allowed.
 
 ### 7.2. Free completion of a star
 
@@ -1020,11 +1020,11 @@ For a forest one can also minimize $\sum_i d_i$ subject to $d_i\ge0$ and $d_i d_
 
 The forest proof uses only products of elementary correlation matrices. The classical chordal completion theorem allows us to treat larger cliques as well.
 
-**Corollary 11.1a (weighted chordal graphs).** Let $G$ be chordal, and let $W$ be a symmetric nonnegative envelope on its edges. If the request $-W$ has a PSD completion $A$ with diagonal $d$, then every request $T$ with $|T_{ij}|\le W_{ij}$ on the edges has a PSD completion with that same diagonal. In particular,
+**Corollary 11.2 (weighted chordal graphs).** Let $G$ be chordal, and let $W$ be a symmetric nonnegative envelope on its edges. If the request $-W$ has a PSD completion $A$ with diagonal $d$, then every request $T$ with $|T_{ij}|\le W_{ij}$ on the edges has a PSD completion with that same diagonal. In particular,
 
 $$
 B_{\mathrm{ad}}(G)=B_{\mathrm{res}}(G).
-\tag{11.2a}
+\tag{11.3}
 $$
 
 The equality holds also for the weighted versions of the two budgets, where each edge has its own bound $W_{ij}$.
@@ -1039,21 +1039,21 @@ $$
 \min_d\left\{\sum_i d_i:
 \operatorname{diag}(d_C)-W_C\succeq0
 \text{ for every maximal clique }C\right\}.
-\tag{11.2b}
+\tag{11.4}
 $$
 
 Isolated vertices count as singleton maximal cliques. The all-negative request gives the necessary clique constraints, and the proof of the corollary gives sufficiency for every request. Thus forests, complete graphs, $k$-trees, and split graphs have no cost of reserving the diagonal in advance. On a complete graph with $n$ vertices and unit edge bounds, the common budget is $n(n-1)$: testing the all-negative request against the vector of ones gives the lower bound, and the diagonal $n-1$ realizes the full box by Theorem 6.2.
 
-**Proposition 11.1b (reciprocal clique program).** For a chordal graph with unit edge bounds, write $B(G)=B_{\mathrm{ad}}(G)=B_{\mathrm{res}}(G)$. Then
+**Proposition 11.3 (reciprocal clique program).** For a chordal graph with unit edge bounds, write $B(G)=B_{\mathrm{ad}}(G)=B_{\mathrm{res}}(G)$. Then
 
 $$
 B(G)=\min_{\substack{x_i>0\\
              \sum_{i\in C}x_i\le1\ \text{for every maximal clique }C}}
              \sum_{i\in V}\left(\frac1{x_i}-1\right).
-\tag{11.2c}
+\tag{11.5}
 $$
 
-**Proof.** For the unit envelope on a clique $C$, the matrix in (11.2b) is $\operatorname{diag}(d_i+1:i\in C)-J_C$. Its diagonal entries force $d_i\ge0$. For any positive vector $a$, weighted Cauchy–Schwarz gives
+**Proof.** For the unit envelope on a clique $C$, the matrix in (11.4) is $\operatorname{diag}(d_i+1:i\in C)-J_C$. Its diagonal entries force $d_i\ge0$. For any positive vector $a$, weighted Cauchy–Schwarz gives
 
 $$
 \left(\sum_{i\in C}z_i\right)^2
@@ -1061,7 +1061,7 @@ $$
    \left(\sum_{i\in C}a_i^{-1}\right).
 $$
 
-Consequently $\operatorname{diag}(a)-J_C\succeq0$ when $\sum_i a_i^{-1}\le1$. Conversely, testing this matrix on $z_i=a_i^{-1}$ gives $s-s^2\ge0$, where $s=\sum_i a_i^{-1}$; hence $s\le1$. With $x_i=(d_i+1)^{-1}$ this proves the equivalence of the clique constraints in (11.2b) and (11.2c). Every vertex belongs to a maximal clique, so $x_i\le1$ follows from the constraints and the inverse transformation $d_i=x_i^{-1}-1$ is nonnegative. The objective is unchanged. The minimum is attained because the original trace problem has a minimum. The objective is convex on the positive orthant and the constraints are linear. $\square$
+Consequently $\operatorname{diag}(a)-J_C\succeq0$ when $\sum_i a_i^{-1}\le1$. Conversely, testing this matrix on $z_i=a_i^{-1}$ gives $s-s^2\ge0$, where $s=\sum_i a_i^{-1}$; hence $s\le1$. With $x_i=(d_i+1)^{-1}$ this proves the equivalence of the clique constraints in (11.4) and (11.5). Every vertex belongs to a maximal clique, so $x_i\le1$ follows from the constraints and the inverse transformation $d_i=x_i^{-1}-1$ is nonnegative. The objective is unchanged. The minimum is attained because the original trace problem has a minimum. The objective is convex on the positive orthant and the constraints are linear. $\square$
 
 For a split graph with a clique $K$ and independent set $I$, write $N_K(j)=N_G(j)\cap K$. Put $s_j(x)=\sum_{i\in N_K(j)}x_i$. A clique is contained either in $K$ or in $N_K(j)\cup\{j\}$ for one $j\in I$. Thus the full reciprocal program is equivalent to
 
@@ -1079,16 +1079,16 @@ B(G)=\min_{\substack{x_i>0\ (i\in K),\ \sum_{i\in K}x_i\le1\\
  \sum_{i\in K}\left(\frac1{x_i}-1\right)
  +\sum_{j\in I}\frac{s_j(x)}{1-s_j(x)}
 \right].
-\tag{11.2d}
+\tag{11.6}
 $$
 
 This is again a convex program, since $s/(1-s)=1/(1-s)-1$ is convex for $s<1$. Vertices of $I$ with identical neighborhoods contribute the same function of the clique coordinates, and can be grouped by their neighborhood profile. This reduction has the same methodological form as the profile reduction for a different optimization problem in [24, 25].
 
-**Proposition 11.1c (complete-split budget).** For integers $k,m\ge0$, with $k+m>0$,
+**Proposition 11.4 (complete-split budget).** For integers $k,m\ge0$, with $k+m>0$,
 
 $$
 B(K_k\vee\overline K_m)=k(k-1)+2k\sqrt m.
-\tag{11.2e}
+\tag{11.7}
 $$
 
 **Proof.** If $k=0$ the graph is edgeless and the claim is immediate. If $m=0$ it follows from the complete-graph calculation above. Assume $k,m>0$ and put $t=\sum_{i\in K}x_i$. All independent vertices have the same mass $s_j(x)=t$. Cauchy–Schwarz gives $\sum_{i\in K}x_i^{-1}\ge k^2/t$, with equality for uniform clique coordinates. Thus the reduced objective becomes
@@ -1107,7 +1107,7 @@ There is also a direct pair of certificates. In any PSD completion of the all-ne
 
 The complete bipartite graph $K_{2,m}$ has two hub vertices and $m$ leaves. All hub-to-hub and leaf-to-leaf entries are free. This family separates the two orders of choice.
 
-**Theorem 11.2 (exact two-hub budgets).** For $m\ge2$,
+**Theorem 11.5 (exact two-hub budgets).** For $m\ge2$,
 
 $$
 \begin{aligned}
@@ -1115,7 +1115,7 @@ B_{\mathrm{ad}}(K_{2,m})&=
 2\sqrt{2\lfloor m/2\rfloor}+2\sqrt{2\lceil m/2\rceil},\\
 B_{\mathrm{res}}(K_{2,m})&=4\sqrt m.
 \end{aligned}
-\tag{11.3}
+\tag{11.8}
 $$
 
 The ratio is strictly greater than one if and only if $m$ is odd.
@@ -1127,10 +1127,10 @@ Write a PSD completion as a Gram matrix with hub vectors $h_0,h_1$ and leaf vect
 $$
 \operatorname{tr}X=A/2+D/2+L_++L_-
 \ge 2\sqrt{2k}+2\sqrt{2l}.
-\tag{11.4}
+\tag{11.9}
 $$
 
-Equality is attainable. For the positive type, if $k>0$, choose a rank-one patch of scale $a=\sqrt{k/2}$ with coordinates one on both hubs, $1/a$ on the positive leaves, and zero on other leaves. Its trace is $2a+k/a=2\sqrt{2k}$, and its hub entries to those leaves are both one. For the negative type use scale $\sqrt{l/2}$, hub coordinates one and minus one, and analogous leaf coordinates. Empty types use the zero patch. Their sum realizes the sign request and attains (11.4). Undo the sign switches and, if needed, add nonnegative diagonal mass to reach the common trace bound.
+Equality is attainable. For the positive type, if $k>0$, choose a rank-one patch of scale $a=\sqrt{k/2}$ with coordinates one on both hubs, $1/a$ on the positive leaves, and zero on other leaves. Its trace is $2a+k/a=2\sqrt{2k}$, and its hub entries to those leaves are both one. For the negative type use scale $\sqrt{l/2}$, hub coordinates one and minus one, and analogous leaf coordinates. Empty types use the zero patch. Their sum realizes the sign request and attains (11.9). Undo the sign switches and, if needed, add nonnegative diagonal mass to reach the common trace bound.
 
 Since $k+l=m$, the squared sum $(\sqrt k+\sqrt l)^2=m+2\sqrt{kl}$ is largest when $k,l$ differ by at most one. Convexity extends the worst sign-corner bound to every unit request. This proves the first formula. $\square$
 
@@ -1138,10 +1138,10 @@ Since $k+l=m$, the squared sum $(\sqrt k+\sqrt l)^2=m+2\sqrt{kl}$ is largest whe
 
 $$
 4\sqrt m\le H+\frac m2(d_j+d_k).
-\tag{11.5}
+\tag{11.10}
 $$
 
-Average (11.5) over the $m(m-1)$ ordered distinct pairs. Each leaf occurs $m-1$ times in each position, so the right side averages to $H+\sum_j d_j$. This proves the necessary trace bound without assuming a uniform diagonal.
+Average (11.10) over the $m(m-1)$ ordered distinct pairs. Each leaf occurs $m-1$ times in each position, so the right side averages to $H+\sum_j d_j$. This proves the necessary trace bound without assuming a uniform diagonal.
 
 For sufficiency reserve $\sqrt m$ on each hub and $2/\sqrt m$ on each leaf. For every request, choose the hubs as orthogonal vectors of squared norm $\sqrt m$. The two requested inner products prescribe each leaf's projection onto their span, whose squared norm is at most $2/\sqrt m$. Add a perpendicular component so its total squared norm equals the reserved diagonal entry. The Gram matrix is PSD and realizes the request. Its trace is $4\sqrt m$. Equivalently, use the two compatible star patches of Theorem 9.1. This proves the second formula. $\square$
 
@@ -1156,7 +1156,7 @@ We record the general connection to the trace and max norms [22]. Let $M$ be a r
 $$
 B_{\mathrm{ad}}(K_{p,q})=
 2\max_{M\in\{-1,1\}^{p\times q}}\|M\|_*.
-\tag{11.6}
+\tag{11.11}
 $$
 
 For the reserved problem, average a common diagonal over the permutations within each part. This preserves feasibility: for each permuted diagonal and request, permute a completion of the inverse-permuted request and then average the resulting matrices. The two partwise constant diagonal values, say $s,t$, permit a cross block precisely when it has a Gram factorization with row norms at most $\sqrt s,\sqrt t$ on the respective sides. Any remaining squared norm can be supplied by perpendicular coordinates. The product of the maximum row norms, minimized over factorizations, is the max-norm $\gamma_2(M)$. By balancing the factor scales, the condition is $\gamma_2(M)\le\sqrt{st}$. Minimizing $ps+qt$ subject to this inequality for all sign corners gives
@@ -1164,28 +1164,26 @@ For the reserved problem, average a common diagonal over the permutations within
 $$
 B_{\mathrm{res}}(K_{p,q})=
 2\sqrt{pq}\max_{M\in\{-1,1\}^{p\times q}}\gamma_2(M).
-\tag{11.7}
+\tag{11.12}
 $$
 
 The sign corners suffice in both formulas by convexity of the corresponding completion sets.
 
-**Relation to cone inclusion numbers.** The real cone inclusion number $q_{\mathbb R}(P)$ of Nævdal and Woerdeman [23, Section 4, (15)–(17)] measures the least uniform diagonal shift required to turn every partial correlation matrix of pattern $P$ into a PSD-completable partial matrix. Here a partial correlation matrix has diagonal one and PSD fully specified principal submatrices. On $K_{p,q}$, for $p,q\ge1$, the clique conditions are precisely $|M_{ij}|\le1$. Consequently $1+q_{\mathbb R}(K_{p,q})$ is the least scalar diagonal value that permits every unit cross block. A factorization of $M$ with both sets of squared row norms bounded by a scalar $\mu$ exists exactly when $\gamma_2(M)\le\mu$: balance the factors by reciprocal positive rescaling and, when necessary, add perpendicular coordinates to fill the diagonal. It follows from (11.7) that
+**Relation to cone inclusion numbers.** The real cone inclusion number $q_{\mathbb R}(P)$ of Nævdal and Woerdeman [23, Section 4, (15)–(17)] measures the least uniform diagonal shift required to turn every partial correlation matrix of pattern $P$ into a PSD-completable partial matrix. Here a partial correlation matrix has diagonal one and PSD fully specified principal submatrices. On $K_{p,q}$, for $p,q\ge1$, the clique conditions are precisely $|M_{ij}|\le1$. Consequently $1+q_{\mathbb R}(K_{p,q})$ is the least scalar diagonal value that permits every unit cross block. A factorization of $M$ with both sets of squared row norms bounded by a scalar $\mu$ exists exactly when $\gamma_2(M)\le\mu$: balance the factors by reciprocal positive rescaling and, when necessary, add perpendicular coordinates to fill the diagonal. It follows from (11.12) that
 
 $$
-\boxed{
 B_{\mathrm{res}}(K_{p,q})
 =2\sqrt{pq}\bigl(1+q_{\mathbb R}(K_{p,q})\bigr).
-}
-\tag{11.7a}
+\tag{11.13}
 $$
 
-Equivalently, the partwise constant reserved diagonals $s,t$ are feasible when $\sqrt{st}\ge1+q_{\mathbb R}(K_{p,q})$, and the minimizing pair satisfies $ps=qt$. This identifies the reserved parameter on complete bipartite graphs with an established completion invariant, after rescaling its normalization. In particular, [23, Corollary 4.2] evaluates the real inclusion number on equal bipartite parts of power-of-two size using a Hadamard matrix. The comparison with the adaptive budget (11.6), rather than the reserved parameter in isolation, is the question considered here.
+Equivalently, the partwise constant reserved diagonals $s,t$ are feasible when $\sqrt{st}\ge1+q_{\mathbb R}(K_{p,q})$, and the minimizing pair satisfies $ps=qt$. This identifies the reserved parameter on complete bipartite graphs with an established completion invariant, after rescaling its normalization. In particular, [23, Corollary 4.2] evaluates the real inclusion number on equal bipartite parts of power-of-two size using a Hadamard matrix.
 
-**Proposition 11.3 (a partial Hadamard criterion).** Let $p\ge2$ and put $h=2^{\lceil\log_2p\rceil}$. Suppose $q\ge h$. Then $B_{\mathrm{res}}(K_{p,q})=2p\sqrt q$, and the two budgets coincide exactly when there is a sign matrix $H$ with
+**Proposition 11.6 (a partial Hadamard criterion).** Let $p\ge2$ and put $h=2^{\lceil\log_2p\rceil}$. Suppose $q\ge h$. Then $B_{\mathrm{res}}(K_{p,q})=2p\sqrt q$, and the two budgets coincide exactly when there is a sign matrix $H$ with
 
 $$
 HH^T=qI_p.
-\tag{11.8}
+\tag{11.14}
 $$
 
 **Proof.** For the reserved lower bound it suffices to find $h$ sign columns whose outer products average to $I_p$. A Sylvester Hadamard matrix of order $h$ is obtained from $H_1=(1)$ by the recursion
@@ -1198,40 +1196,40 @@ Block multiplication gives $H_hH_h^T=hI_h$. Take its first $p$ rows and call the
 
 $$
 \frac1h\sum_{\ell=1}^h z_\ell z_\ell^T=I_p.
-\tag{11.8a}
+\tag{11.15}
 $$
 
 Because $q\ge h$, a unit request on $K_{p,q}$ can contain all these columns, with arbitrary additional sign columns. There is no requirement that $q$ be a multiple of $h$.
 
-As above, average the common diagonal within each side to obtain constant hub mass $s$ and leaf mass $t$. In the completion of the chosen request, let $A$ be the Gram matrix of the hub vectors $h_i$. For the leaf with column $z_\ell$, the inner product of its vector with $\sum_i (z_\ell)_i h_i$ is $p$. By Cauchy–Schwarz, $p^2\le t z_\ell^TAz_\ell$. Average these inequalities over the first $h$ columns, using (11.8a), to get $p^2\le t\operatorname{tr}A=pst$. Thus $ps+qt\ge2\sqrt{pqst}\ge2p\sqrt q$.
+As above, average the common diagonal within each side to obtain constant hub mass $s$ and leaf mass $t$. In the completion of the chosen request, let $A$ be the Gram matrix of the hub vectors $h_i$. For the leaf with column $z_\ell$, the inner product of its vector with $\sum_i (z_\ell)_i h_i$ is $p$. By Cauchy–Schwarz, $p^2\le t z_\ell^TAz_\ell$. Average these inequalities over the first $h$ columns, using (11.15), to get $p^2\le t\operatorname{tr}A=pst$. Thus $ps+qt\ge2\sqrt{pqst}\ge2p\sqrt q$.
 
 For the reverse bound, choose orthogonal hub vectors of squared norm $\sqrt q$. For any unit cross block, each leaf has a prescribed projection onto their span of squared norm at most $p/\sqrt q$. Fill the remaining squared norm with a perpendicular component. This reserves leaf mass $p/\sqrt q$ for all requests, so the trace is $2p\sqrt q$.
 
-For every sign matrix, $\|M\|_*\le\sqrt p\,\|M\|_F=p\sqrt q$, with equality exactly when its $p$ singular values are equal, that is, $MM^T=qI_p$. There are only finitely many sign matrices. By (11.6), the adaptive budget reaches the reserved value exactly when at least one such matrix exists. $\square$
+For every sign matrix, $\|M\|_*\le\sqrt p\,\|M\|_F=p\sqrt q$, with equality exactly when its $p$ singular values are equal, that is, $MM^T=qI_p$. There are only finitely many sign matrices. By (11.11), the adaptive budget reaches the reserved value exactly when at least one such matrix exists. $\square$
 
-The argument in fact works with any collection of at most $q$ sign columns having the averaging property (11.8a); the Sylvester construction is a universal sufficient choice of size $h$. Thus the sufficient threshold is at most the next power of two above or equal to $p$, rather than the number $2^{p-1}$ of sign classes. It is linear in $p$, since $p\le h<2p$.
+The argument in fact works with any collection of at most $q$ sign columns having the averaging property (11.15); the Sylvester construction is a universal sufficient choice of size $h$. Thus the sufficient threshold is at most the next power of two above or equal to $p$, rather than the number $2^{p-1}$ of sign classes. It is linear in $p$, since $p\le h<2p$.
 
-**Corollary 11.4 (arithmetic obstruction).** For $p\ge3$ and $q\ge2^{\lceil\log_2p\rceil}$,
+**Corollary 11.7 (arithmetic obstruction).** For $p\ge3$ and $q\ge2^{\lceil\log_2p\rceil}$,
 
 $$
 q\not\equiv0\pmod4
 \quad\Longrightarrow\quad
 B_{\mathrm{ad}}(K_{p,q})<B_{\mathrm{res}}(K_{p,q}).
-\tag{11.9}
+\tag{11.16}
 $$
 
-**Proof.** If three sign rows are pairwise orthogonal, switch the signs of columns to make the first row all ones. The second and third rows each have $q/2$ positive and $q/2$ negative entries. If $a,b,c,d$ count the four sign pairs in these last two rows, orthogonality to the first row gives $a+b=a+c=q/2$, and orthogonality of the last two gives $a+d=q/2$. Together with $a+b+c+d=q$, this implies $a=b=c=d=q/4$. Hence $4$ divides $q$. Proposition 11.3 gives strict inequality whenever this necessary condition fails. For $p=2$ the corresponding obstruction is odd $q$, as in Theorem 11.2. $\square$
+**Proof.** If three sign rows are pairwise orthogonal, switch the signs of columns to make the first row all ones. The second and third rows each have $q/2$ positive and $q/2$ negative entries. If $a,b,c,d$ count the four sign pairs in these last two rows, orthogonality to the first row gives $a+b=a+c=q/2$, and orthogonality of the last two gives $a+d=q/2$. Together with $a+b+c+d=q$, this implies $a=b=c=d=q/4$. Hence $4$ divides $q$. Proposition 11.6 gives strict inequality whenever this necessary condition fails. For $p=2$ the corresponding obstruction is odd $q$, as in Theorem 11.5. $\square$
 
-The divisibility condition alone does not establish the existence of a partial Hadamard matrix. The threshold in Proposition 11.3 is sufficient, and its equality criterion is exact within that range. For example, the conclusion applies for $p=4,8,16$ already at $q=p$, and for $p=20$ at $q=32$.
+The divisibility condition alone does not establish the existence of a partial Hadamard matrix. The threshold in Proposition 11.6 is sufficient, and its equality criterion is exact within that range. For example, the conclusion applies for $p=4,8,16$ already at $q=p$, and for $p=20$ at $q=32$.
 
 ### 11.4. Cycles: equality beyond chordal graphs
 
-**Proposition 11.5 (cycle budgets).** For every $n\ge3$,
+**Proposition 11.8 (cycle budgets).** For every $n\ge3$,
 
 $$
 B_{\mathrm{ad}}(C_n)=B_{\mathrm{res}}(C_n)
 =\frac{n}{\cos(\pi/n)}.
-\tag{11.10}
+\tag{11.17}
 $$
 
 The corresponding constant for the uniform-diagonal completion problem is the classical cycle inclusion number of Nævdal and Woerdeman [23, Theorem 4.4]. We give a direct argument for the adaptive budget as well.
@@ -1251,7 +1249,7 @@ $$
 =\operatorname{tr}X-\frac{2n}{2c}.
 $$
 
-Hence the adaptive budget is at least $n/c$. Combining the bounds proves (11.10). $\square$
+Hence the adaptive budget is at least $n/c$. Combining the bounds proves (11.17). $\square$
 
 For $n\ge4$ the cycle is not chordal. Equality of the two budgets therefore does not characterize chordal graphs.
 
@@ -1259,7 +1257,7 @@ For $n\ge4$ the cycle is not chordal. Equality of the two budgets therefore does
 
 The conic Slater argument is classical, and its Lean formulation provides reusable infrastructure for equality-constrained semidefinite programs. The second part of the paper uses completion cone polarity, compatible local constructions, and sparse norm estimates to analyze a separate robust budget problem. The exact characterization (10.2), common-diagonal criterion (10.5), and the comparison of the two orders of choice distinguish this problem from finding a particular PSD completion.
 
-The family in Theorem 11.2 shows that the nonadaptive budget can be strictly greater than the adaptive one. On chordal graphs and cycles the ratio is one; in the stated range of complete bipartite graphs the partial Hadamard criterion describes equality, with the mod-four obstruction giving further strict separations. Formula (11.7a) connects the reserved budget with established cone inclusion numbers, while (11.6) expresses the adaptive budget through nuclear norms. It would be useful to characterize other graph classes with ratio one and to bound the largest possible ratio, as well as to find completion constructions beyond compatible stars.
+The family in Theorem 11.5 shows that the nonadaptive budget can be strictly greater than the adaptive one. On chordal graphs and cycles the ratio is one; in the stated range of complete bipartite graphs the partial Hadamard criterion describes equality, with the mod-four obstruction giving further strict separations. Formula (11.13) connects the reserved budget with established cone inclusion numbers, while (11.11) expresses the adaptive budget through nuclear norms. It would be useful to characterize other graph classes with ratio one and to bound the largest possible ratio, as well as to find completion constructions beyond compatible stars.
 
 ## Appendix A. Formal verification in Lean
 
@@ -1271,15 +1269,15 @@ The interval theorem (6.3) is `robust_diagonal_center_psd_iff`, with `robust_dia
 
 For Theorem 7.1, `weighted_diagonal_box_budget_iff` and `diagonal_box_reserve_budget_iff` give the exact trace conditions, `weighted_laplacian_psd` gives the witness, and `diagonal_center_eq_rows_of_full_budget` gives uniqueness after subtracting the reserve. Corollary 7.2 is `graph_adaptive_box_iff` and `graph_adaptive_sharp_radius`. Theorem 7.3 is `star_fixed_diagonal_box_completion_iff`, with `star_completion_fixed_diagonal` providing its completion. The free-diagonal versions are `star_row_completion_iff` and `star_box_completion_iff`. The uniform squared radius condition is `uniform_star_completion_iff`; (7.9) is its positive square-root form. Lemma 8.1 and Corollary 8.3 are `sparse_psd_row_sq_le`, `sparse_psd_row_l1_le`, and `theta_dual_l1_fractional_cover`, with `supported_symm_l1_le_fractional_cover` checking the general cover inequality.
 
-Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theorem 10.2 by `fixed_partial_completion_iff` and `reserved_diagonal_iff_sparse_psd`. Theorem 9.1 is `indexed_star_reserve_compose`, with `triangleFree_star_box_completion` and `fractional_cover_to_star_split` giving the split construction and the comparison with fractional covers. The quantitative split conclusion (10.4) uses `theta_dual_l1_star_split` and the exact adaptive completion criterion. Theorem 11.1 is `forest_weighted_reserve` and `forest_reserved_iff_adaptive`. For Theorem 11.2, `twoHub_pattern_trace_lower` and `twoHub_pattern_attains_cost` establish the exact corner cost; `twoHub_adaptive_exact` gives the adaptive threshold in the trace-at-most formulation, `twoHub_reserved_exact` gives the fixed-diagonal threshold, and `twoHubCost_lt_reserve_iff_odd` checks the parity separation. The graph is represented by the cross block on `Bool ⊕ J`; adding nonnegative diagonal mass identifies the trace-at-most and exact-trace budgets. The general bipartite upper construction is certified by `bipartite_reserved_upper`.
+Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theorem 10.2 by `fixed_partial_completion_iff` and `reserved_diagonal_iff_sparse_psd`. Theorem 9.1 is `indexed_star_reserve_compose`, with `triangleFree_star_box_completion` and `fractional_cover_to_star_split` giving the split construction and the comparison with fractional covers. The quantitative split conclusion (10.4) uses `theta_dual_l1_star_split` and the exact adaptive completion criterion. Theorem 11.1 is `forest_weighted_reserve` and `forest_reserved_iff_adaptive`. For Theorem 11.5, `twoHub_pattern_trace_lower` and `twoHub_pattern_attains_cost` establish the exact corner cost; `twoHub_adaptive_exact` gives the adaptive threshold in the trace-at-most formulation, `twoHub_reserved_exact` gives the fixed-diagonal threshold, and `twoHubCost_lt_reserve_iff_odd` checks the parity separation. The graph is represented by the cross block on `Bool ⊕ J`; adding nonnegative diagonal mass identifies the trace-at-most and exact-trace budgets. The general bipartite upper construction is certified by `bipartite_reserved_upper`.
 
 The library also retains the original graph-specific separation proof. It uses the box of radius $1/n^2$ and the compact trace-one slice to shift the objective by a common lower bound. Applying Lemma 2.1 to the hypograph of attainable symmetric edge averages yields $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$ with $\beta>0$. If $H_{ij}=\ell(E^{ij})$ on edges and is zero otherwise, taking $u_{ij}=X_{ij}$ on edges and zero elsewhere gives $\langle C,X\rangle+\langle H,X\rangle/\beta\le p_C(G)$ for every trace-one positive semidefinite $X$. The correction $Y=-(H+H^T)/(2\beta)$ is supported on edges, and the normalized rank-one test proves its dual feasibility. The declarations `exists_weighted_edge_support` and `exists_matrix_dual_certificate` check this argument. Corollary 4.1 now gives a separate route through the abstract Slater theorem.
 
-The clique completion argument in Corollary 11.1a is also checked directly by `psd_pivot_residual`, `sparse_psd_pairing_of_cliques` and `partial_completion_of_cliques`, and the weighted and unit-box reserve conclusions are `elimination_weighted_reserve` and `elimination_reserved_iff_adaptive`. These statements use the induced-subgraph simplicial elimination property. The adapter `simplicialElimination_of_order` checks the perfect-elimination-order version, and `split_simplicialElimination` checks the split hypothesis directly. The classical equivalence between chordality and perfect elimination is proved independently in the registered graph-class formalization [26]; it is not imported into the present build, since the two libraries use different Lean toolchains. The strictly positive trace formulation suffices for positive budgets; the zero envelope or edgeless case follows directly.
+The clique completion argument in Corollary 11.2 is also checked directly by `psd_pivot_residual`, `sparse_psd_pairing_of_cliques`, and `partial_completion_of_cliques`, and the weighted and unit-box reserve conclusions are `elimination_weighted_reserve` and `elimination_reserved_iff_adaptive`. These statements use the induced-subgraph simplicial elimination property. The adapter `simplicialElimination_of_order` checks the perfect-elimination-order version, and `split_simplicialElimination` checks the split hypothesis directly. The classical equivalence between chordality and perfect elimination is proved independently in the registered graph-class formalization [26]; it is not imported into the present build, since the two libraries use different Lean toolchains. The strictly positive trace formulation suffices for positive budgets; the zero envelope or edgeless case follows directly.
 
-The matrix equivalence and reciprocal clique constraints of Proposition 11.1b are checked by `diagonal_sub_ones_psd_iff` and `elimination_reserved_diagonal_iff_reciprocals`. The coordinate change and scalar elimination in the split program are checked by `reciprocal_diagonal_change` and `split_profile_leaf_minimum`; the maximal-clique enumeration for a split partition is given in the text. The complete-split result uses the matching lower and upper certificates `completeSplit_negative_trace_lower` and `completeSplit_reserved_upper`.
+The matrix equivalence and reciprocal clique constraints of Proposition 11.3 are checked by `diagonal_sub_ones_psd_iff` and `elimination_reserved_diagonal_iff_reciprocals`. The coordinate change and scalar elimination in the split program are checked by `reciprocal_diagonal_change` and `split_profile_leaf_minimum`; the maximal-clique enumeration for a split partition is given in the text. The complete-split result uses the matching lower and upper certificates `completeSplit_negative_trace_lower` and `completeSplit_reserved_upper`.
 
-Table A.1 records the scope of the Lean verification. The full general matrix-norm and cone-inclusion identities, the strengthened partial Hadamard criterion and arithmetic obstruction of Section 11.3, the cycle formula in Section 11.4, and the auxiliary optimization and minimum-existence consequences are developed mathematically in the text rather than independently audited Lean declarations.
+Table A.1 records the scope of the Lean verification. The full general matrix-norm and cone-inclusion identities, the strengthened partial Hadamard criterion and arithmetic obstruction of Section 11.3, the cycle formula in Section 11.4, and the auxiliary optimization and minimum-existence consequences are developed mathematically in the text rather than as separate Lean declarations.
 
 Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 153 declarations checked by `ThetaSDP/Audit.lean`.
 
