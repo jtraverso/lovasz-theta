@@ -92,3 +92,8 @@ Relevant prior art includes:
 5. G. Nævdal, H. J. Woerdeman, Cone Inclusion Numbers, SIAM J. Matrix Anal. Appl. 19 (1998), 613--639, DOI 10.1137/S0895479896296908 (completion cone inclusion numbers and complete bipartite patterns).
 
 These antecedents make it inappropriate to claim mathematical priority for general cone polarity, the overlapping group norm, chordal completion, or the max-/trace-norm factorization. The specific graph-budget formulations, compositional use of reserved diagonals, and exact budget comparisons merit a targeted novelty review. The paper should not claim a new general Slater theorem. The current Draft 0.7 is unchanged.
+
+
+## December 8 certification update
+
+The full 137-query audit at 9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06 ([CI](https://github.com/jtraverso/lovasz-theta/actions/runs/48087301623)) now certifies the two budget criteria, indexed reserve construction, weighted forest equality, exact two-hub sign costs and both exact K_{2,m} thresholds for m>=2, with strict inequality iff m is odd. The common-diagonal lower bound uses averaging of mixed leaf pairs rather than automorphism averaging. The general bipartite upper construction is also certified. The general trace/max-norm identities and partial Hadamard equivalence are still mathematical proofs. Earlier MATH markers for the certified thresholds and forest equality are superseded by this update. Draft 0.8 integrates the results.

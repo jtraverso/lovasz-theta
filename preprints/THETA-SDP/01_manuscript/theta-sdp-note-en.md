@@ -11,7 +11,7 @@ ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
 ## Abstract
 
-For a finite graph, consider symmetric partial matrices with prescribed edge entries in the unit interval and free nonedge entries. We compare two trace budgets for positive semidefinite completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. We construct common diagonals by composing compatible star completions, allocating each edge between its endpoints and minimizing a sum of Euclidean row norms. The same allocations bound sparse positive semidefinite corrections and improve earlier fractional vertex-cover estimates for the Lovász theta program. The budgets coincide on forests, whereas for the complete bipartite graph $K_{2,m}$, $m\ge2$, they differ exactly when $m$ is odd. We also relate the complete bipartite problem to trace and max norms of sign matrices. The underlying Lean development establishes conic Slater duality at a finite primal supremum, permits redundant equality rows, and includes applications to theta and Max-Cut. The formal verification of the completion results is specified in Appendix A.
+For a finite graph, consider symmetric partial matrices with prescribed edge entries in $[-1,1]$ and free nonedge entries. We compare two trace budgets for positive semidefinite completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. We construct common diagonals by composing compatible star completions, allocating each edge between its endpoints and minimizing a sum of Euclidean row norms. The same allocations bound sparse positive semidefinite corrections and improve earlier fractional vertex-cover estimates for the Lovász theta program. The budgets coincide on forests, whereas for the complete bipartite graph $K_{2,m}$, $m\ge2$, they differ exactly when $m$ is odd. We also relate the complete bipartite problem to trace and max norms of sign matrices. The underlying Lean development establishes conic Slater duality at a finite primal supremum, permits redundant equality rows, and includes applications to theta and Max-Cut. The formal verification of the completion results is specified in Appendix A.
 
 **2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 90C25, 05C50, 15B48, 65G40.
 
@@ -1083,11 +1083,11 @@ For Theorem 7.1, `weighted_diagonal_box_budget_iff` and `diagonal_box_reserve_bu
 
 The nonattainment and triangle examples in Sections 3 and 5, the regularity converse, the numerical tables, and the stated algebraic consequences of the reserve and completion criteria are explanatory mathematics rather than additional separately audited declarations. The connection to refined absorption is conceptual.
 
-Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theorem 10.2 by `fixed_partial_completion_iff` and `reserved_diagonal_iff_sparse_psd`. Theorem 9.1 is `indexed_star_reserve_compose`; `triangleFree_star_box_completion`, `fractional_cover_to_star_split`, and `theta_dual_l1_star_split` give the associated split certificates. The graph-budget optimization and minimum-existence arguments are stated in mathematical form. At the source revision cited here the full 110-query audit covers Sections 9–10. The proofs in Section 11 are included for mathematical review: the forest and two-hub modules have been developed on the same branch, but the extended integral build and audit of their statements have not yet been completed at the cited revision. The general factorization formulas and the partial Hadamard criterion remain mathematical proofs rather than independently audited declarations.
+Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theorem 10.2 by `fixed_partial_completion_iff` and `reserved_diagonal_iff_sparse_psd`. Theorem 9.1 is `indexed_star_reserve_compose`, with `triangleFree_star_box_completion` and `fractional_cover_to_star_split` giving the split construction and the comparison with fractional covers. The quantitative split conclusion (10.4) uses `theta_dual_l1_star_split` and the exact adaptive completion criterion. Theorem 11.1 is `forest_weighted_reserve` and `forest_reserved_iff_adaptive`. For Theorem 11.2, `twoHub_pattern_trace_lower` and `twoHub_pattern_attains_cost` establish the exact corner cost; `twoHub_adaptive_exact` gives the adaptive threshold in the trace-at-most formulation, `twoHub_reserved_exact` gives the fixed-diagonal threshold, and `twoHubCost_lt_reserve_iff_odd` checks the parity separation. The graph is represented by the cross block on `Bool ⊕ J`; adding nonnegative diagonal mass identifies the trace-at-most and exact-trace budgets. The general factorization identities (11.6)–(11.7), the full partial Hadamard criterion of Proposition 11.3, the minimum-existence arguments, and the numerical examples are proved in mathematical prose rather than as separately audited Lean declarations. The general bipartite upper construction is certified by `bipartite_reserved_upper`.
 
 The library also retains the original graph-specific separation proof. It uses the box of radius $1/n^2$ and the compact trace-one slice to shift the objective by a common lower bound. Applying Lemma 2.1 to the hypograph of attainable symmetric edge averages yields $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$ with $\beta>0$. If $H_{ij}=\ell(E^{ij})$ on edges and is zero otherwise, taking $u_{ij}=X_{ij}$ on edges and zero elsewhere gives $\langle C,X\rangle+\langle H,X\rangle/\beta\le p_C(G)$ for every trace-one positive semidefinite $X$. The correction $Y=-(H+H^T)/(2\beta)$ is supported on edges, and the normalized rank-one test proves its dual feasibility. The declarations `exists_weighted_edge_support` and `exists_matrix_dual_certificate` check this argument. Corollary 4.1 now gives a separate route through the abstract Slater theorem.
 
-Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 110 declarations checked by `ThetaSDP/Audit.lean`.
+Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 137 declarations checked by `ThetaSDP/Audit.lean`.
 
 | Statement or ingredient | Lean declarations | Axioms |
 |---|---|---|
@@ -1141,6 +1141,12 @@ Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qu
 | Indexed patches and comparison with LP | `indexed_star_reserve_compose`, `fractional_cover_to_star_split` | $\mathcal A_0$ |
 | Adaptive projection and polarity | `completionProjection_compact`, `completionProjection_convex`, `completionMask_functional_pairing`, `free_completion_budget_iff_sparse_l1` | $\mathcal A_0$ |
 | Fixed-diagonal projection and polarity | `completionDiagProjection_compact`, `completionDiagProjection_convex`, `completionDiagMask_functional_pairing`, `fixed_partial_completion_iff`, `supported_pairing_diag_edges`, `reserved_diagonal_iff_sparse_psd` | $\mathcal A_0$ |
+| Forest bridge correlations | `bridge_cut_sign`, `bridge_correlation_patch`, `psd_entry_product`, `forest_unit_correlation` | $\mathcal A_0$ |
+| Weighted forest reserves | `forest_weighted_reserve`, `forest_reserved_iff_adaptive` | $\mathcal A_0$ |
+| Exact two-hub corner trace | `twoHub_partition`, `twice_sqrt_le_half_add`, `twoHub_pattern_trace_lower`, `twoHub_type_patch`, `twoHub_pattern_attains_cost` | $\mathcal A_0$ |
+| Convex box and balanced cost | `unit_box_of_corners`, `twoHubCost_le_balanced`, `sign_switch_psd`, `twoHub_sign_completion_upper`, `twoHubCompletionSet_convex`, `twoHub_adaptive_upper`, `twoHub_adaptive_exact_of_balanced` | $\mathcal A_0$ |
+| Common bipartite reserve | `bipartite_reserved_upper`, `twoHub_mixed_pair_budget`, `twoHub_reserved_lower`, `twoHub_reserved_exact` | $\mathcal A_0$ |
+| Exact adaptive threshold and parity | `exists_twoHub_balanced_partition`, `twoHub_adaptive_exact`, `twoHubCost_le_reserve`, `twoHubCost_eq_reserve_iff_even`, `twoHubCost_lt_reserve_iff_odd` | $\mathcal A_0$ |
 
 *Table A.1. Declarations and their axiom dependencies.*
 
@@ -1149,13 +1155,13 @@ To reproduce the verification with the toolchain pinned in `lean-toolchain`, run
 ~~~sh
 git clone https://github.com/jtraverso/lovasz-theta.git
 cd lovasz-theta
-git checkout 3e3164df7612d6d31c674400db4d38144aa2b032
+git checkout 9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06
 lake exe cache get
 lake build ThetaSDP
 lake env lean ThetaSDP/Audit.lean
 ~~~
 
-The full build and all 110 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48082856386). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
+The full build and all 137 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48087301623). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
 
 The strict vector coloring application of Section 4 was also used in the generalized Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9), which imports the earlier theta specialization at [revision a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary verification of the independently stated order and equality theorems. The expanded conic and matrix results in the present note are checked by the Lean build at [10].
 
@@ -1169,7 +1175,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 ## References
 
-1. L. Lovász. On the Shannon capacity of a graph. *IEEE Transactions on Information Theory* **25** (1979), 1–7. [DOI](https://doi.org/10.1109/TIT.1979.1055985).
+1. L. Lovász. On the Shannon capacity of a graph. *IEEE Transactions on Information Theory* **25** (1979), 1–7. [DOI](https://doi.org/10.1379/TIT.1979.1055985).
 
 2. S. Boyd and L. Vandenberghe. *Convex Optimization*. Cambridge University Press, 2004. [DOI](https://doi.org/10.1017/CBO9780511804441) · [Book](https://web.stanford.edu/~boyd/cvxbook/).
 
@@ -1187,7 +1193,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 9. J. P. Traverso Gianini. *Lovász's bound on the Shannon capacity*. Lean formalization, 2026. [Source](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7).
 
-10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 3e3164df7612d6d31c674400db4d38144aa2b032](https://github.com/jtraverso/lovasz-theta/tree/3e3164df7612d6d31c674400db4d38144aa2b032).
+10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06](https://github.com/jtraverso/lovasz-theta/tree/9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06).
 
 11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
@@ -1209,7 +1215,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 20. Y. Zheng, G. Fantuzzi, A. Papachristodoulou, P. Goulart, and A. Wynn. Chordal decomposition in operator-splitting methods for sparse semidefinite programs. *Mathematical Programming* **180** (2020), 489–532. [DOI](https://doi.org/10.1007/s10107-019-01366-3).
 
-21. G. Obozinski, L. Jacob, and J.-P. Vert. Group Lasso with Overlaps: the Latent Group Lasso approach. 2011. [arXiv:1110.0413](https://arxiv.org/abs/1110.0413).
+21. G. Obozinski, L. Jacob, and J.-P. Vert. Group Lasso with Overlaps: the Latent Group Lasso approach. 2011. [arXiv:1137.0413](https://arxiv.org/abs/1137.0413).
 
 22. N. Srebro and A. Shraibman. Rank, trace-norm and max-norm. In *Learning Theory*, COLT 2005, LNAI 3559, Springer, 2005, 545–560. [DOI](https://doi.org/10.1007/11503415_37).
 
