@@ -10,6 +10,7 @@ public import ThetaSDP.RobustPSD
 public import ThetaSDP.ConicSlater
 public import ThetaSDP.QuantitativeSupport
 public import ThetaSDP.MatrixSlater
+public import ThetaSDP.MaxCut
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -46,3 +47,7 @@ public import ThetaSDP.MatrixSlater
 #print axioms ThetaSDP.posDef_mem_symmetricPSD_interior
 #print axioms ThetaSDP.matrixAdjoint_pairing
 #print axioms ThetaSDP.attained_matrix_slater
+
+#print axioms ThetaSDP.elliptope_isCompact
+#print axioms ThetaSDP.elliptope_attained_dual
+#print axioms ThetaSDP.maxCut_sdp_attained
