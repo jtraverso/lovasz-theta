@@ -20,6 +20,7 @@ public import ThetaSDP.OptimizedBoxes
 public import ThetaSDP.GeometricBounds
 public import ThetaSDP.SparseBounds
 public import ThetaSDP.CoverBounds
+public import ThetaSDP.ReserveCompletion
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -115,3 +116,9 @@ public import ThetaSDP.CoverBounds
 
 #print axioms ThetaSDP.supported_symm_l1_le_fractional_cover
 #print axioms ThetaSDP.theta_dual_l1_fractional_cover
+
+#print axioms ThetaSDP.diagonal_box_reserve_budget_iff
+#print axioms ThetaSDP.star_row_trace_sq_bound
+#print axioms ThetaSDP.star_row_completion_iff
+#print axioms ThetaSDP.star_box_completion_iff
+#print axioms ThetaSDP.uniform_star_completion_iff
