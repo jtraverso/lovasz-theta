@@ -29,20 +29,23 @@ theorem psd_pivot_residual (S : Matrix V V ℝ) (hp : S.PosSemidef)
   have hN : (Nᴴ*N).PosSemidef := Matrix.posSemidef_conjTranspose_mul_self N
   have heq : Nᴴ*N=S-a⁻¹ • Matrix.vecMulVec (fun i => S i v) (fun i => S i v) := by
     ext i j
-    simp only [Matrix.mul_apply,Matrix.conjTranspose_apply,star_trivial,
-      N,Matrix.sub_apply,Matrix.smul_apply,smul_eq_mul,Matrix.vecMulVec,Matrix.of_apply]
+    change (∑ k : V,(M k i-S i v/a*M k v)*(M k j-S j v/a*M k v)) =
+      S i j-a⁻¹*(S i v*S j v)
     have hterm (k : V) :
         (M k i-S i v/a*M k v)*(M k j-S j v/a*M k v) =
         M k i*M k j-(S j v/a)*(M k i*M k v)-
         (S i v/a)*(M k j*M k v)+(S i v/a*(S j v/a))*(M k v*M k v) := by ring
-    simp_rw [hterm,Finset.sum_add_distrib,Finset.sum_sub_distrib,← Finset.mul_sum,← he]
-    change S i j-S j v/a*S i v-S i v/a*S j v+
-      (S i v/a*(S j v/a))*S v v=S i j-a⁻¹*(S i v*S j v)
-    have ha' : a ≠ 0 := ne_of_gt ha
-    change S i j-S j v/a*S i v-S i v/a*S j v+
-      (S i v/a*(S j v/a))*a=S i j-a⁻¹*(S i v*S j v)
-    field_simp
-    <;> ring
+    calc
+      _ = (∑ k,M k i*M k j)-(S j v/a)*(∑ k,M k i*M k v)-
+          (S i v/a)*(∑ k,M k j*M k v)+(S i v/a*(S j v/a))*(∑ k,M k v*M k v) := by
+        simp_rw [hterm,Finset.sum_add_distrib,Finset.sum_sub_distrib,← Finset.mul_sum]
+      _ = _ := by
+        rw [← he i j,← he i v,← he j v,← he v v]
+        change S i j-S j v/a*S i v-S i v/a*S j v+
+          (S i v/a*(S j v/a))*a=S i j-a⁻¹*(S i v*S j v)
+        have ha' : a≠0 := ne_of_gt ha
+        field_simp
+        <;> ring
   rw [heq] at hN
   exact hN
 
@@ -66,8 +69,8 @@ theorem clique_vector_pairing_nonneg (G : SimpleGraph V)
   have he : pairing T (Matrix.vecMulVec z z) =
       pairing (T.submatrix (fun i : C => i.val) (fun i : C => i.val))
         (Matrix.vecMulVec z' z') := by
-    unfold pairing
-    simp only [Matrix.vecMulVec,Matrix.of_apply,Matrix.submatrix_apply,z']
+    change (∑ i : V,∑ j : V,T i j*(z i*z j)) =
+      ∑ i : C,∑ j : C,T i.val j.val*(z i.val*z j.val)
     calc
       (∑ i : V,∑ j : V,T i j*(z i*z j)) =
           ∑ i ∈ C,∑ j : V,T i j*(z i*z j) := by
@@ -171,6 +174,7 @@ theorem sparse_psd_pairing_of_cliques (G : SimpleGraph V)
           rw [hR]
           change z i-a⁻¹*(z i*a)=0
           field_simp
+          <;> ring
         have hQv' (i : V) : Q v i=0 := by
           have he : Q v i=Q i v := by simpa using hQ.isHermitian.apply i v
           rw [he,hQv]
