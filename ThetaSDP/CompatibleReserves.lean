@@ -125,7 +125,7 @@ theorem psd_sum_patches {P : Type*} (s : Finset P) (X : P → Matrix V V ℝ)
     (h : ∀ i ∈ s, (X i).PosSemidef) : (∑ i ∈ s,X i).PosSemidef := by
   classical
   induction s using Finset.induction_on with
-  | empty => simp
+  | empty => simpa only [Finset.sum_empty] using (Matrix.PosSemidef.zero : (0 : Matrix V V ℝ).PosSemidef)
   | @insert i s hi ih =>
       rw [Finset.sum_insert hi]
       exact (h i (Finset.mem_insert_self _ _)).add
