@@ -7,6 +7,8 @@ public import ThetaSDP.StrongDuality
 public import ThetaSDP.Bounds
 public import ThetaSDP.GeneralObjective
 public import ThetaSDP.RobustPSD
+public import ThetaSDP.ConicSlater
+public import ThetaSDP.QuantitativeSupport
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -32,3 +34,9 @@ public import ThetaSDP.RobustPSD
 #print axioms ThetaSDP.matrixOpt_allOnes
 #print axioms ThetaSDP.robust_diagonal_psd_iff
 #print axioms ThetaSDP.edge_box_psd_iff
+
+#print axioms ThetaSDP.conic_exists_support
+#print axioms ThetaSDP.attained_conic_dual_of_local_lift
+#print axioms ThetaSDP.attained_conic_dual_surjective
+#print axioms ThetaSDP.attained_conic_dual
+#print axioms ThetaSDP.normalized_support_l1_bound
