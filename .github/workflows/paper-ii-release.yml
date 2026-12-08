@@ -1,0 +1,63 @@
+name: Release Paper II Preprint 1.0
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/paper-ii-release.yml'
+      - 'preprints/PSD-EDMONDS-II/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paper-ii-v1.0
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      PAPER: preprints/PSD-EDMONDS-II
+      PYTHONDONTWRITEBYTECODE: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify exact final edition and archived Lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 "$PAPER/03_reproducibility/verify_release.py"
+          test "$(git rev-parse "HEAD:$PAPER")" = d97552429b5b13837b76ea32cc0b43fef17c5c23
+          mkdir -p /tmp/paper-ii-release
+          python3 "$PAPER/03_reproducibility/archive_release.py" /tmp/paper-ii-release
+          cd /tmp/paper-ii-release
+          sha256sum -c psd-edmonds-paper-ii-v1.0.zip.sha256
+          echo '0eb2e9743644d3347d9b76cd04c7fa4759df5260df181a16fbf2c1dd1642d3d0  psd-edmonds-paper-ii-v1.0.zip' | sha256sum -c -
+          unzip -q psd-edmonds-paper-ii-v1.0.zip -d /tmp/paper-ii-extracted
+          python3 /tmp/paper-ii-extracted/psd-edmonds-paper-ii-v1.0/03_reproducibility/verify_release.py
+      - name: Create draft release, verify assets, publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp "$PAPER"/01_manuscript/paper-ii-{en,es}.pdf /tmp/paper-ii-release/
+          cp "$PAPER"/05_formalization/companion-{en,es}.pdf /tmp/paper-ii-release/
+          cp "$PAPER"/05_formalization/psd-edmonds-lean-94dd85a.zip /tmp/paper-ii-release/
+          cd /tmp/paper-ii-release
+          sha256sum psd-edmonds-lean-94dd85a.zip > psd-edmonds-lean-94dd85a.zip.sha256
+          echo '3ae0c8237f3b7115ed62e980f55915efc0725eede19daa9edffb3d5ef957bd0c  psd-edmonds-lean-94dd85a.zip' | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          if gh release view paper-ii-v1.0 --json isDraft --jq '.isDraft' >/tmp/paper-ii-draft; then
+            if [ "$(cat /tmp/paper-ii-draft)" != true ]; then
+              echo 'Release already published; refusing to overwrite.'
+              exit 0
+            fi
+            gh release upload paper-ii-v1.0 /tmp/paper-ii-release/* --clobber
+          else
+            gh release create paper-ii-v1.0 /tmp/paper-ii-release/* --draft --target "$GITHUB_SHA" --title "Sparse positive semidefinite cones and matching polytope — Paper II, Preprint 1.0" --notes-file "$PAPER/RELEASE_NOTES.md"
+          fi
+          mkdir -p /tmp/paper-ii-download
+          gh release download paper-ii-v1.0 --dir /tmp/paper-ii-download
+          for f in /tmp/paper-ii-release/*; do
+            cmp "$f" "/tmp/paper-ii-download/$(basename "$f")"
+            echo "PASS remote asset: $(basename "$f")"
+          done
+          gh release edit paper-ii-v1.0 --draft=false
+          gh release view paper-ii-v1.0 --json tagName,url,isDraft,assets

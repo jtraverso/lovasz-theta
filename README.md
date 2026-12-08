@@ -11,7 +11,16 @@ Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see
 | Mathematical manuscript / Manuscrito | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/paper-i-en.pdf) | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/paper-i-es.pdf) |
 | Formal companion / Complemento formal | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/companion-en.pdf) | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/companion-es.pdf) |
 
-[Complete edition / Edición completa](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1) · [TeX, Markdown, source, audits, and series index](https://github.com/jtraverso/lovasz-theta/tree/paper-i-v1.0.1/preprints/THETA-SDP). Paper II, *Sparse positive semidefinite cones and matching polytopes*, is in preparation / en preparación.
+[Complete edition / Edición completa](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1) · [TeX, Markdown, source, audits, and series index](https://github.com/jtraverso/lovasz-theta/tree/paper-i-v1.0.1/preprints/THETA-SDP).
+
+**Paper II. Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization** · Preprint 1.0 · [DOI](https://doi.org/10.5281/zenodo.24988172)
+
+| Work / Obra | English | Español |
+|---|---|---|
+| Mathematical manuscript / Manuscrito | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf) | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf) |
+| Formal companion / Complemento formal | [PDF](preprints/PSD-EDMONDS-II/05_formalization/companion-en.pdf) | [PDF](preprints/PSD-EDMONDS-II/05_formalization/companion-es.pdf) |
+
+[Complete edition / Edición completa](preprints/PSD-EDMONDS-II/) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-ii-v1.0) · [Audit / Auditoría](preprints/PSD-EDMONDS-II/02_validation/AUDIT.md) · [Frozen Lean sources / Fuentes congeladas](preprints/PSD-EDMONDS-II/05_formalization/psd-edmonds-lean-94dd85a.zip).
 
 ## The Lovász–Shannon formalization / Formalización de Lovász–Shannon
 

@@ -1,0 +1,105 @@
+{
+  "source": {
+    "repository": "jtraverso/edmonds-matching-polytope",
+    "commit": "94dd85abf873f58861bb0ab5bd24a83079c7a149",
+    "tree": "8f8217c14cac1891788b83b8ff32757b77c405c5",
+    "workflow": ".github/workflows/psd-edmonds.yml",
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e"
+  },
+  "run": {
+    "id": 48160615956,
+    "attempt": 1,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "94dd85abf873f58861bb0ab5bd24a83079c7a149",
+    "url": "https://github.com/jtraverso/edmonds-matching-polytope/actions/runs/48160615956",
+    "started_at": "2026-12-08T21:02:27Z",
+    "updated_at": "2026-12-08T21:05:20Z"
+  },
+  "job": {
+    "id": 147811798249,
+    "conclusion": "success",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run leanprover/lean-action@v1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Build Paper II and imported Edmonds theorem",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Audit exact axiom dependencies",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      }
+    ],
+    "url": "https://github.com/jtraverso/edmonds-matching-polytope/actions/runs/48160615956/job/147811798249"
+  },
+  "log": {
+    "build": "Build completed successfully (8981 jobs).",
+    "audit": "PASS: 72/72 declarations, no extra axioms or sorryAx"
+  },
+  "archive": {
+    "name": "psd-edmonds-lean-94dd85a.zip",
+    "sha256": "3ae0c8237f3b7115ed62e980f55915efc0725eede19daa9edffb3d5ef957bd0c",
+    "paths": 29,
+    "project_modules": 24,
+    "edmonds_source": "6198b8314ac88a5638120fcf15d5b58c024caaab",
+    "edmonds_blobs": {
+      "MatchingPolytope/Defs.lean": "c7b88e54941f4a2c03ecc901f0be5fe8f0bffa13",
+      "MatchingPolytope/Glue.lean": "9ef390ee78395f65adde7e45f07e60096636f479",
+      "MatchingPolytope/Induction.lean": "3bc70a9867144b5ed4e91f5bd23eeb7de280787f",
+      "MatchingPolytope/Matching.lean": "d277de537574f1574725ac241871af8585092a35",
+      "MatchingPolytope/Multigraph.lean": "305975b72f32a45b559b5b3906f2c3bf9057c852",
+      "MatchingPolytope/PerfectMatchingPolytope.lean": "6919318e32109f0b359dd14e55475d5a1b0b9eb2",
+      "MatchingPolytope/Shrink.lean": "73762c7818494beb47343c407f45140a44a3ed4c"
+    }
+  },
+  "audit": {
+    "query_path": "MatchingPolytope/PSDAudit.lean",
+    "transcript": "axiom-audit-72.txt",
+    "sha256": "e3946bc3b32786a7e436581212b23878c7a5eeb51da032b3ef83c25db16f7b9c",
+    "declarations": 72,
+    "three_axioms": 71,
+    "two_axioms": [
+      "PSDEdmonds.twoLeafStar_noTriangle"
+    ]
+  }
+}

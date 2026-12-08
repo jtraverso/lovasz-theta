@@ -1,0 +1,155 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\raggedbottom
+\widowpenalty=7000 \clubpenalty=7000
+\hypersetup{colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Paper II - Formal companion}}
+\AddToHook{shipout/firstpage}{\special{pdf:trailerid [ <868fb71c51c3880cb921c306802a8917> <868fb71c51c3880cb921c306802a8917> ]}}
+\begin{document}\begin{center}{\LARGE\bfseries Formal companion to \emph{Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization}\par}\medskip \textbf{Juan Pablo Traverso Gianini · Paper II · Preprint 1.0 · December 8, 2026}
+
+DOI: \href{https://doi.org/10.5281/zenodo.24988172}{10.5281/zenodo.24988172}\\
+Repository: \href{https://github.com/jtraverso/lovasz-theta}{jtraverso/lovasz-theta}, \texttt{preprints/\allowbreak{}PSD-EDMONDS-II}\end{center}
+\hypertarget{from-the-manuscript-to-the-formal-statements}{%
+\section{1. From the manuscript to the formal statements}\label{from-the-manuscript-to-the-formal-statements}}
+
+The vertex set is a finite type \(V\). A vector of edge weights has one coordinate for each unordered edge of the simple graph \(G\). In Lean, \(A\) denotes the correction \(Y\) of the paper. The hypotheses are Hermitian symmetry over the reals, positive semidefiniteness of \(I+A\), and the support condition \texttt{Supported G A}. This condition forces a zero diagonal and permits zero on every edge. The subtype indexing a principal block may be empty. The section and theorem numbers below refer to \href{../01_manuscript/paper-ii-en.pdf}{Paper II}.
+
+\textbf{Theorem 1.1.} The degree inequality follows by evaluating the quadratic form of \(I+A\) on a vector constructed from one row. For an odd set of vertices, the spectral moment bound applies to the corresponding principal block. The trace of its square counts both orientations of each internal edge. Together these estimates put the squared edge vector in the matching polytope. In the other direction, the adjacency matrix of a matching realizes its incidence vector. A triangle admits a feasible correction with incident squared mass two at each of its vertices. These three steps give the equivalence in \texttt{psd\allowbreak{}Squares\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}eq\_\allowbreak{}iff}. The identification of the matching inequalities with the convex hull of incidence vectors uses \texttt{Matching\allowbreak{}Polytope.\allowbreak{}edmonds\_\allowbreak{}matching\_\allowbreak{}polytope}. \href{https://github.com/jtraverso/edmonds-matching-polytope/tree/6198b8314ac88a5638120fcf15d5b58c024caaab}{Edmonds development}
+
+\textbf{Lemma 2.1 and Proposition 3.1.} The two scalar inequalities bound the second moment by twice each of the positive and negative eigenvalue counts, with multiplicities. Equality in the smaller bound makes every scalar slack in the corresponding sum vanish. This gives the three possible eigenvalues in \texttt{moment\_\allowbreak{}square\_\allowbreak{}eq\_\allowbreak{}inertia\_\allowbreak{}iff}. On a saturated odd block of order \(2k+1\), the eigenvalues \(-1,0,1\) have multiplicities \(k,1,k\). The development proves the equivalence with saturation, the identity \(A[S]^3=A[S]\), and the rank \(k+1\) of \(I_S+A[S]\). The observation following Proposition 3.1 is proved in the manuscript. Membership in the induced matching polytope gives a matching of size \(k\). The manuscript derives the minimum rank \(k+1\) directly from the trace bound and Cauchy--Schwarz; no result of Lu, Wu, and Zhou is required for this conclusion.
+
+\textbf{Corollary 5.1 and Theorem 5.2.} A matching attains a given real linear objective both on the matching polytope and on the squared image, including when some weights are negative. Unit weights give the maximum squared Frobenius norm \(2\nu(G)\). For \(r\ge2\), raising each squared coordinate to \(r/2\) decreases or preserves its value and fixes the matching vectors. For \(0<r<2\), the two-leaf-star construction at any vertex of degree at least two violates a degree inequality. When the maximum degree is at most one, the two-by-two edge blocks realize the full cube independently.
+
+\textbf{Theorem 5.3.} On a star the squared image is a simplex. The formal characterization uses the equivalent local condition that each edge has an endpoint of degree at most one. A path on four distinct vertices supplies the obstruction. The midpoint of two matching vectors has no squared realization. This applies even when the path has a chord, because every coordinate outside the chosen path vanishes. The proof of this obstruction is \texttt{embedded\_\allowbreak{}three\_\allowbreak{}edge\_\allowbreak{}path\_\allowbreak{}obstruction}.
+
+\textbf{Corollary 6.1.} The statements \texttt{sum\_\allowbreak{}abs\_\allowbreak{}eq\_\allowbreak{}twice\_\allowbreak{}edge\_\allowbreak{}abs} and \texttt{exists\_\allowbreak{}matching\_\allowbreak{}entrywise\_\allowbreak{}bound} give the ordered entrywise estimate \(\sum_{i,j}|A_{ij}|\le2\sqrt{m\nu(G)}\). Paper I, Theorem 10.1, identifies the maximum on the left with the adaptive budget. In §6, the manuscript proves the equality criterion (6.2) and works out the partial Hadamard criterion for complete bipartite graphs, the forest estimate, and the value of the budget on \(P_4\). These last statements are proved in prose. \href{https://doi.org/10.5281/zenodo.24973117}{Paper I}
+
+\hypertarget{verification-and-declaration-index}{%
+\section{2. Verification and declaration index}\label{verification-and-declaration-index}}
+
+The audited Lean source is commit \texttt{94dd85ab\allowbreak{}f873f588\allowbreak{}61bb0ab5\allowbreak{}bd24a830\allowbreak{}79c7a149}. The environment pairs Lean 4.35.0-rc3 with mathlib revision \texttt{c55e6e78\allowbreak{}6f49471c\allowbreak{}72fbddbe\allowbreak{}c5415808\allowbreak{}896aec1e}. The build succeeded and the audit printed 72 distinct declarations. For 71, the exact dependencies are \texttt{[propext, Classical.\allowbreak{}choice, Quot.\allowbreak{}sound]}, corresponding to propositional extensionality, classical choice, and quotient soundness. For \texttt{two\allowbreak{}Leaf\allowbreak{}Star\_\allowbreak{}no\allowbreak{}Triangle} the exact list is \texttt{[propext, Quot.\allowbreak{}sound]}. There are zero occurrences of \texttt{sorry\allowbreak{}Ax} among the reported dependencies. \href{SOURCE.md}{Frozen source} · \href{https://github.com/jtraverso/edmonds-matching-polytope/actions/runs/48160615956}{Verification run} · \href{https://github.com/jtraverso/edmonds-matching-polytope/blob/94dd85abf873f58861bb0ab5bd24a83079c7a149/MatchingPolytope/PSDAudit.lean}{Audit queries} · \href{../04_integrity/axiom-audit-72.txt}{Exact transcript}
+
+The names below belong to the namespace \texttt{PSDEdmonds} and are grouped by source module.
+
+\hypertarget{psdmoments}{%
+\subsection{PSDMoments}\label{psdmoments}}
+
+\texttt{square\_\allowbreak{}le\_\allowbreak{}positive\_\allowbreak{}indicator}, \texttt{square\_\allowbreak{}le\_\allowbreak{}negative\_\allowbreak{}indicator}, \texttt{moment\_\allowbreak{}square\_\allowbreak{}bound}.
+
+\hypertarget{psdmatrix}{%
+\subsection{PSDMatrix}\label{psdmatrix}}
+
+\texttt{trace\_\allowbreak{}pow\_\allowbreak{}eq\_\allowbreak{}sum\_\allowbreak{}eigenvalues}, \texttt{eigenvalue\_\allowbreak{}ge\_\allowbreak{}neg\_\allowbreak{}one}, \texttt{trace\_\allowbreak{}square\_\allowbreak{}bound}, \texttt{trace\_\allowbreak{}cube\_\allowbreak{}zero\_\allowbreak{}of\_\allowbreak{}triple\_\allowbreak{}zero}, \texttt{trace\_\allowbreak{}square\_\allowbreak{}eq\_\allowbreak{}entry\_\allowbreak{}square}, \texttt{entry\_\allowbreak{}square\_\allowbreak{}bound}, \texttt{row\_\allowbreak{}square\_\allowbreak{}bound}, \texttt{principal\_\allowbreak{}entry\_\allowbreak{}square\_\allowbreak{}bound}.
+
+\hypertarget{psdedmonds}{%
+\subsection{PSDEdmonds}\label{psdedmonds}}
+
+\texttt{supported\_\allowbreak{}triple\_\allowbreak{}zero}, \texttt{edge\allowbreak{}Square\_\allowbreak{}pair}, \texttt{edge\allowbreak{}Square\_\allowbreak{}nonneg}, \texttt{row\_\allowbreak{}eq\_\allowbreak{}inner\_\allowbreak{}cut}, \texttt{row\_\allowbreak{}eq\_\allowbreak{}cut}, \texttt{double\_\allowbreak{}inner\_\allowbreak{}edges}, \texttt{squares\_\allowbreak{}mem\_\allowbreak{}matching\allowbreak{}Polytope}, \texttt{convex\_\allowbreak{}psd\allowbreak{}Squares\_\allowbreak{}subset}, \texttt{psd\_\allowbreak{}one\_\allowbreak{}add\_\allowbreak{}of\_\allowbreak{}row\_\allowbreak{}sum\_\allowbreak{}le\_\allowbreak{}one}, \texttt{matching\allowbreak{}Vectors\_\allowbreak{}subset\_\allowbreak{}psd\allowbreak{}Squares}, \texttt{psd\allowbreak{}Squares\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}eq\_\allowbreak{}matching\allowbreak{}Polytope}.
+
+\hypertarget{psdconsequences}{%
+\subsection{PSDConsequences}\label{psdconsequences}}
+
+\texttt{triangle\_\allowbreak{}binary\_\allowbreak{}witness}, \texttt{triangle\_\allowbreak{}obstruction}, \texttt{psd\allowbreak{}Squares\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}eq\_\allowbreak{}iff}, \texttt{weight\allowbreak{}Value\_\allowbreak{}smul\_\allowbreak{}add}, \texttt{matching\_\allowbreak{}optimizer\_\allowbreak{}is\_\allowbreak{}psd\_\allowbreak{}optimizer}, \texttt{matching\allowbreak{}Vectors\_\allowbreak{}finite}, \texttt{exists\_\allowbreak{}common\_\allowbreak{}weighted\_\allowbreak{}optimizer}.
+
+\hypertarget{psdpowers}{%
+\subsection{PSDPowers}\label{psdpowers}}
+
+\texttt{matching\allowbreak{}Polytope\_\allowbreak{}downward}, \texttt{matching\allowbreak{}Polytope\_\allowbreak{}coordinate\_\allowbreak{}le\_\allowbreak{}one}, \texttt{matching\allowbreak{}Vectors\_\allowbreak{}binary}, \texttt{square\_\allowbreak{}rpow\_\allowbreak{}eq\_\allowbreak{}abs\_\allowbreak{}rpow}, \texttt{binary\_\allowbreak{}fixed\_\allowbreak{}by\_\allowbreak{}power}, \texttt{matching\allowbreak{}Vectors\_\allowbreak{}subset\_\allowbreak{}power\allowbreak{}Vectors}, \texttt{power\allowbreak{}Vectors\_\allowbreak{}subset\_\allowbreak{}matching\allowbreak{}Polytope}, \texttt{power\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}eq\_\allowbreak{}matching\allowbreak{}Polytope}, \texttt{power\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}eq\_\allowbreak{}iff}, \texttt{half\_\allowbreak{}power\_\allowbreak{}mass\_\allowbreak{}gt\_\allowbreak{}one}.
+
+\hypertarget{psdsharpness}{%
+\subsection{PSDSharpness}\label{psdsharpness}}
+
+\texttt{two\allowbreak{}Leaf\allowbreak{}Star\_\allowbreak{}no\allowbreak{}Triangle}, \texttt{two\allowbreak{}Leaf\allowbreak{}Star\_\allowbreak{}power\_\allowbreak{}obstruction}, \texttt{power\_\allowbreak{}threshold\_\allowbreak{}uniform}.
+
+\hypertarget{psdfrobenius}{%
+\subsection{PSDFrobenius}\label{psdfrobenius}}
+
+\texttt{trace\_\allowbreak{}square\_\allowbreak{}eq\_\allowbreak{}twice\_\allowbreak{}edge\_\allowbreak{}square}, \texttt{sum\_\allowbreak{}incidence\_\allowbreak{}eq\_\allowbreak{}card}, \texttt{exists\_\allowbreak{}matching\_\allowbreak{}trace\_\allowbreak{}optimizer}.
+
+\hypertarget{psdinertia}{%
+\subsection{PSDInertia}\label{psdinertia}}
+
+\texttt{positive\allowbreak{}Count\_\allowbreak{}cast}, \texttt{negative\allowbreak{}Count\_\allowbreak{}cast}, \texttt{moment\_\allowbreak{}square\_\allowbreak{}bound\_\allowbreak{}inertia}, \texttt{positive\_\allowbreak{}slack\_\allowbreak{}zero\_\allowbreak{}iff}, \texttt{negative\_\allowbreak{}slack\_\allowbreak{}zero\_\allowbreak{}iff}, \texttt{moment\_\allowbreak{}square\_\allowbreak{}eq\_\allowbreak{}inertia\_\allowbreak{}iff}.
+
+\hypertarget{psdblossom}{%
+\subsection{PSDBlossom}\label{psdblossom}}
+
+\texttt{odd\_\allowbreak{}moment\_\allowbreak{}saturation}, \texttt{cube\_\allowbreak{}eq\_\allowbreak{}self\_\allowbreak{}of\_\allowbreak{}trinary\_\allowbreak{}spectrum}, \texttt{saturated\_\allowbreak{}blossom\_\allowbreak{}cube\_\allowbreak{}eq}, \texttt{blossom\_\allowbreak{}saturation\_\allowbreak{}iff\_\allowbreak{}spectrum}.
+
+\hypertarget{psdclassification}{%
+\subsection{PSDClassification}\label{psdclassification}}
+
+\texttt{all\_\allowbreak{}edges\_\allowbreak{}matching\allowbreak{}Vector\_\allowbreak{}of\_\allowbreak{}degree\_\allowbreak{}le\_\allowbreak{}one}, \texttt{embedded\_\allowbreak{}two\_\allowbreak{}leaf\_\allowbreak{}power\_\allowbreak{}obstruction}, \texttt{power\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}eq\_\allowbreak{}iff\_\allowbreak{}degree}, \texttt{power\_\allowbreak{}convex\allowbreak{}Hull\_\allowbreak{}classification}.
+
+\hypertarget{psdstarsufficiency}{%
+\subsection{PSDStarSufficiency}\label{psdstarsufficiency}}
+
+\texttt{no\allowbreak{}Triangle\_\allowbreak{}of\_\allowbreak{}leaf\_\allowbreak{}endpoint}, \texttt{psd\_\allowbreak{}one\_\allowbreak{}add\_\allowbreak{}of\_\allowbreak{}leaf\_\allowbreak{}endpoint}, \texttt{psd\allowbreak{}Squares\_\allowbreak{}eq\_\allowbreak{}of\_\allowbreak{}leaf\_\allowbreak{}endpoint}.
+
+\hypertarget{psdrawpath}{%
+\subsection{PSDRawPath}\label{psdrawpath}}
+
+\texttt{saturated\_\allowbreak{}row\_\allowbreak{}mul\allowbreak{}Vec}, \texttt{embedded\_\allowbreak{}three\_\allowbreak{}edge\_\allowbreak{}path\_\allowbreak{}obstruction}.
+
+\hypertarget{psdstarclassification}{%
+\subsection{PSDStarClassification}\label{psdstarclassification}}
+
+\texttt{leaf\_\allowbreak{}endpoint\_\allowbreak{}of\_\allowbreak{}psd\allowbreak{}Squares\_\allowbreak{}eq}, \texttt{psd\allowbreak{}Squares\_\allowbreak{}eq\_\allowbreak{}iff\_\allowbreak{}leaf\_\allowbreak{}endpoint}.
+
+\hypertarget{psddegreeone}{%
+\subsection{PSDDegreeOne}\label{psddegreeone}}
+
+\texttt{matching\allowbreak{}Polytope\_\allowbreak{}eq\_\allowbreak{}unit\allowbreak{}Cube\_\allowbreak{}of\_\allowbreak{}degree\_\allowbreak{}le\_\allowbreak{}one}, \texttt{power\allowbreak{}Vectors\_\allowbreak{}eq\_\allowbreak{}unit\allowbreak{}Cube\_\allowbreak{}of\_\allowbreak{}degree\_\allowbreak{}le\_\allowbreak{}one}.
+
+\hypertarget{psdblossomrank}{%
+\subsection{PSDBlossomRank}\label{psdblossomrank}}
+
+\texttt{rank\_\allowbreak{}one\_\allowbreak{}add\_\allowbreak{}of\_\allowbreak{}trinary\_\allowbreak{}spectrum}, \texttt{saturated\_\allowbreak{}blossom\_\allowbreak{}shifted\_\allowbreak{}rank}.
+
+\hypertarget{psdadaptivebound}{%
+\subsection{PSDAdaptiveBound}\label{psdadaptivebound}}
+
+\texttt{sum\_\allowbreak{}abs\_\allowbreak{}eq\_\allowbreak{}twice\_\allowbreak{}edge\_\allowbreak{}abs}, \texttt{exists\_\allowbreak{}matching\_\allowbreak{}entrywise\_\allowbreak{}bound}.
+
+\hypertarget{reproducing-the-checks}{%
+\section{3. Reproducing the checks}\label{reproducing-the-checks}}
+
+The \href{psd-edmonds-lean-94dd85a.zip}{source archive} contains the audited sources and the dependency lockfile. With the pinned Lean toolchain, run the following commands in its project root. The first downloads mathlib's compiled dependencies. The second builds the imported modules. The third runs the axiom queries and prints the exact dependencies in the transcript.
+
+\begin{verbatim}
+lake exe cache get
+lake build MatchingPolytope.PSDAudit
+lake env lean MatchingPolytope/PSDAudit.lean
+\end{verbatim}
+
+A separate Python check verifies the four cubic factorizations with rational arithmetic. It enumerates all 1,100 labelled graphs of orders zero through five. Among these, 440 are triangle-free, 148 are star forests, and 44 have maximum degree at most one. For the section of \(P_4\) drawn in Figure 1, the script checks the principal-minor criterion at 289 rational points. At the midpoint of the segment joining the two matching vectors, the determinant is \(-1/4\) for every choice of signs. \href{../03_reproducibility/check_examples.py}{Script} · \href{../02_validation/examples.txt}{Output}
+\end{document}

@@ -1,0 +1,6 @@
+tree 8f8217c14cac1891788b83b8ff32757b77c405c5
+parent d3658dce67ca470ee4286092c42f334c51fb53ce
+author Juan Pablo Traverso <jtraverso@users.noreply.github.com> 1796763743 -0300
+committer Juan Pablo Traverso <jtraverso@users.noreply.github.com> 1796763743 -0300
+
+Attach the blossom documentation to the theorem inside its classical scope

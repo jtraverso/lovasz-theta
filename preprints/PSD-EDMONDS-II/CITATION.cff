@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite Paper II, Preprint 1.0."
+type: software
+title: "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization"
+version: "1.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/jtraverso/lovasz-theta"
+url: "https://doi.org/10.5281/zenodo.24988172"
+authors:
+  - family-names: "Traverso Gianini"
+    given-names: "Juan Pablo"
+    orcid: "https://orcid.org/0009-0003-6068-4096"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization"
+  authors:
+    - family-names: "Traverso Gianini"
+      given-names: "Juan Pablo"
+      orcid: "https://orcid.org/0009-0003-6068-4096"
+  doi: "10.5281/zenodo.24988172"
+  year: 2026
+  version: "1.0"

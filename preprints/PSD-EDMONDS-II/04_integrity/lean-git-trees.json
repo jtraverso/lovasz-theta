@@ -1,0 +1,225 @@
+{
+  ".": [
+    {
+      "mode": "040000",
+      "name": ".github",
+      "sha": "896f86e91a146d47b2622fb7c8f426a716ed8e26"
+    },
+    {
+      "mode": "100644",
+      "name": ".gitignore",
+      "sha": "a29b77e46b7588396a9da1716064ba0c8f9f19da"
+    },
+    {
+      "mode": "100644",
+      "name": "Challenge.lean",
+      "sha": "e65dbcca20ce8f460a5ae0a83c331a38d3e63903"
+    },
+    {
+      "mode": "100644",
+      "name": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "mode": "100644",
+      "name": "MATHLIB_DEFINITIONS.md",
+      "sha": "215abe4adf28c17e7fec661bc446bb590508aff8"
+    },
+    {
+      "mode": "040000",
+      "name": "MatchingPolytope",
+      "sha": "cef8d2acfc7014283178d9826459b95b89f31eaf"
+    },
+    {
+      "mode": "100644",
+      "name": "README.md",
+      "sha": "cf61b8dfdfed3adbf6a11342b8571d655f2f9939"
+    },
+    {
+      "mode": "100644",
+      "name": "Solution.lean",
+      "sha": "9b37eac8c350b125074ebda1a08c4787a0dfdd71"
+    },
+    {
+      "mode": "100644",
+      "name": "comparator.json",
+      "sha": "902b897f79f1e784887eee5a3fc054af8b1a1764"
+    },
+    {
+      "mode": "100644",
+      "name": "formalization.yaml",
+      "sha": "faef952b2d1af6088b6c63b7e6b515fbfbfb0af4"
+    },
+    {
+      "mode": "100644",
+      "name": "lake-manifest.json",
+      "sha": "9f71223d3642f3379074e91745ddb635dd943fb6"
+    },
+    {
+      "mode": "100644",
+      "name": "lakefile.toml",
+      "sha": "c3b308eedff7c63b4e493c8453220acc4b6c86a1"
+    },
+    {
+      "mode": "100644",
+      "name": "lean-toolchain",
+      "sha": "f0e00b3338bac0d6f050d9a64e277314a9f7830f"
+    },
+    {
+      "mode": "040000",
+      "name": "preprints",
+      "sha": "292a91e7dcb74d304086c3279b285c5061062fae"
+    }
+  ],
+  ".github": [
+    {
+      "mode": "040000",
+      "name": "workflows",
+      "sha": "6a7ff25f41ccbfbc63327f9e4e6016bfd23bbf98"
+    }
+  ],
+  ".github/workflows": [
+    {
+      "mode": "100644",
+      "name": "palomar-preflight.yml",
+      "sha": "82ee052cee22366ca80657b76276610a73f8b472"
+    },
+    {
+      "mode": "100644",
+      "name": "psd-edmonds-baseline.yml",
+      "sha": "59befe9a32f5dd441a9b2e66f6f7a2c81004ae22"
+    },
+    {
+      "mode": "100644",
+      "name": "psd-edmonds.yml",
+      "sha": "78c647e60ec4a284a15ebc2ff496529eb7757ccb"
+    }
+  ],
+  "MatchingPolytope": [
+    {
+      "mode": "100644",
+      "name": "Defs.lean",
+      "sha": "c7b88e54941f4a2c03ecc901f0be5fe8f0bffa13"
+    },
+    {
+      "mode": "100644",
+      "name": "Glue.lean",
+      "sha": "9ef390ee78395f65adde7e45f07e60096636f479"
+    },
+    {
+      "mode": "100644",
+      "name": "Induction.lean",
+      "sha": "3bc70a9867144b5ed4e91f5bd23eeb7de280787f"
+    },
+    {
+      "mode": "100644",
+      "name": "Matching.lean",
+      "sha": "d277de537574f1574725ac241871af8585092a35"
+    },
+    {
+      "mode": "100644",
+      "name": "Multigraph.lean",
+      "sha": "305975b72f32a45b559b5b3906f2c3bf9057c852"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDAdaptiveBound.lean",
+      "sha": "fa3b379bc847fefa030d4554a7dd8b0419e9529d"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDAudit.lean",
+      "sha": "71a7bacf7308a16ccb7fc20e6d01883cdc467ceb"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDBaselineAudit.lean",
+      "sha": "c00b0bddff1979cadb780e2606a35ecf85b164ef"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDBlossom.lean",
+      "sha": "e0e08c444cf3ab051c569aff6b764474fa5a8f12"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDBlossomRank.lean",
+      "sha": "c119d53fec4cc6245c3607c6e9dc9e6bd38c3f5f"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDClassification.lean",
+      "sha": "868261322ea5ee377740d55d9adf91785b9ca0a2"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDConsequences.lean",
+      "sha": "32588e63579b5c682b58da60af87fe678bf9c194"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDDegreeOne.lean",
+      "sha": "bfbd3711984cf228e38c0a96ee24f30b14b5335c"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDEdmonds.lean",
+      "sha": "cf5e4f9f43fd9eb6b36952c3490e2e3494c1abd4"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDFrobenius.lean",
+      "sha": "58ee3b12e4d2f428bb0b82947456c027ddacb7be"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDInertia.lean",
+      "sha": "8996cce2da0f328a12e97daf20605c16c95ba4d2"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDMatrix.lean",
+      "sha": "56c8064a2f91480addcafb1d655f170770291a3e"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDMoments.lean",
+      "sha": "baa9f8fe1808b6166f17f876866bbe6774313539"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDPowers.lean",
+      "sha": "a4c290a20ed1f3d53c00e21ea73512b9126cb6e8"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDRawPath.lean",
+      "sha": "6a8cf9d306cd53efcf080a1ec9a432d73479f2b0"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDSharpness.lean",
+      "sha": "61a10a7608796833020537e151e1a538c1379200"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDStarClassification.lean",
+      "sha": "48d6a3d4dc1b4fc841981d6498a692dfcdd29959"
+    },
+    {
+      "mode": "100644",
+      "name": "PSDStarSufficiency.lean",
+      "sha": "b1e2f0e7bb1374275048698b79e7a21b2c58d367"
+    },
+    {
+      "mode": "100644",
+      "name": "PerfectMatchingPolytope.lean",
+      "sha": "6919318e32109f0b359dd14e55475d5a1b0b9eb2"
+    },
+    {
+      "mode": "100644",
+      "name": "Shrink.lean",
+      "sha": "73762c7818494beb47343c407f45140a44a3ed4c"
+    }
+  ]
+}

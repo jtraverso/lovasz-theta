@@ -1,0 +1,7 @@
+Polynomial identities verified by exact interpolation: 4
+Labelled graphs on 0–5 vertices: 1100; triangle-free: 440; star forests: 148; max degree ≤1: 44
+P4 section: exact principal-minor tests at rational grid points: 289
+P4 midpoint: matching midpoint; determinant = -1/4
+Forest sign choices verified (all signed forests through 5 vertices): 3306
+Partial Hadamard existence and nonexistence (selected exact cases): 12
+Odd subsets of triangle-free labelled graphs (matching-block witnesses): 6569

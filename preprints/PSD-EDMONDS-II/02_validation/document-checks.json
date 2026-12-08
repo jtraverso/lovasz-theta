@@ -1,0 +1,80 @@
+[
+  {
+    "path": "01_manuscript/paper-ii-en.pdf",
+    "sha256": "3e88a2f52053a721bea2700de2b6d922a73d0a86fd633e6828a2bd872ef7d678",
+    "pages": 9,
+    "edition_doi": "10.5281/zenodo.24988172",
+    "links": 22,
+    "equation_labels": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "6.1",
+      "6.2"
+    ],
+    "figure_pages": [
+      7
+    ]
+  },
+  {
+    "path": "01_manuscript/paper-ii-es.pdf",
+    "sha256": "4dc77cb9716126e1fadf4bfe4b9c703f2d19070167eea96ac7e39b039550bfd9",
+    "pages": 10,
+    "edition_doi": "10.5281/zenodo.24988172",
+    "links": 21,
+    "equation_labels": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "6.1",
+      "6.2"
+    ],
+    "figure_pages": [
+      8
+    ]
+  },
+  {
+    "path": "05_formalization/companion-en.pdf",
+    "sha256": "869a8bb74b066051ed1b3bfdff683c2a5152e810ab5b8595429a8ce8cfb30c02",
+    "pages": 4,
+    "edition_doi": "10.5281/zenodo.24988172",
+    "links": 12,
+    "equation_labels": [],
+    "figure_pages": []
+  },
+  {
+    "path": "05_formalization/companion-es.pdf",
+    "sha256": "f127e4e6c1327814ae84bc51c5b6289d2464c3864cbf2ab06442ff6149dda9bd",
+    "pages": 4,
+    "edition_doi": "10.5281/zenodo.24988172",
+    "links": 13,
+    "equation_labels": [],
+    "figure_pages": []
+  }
+]
