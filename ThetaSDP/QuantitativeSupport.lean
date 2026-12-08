@@ -57,7 +57,8 @@ theorem normalized_support_l1_bound
   have hsum : (∑ i, |a i / β|) = (∑ i, |a i|)/β := by
     simp_rw [abs_div,abs_of_pos hβ',div_eq_mul_inv,← Finset.sum_mul]
   change (∑ i, |a i / β|) ≤ p/δ
-  rw [hsum,div_le_iff₀ hδ]
+  rw [hsum]
+  apply (le_div_iff₀ hδ).mpr
   have hnorm : ((∑ i, |a i|)/β) * β = ∑ i, |a i| :=
     div_mul_cancel₀ _ hβ'.ne'
   apply le_of_mul_le_mul_right _ hβ'

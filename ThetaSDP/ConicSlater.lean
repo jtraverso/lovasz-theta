@@ -130,7 +130,7 @@ theorem attained_conic_dual_of_local_lift
   have hβ' : 0 < β := hβ
   have hbound (X : M) (hX : X ∈ K) : c X - y (A X) ≤ p - y b := by
     have hmem : (A X-b,c X-L) ∈ conicHypograph K A c b L :=
-      ⟨X,hX,by abel,le_rfl⟩
+      ⟨X,hX,by change A X = b + (A X-b); rw [add_comm b,sub_add_cancel],le_rfl⟩
     have h := hf _ hmem
     rw [functional_split f (A X-b) (c X-L),functional_split f 0 (p-L)] at h
     have hz : f (0,(0:ℝ)) = 0 := map_zero f
@@ -168,7 +168,7 @@ a continuous linear right inverse. -/
 theorem exists_linear_section (A : M →ₗ[ℝ] E) (hA : Function.Surjective A) :
     ∃ B : E →ₗ[ℝ] M, ∀ u, A (B u) = u := by
   classical
-  let basis := Basis.ofVectorSpace ℝ E
+  let basis := Module.Basis.ofVectorSpace ℝ E
   choose g hg using fun i => hA (basis i)
   let B : E →ₗ[ℝ] M := basis.constr ℝ g
   have hcomp : A.comp B = LinearMap.id := by
@@ -242,10 +242,14 @@ theorem attained_conic_dual
     exact ⟨X,Subtype.ext hX⟩
   have hset : {X : M | X ∈ K ∧ Ar X = br} = {X : M | X ∈ K ∧ A X = b} := by
     ext X
-    exact and_congr_right (fun _ => ⟨fun h => congrArg Subtype.val h,Subtype.ext⟩)
+    constructor
+    · intro h
+      exact ⟨h.1,congrArg Subtype.val h.2⟩
+    · intro h
+      exact ⟨h.1,Subtype.ext (by exact h.2)⟩
   obtain ⟨Xstar,hstar,hAstar,yr,hy,hyineq⟩ :=
     attained_conic_dual_surjective K hK h0 hscale Ar hsurj c br X0 hX0 hbr
-      (hset ▸ hcompact)
+      (by rw [hset]; exact hcompact)
   obtain ⟨y,hyext⟩ := yr.exists_extend
   have he (u : R) : y (u : E) = yr u := DFunLike.congr_fun hyext u
   exact ⟨Xstar,hstar,congrArg Subtype.val hAstar,y,(he br).trans hy,

@@ -48,7 +48,8 @@ def symmetricPSD (V : Type*) : Set (symmetricSpace V) :=
 theorem symmetricPSD_convex : Convex ℝ (symmetricPSD V) := by
   intro X hX Y hY a b ha hb _
   change (a • (X : Matrix V V ℝ) + b • (Y : Matrix V V ℝ)).PosSemidef
-  exact (hX.smul ha).add (hY.smul hb)
+  exact ((show (X : Matrix V V ℝ).PosSemidef from hX).smul ha).add
+    ((show (Y : Matrix V V ℝ).PosSemidef from hY).smul hb)
 
 theorem symmetricPSD_zero : (0 : symmetricSpace V) ∈ symmetricPSD V :=
   Matrix.PosSemidef.zero

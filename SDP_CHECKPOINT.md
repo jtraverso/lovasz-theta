@@ -126,3 +126,5 @@ Draft 0.4 and DOI reservation 10.5281/zenodo.24973117 remain in Git history; no 
 ## Matrix Slater instantiation (OPEN mechanically)
 
 MatrixSlater.lean uses the real symmetric submodule as ambient space. A positive definite point has a positive spectral margin (minimum eigenvalue); the existing entrywise perturbation bound proves interior in the symmetric cone. The general conic theorem is instantiated for arbitrary finite families of symmetric equality matrices D_i. The resulting multiplier y gives the explicit PSD dual slack sum_i y_i D_i - C, with objective equality. No independent-row hypothesis. Compactness of the feasible section is the remaining primal hypothesis. This revision adds four axiom queries (30 total). Max-Cut compact elliptope instantiation follows after elaboration feedback. All new claims are candidate until CI passes.
+
+First extension CI run 48059408005 reached the new modules, with elaboration errors confined to the affine identity, qualified Module.Basis name, range coercion and orientation of a division inequality. This patch addresses those exact errors; no mathematical statement changed. Awaiting full build.
