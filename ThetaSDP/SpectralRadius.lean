@@ -70,7 +70,8 @@ def spectralRadiusReal (A : Matrix V V ℝ) (hA : A.IsHermitian) : ℝ :=
 theorem abs_eigenvalue_le_radius (A : Matrix V V ℝ) (hA : A.IsHermitian) (i : V) :
     |hA.eigenvalues i| ≤ spectralRadiusReal A hA := by
   unfold spectralRadiusReal
-  exact Finset.le_max' _ _ (Finset.mem_image.mpr ⟨i,Finset.mem_univ _,rfl⟩)
+  apply Finset.le_max' (Finset.univ.image (fun j : V => |hA.eigenvalues j|))
+  exact Finset.mem_image.mpr ⟨i,Finset.mem_univ i,rfl⟩
 
 theorem exists_abs_eigenvalue_eq_radius (A : Matrix V V ℝ) (hA : A.IsHermitian) :
     ∃ i : V, |hA.eigenvalues i| = spectralRadiusReal A hA := by
