@@ -240,3 +240,7 @@ Use compact trace-one diagonal-plus-edge projection rather than closedness of an
 ## Forest reserve equality (OPEN)
 
 Use bridge-cut sign functions, then PSD convex combinations of two rank-one correlations to realize one edge while preserving all others. Finite Schur products realize every real unit request on forests with diagonal one. Hadamard product with a single all-positive completion preserves its entire diagonal for every request, including weighted boxes. Six further queries, 116 target. This avoids explicit sign-corner interpolation and chordal completion infrastructure.
+
+## Two-hub exact sign patterns (OPEN)
+
+For normalized sign patterns on Bool ⊕ J, the exact trace cost is 2 sqrt(2k)+2 sqrt(2l), where k,l count the two leaf types. Lower bound via Gram factorization of any PSD completion, Cauchy--Schwarz on sum and difference of hub columns, and AM--GM. Upper bound via two explicit rank-one patches with independent supports in the type coordinates, including empty types. Five additional declarations, 121 target. Robust maximization over sign patterns and common-diagonal optimality remain separate steps.

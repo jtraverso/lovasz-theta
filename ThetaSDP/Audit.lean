@@ -27,6 +27,7 @@ public import ThetaSDP.IndexedReserves
 public import ThetaSDP.CompletionDuality
 public import ThetaSDP.ReservedDuality
 public import ThetaSDP.ForestReserves
+public import ThetaSDP.TwoHubPatterns
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -166,3 +167,9 @@ public import ThetaSDP.ForestReserves
 #print axioms ThetaSDP.forest_unit_correlation
 #print axioms ThetaSDP.forest_weighted_reserve
 #print axioms ThetaSDP.forest_reserved_iff_adaptive
+
+#print axioms ThetaSDP.twoHub_partition
+#print axioms ThetaSDP.twice_sqrt_le_half_add
+#print axioms ThetaSDP.twoHub_pattern_trace_lower
+#print axioms ThetaSDP.twoHub_type_patch
+#print axioms ThetaSDP.twoHub_pattern_attains_cost
