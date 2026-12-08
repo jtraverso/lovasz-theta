@@ -26,6 +26,7 @@ public import ThetaSDP.SplitBounds
 public import ThetaSDP.IndexedReserves
 public import ThetaSDP.CompletionDuality
 public import ThetaSDP.ReservedDuality
+public import ThetaSDP.ForestReserves
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -158,3 +159,10 @@ public import ThetaSDP.ReservedDuality
 #print axioms ThetaSDP.fixed_partial_completion_iff
 #print axioms ThetaSDP.supported_pairing_diag_edges
 #print axioms ThetaSDP.reserved_diagonal_iff_sparse_psd
+
+#print axioms ThetaSDP.bridge_cut_sign
+#print axioms ThetaSDP.bridge_correlation_patch
+#print axioms ThetaSDP.psd_entry_product
+#print axioms ThetaSDP.forest_unit_correlation
+#print axioms ThetaSDP.forest_weighted_reserve
+#print axioms ThetaSDP.forest_reserved_iff_adaptive

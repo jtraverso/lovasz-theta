@@ -236,3 +236,7 @@ Immutable source e97bfe259f4c906e6ae6c0686c4227f90f9b8a57; full CI https://githu
 ## Fixed-diagonal polarity extension (OPEN)
 
 Use compact trace-one diagonal-plus-edge projection rather than closedness of an unbounded cone. Separation at positive trace yields a supported PSD test uI-D, contradicting nonnegative pairing. Consequently a common diagonal is feasible for all unit edge requests iff its pairing with the diagonals of all supported PSD tests dominates their off-diagonal absolute mass. Candidate 110 queries. Existing 104-query pin unchanged.
+
+## Forest reserve equality (OPEN)
+
+Use bridge-cut sign functions, then PSD convex combinations of two rank-one correlations to realize one edge while preserving all others. Finite Schur products realize every real unit request on forests with diagonal one. Hadamard product with a single all-positive completion preserves its entire diagonal for every request, including weighted boxes. Six further queries, 116 target. This avoids explicit sign-corner interpolation and chordal completion infrastructure.
