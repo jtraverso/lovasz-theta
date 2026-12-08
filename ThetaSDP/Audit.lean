@@ -200,3 +200,7 @@ public import ThetaSDP.ChordalCompletion
 #print axioms ThetaSDP.psd_pivot_residual
 #print axioms ThetaSDP.clique_vector_pairing_nonneg
 #print axioms ThetaSDP.sparse_psd_pairing_of_cliques
+
+#print axioms ThetaSDP.partial_completion_of_cliques
+#print axioms ThetaSDP.elimination_weighted_reserve
+#print axioms ThetaSDP.simplicialElimination_of_order

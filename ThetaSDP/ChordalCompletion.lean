@@ -68,17 +68,27 @@ theorem clique_vector_pairing_nonneg (G : SimpleGraph V)
         (Matrix.vecMulVec z' z') := by
     unfold pairing
     simp only [Matrix.vecMulVec,Matrix.of_apply,Matrix.submatrix_apply,z']
-    rw [Finset.sum_subtype (s:=C) (p:=fun i => i∈C) (by simp)]
-    rw [Finset.sum_filter]
-    apply Finset.sum_congr rfl
-    intro i _
-    by_cases hi : z i=0
-    · simp [C,hi]
-    · simp only [C,Finset.mem_filter,Finset.mem_univ,true_and,hi,ne_eq,not_false_eq_true,if_true]
-      rw [Finset.sum_subtype (s:=C) (p:=fun j => j∈C) (by simp),Finset.sum_filter]
-      apply Finset.sum_congr rfl
-      intro j _
-      by_cases hj : z j=0 <;> simp [C,hj]
+    calc
+      (∑ i : V,∑ j : V,T i j*(z i*z j)) =
+          ∑ i ∈ C,∑ j : V,T i j*(z i*z j) := by
+        symm
+        apply Finset.sum_subset (Finset.subset_univ C)
+        intro i _ hi
+        have hz0 : z i=0 := by by_contra hn; exact hi (by simp [C,hn])
+        simp [hz0]
+      _ = ∑ i ∈ C,∑ j ∈ C,T i j*(z i*z j) := by
+        apply Finset.sum_congr rfl
+        intro i _
+        symm
+        apply Finset.sum_subset (Finset.subset_univ C)
+        intro j _ hj
+        have hz0 : z j=0 := by by_contra hn; exact hj (by simp [C,hn])
+        simp [hz0]
+      _ = _ := by
+        rw [Finset.sum_subtype C (fun _ => Iff.rfl)]
+        apply Finset.sum_congr rfl
+        intro i _
+        exact Finset.sum_subtype C (fun _ => Iff.rfl) (fun j => T i.val j*(z i.val*z j))
   -- Restrict sums using the zero entries of z.
   exact he.symm ▸ h
 
@@ -115,7 +125,7 @@ theorem sparse_psd_pairing_of_cliques (G : SimpleGraph V)
         intro i j hij
         rcases hij with hi|hj
         · by_cases hiv : i=v
-          · rw [hiv,hsym]
+          · rw [hiv,hsym v j]
             exact hrow j
           · exact hu i j (Or.inl (fun h => hi (Finset.mem_erase.mpr ⟨hiv,h⟩)))
         · by_cases hjv : j=v
@@ -195,5 +205,120 @@ theorem sparse_psd_pairing_of_cliques (G : SimpleGraph V)
         ext i j
         exact hu i j (Or.inl (fun h => hem ⟨i,h⟩))
       simp [hS,pairing]
+
+/-- Clique-positive partial matrices of positive trace are completable
+on graphs admitting simplicial elimination. -/
+theorem partial_completion_of_cliques [Nonempty V] (G : SimpleGraph V)
+    (hG : HasSimplicialElimination G) (T : Matrix V V ℝ)
+    (hT : T.IsHermitian) (htr : 0<T.trace)
+    (hcl : ∀ C : Finset V, (∀ i∈C,∀ j∈C,i≠j → G.Adj i j) →
+      (T.submatrix (fun i : C => i.val) (fun i : C => i.val)).PosSemidef) :
+    ∃ X : Matrix V V ℝ, X.PosSemidef ∧
+      ∀ i j,i=j ∨ G.Adj i j → X i j=T i j := by
+  apply (fixed_partial_completion_iff G T hT htr).mpr
+  intro S hp hs
+  apply sparse_psd_pairing_of_cliques G hG T hcl Finset.univ S hp hs
+  intro i j hij
+  simp at hij
+
+/-- A completion of the all-negative envelope reserves a common
+diagonal for the entire weighted box on an elimination graph. -/
+theorem elimination_weighted_reserve [Nonempty V] (G : SimpleGraph V)
+    (hG : HasSimplicialElimination G) (W A : Matrix V V ℝ)
+    (hW : W.IsHermitian) (hn : ∀ i j,G.Adj i j → 0≤W i j)
+    (hp : A.PosSemidef) (htr : 0<A.trace)
+    (hA : ∀ i j,G.Adj i j → A i j= -W i j) :
+    ∀ T : Matrix V V ℝ,T.IsHermitian →
+      (∀ i j,G.Adj i j → |T i j|≤W i j) →
+      ∃ X : Matrix V V ℝ,X.PosSemidef ∧ (∀ i,X i i=A i i) ∧
+        ∀ i j,G.Adj i j → X i j=T i j := by
+  classical
+  intro T hT ht
+  let U : Matrix V V ℝ := fun i j => if i=j then A i i else T i j
+  have hU : U.IsHermitian := by
+    apply Matrix.IsHermitian.ext
+    intro i j
+    rw [star_trivial]
+    by_cases he : i=j
+    · subst j
+      rfl
+    · have h : T j i=T i j := by simpa using hT.apply i j
+      simp [U,he,Ne.symm he,h]
+  have hUt : U.trace=A.trace := by
+    simp [Matrix.trace,U]
+  have hcl (C : Finset V) (hc : ∀ i∈C,∀ j∈C,i≠j → G.Adj i j) :
+      (U.submatrix (fun i : C => i.val) (fun i : C => i.val)).PosSemidef := by
+    let D : C → ℝ := fun i => A i.val i.val
+    let W' : Matrix C C ℝ := fun i j => if i=j then 0 else W i.val j.val
+    let Z : Matrix C C ℝ := fun i j => if i=j then 0 else T i.val j.val
+    have hwH : W'.IsHermitian := by
+      apply Matrix.IsHermitian.ext
+      intro i j
+      rw [star_trivial]
+      by_cases he : i=j
+      · subst j
+        rfl
+      · have h : W j.val i.val=W i.val j.val := by simpa using hW.apply i.val j.val
+        simp [W',he,Ne.symm he,h]
+    have hzH : Z.IsHermitian := by
+      apply Matrix.IsHermitian.ext
+      intro i j
+      rw [star_trivial]
+      by_cases he : i=j
+      · subst j
+        rfl
+      · have h : T j.val i.val=T i.val j.val := by simpa using hT.apply i.val j.val
+        simp [Z,he,Ne.symm he,h]
+    have hw (i j : C) : 0≤W' i j := by
+      by_cases he : i=j
+      · simp [W',he]
+      · have hij : i.val≠j.val := fun h => he (Subtype.ext h)
+        simpa [W',he] using hn i.val j.val (hc _ i.property _ j.property hij)
+    have hab (i j : C) : |Z i j|≤W' i j := by
+      by_cases he : i=j
+      · simp [Z,W',he]
+      · have hij : i.val≠j.val := fun h => he (Subtype.ext h)
+        simpa [Z,W',he] using ht i.val j.val (hc _ i.property _ j.property hij)
+    have he : Matrix.diagonal D-W'=A.submatrix (fun i : C => i.val) (fun i : C => i.val) := by
+      ext i j
+      by_cases h : i=j
+      · subst j
+        simp [D,W',Matrix.diagonal_apply]
+      · have hij : i.val≠j.val := fun h' => h (Subtype.ext h')
+        simp [D,W',Matrix.diagonal_apply,h,hA _ _ (hc _ i.property _ j.property hij)]
+    have he' : Matrix.diagonal D+Z=U.submatrix (fun i : C => i.val) (fun i : C => i.val) := by
+      ext i j
+      by_cases h : i=j
+      · subst j
+        simp [D,Z,U,Matrix.diagonal_apply]
+      · have hij : i.val≠j.val := fun h' => h (Subtype.ext h')
+        simp [D,Z,U,Matrix.diagonal_apply,h,hij]
+    have hP : (Matrix.diagonal D-W').PosSemidef := by
+      rw [he]
+      exact hp.submatrix _
+    rw [← he']
+    exact (robust_diagonal_center_psd_iff D W' hwH hw).mpr hP Z hzH hab
+  obtain ⟨X,hX,hXe⟩ := partial_completion_of_cliques G hG U hU
+    (by rwa [hUt]) hcl
+  refine ⟨X,hX,?_,?_⟩
+  · intro i
+    simpa [U] using hXe i i (Or.inl rfl)
+  · intro i j he
+    simpa [U,he.ne] using hXe i j (Or.inr he)
+
+/-- A perfect elimination order gives the finite simplicial-set hypothesis. -/
+theorem simplicialElimination_of_order (G : SimpleGraph V) (ord : V → ℕ)
+    (hinj : Function.Injective ord)
+    (hord : ∀ v i j, ord v<ord i → ord v<ord j →
+      G.Adj v i → G.Adj v j → i≠j → G.Adj i j) :
+    HasSimplicialElimination G := by
+  classical
+  intro U hU
+  obtain ⟨v,hv,hmin⟩ := Finset.exists_min_image U ord hU
+  refine ⟨v,hv,?_⟩
+  intro i hi j hj hvi hvj hij
+  exact hord v i j
+    (lt_of_le_of_ne (hmin i hi) (fun h => hvi.ne (hinj h)))
+    (lt_of_le_of_ne (hmin j hj) (fun h => hvj.ne (hinj h))) hvi hvj hij
 
 end ThetaSDP

@@ -283,3 +283,5 @@ The English manuscript incorporates the reviewer’s weighted chordal extension:
 ## Paper I final formalization — sparse elimination (OPEN)
 
 A direct PSD pivot residual is obtained by projecting Gram columns orthogonally to a pivot column. Sparse elimination on an active finite set uses a simplicial vertex and gives a nonnegative pairing with any matrix PSD on each clique. The induced-subgraph simplicial-vertex property is the graph hypothesis; no cross-toolchain import of the registered chordal library. Candidate 140-query audit. Full verification required.
+
+Candidate clique completion and weighted reserve theorem added over simplicial elimination, plus the order-to-elimination adapter. Audit target 143. No publication change.
