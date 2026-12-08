@@ -103,7 +103,7 @@ theorem twoHub_sign_completion_upper (r : Bool×J → ℝ)
   let f : Bool ⊕ J → ℝ := Sum.elim (fun _ => 1) (fun j => r (false,j))
   have hf (i : Bool ⊕ J) : f i*f i=1 := by
     rcases i with b|j
-    · rfl
+    · simp [f]
     · rcases hr (false,j) with h|h <;> simp [f,h]
   obtain ⟨X,hX,htrX,hXe⟩ := sign_switch_psd A hA f hf
   refine ⟨X,hX,by rw [htrX,htr]; exact twoHubCost_le_balanced s,?_⟩
@@ -113,7 +113,7 @@ theorem twoHub_sign_completion_upper (r : Bool×J → ℝ)
     simp [f]
   · rw [hXe,h1]
     rcases hr (false,j) with ha|ha <;> rcases hr (true,j) with hb|hb <;>
-      simp [f,s,ha,hb]
+      norm_num [f,s,ha,hb]
 
 def twoHubCompletionSet (B : ℝ) : Set (Bool×J → ℝ) :=
   {r | ∃ X : Matrix (Bool ⊕ J) (Bool ⊕ J) ℝ,X.PosSemidef ∧ X.trace≤B ∧
