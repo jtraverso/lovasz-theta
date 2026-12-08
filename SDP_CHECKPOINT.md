@@ -136,3 +136,7 @@ MaxCut.lean defines the elliptope and diagonal rows. Compactness follows by scal
 ## Second extension CI
 
 Run 48060068044 compiled ConicSlater and QuantitativeSupport after the preceding fixes. MatrixSlater was blocked only by the elementwise norm coercion from the symmetric submodule. The scalar-margin lemma and the remaining proof bodies elaborated, but a successful full module build is required. This patch makes the subtype coercion explicit. Max-Cut candidate is in the same branch. The full 33-query audit has not yet run successfully.
+
+## Quantitative certificate strengthening (OPEN mechanically)
+
+The norm bound is stronger than just bounding the selected separating functional: all dual multipliers at a common objective satisfy it when the full right-hand-side perturbation box is realized with a common lower bound. In the theta application take the sign array opposite to Y; the robust box criterion guarantees X=I/n+edgePart(G,u) is PSD. Evaluating the dual slack against X yields delta sum_ij |Y_ij| <= t-L. For theta take L=0 and the attained t=theta(G). With the classical sharp radius delta=1/(n rho(A_G)) this gives n rho(A_G) theta(G). The formal theorem currently takes the exact matrix inequality for the radius, so the eigenvalue conversion is still a separate goal. The new source raises the audit target to 36 declarations. Full compilation and audit are required before promoting manuscript claims.

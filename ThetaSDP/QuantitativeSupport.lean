@@ -67,5 +67,35 @@ theorem normalized_support_l1_bound
     _ = δ * ∑ i, |a i| := by rw [hnorm]
     _ ≤ p*β := h
 
+/-- Every optimal multiplier is bounded in l1 if the perturbations of the
+right-hand side contain a full coordinate box with a common primal lower bound.
+For redundant rows, use coordinates of the range rather than the original rows. -/
+theorem optimal_multiplier_l1_of_box {M : Type*} [AddCommGroup M] [Module ℝ M]
+    (K : Set M) (A : M →ₗ[ℝ] (I → ℝ)) (c : M →ₗ[ℝ] ℝ)
+    (b y : I → ℝ) (p L δ : ℝ) (hδ : 0 < δ)
+    (hdual : ∀ X ∈ K, c X ≤ ∑ i, y i * A X i)
+    (hopt : ∑ i, y i * b i = p)
+    (hbox : ∀ u : I → ℝ, (∀ i, |u i| ≤ δ) →
+      ∃ X ∈ K, A X = b + u ∧ L ≤ c X) :
+    (∑ i, |y i|) ≤ (p-L)/δ := by
+  classical
+  let u : I → ℝ := fun i => if 0 ≤ y i then -δ else δ
+  have hu (i : I) : |u i| ≤ δ := by
+    by_cases h : 0 ≤ y i <;> simp [u,h,abs_of_pos hδ]
+  obtain ⟨X,hX,hAX,hL⟩ := hbox u hu
+  have ht (i : I) : y i * u i = -δ * |y i| := by
+    by_cases h : 0 ≤ y i
+    · simp [u,h,abs_of_nonneg h]
+      <;> ring
+    · simp [u,h,abs_of_neg (lt_of_not_ge h)]
+      <;> ring
+  have h := hdual X hX
+  rw [hAX] at h
+  change c X ≤ ∑ i, y i * (b i + u i) at h
+  simp_rw [mul_add,Finset.sum_add_distrib,hopt,ht,← Finset.mul_sum] at h
+  apply (le_div_iff₀ hδ).mpr
+  linarith only [h,hL]
+
+
 end ThetaSDP
 

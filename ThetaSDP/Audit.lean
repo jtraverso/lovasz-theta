@@ -11,6 +11,7 @@ public import ThetaSDP.ConicSlater
 public import ThetaSDP.QuantitativeSupport
 public import ThetaSDP.MatrixSlater
 public import ThetaSDP.MaxCut
+public import ThetaSDP.QuantitativeEdge
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -51,3 +52,7 @@ public import ThetaSDP.MaxCut
 #print axioms ThetaSDP.elliptope_isCompact
 #print axioms ThetaSDP.elliptope_attained_dual
 #print axioms ThetaSDP.maxCut_sdp_attained
+
+#print axioms ThetaSDP.optimal_multiplier_l1_of_box
+#print axioms ThetaSDP.edge_dual_l1_bound
+#print axioms ThetaSDP.exists_theta_dual_l1_bound
