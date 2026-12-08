@@ -82,3 +82,11 @@ External comparison target (not copied): original LovaszTheta dependency,
 Only claim PASS after successful CI and an axiom audit. No sorry, added axioms,
 or native_decide in the new library. Do not remove the original external
 dependency from Mycielski before the interface is complete and tested.
+
+## Checkpoint 2
+
+G1: ThetaSDP.Primal built successfully on Lean 4.36 in run 48037254990; the full axiom audit was not reached. That run found three elaboration errors in G2/G3. This commit adds the missing DecidableEq binder and repairs product functional decomposition/extensionality. Reverification pending.
+
+G4/G5: candidate Lean implementation in MatrixPairing, EdgeHypograph, StrongDuality. The construction uses the full ordered matrix coordinate space, not a chosen edge orientation. Symmetric averaging on edges leaves nonedges and antisymmetric directions free. With n>0, every u satisfying |u_ij|≤1/n² is realized on edges by X=I/n+edgePart(G,u). The perturbation is PSD because for every v, the absolute contribution of the perturbation is bounded by (1/n)∑v_i² using 2|v_i v_j|≤v_i²+v_j². The open box times (-∞,0) lies in the hypograph. Supporting separation gives a positive objective coefficient; if C is the edge-masked matrix of coefficients and β is the positive objective coefficient, Y=−(C+Cᵀ)/(2β). Testing on every PSD trace-one matrix and then normalizing rank-one matrices gives the desired PSD certificate at theta(G).
+
+G4/G5 are **OPEN mechanically**, no placeholders or additional axioms in candidate files. The new CI audits ten declarations. Do not substitute the external dependency until this run and subsequent interface tests pass.

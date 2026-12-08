@@ -13,7 +13,7 @@ open scoped BigOperators MatrixOrder
 
 namespace ThetaSDP
 
-variable {V : Type*} [Fintype V]
+variable {V : Type*} [Fintype V] [DecidableEq V]
 
 theorem theta_le_of_majorant [Nonempty V] {G : SimpleGraph V}
     {t : ℝ} {B : Matrix V V ℝ}

@@ -17,6 +17,15 @@ namespace ThetaSDP
 
 variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
 
+/-- Decompose a continuous linear functional on a product. -/
+theorem functional_split (f : StrongDual ℝ (E × ℝ)) (x : E) (t : ℝ) :
+    f (x,t) = f (x,0) + t * f (0,1) := by
+  have heq : (x,t) = (x,(0 : ℝ)) + t • ((0 : E),(1 : ℝ)) := by
+    ext <;> simp
+  calc
+    f (x,t) = f ((x,(0 : ℝ)) + t • ((0 : E),(1 : ℝ))) := congrArg f heq
+    _ = _ := by rw [map_add, map_smul]; rfl
+
 theorem support_positive_objective {S : Set (E × ℝ)} {p : ℝ}
     (hconv : Convex ℝ S) (hint : (interior S).Nonempty)
     (hboundary : (0, p) ∉ interior S)
@@ -26,12 +35,8 @@ theorem support_positive_objective {S : Set (E × ℝ)} {p : ℝ}
   obtain ⟨f, hfne, hf⟩ :=
     geometric_hahn_banach_of_nonempty_interior_point hconv hboundary hint
   let b := f (0, 1)
-  have hsplit (x : E) (t : ℝ) : f (x, t) = f (x, 0) + t * b := by
-    have heq : (x, t) = (x, (0 : ℝ)) + t • ((0 : E), (1 : ℝ)) := by
-      ext <;> simp
-    calc
-      f (x, t) = f ((x, (0 : ℝ)) + t • ((0 : E), (1 : ℝ))) := congrArg f heq
-      _ = f (x, 0) + t * b := by simp [b, smul_eq_mul]
+  have hsplit (x : E) (t : ℝ) : f (x, t) = f (x, 0) + t * b :=
+    functional_split f x t
   have horigin : f (0, (0 : ℝ)) = 0 := by
     change f 0 = 0
     exact map_zero f
@@ -58,9 +63,10 @@ theorem support_positive_objective {S : Set (E × ℝ)} {p : ℝ}
       rw [hneg] at hn'
       linarith [hnonpos x]
     apply hfne
-    ext z
-    rcases z with ⟨x,t⟩
-    simp [hsplit, hb0, hzero]
+    apply ContinuousLinearMap.ext
+    rintro ⟨x,t⟩
+    change f (x,t) = 0
+    rw [hsplit, hzero, hb0, mul_zero, add_zero]
   exact ⟨f, hbpos, hf⟩
 
 end ThetaSDP

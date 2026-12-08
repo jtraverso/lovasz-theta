@@ -3,9 +3,16 @@ module
 public import ThetaSDP.Primal
 public import ThetaSDP.WeakDuality
 public import ThetaSDP.Separation
+public import ThetaSDP.StrongDuality
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
 #print axioms ThetaSDP.exists_theta_maximizer
 #print axioms ThetaSDP.theta_le_of_majorant
 #print axioms ThetaSDP.support_positive_objective
+
+#print axioms ThetaSDP.psd_diagonal_add_of_entry_bound
+#print axioms ThetaSDP.box_mem_hypograph
+#print axioms ThetaSDP.exists_edge_support
+#print axioms ThetaSDP.psd_of_nonneg_on_trace_one
+#print axioms ThetaSDP.exists_dual_certificate
