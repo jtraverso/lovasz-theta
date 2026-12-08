@@ -1,0 +1,84 @@
+# Independent theta SDP core — checkpoint 2026-12-08
+
+Status: **OPEN / candidate Lean source; no mechanical PASS yet**.
+
+This branch extends the author's own Apache-2.0 Lovász-theta library. It does not
+change the immutable submission of the original Shannon-capacity formalization
+or the Mycielski preprint. No source from jinshanmu/LovaszTheta is copied. The
+mathematical definitions follow the classical trace-one Lovász SDP, and the
+proofs are independent constructions using Mathlib. The earlier Mycielski work
+used the pinned external library; its attribution must be retained in the
+historical provenance even after any eventual replacement.
+
+## Dependency contract
+
+Match the Mycielski package's Lean v4.36.0 and exact Mathlib pin
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The new library is at the
+repository root (no Lake subDir). The original library's main branch and
+registry commit remain untouched. CI builds only ThetaSDP; compatibility with
+the historical Shannon-capacity modules on the new toolchain is not yet tested.
+
+## Gate ledger
+
+- G1: primal definitions, compactness and attainment — candidate Lean implementation.
+- G2: weak duality / majorant bound — candidate Lean implementation.
+- G3: abstract positive-objective supporting functional — candidate Lean implementation.
+- G4: instantiate the separation theorem with a graph edge hypograph — mathematical proof below; Lean OPEN.
+- G5: reconstruct the symmetric dual certificate — mathematical proof below; Lean OPEN.
+- G6: enumerate the full downstream API and adapt all Mycielski imports without
+  changing the independent Challenge or the compared theorem statements — OPEN.
+- G7: clean build, kernel/axiom audit, immutable pin and official Palomar
+  full verification including independent kernel — OPEN.
+
+## Strong duality: independent proof plan
+
+Choose a finite linear order on vertices. Let E be the set of unordered edges,
+represented once by i<j, and let A(X) be the vector (X_ij) indexed by E.
+Write p=theta(G), and J for the all-ones matrix. The desired conclusion is a
+symmetric edge-supported Y with p I - J + Y positive semidefinite.
+
+Let S be the hypograph of the achievable objective on the trace-one PSD slice:
+
+    S = { (u,z) : ∃ X PSD, trace X=1, A(X)=u, z≤objective X }.
+
+This is convex by convexity of PSD and linearity of the constraints and
+objective. For every e={i,j}, let P_e^±=(e_i±e_j)(e_i±e_j)^T/2.
+These have trace one, are PSD, project to ±1/2 of the e-coordinate
+unit vector, and have objective respectively 2 and 0. A single
+diagonal unit D is PSD, trace one, projects to zero, objective 1.
+For every u with 2 sum_e |u_e|≤1, mix D with the P_e^sign(u_e) using
+weights 1−2 sum_e |u_e| and 2|u_e|. This realizes u with a nonnegative
+objective. Consequently S contains the open set
+    { u : 2 sum_e |u_e|<1 } × (-∞,0).
+It has nonempty interior and contains (a x,0) for sufficiently small a>0,
+for every x in R^E. The empty-edge case is included (R^empty is the zero space).
+
+Primal attainment gives (0,p)∈S and (0,p−1)∈S. The point (0,p) is not in
+the interior, since any larger objective at edge projection zero contradicts
+the definition of p. Apply geometric_hahn_banach_of_nonempty_interior_point.
+The resulting nonzero linear functional f(u,z)=ell(u)+beta z supports S at
+(0,p). The downward point implies beta≥0. If beta=0, testing small positive
+multiples of x and -x forces ell(x)=0 for all x, contradicting f≠0.
+Thus beta>0. The supporting inequality is
+    objective X + ell(A(X))/beta ≤ p
+for every trace-one PSD X.
+
+Write ell(u)=sum_e c_e u_e in the coordinate basis, and set
+Y_ij=Y_ji=-c_{ij}/(2 beta) for i<j an edge, and zero off the edges.
+For any nonzero real vector v, apply the inequality to X=vv^T/(sum_i v_i²).
+Multiply by sum_i v_i² to obtain v^T (p I - J + Y) v≥0. It also holds
+for the zero vector, and the matrix is symmetric. Hence it is PSD by
+Matrix.posSemidef_iff_dotProduct_mulVec. This proves attained duality using
+only finite-dimensional convex separation. No minimax or SDP solver oracle
+is required.
+
+Reference: L. Lovász, On the Shannon capacity of a graph, IEEE TIT 25 (1979).
+Mathlib's separation theorem: Analysis/LocallyConvex/Separation.lean.
+External comparison target (not copied): original LovaszTheta dependency,
+37019ecfa2c34ce22c8a9fe9f54e97efb01c71df.
+
+## Mechanical policy
+
+Only claim PASS after successful CI and an axiom audit. No sorry, added axioms,
+or native_decide in the new library. Do not remove the original external
+dependency from Mycielski before the interface is complete and tested.
