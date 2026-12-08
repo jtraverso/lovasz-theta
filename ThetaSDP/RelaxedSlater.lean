@@ -4,7 +4,7 @@ public import ThetaSDP.MatrixSlater
 
 /-! Dual attainment without compactness or primal attainment. Only the
 equality-coordinate space is finite dimensional; the primal space may be
-any real normed vector space with a continuous linear objective. -/
+any real normed vector space with a linear objective. -/
 
 @[expose] public section
 noncomputable section
@@ -21,7 +21,7 @@ variable {M E : Type*} [NormedAddCommGroup M] [NormedSpace ℝ M]
 /-- The continuous local lift needs no finite-dimensionality of the domain. -/
 theorem conic_slater_local_lift
     (K : Set M) (A : M →ₗ[ℝ] E) (hA : Function.Surjective A)
-    (c : M →ₗ[ℝ] ℝ) (hc : Continuous c) (b : E)
+    (c : M →ₗ[ℝ] ℝ) (b : E)
     (X0 : M) (hX0 : X0 ∈ interior K) (hb : A X0 = b) :
     ∃ ε : ℝ, 0 < ε ∧ ∀ u ∈ Metric.ball (0 : E) ε,
       ∃ X ∈ K, A X = b+u ∧ c X0-1 ≤ c X := by
@@ -39,8 +39,15 @@ theorem conic_slater_local_lift
   let T : E → M := fun u => X0+B u
   have hT : Continuous T := continuous_const.add B.continuous_of_finiteDimensional
   let U : Set E := {u | T u ∈ interior K ∧ c X0-1 < c (T u)}
+  have hcT : Continuous (fun u : E => c (T u)) := by
+    have he : (fun u : E => c (T u)) =
+        fun u : E => c X0+(c.comp B) u := by
+      funext u
+      simp [T,map_add]
+    rw [he]
+    exact continuous_const.add (c.comp B).continuous_of_finiteDimensional
   have hopen : IsOpen U := (isOpen_interior.preimage hT).inter
-    (isOpen_lt continuous_const (hc.comp hT))
+    (isOpen_lt continuous_const hcT)
   have hU0 : (0 : E) ∈ U := by
     change T 0 ∈ interior K ∧ c X0-1 < c (T 0)
     have ht : T 0 = X0 := by simp [T]
@@ -60,7 +67,7 @@ an infinite-dimensional primal normed space. No primal optimizer is asserted. -/
 theorem conic_slater_dual_sup
     (K : Set M) (hK : Convex ℝ K)
     (hscale : ∀ X ∈ K, ∀ r : ℝ, 0 ≤ r → r • X ∈ K)
-    (A : M →ₗ[ℝ] E) (c : M →ₗ[ℝ] ℝ) (hc : Continuous c)
+    (A : M →ₗ[ℝ] E) (c : M →ₗ[ℝ] ℝ)
     (b : E) (X0 : M) (hX0 : X0 ∈ interior K) (hb : A X0 = b)
     (p : ℝ) (hopt : ∀ X ∈ K, A X = b → c X ≤ p)
     (hnear : ∀ ε : ℝ, 0 < ε → ∃ X ∈ K, A X = b ∧ p-ε < c X) :
@@ -73,7 +80,7 @@ theorem conic_slater_dual_sup
   have hsurj : Function.Surjective Ar := by
     rintro ⟨u,⟨X,hX⟩⟩
     exact ⟨X,Subtype.ext hX⟩
-  obtain ⟨ε,hε,hlift⟩ := conic_slater_local_lift K Ar hsurj c hc br X0 hX0 hbr
+  obtain ⟨ε,hε,hlift⟩ := conic_slater_local_lift K Ar hsurj c br X0 hX0 hbr
   have hopt' : ∀ X ∈ K, Ar X = br → c X ≤ p :=
     fun X hX hAX => hopt X hX (congrArg Subtype.val hAX)
   have hnear' : ∀ e : ℝ, 0 < e → ∃ X ∈ K, Ar X = br ∧ p-e < c X := by
@@ -91,14 +98,14 @@ Slater supplies nonemptiness. No closedness or boundedness of K is required. -/
 theorem conic_slater_dual_bddAbove
     (K : Set M) (hK : Convex ℝ K)
     (hscale : ∀ X ∈ K, ∀ r : ℝ, 0 ≤ r → r • X ∈ K)
-    (A : M →ₗ[ℝ] E) (c : M →ₗ[ℝ] ℝ) (hc : Continuous c)
+    (A : M →ₗ[ℝ] E) (c : M →ₗ[ℝ] ℝ)
     (b : E) (X0 : M) (hX0 : X0 ∈ interior K) (hb : A X0 = b)
     (hbounded : BddAbove (c '' {X : M | X ∈ K ∧ A X = b})) :
     ∃ y : E →ₗ[ℝ] ℝ, y b = sSup (c '' {X : M | X ∈ K ∧ A X = b}) ∧
       ∀ X ∈ K, c X ≤ y (A X) := by
   let S := c '' {X : M | X ∈ K ∧ A X = b}
   have hn : S.Nonempty := ⟨c X0,X0,⟨interior_subset hX0,hb⟩,rfl⟩
-  apply conic_slater_dual_sup K hK hscale A c hc b X0 hX0 hb (sSup S)
+  apply conic_slater_dual_sup K hK hscale A c b X0 hX0 hb (sSup S)
   · intro X hX hAX
     exact le_csSup hbounded ⟨X,⟨hX,hAX⟩,rfl⟩
   · intro e he
@@ -129,11 +136,9 @@ theorem attained_matrix_slater_bddAbove
       (∑ i, y i*b i) = sSup ((symmetricObjective C) '' {X : symmetricSpace V |
         X ∈ symmetricPSD V ∧ matrixEqualities D X = b}) := by
   classical
-  have hc : Continuous (symmetricObjective C) :=
-    (symmetricObjective C).continuous_of_finiteDimensional
   obtain ⟨l,hl,hcert⟩ := conic_slater_dual_bddAbove (symmetricPSD V)
     symmetricPSD_convex symmetricPSD_scale (matrixEqualities D)
-    (symmetricObjective C) hc b X0 (posDef_mem_symmetricPSD_interior X0 hX0)
+    (symmetricObjective C) b X0 (posDef_mem_symmetricPSD_interior X0 hX0)
     hb hbounded
   obtain ⟨y,hy⟩ := linear_coordinate_eval l b
   refine ⟨y,?_,?_⟩
