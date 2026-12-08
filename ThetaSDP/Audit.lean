@@ -18,6 +18,7 @@ public import ThetaSDP.ElementaryBounds
 public import ThetaSDP.RelaxedSlater
 public import ThetaSDP.OptimizedBoxes
 public import ThetaSDP.GeometricBounds
+public import ThetaSDP.SparseBounds
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -105,3 +106,8 @@ public import ThetaSDP.GeometricBounds
 #print axioms ThetaSDP.psd_abs_entry_le_diag_geom
 #print axioms ThetaSDP.diag_geom_le_diag_mean
 #print axioms ThetaSDP.edge_dual_abs_entry_geometric
+
+#print axioms ThetaSDP.sparse_psd_row_sq_le
+#print axioms ThetaSDP.sparse_psd_row_l1_le
+#print axioms ThetaSDP.sparse_psd_l1_le_sqrt_degrees
+#print axioms ThetaSDP.theta_dual_l1_triangleFree

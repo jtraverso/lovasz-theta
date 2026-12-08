@@ -178,3 +178,7 @@ Generalize the scalar-center interval proof to arbitrary diagonal centers, keepi
 The first relaxation CI at c7e6349235db4f61cfc99d326d4d5d3f3dcec13d passed 63/63 axioms with exactly the standard three (run 48070072266). The next refinement drops continuity of the objective on the whole domain: c composed with the selected finite-dimensional linear section is continuous, so only that restriction is needed for the local lift. The same six new declarations have strictly weaker hypotheses; full combined CI required.
 
 Combined build 48070528500 compiled the generalized interval criterion and geometric entry bounds, and found just one elaboration failure in the trace-budget sum: the inner summation absorbed the scalar slack because of notation precedence. Parenthesize the inner sum explicitly. The updated Slater theorem without global objective continuity and the complete 74-query audit remain to be verified.
+
+## Optimization round — sparse PSD correction (OPEN)
+
+If S=aI+Y is PSD and Y is edge-supported, test v=a e_i-row_i(Y) at a vertex with independent neighborhood. All cross terms among the neighbors vanish, so a(a^2-sum_j Y_ij^2)>=0; zero a is handled by the PSD entry bound. Cauchy-Schwarz bounds the row norm by a sqrt(deg(i)). On triangle-free graphs this gives ||Y||_1<=a sum_i sqrt(deg(i)); take a=theta(G) using S=dual slack+J. This is stronger than 2m theta on triangle-free graphs with some degree>=2. The local row lemma needs independence only at the chosen vertex. Four new axiom queries, 78 target. Candidate until CI.
