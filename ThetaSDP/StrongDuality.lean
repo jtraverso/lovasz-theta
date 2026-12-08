@@ -28,12 +28,13 @@ theorem functional_matrix_eval
     simp [Finset.sum_apply, Pi.single_apply]
   change ell u = _
   conv_lhs => rw [hu]
-  simp only [map_sum, map_smul, smul_eq_mul, ell, LinearMap.comp_apply, LinearMap.inl_apply,
-    ContinuousLinearMap.coe_coe]
+  simp only [map_sum, map_smul, smul_eq_mul]
   apply Finset.sum_congr rfl
   intro i _
   apply Finset.sum_congr rfl
   intro j _
+  change u i j * f (Pi.single i (Pi.single j (1:ℝ)),0) =
+    f (Pi.single i (Pi.single j (1:ℝ)),0) * u i j
   ring
 
 theorem trace_vecMulVec (v : V → ℝ) :
@@ -47,7 +48,7 @@ theorem psd_of_nonneg_on_trace_one {A : Matrix V V ℝ} (hA : A.IsHermitian)
   classical
   apply Matrix.of_dotProduct_mulVec_nonneg hA
   intro v
-  rw [← pairing_vecMulVec]
+  rw [star_trivial, ← pairing_vecMulVec]
   let R := Matrix.vecMulVec v v
   let q : ℝ := ∑ i : V, v i ^ 2
   have hq : 0 ≤ q := Finset.sum_nonneg fun i _ => sq_nonneg (v i)
@@ -67,11 +68,12 @@ theorem psd_of_nonneg_on_trace_one {A : Matrix V V ℝ} (hA : A.IsHermitian)
       exact inv_mul_cancel₀ hq0
     have hpos := h (q⁻¹ • R) (hR.smul (inv_nonneg.mpr hq)) htr
     rw [pairing_smul_right] at hpos
-    exact nonneg_of_mul_nonneg_right hpos (inv_pos.mpr hqp)
+    by_contra! hneg
+    exact (not_lt_of_ge hpos) (mul_neg_of_pos_of_neg (inv_pos.mpr hqp) hneg)
 
 /-- Attained duality: there is an edge-supported correction at the exact
 primal optimum. The proof has no external LovaszTheta dependency. -/
-theorem exists_dual_certificate [Nonempty V] (G : SimpleGraph V) :
+theorem exists_dual_certificate [DecidableEq V] [Nonempty V] (G : SimpleGraph V) :
     ∃ Y : Matrix V V ℝ, (∀ i j, ¬ G.Adj i j → Y i j = 0) ∧
       (theta G • (1 : Matrix V V ℝ) - allOnes + Y).PosSemidef := by
   classical

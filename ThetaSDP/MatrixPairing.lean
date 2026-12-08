@@ -57,8 +57,8 @@ theorem pairing_transpose_left (A X : Matrix V V ℝ) (hX : X.IsHermitian) :
   simp only [Matrix.transpose_apply, he]
 
 theorem pairing_vecMulVec (A : Matrix V V ℝ) (v : V → ℝ) :
-    pairing A (Matrix.vecMulVec v v) = star v ⬝ᵥ (A *ᵥ v) := by
-  simp only [pairing, Matrix.vecMulVec, dotProduct, Matrix.mulVec, star_trivial,
+    pairing A (Matrix.vecMulVec v v) = v ⬝ᵥ (A *ᵥ v) := by
+  simp only [pairing, Matrix.vecMulVec, dotProduct, Matrix.mulVec,
     Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro i _
@@ -83,7 +83,7 @@ theorem psd_diagonal_add_of_entry_bound [DecidableEq V] {c δ : ℝ}
     ((Matrix.PosSemidef.one : (1 : Matrix V V ℝ).PosSemidef).smul hc0).isHermitian.add hZ
   apply Matrix.of_dotProduct_mulVec_nonneg hHerm
   intro v
-  rw [← pairing_vecMulVec, pairing_add_left, pairing_smul_left, pairing_one_left]
+  rw [star_trivial, ← pairing_vecMulVec, pairing_add_left, pairing_smul_left, pairing_one_left]
   have htrace : (Matrix.vecMulVec v v).trace = ∑ i, v i ^ 2 := by
     simp [Matrix.trace, Matrix.vecMulVec, pow_two]
   rw [htrace]
@@ -95,7 +95,7 @@ theorem psd_diagonal_add_of_entry_bound [DecidableEq V] {c δ : ℝ}
     have hab := mul_le_mul (hbound i j) hp (abs_nonneg _) hδ
     have hlo := neg_abs_le (Z i j * (v i * v j))
     rw [abs_mul] at hlo
-    linarith only [hab, hlo]
+    nlinarith only [hab, hlo]
   have hsum := Finset.sum_le_sum (s := (Finset.univ : Finset V))
     (fun i _ => Finset.sum_le_sum (s := (Finset.univ : Finset V))
       (fun j _ => hterm i j))

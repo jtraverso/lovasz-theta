@@ -4,6 +4,7 @@ public import ThetaSDP.Primal
 public import ThetaSDP.WeakDuality
 public import ThetaSDP.Separation
 public import ThetaSDP.StrongDuality
+public import ThetaSDP.Bounds
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -16,3 +17,7 @@ public import ThetaSDP.StrongDuality
 #print axioms ThetaSDP.exists_edge_support
 #print axioms ThetaSDP.psd_of_nonneg_on_trace_one
 #print axioms ThetaSDP.exists_dual_certificate
+
+#print axioms ThetaSDP.posSemidef_allOnes
+#print axioms ThetaSDP.objective_allOnes
+#print axioms ThetaSDP.theta_le_card
