@@ -1,5 +1,5 @@
-# ThetaSDP research note — English draft 0.4
+# ThetaSDP research note — English draft 0.5
 
-[Current manuscript](01_manuscript/theta-sdp-note-en.md). The manuscript is self-contained: Appendix A contains the theorem map, all 21 axiom queries, the exact Lean revision and reproduction instructions. The previous bilingual draft and its companion are preserved in Git history at 320971b28fc9837ef8af2096dafb729fdd8b6251. Only the English Markdown is the current manuscript; translation, LaTeX and PDF production are deferred until author approval. The Lean source and verified Mycielski dependency are unchanged.
+[Current manuscript](01_manuscript/theta-sdp-note-en.md), *Attained semidefinite duality in Lean, with applications to graph optimization*. The manuscript now presents the abstract local-lift and compact conic Slater theorems, real symmetric matrix Slater duality without an independent-row hypothesis, graph and Max-Cut applications, and quantitative spectral-radius bounds. Appendix A contains the complete map of 45 axiom queries and reproduction instructions. The certified source is 85b0293af886f92526d6a1ad1b881678538b447c; the [full build and audit](https://github.com/jtraverso/lovasz-theta/actions/runs/48062293623) passed. The previous draft is preserved in Git history at e45873730fc3c2d12144f8965f5b7e960ae57653. Only the English Markdown is current; translation, LaTeX and PDF production are deferred pending author review. The Lean source and the pinned dependency of the published Mycielski preprint are unchanged.
 
-Reserved DOI: 10.5281/zenodo.24973117 (author-supplied; reservation does not imply publication).
+Reserved DOI: 10.5281/zenodo.24973117 (not yet published).
