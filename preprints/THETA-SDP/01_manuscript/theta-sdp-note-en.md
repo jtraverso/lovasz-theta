@@ -5,13 +5,13 @@ Independent researcher, Santiago, Chile
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com)  
 ORCID: [0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)
 
-**Research article · Draft 0.10 · December 8, 2026**  
+**Research article · Draft 0.11 · December 8, 2026**  
 **Reserved DOI:** [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117)  
 **Repository:** https://github.com/jtraverso/lovasz-theta
 
 ## Abstract
 
-For a finite graph, consider symmetric partial matrices with prescribed edge entries in $[-1,1]$ and free nonedge entries. We compare two trace budgets for positive semidefinite (PSD) completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. Compatible star completions yield a common diagonal whose cost is a sum of Euclidean row norms, sharpening fractional vertex-cover bounds on dual certificates for the Lovász theta program. The budgets agree on chordal graphs, but for $K_{2,m}$, $m\ge2$, they differ exactly when $m$ is odd. On complete bipartite graphs the reserved budget is a scaled cone inclusion number of Nævdal and Woerdeman. For $p\ge2$ and $q\ge2^{\lceil\log_2 p\rceil}$, equality of the two budgets for $K_{p,q}$ is equivalent to the existence of a $p$ by $q$ sign matrix with orthogonal rows. The Lean development verifies the dual characterizations, compatible constructions, forest equality, and exact two-hub separation; it also provides conic Slater duality at a finite primal supremum and its applications to theta and Max-Cut.
+For a finite graph, consider symmetric partial matrices with prescribed edge entries in $[-1,1]$ and free nonedge entries. We compare two trace budgets for positive semidefinite (PSD) completion: the diagonal may either depend on the request or be fixed before it is known. Separation gives exact dual characterizations of both problems. Compatible star completions yield a common diagonal whose cost is a sum of Euclidean row norms, sharpening fractional vertex-cover bounds on dual certificates for the Lovász theta program. The budgets agree on chordal graphs and cycles. A reciprocal-coordinate convex program gives an exact formula on split graphs with all cross edges. For $K_{2,m}$, $m\ge2$, they differ exactly when $m$ is odd. On complete bipartite graphs the reserved budget is a scaled cone inclusion number of Nævdal and Woerdeman. For $p\ge2$ and $q\ge2^{\lceil\log_2 p\rceil}$, equality of the two budgets for $K_{p,q}$ is equivalent to the existence of a $p$ by $q$ sign matrix with orthogonal rows. The Lean development verifies the dual characterizations, compatible constructions, forest equality, completion under simplicial elimination, reciprocal clique constraints, the complete-split budget bounds, and exact two-hub separation; it also provides conic Slater duality at a finite primal supremum and its applications to theta and Max-Cut.
 
 **2020 Mathematics Subject Classification.** Primary 90C22, 68V20. Secondary 90C25, 05C50, 15B48, 65G40.
 
@@ -1044,6 +1044,65 @@ $$
 
 Isolated vertices count as singleton maximal cliques. The all-negative request gives the necessary clique constraints, and the proof of the corollary gives sufficiency for every request. Thus forests, complete graphs, $k$-trees, and split graphs have no cost of reserving the diagonal in advance. On a complete graph with $n$ vertices and unit edge bounds, the common budget is $n(n-1)$: testing the all-negative request against the vector of ones gives the lower bound, and the diagonal $n-1$ realizes the full box by Theorem 6.2.
 
+**Proposition 11.1b (reciprocal clique program).** For a chordal graph with unit edge bounds, write $B(G)=B_{\mathrm{ad}}(G)=B_{\mathrm{res}}(G)$. Then
+
+$$
+B(G)=\min_{\substack{x_i>0\\
+             \sum_{i\in C}x_i\le1\ \text{for every maximal clique }C}}
+             \sum_{i\in V}\left(\frac1{x_i}-1\right).
+\tag{11.2c}
+$$
+
+**Proof.** For the unit envelope on a clique $C$, the matrix in (11.2b) is $\operatorname{diag}(d_i+1:i\in C)-J_C$. Its diagonal entries force $d_i\ge0$. For any positive vector $a$, weighted Cauchy–Schwarz gives
+
+$$
+\left(\sum_{i\in C}z_i\right)^2
+\le \left(\sum_{i\in C}a_i z_i^2\right)
+   \left(\sum_{i\in C}a_i^{-1}\right).
+$$
+
+Consequently $\operatorname{diag}(a)-J_C\succeq0$ when $\sum_i a_i^{-1}\le1$. Conversely, testing this matrix on $z_i=a_i^{-1}$ gives $s-s^2\ge0$, where $s=\sum_i a_i^{-1}$; hence $s\le1$. With $x_i=(d_i+1)^{-1}$ this proves the equivalence of the clique constraints in (11.2b) and (11.2c). Every vertex belongs to a maximal clique, so $x_i\le1$ follows from the constraints and the inverse transformation $d_i=x_i^{-1}-1$ is nonnegative. The objective is unchanged. The minimum is attained because the original trace problem has a minimum. The objective is convex on the positive orthant and the constraints are linear. $\square$
+
+For a split graph with a clique $K$ and independent set $I$, write $N_K(j)=N_G(j)\cap K$. Put $s_j(x)=\sum_{i\in N_K(j)}x_i$. A clique is contained either in $K$ or in $N_K(j)\cup\{j\}$ for one $j\in I$. Thus the full reciprocal program is equivalent to
+
+$$
+\sum_{i\in K}x_i\le1,\qquad
+x_j+s_j(x)\le1\quad(j\in I),\qquad x_v>0\quad(v\in V).
+$$
+
+Since the objective is decreasing in each positive coordinate, for fixed clique coordinates the best independent coordinate is $x_j=1-s_j(x)$. In particular isolated vertices choose $x_j=1$. We obtain an exact reduced program:
+
+$$
+B(G)=\min_{\substack{x_i>0\ (i\in K),\ \sum_{i\in K}x_i\le1\\
+                   s_j(x)<1\ (j\in I)}}
+\left[
+ \sum_{i\in K}\left(\frac1{x_i}-1\right)
+ +\sum_{j\in I}\frac{s_j(x)}{1-s_j(x)}
+\right].
+\tag{11.2d}
+$$
+
+This is again a convex program, since $s/(1-s)=1/(1-s)-1$ is convex for $s<1$. Vertices of $I$ with identical neighborhoods contribute the same function of the clique coordinates, and can be grouped by their neighborhood profile. This reduction has the same methodological form as the profile reduction for a different optimization problem in [24, 25].
+
+**Proposition 11.1c (complete-split budget).** For integers $k,m\ge0$, with $k+m>0$,
+
+$$
+B(K_k\vee\overline K_m)=k(k-1)+2k\sqrt m.
+\tag{11.2e}
+$$
+
+**Proof.** If $k=0$ the graph is edgeless and the claim is immediate. If $m=0$ it follows from the complete-graph calculation above. Assume $k,m>0$ and put $t=\sum_{i\in K}x_i$. All independent vertices have the same mass $s_j(x)=t$. Cauchy–Schwarz gives $\sum_{i\in K}x_i^{-1}\ge k^2/t$, with equality for uniform clique coordinates. Thus the reduced objective becomes
+
+$$
+\frac{k^2}{t}-k+\frac{mt}{1-t}
+=k(k-1)+k^2\frac{1-t}{t}+m\frac{t}{1-t},
+\qquad 0<t<1.
+$$
+
+The last two terms have product $k^2m$, so their sum is at least $2k\sqrt m$ by AM–GM. Equality occurs at $t=k/(k+\sqrt m)$, giving $x_i=t/k$ on $K$ and $x_j=1-t$ on $I$. The reserved diagonal is $k-1+\sqrt m$ at each hub and $k/\sqrt m$ at each leaf.
+
+There is also a direct pair of certificates. In any PSD completion of the all-negative edge request, let $H$ and $L$ be the sums of squared Gram norms on the hub and leaf parts. The sum of the $k$ hub vectors has squared norm $A=H-k(k-1)\ge0$. Its inner product with each leaf vector is $-k$, whence $AL\ge mk^2$. Therefore $H+L\ge k(k-1)+2k\sqrt m$. For the upper bound, reserve a diagonal of $k-1$ on the clique for its unit edge box by the weighted Laplacian criterion, and independently use one compatible star per hub for the cross block. Each star has cost $2\sqrt m$ and is zero on other prescribed edges, in particular on all hub-to-hub edges. Summing these PSD completions gives the common diagonal and the desired trace. This proof is the one used in the formalization of the complete-split bounds. $\square$
+
 ### 11.2. Two hubs and an arbitrary number of leaves
 
 The complete bipartite graph $K_{2,m}$ has two hub vertices and $m$ leaves. All hub-to-hub and leaf-to-leaf entries are free. This family separates the two orders of choice.
@@ -1165,11 +1224,42 @@ $$
 
 The divisibility condition alone does not establish the existence of a partial Hadamard matrix. The threshold in Proposition 11.3 is sufficient, and its equality criterion is exact within that range. For example, the conclusion applies for $p=4,8,16$ already at $q=p$, and for $p=20$ at $q=32$.
 
+### 11.4. Cycles: equality beyond chordal graphs
+
+**Proposition 11.5 (cycle budgets).** For every $n\ge3$,
+
+$$
+B_{\mathrm{ad}}(C_n)=B_{\mathrm{res}}(C_n)
+=\frac{n}{\cos(\pi/n)}.
+\tag{11.10}
+$$
+
+The corresponding constant for the uniform-diagonal completion problem is the classical cycle inclusion number of Nævdal and Woerdeman [23, Theorem 4.4]. We give a direct argument for the adaptive budget as well.
+
+**Proof.** Label the vertices $0,\ldots,n-1$ in cyclic order and let $c=\cos(\pi/n)>0$. By switching signs at vertices, every sign corner of the edge box can be brought to one with its first $n-1$ edge signs positive and its last edge sign either positive or negative. In the first case, the all-ones matrix realizes the request, and adding $(1/c-1)I$ gives diagonal $1/c$. In the second case, take planar vectors
+
+$$
+v_j=c^{-1/2}\bigl(\cos(j\pi/n),\sin(j\pi/n)\bigr).
+$$
+
+The consecutive inner products are one and the last is minus one. Their Gram matrix has diagonal $1/c$. Undo the vertex sign switches by diagonal congruence. All corners therefore have completions with the same diagonal $1/c$. Convex combinations realize the whole box, proving the reserved upper bound $n/c$.
+
+For the lower bound, let $A_-$ be the symmetric signed adjacency matrix of the cycle with exactly its closing edge negative. Its eigenvalues are $2\cos((2\ell+1)\pi/n)$, $0\le\ell<n$: the vectors with components $\exp((2\ell+1)\pi\mathrm{i}j/n)$ form an orthogonal complex eigenbasis, satisfying the antiperiodic boundary condition at the closing edge. Its largest eigenvalue is $2c$. Thus $S=I-A_-/(2c)\succeq0$. Any PSD completion $X$ of the request whose edge entries agree with $A_-$ satisfies
+
+$$
+0\le\langle S,X\rangle
+=\operatorname{tr}X-\frac{2n}{2c}.
+$$
+
+Hence the adaptive budget is at least $n/c$. Combining the bounds proves (11.10). $\square$
+
+For $n\ge4$ the cycle is not chordal. Equality of the two budgets therefore does not characterize chordal graphs.
+
 ## 12. Scope and further directions
 
 The conic Slater argument is classical, and its Lean formulation provides reusable infrastructure for equality-constrained semidefinite programs. The second part of the paper uses completion cone polarity, compatible local constructions, and sparse norm estimates to analyze a separate robust budget problem. The exact characterization (10.2), common-diagonal criterion (10.5), and the comparison of the two orders of choice distinguish this problem from finding a particular PSD completion.
 
-The family in Theorem 11.2 shows that the nonadaptive budget can be strictly greater than the adaptive one. On chordal graphs the ratio is one; in the stated range of complete bipartite graphs the partial Hadamard criterion describes equality, with the mod-four obstruction giving further strict separations. Formula (11.7a) connects the reserved budget with established cone inclusion numbers, while (11.6) expresses the adaptive budget through nuclear norms. It would be useful to characterize other graph classes with ratio one and to bound the largest possible ratio, as well as to find completion constructions beyond compatible stars.
+The family in Theorem 11.2 shows that the nonadaptive budget can be strictly greater than the adaptive one. On chordal graphs and cycles the ratio is one; in the stated range of complete bipartite graphs the partial Hadamard criterion describes equality, with the mod-four obstruction giving further strict separations. Formula (11.7a) connects the reserved budget with established cone inclusion numbers, while (11.6) expresses the adaptive budget through nuclear norms. It would be useful to characterize other graph classes with ratio one and to bound the largest possible ratio, as well as to find completion constructions beyond compatible stars.
 
 ## Appendix A. Formal verification in Lean
 
@@ -1185,9 +1275,13 @@ Theorem 10.1 is represented by `free_completion_budget_iff_sparse_l1`, and Theor
 
 The library also retains the original graph-specific separation proof. It uses the box of radius $1/n^2$ and the compact trace-one slice to shift the objective by a common lower bound. Applying Lemma 2.1 to the hypograph of attainable symmetric edge averages yields $\ell(u)+\beta(\langle C,X\rangle-L)\le\beta(p_C(G)-L)$ with $\beta>0$. If $H_{ij}=\ell(E^{ij})$ on edges and is zero otherwise, taking $u_{ij}=X_{ij}$ on edges and zero elsewhere gives $\langle C,X\rangle+\langle H,X\rangle/\beta\le p_C(G)$ for every trace-one positive semidefinite $X$. The correction $Y=-(H+H^T)/(2\beta)$ is supported on edges, and the normalized rank-one test proves its dual feasibility. The declarations `exists_weighted_edge_support` and `exists_matrix_dual_certificate` check this argument. Corollary 4.1 now gives a separate route through the abstract Slater theorem.
 
-Table A.1 records the scope of the Lean verification. The chordal extension (Corollary 11.1a), the general matrix-norm and cone-inclusion identities, the strengthened Hadamard criterion and arithmetic obstruction of Section 11.3, and the auxiliary examples and algebraic consequences are proved in the text rather than by separate Lean declarations.
+The clique completion argument in Corollary 11.1a is also checked directly by `psd_pivot_residual`, `sparse_psd_pairing_of_cliques` and `partial_completion_of_cliques`, and the weighted and unit-box reserve conclusions are `elimination_weighted_reserve` and `elimination_reserved_iff_adaptive`. These statements use the induced-subgraph simplicial elimination property. The adapter `simplicialElimination_of_order` checks the perfect-elimination-order version, and `split_simplicialElimination` checks the split hypothesis directly. The classical equivalence between chordality and perfect elimination is proved independently in the registered graph-class formalization [26]; it is not imported into the present build, since the two libraries use different Lean toolchains. The strictly positive trace formulation suffices for positive budgets; the zero envelope or edgeless case follows directly.
 
-Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 137 declarations checked by `ThetaSDP/Audit.lean`.
+The matrix equivalence and reciprocal clique constraints of Proposition 11.1b are checked by `diagonal_sub_ones_psd_iff` and `elimination_reserved_diagonal_iff_reciprocals`. The scalar elimination in the split program is proved in the text; it is not counted in this certified revision. The complete-split result uses the matching lower and upper certificates `completeSplit_negative_trace_lower` and `completeSplit_reserved_upper`.
+
+Table A.1 records the scope of the Lean verification. The full general matrix-norm and cone-inclusion identities, the strengthened partial Hadamard criterion and arithmetic obstruction of Section 11.3, the cycle formula in Section 11.4, and the auxiliary optimization and minimum-existence consequences are developed mathematically in the text rather than independently audited Lean declarations.
+
+Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qualified name of the original theta certificate distinguishes it from the declaration in Mu's library. In the last column $\mathcal A_0$ denotes the exact output of `#print axioms`: `[propext, Classical.choice, Quot.sound]`. The table contains all 149 declarations checked by `ThetaSDP/Audit.lean`.
 
 | Statement or ingredient | Lean declarations | Axioms |
 |---|---|---|
@@ -1247,6 +1341,10 @@ Every declaration in Table A.1 belongs to the namespace `ThetaSDP`; the fully qu
 | Convex box and balanced cost | `unit_box_of_corners`, `twoHubCost_le_balanced`, `sign_switch_psd`, `twoHub_sign_completion_upper`, `twoHubCompletionSet_convex`, `twoHub_adaptive_upper`, `twoHub_adaptive_exact_of_balanced` | $\mathcal A_0$ |
 | Common bipartite reserve | `bipartite_reserved_upper`, `twoHub_mixed_pair_budget`, `twoHub_reserved_lower`, `twoHub_reserved_exact` | $\mathcal A_0$ |
 | Exact adaptive threshold and parity | `exists_twoHub_balanced_partition`, `twoHub_adaptive_exact`, `twoHubCost_le_reserve`, `twoHubCost_eq_reserve_iff_even`, `twoHubCost_lt_reserve_iff_odd` | $\mathcal A_0$ |
+| Sparse PSD pivot and clique tests | `psd_pivot_residual`, `clique_vector_pairing_nonneg`, `sparse_psd_pairing_of_cliques` | $\mathcal A_0$ |
+| Completion under simplicial elimination | `partial_completion_of_cliques`, `elimination_weighted_reserve`, `simplicialElimination_of_order` | $\mathcal A_0$ |
+| Reciprocal matrix criterion and complete-split bounds | `diagonal_sub_ones_psd_iff`, `completeSplit_negative_trace_lower`, `completeSplit_reserved_upper` | $\mathcal A_0$ |
+| Elimination for split graphs and reciprocal clique budget | `split_simplicialElimination`, `elimination_reserved_iff_adaptive`, `elimination_reserved_diagonal_iff_reciprocals` | $\mathcal A_0$ |
 
 *Table A.1. Declarations and their axiom dependencies.*
 
@@ -1255,13 +1353,13 @@ To reproduce the verification with the toolchain pinned in `lean-toolchain`, run
 ~~~sh
 git clone https://github.com/jtraverso/lovasz-theta.git
 cd lovasz-theta
-git checkout 9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06
+git checkout 9460d59b70e47223df9cefe4007eb7cf21932eff
 lake exe cache get
 lake build ThetaSDP
 lake env lean ThetaSDP/Audit.lean
 ~~~
 
-The full build and all 137 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48087301623). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
+The full build and all 149 axiom queries completed successfully in the [public verification run](https://github.com/jtraverso/lovasz-theta/actions/runs/48109226887). The formalization of Lovász's orthonormal bound and the capacity of the pentagon [9] is available at an earlier revision of the same repository.
 
 The strict vector coloring application of Section 4 was also used in the generalized Mycielski package at [revision f046486](https://github.com/jtraverso/generalized-mycielski-theta/commit/f0464861030c54f1021b1955b4e84526e2f72be9), which imports the earlier theta specialization at [revision a5cacd7](https://github.com/jtraverso/lovasz-theta/tree/a5cacd79836e585003ecd54e814c4436cb5282cf). Its [verification run](https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942) checked seventy-six declarations and passed Palomar's preliminary verification of the independently stated order and equality theorems. The expanded conic and matrix results in the present paper are checked by the Lean build at [10].
 
@@ -1293,7 +1391,7 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 
 9. J. P. Traverso Gianini. *Lovász's bound on the Shannon capacity*. Lean formalization, 2026. [Source](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7).
 
-10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06](https://github.com/jtraverso/lovasz-theta/tree/9c2bcd720c509b1bf6e27fb1ae47b89ab9618e06).
+10. J. P. Traverso Gianini. *ThetaSDP*. Lean library, 2026. [Source revision 9460d59b70e47223df9cefe4007eb7cf21932eff](https://github.com/jtraverso/lovasz-theta/tree/9460d59b70e47223df9cefe4007eb7cf21932eff).
 
 11. A. Ben-Tal and A. Nemirovski. *Lectures on Modern Convex Optimization: Analysis, Algorithms, and Engineering Applications*. MPS-SIAM Series on Optimization, SIAM, 2001. [DOI](https://doi.org/10.1137/1.9780898718829).
 
@@ -1320,3 +1418,9 @@ ChatGPT/Codex (OpenAI) assisted with developing and checking the arguments, the 
 22. N. Srebro and A. Shraibman. Rank, trace-norm and max-norm. In *Learning Theory*, COLT 2005, LNAI 3559, Springer, 2005, 545–560. [DOI](https://doi.org/10.1007/11503415_37).
 
 23. G. Nævdal and H. J. Woerdeman. Cone inclusion numbers. *SIAM Journal on Matrix Analysis and Applications* **19**(3) (1998), 613–639. [DOI](https://doi.org/10.1137/S0895479896296908).
+
+24. J. P. Traverso Gianini. *Affine profile reduction for fractional triangle packings in split graphs*. Preprint 1.4, 2026. [Manuscript](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/preprints/PAPER_I/01_manuscript/PAPER_I_preprint_v1.4_en.pdf) · [Formalization](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000028&version=2).
+
+25. J. P. Traverso Gianini. *Complete-split extremizers for a fractional triangle-cover functional on chordal graphs*. Preprint 1.3, 2026. [Manuscript](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/preprints/PAPER_II/01_manuscript/PAPER_II_preprint_v1.3_en.pdf) · [Formalization](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-29-000004&version=1).
+
+26. J. P. Traverso Gianini. *Chordal, split, threshold and cograph structure*. Lean formalization of the classical graph-class results, 2026. [Source revision ed65dcd](https://github.com/jtraverso/chordal-split-threshold-graphs/tree/ed65dcdc7339767d3e8e412420abbf54eae65ddb) · [Palomar record](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000006&version=1).

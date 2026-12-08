@@ -297,3 +297,7 @@ Derive split elimination without external graph library. On elimination graphs, 
 ## Split profile scalar elimination (OPEN)
 
 For fixed clique coordinates x and neighbor masses s_j<1, eliminate each independent variable y_j by y_j=1-s_j. The lower bound and attained minimum are explicit, including isolated leaves s_j=0. The inverse coordinate transform d_i=1/x_i-1 is also formalized for 0<x_i<=1. Four declarations, audit target 153.
+
+## Paper I freeze — Draft 0.11
+
+Source pin 9460d59b70e47223df9cefe4007eb7cf21932eff, run 48109226887 PASS, 149 distinct axiom queries each exactly propext, Classical.choice, Quot.sound. Verified sparse PSD pivot elimination, clique completion under perfect/simplicial elimination, weighted reserve, reciprocal clique constraints, complete-split exact bounds. The manuscript integrates reciprocal chordal and split programs, the exact complete-split formula, and a classical cycle completion consequence with a direct adaptive lower bound. Appendix A distinguishes separate mathematical arguments from audited theorems. No paper II content, no publication, no change to the frozen Mycielski package. See preprints/THETA-SDP/04_integrity/FREEZE.md.
