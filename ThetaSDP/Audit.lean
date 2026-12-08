@@ -24,6 +24,7 @@ public import ThetaSDP.ReserveCompletion
 public import ThetaSDP.CompatibleReserves
 public import ThetaSDP.SplitBounds
 public import ThetaSDP.IndexedReserves
+public import ThetaSDP.CompletionDuality
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -144,3 +145,8 @@ public import ThetaSDP.IndexedReserves
 
 #print axioms ThetaSDP.indexed_star_reserve_compose
 #print axioms ThetaSDP.fractional_cover_to_star_split
+
+#print axioms ThetaSDP.completionProjection_compact
+#print axioms ThetaSDP.completionProjection_convex
+#print axioms ThetaSDP.completionMask_functional_pairing
+#print axioms ThetaSDP.free_completion_budget_iff_sparse_l1
