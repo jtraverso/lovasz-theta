@@ -293,3 +293,7 @@ Candidate direct PSD proof for diag(a)-J iff sum 1/a<=1 for positive a. For a co
 ## Clique budgets (OPEN)
 
 Derive split elimination without external graph library. On elimination graphs, exact common-diagonal and adaptive feasibility agree at every positive trace budget. The common diagonal d>=0, sum d>0 is feasible iff every clique has sum_i 1/(d_i+1)<=1. Three further audit queries, target 149.
+
+## Split profile scalar elimination (OPEN)
+
+For fixed clique coordinates x and neighbor masses s_j<1, eliminate each independent variable y_j by y_j=1-s_j. The lower bound and attained minimum are explicit, including isolated leaves s_j=0. The inverse coordinate transform d_i=1/x_i-1 is also formalized for 0<x_i<=1. Four declarations, audit target 153.

@@ -34,6 +34,7 @@ public import ThetaSDP.TwoHubExact
 public import ThetaSDP.ChordalCompletion
 public import ThetaSDP.SplitCompletion
 public import ThetaSDP.CliqueBudgets
+public import ThetaSDP.SplitProfiles
 
 #print axioms ThetaSDP.entry_mem_Icc
 #print axioms ThetaSDP.feasible_isCompact
@@ -214,3 +215,8 @@ public import ThetaSDP.CliqueBudgets
 #print axioms ThetaSDP.split_simplicialElimination
 #print axioms ThetaSDP.elimination_reserved_iff_adaptive
 #print axioms ThetaSDP.elimination_reserved_diagonal_iff_reciprocals
+
+#print axioms ThetaSDP.reciprocal_leaf_cost_lower
+#print axioms ThetaSDP.reciprocal_leaf_cost_attained
+#print axioms ThetaSDP.split_profile_leaf_minimum
+#print axioms ThetaSDP.reciprocal_diagonal_change
