@@ -220,8 +220,13 @@ theorem twoHub_reserved_budget {J : Type*} [Fintype J] (B : ℝ)
     4 * Real.sqrt (Fintype.card J : ℝ) ≤ B := by
   sorry
 
-/-- **Theorem 11.5 (parity).** The adaptive two-hub budget is strictly below the
-reserved one exactly when `m` is odd. -/
+/-- **Theorem 11.5 (parity).** Comparison of the two numerical expressions, for every
+`m : ℕ`: the adaptive expression `2√(2⌊m/2⌋) + 2√(2⌈m/2⌉)` is strictly smaller than the
+reserved expression `4√m` exactly when `m` is odd. These expressions are the actual adaptive
+and reserved budgets of `K_{2,m}` only when `m ≥ 2` (`twoHub_adaptive_budget`,
+`twoHub_reserved_budget`), so the strict gap between the actual budgets is established only
+for odd `m ≥ 2`, that is `m ≥ 3`. For `m = 1` the statement compares only the two
+expressions. -/
 theorem twoHub_gap_iff_odd (m : ℕ) :
     2 * Real.sqrt (2 * ((m / 2 : ℕ) : ℝ)) + 2 * Real.sqrt (2 * ((m - m / 2 : ℕ) : ℝ)) <
       4 * Real.sqrt (m : ℝ) ↔ m % 2 = 1 := by

@@ -23,8 +23,11 @@ project:
     complete split graph with k >= 1 clique hubs and m independent leaves, a common diagonal of
     sum B exists iff k(k-1) + 2k sqrt(m) <= B. (8) Theorem 11.5 on K_{2,m}: adaptive completion
     with trace B for all requests iff 2 sqrt(2 floor(m/2)) + 2 sqrt(2 ceil(m/2)) <= B (all m >= 0);
-    common diagonal of sum B iff 4 sqrt(m) <= B (m >= 2); the adaptive value is strictly smaller
-    iff m is odd (all m >= 0).
+    common diagonal of sum B iff 4 sqrt(m) <= B (m >= 2). Parity, stated for all m >= 0 as a
+    comparison of the two numerical expressions: 2 sqrt(2 floor(m/2)) + 2 sqrt(2 ceil(m/2)) <
+    4 sqrt(m) iff m is odd. Since the reserved formula is proved only for m >= 2, the strict gap
+    between the actual adaptive and reserved budgets of K_{2,m} holds exactly for odd m >= 2
+    (that is, m >= 3).
   authors:
     - "Juan Pablo Traverso Gianini"
   license: "Apache-2.0"
@@ -36,7 +39,10 @@ classification:
   msc2020: ["15A83", "90C22", "05C50", "68V20"]
 
 repository:
-  role: "substantive-development"
+  role: "thin-wrapper"
+  substantive_formalization:
+    id: "jtraverso/lovasz-theta"
+    revision: "33586aeee4a7133917566e8211d2c3f6302a6051"
 
 sources:
   - title: "Robust positive semidefinite completion: compatible reserves and attained duality in Lean"
@@ -56,7 +62,9 @@ sources:
 
 status:
   scope: >-
-    Eleven compared statements. Quantitative caps and hypotheses: Theorem 1.1 assumes symmetric C
+    Thin wrapper over the substantive formalization jtraverso/lovasz-theta at
+    33586aeee4a7133917566e8211d2c3f6302a6051; its maintainer, the author Juan Pablo Traverso
+    Gianini, authorizes this use. Eleven compared statements. Quantitative caps and hypotheses: Theorem 1.1 assumes symmetric C
     and D_i, a positive definite feasible matrix, a bounded-above objective (or a compact feasible
     set for primal attainment) and a nonempty index type. Theorem 10.1 is the characterisation
     for budgets B > 0 (the edgeless zero-budget case and the existence of the maximum in (10.2)
@@ -64,8 +72,11 @@ status:
     takes a perfect elimination order (injective ord : V -> N whose later neighbours are pairwise
     adjacent) as hypothesis; the equivalence with chordality is the classical graph-class
     theorem, not reproved here. Proposition 11.4 is stated for the reserved budget with k >= 1
-    hubs. Theorem 11.5: the adaptive formula and the parity statement hold for all m >= 0, the
-    reserved formula for m >= 2. Theorem 9.1 is compared only in its triangle-free edge-split
+    hubs. Theorem 11.5: the adaptive formula holds for all m >= 0 and the reserved formula for
+    m >= 2. The parity statement holds for all m >= 0, but only as a comparison of the two numerical
+    expressions 2 sqrt(2 floor(m/2)) + 2 sqrt(2 ceil(m/2)) and 4 sqrt(m). It is a strict gap between
+    the actual adaptive and reserved budgets only for odd m >= 2, that is m >= 3, where both
+    budget formulas apply. Theorem 9.1 is compared only in its triangle-free edge-split
     form. Not compared: the general conic Theorem 2.3, Corollaries 4.1 and 5.1 (theta and
     Max-Cut), Section 6-8 bounds, the weighted forms of Theorem 11.1/Corollary 11.2, Proposition
     11.3, and the written-only results of Sections 11.3-11.4 (nuclear/max-norm identities, partial
@@ -118,8 +129,10 @@ related_formalizations:
   - id: "https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051"
     relationship: "builds-on"
     note: >-
-      Direct pinned dependency: the author's ThetaSDP library at the Paper I frozen source
-      (library-only root, Apache-2.0). It extends, by insertions only, the ThetaSDP pin
+      Direct pinned dependency and substantive formalization of this thin wrapper: the author's
+      ThetaSDP library at the Paper I frozen source (library-only root, Apache-2.0). The author,
+      Juan Pablo Traverso Gianini, is the maintainer of jtraverso/lovasz-theta and authorizes
+      its use as the substantive formalization of this entry. It extends, by insertions only, the ThetaSDP pin
       a5cacd79836e585003ecd54e814c4436cb5282cf used by jtraverso/generalized-mycielski-theta.
   - id: "PALOMAR-2026-10-21-000003"
     relationship: "other"
