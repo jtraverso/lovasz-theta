@@ -1,0 +1,123 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{enumitem}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.23em,parsep=0pt}
+\newcommand{\passthrough}[1]{#1}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\makeatother
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpost}{0.3\baselineskip}
+\renewcommand{\arraystretch}{1.08}
+\raggedbottom
+\widowpenalty=7000 \clubpenalty=7000
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Formal companion to Paper III: scalar certificates for the triangle and the two prisms}}
+\AddToHook{shipout/firstpage}{\special{pdf:trailerid [ <6715c635597feb382b1c019e128d6698> <6715c635597feb382b1c019e128d6698> ]}}
+\begin{document}
+\begin{center}{\LARGE\bfseries Formal companion to Paper III: scalar certificates for the triangle and the two prisms\par}\vspace{2mm}
+
+\textbf{Juan Pablo Traverso Gianini}\\
+Independent researcher, Santiago, Chile\\
+\href{mailto:jtraverso@gmail.com}{\nolinkurl{jtraverso@gmail.com}}\\
+ORCID: \href{https://orcid.org/0009-0003-6068-4096}{0009-0003-6068-4096}
+
+\textbf{Paper III · Preprint 1.0 · December 8, 2026}\\
+\textbf{DOI:} 10.5281/zenodo.24989840 · \href{https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0}{GitHub release}\\
+\textbf{Repository:} \url{https://github.com/jtraverso/lovasz-theta}
+
+\end{center}
+
+\section{1. Scope of the formalization}\label{scope-of-the-formalization}
+
+The module \texttt{Paper\allowbreak{}III.\allowbreak{}Triangle\allowbreak{}Scalar} contains nine theorems over the real numbers. They establish the polynomial identity for the affine triangle in §2, the maximum of the scalar quadratic in §7.1, and the objective and determinant identities for its reconstructed Gram matrix. The two theorems in \texttt{Paper\allowbreak{}III.\allowbreak{}Prism\allowbreak{}Threshold} give the scalar loss bound in Appendix A. The step from a Gram matrix to a graph realization, the classification of images, the optimization algorithm, and the complexity theorems are proved in the \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf}{manuscript}. Paper II supplies the earlier formal development of the matching identity.
+
+After fixing \(t=R_{23}\), the change of variable \(s^2=a^2+b^2+2abt\) reduces maximization to the score \(s+qs^2\) plus a constant, where \(q=c/(2ab)\) when \(ab\ne0\). Its interval has endpoints \(|a-b|\) and \(|a+b|\), taken in increasing order. For \(q\ge0\) the score increases on this interval. For \(q<0\) the nearest interval point to \(-1/(2q)\) maximizes the score. Writing this point as \(\min(u,\max(l,-1/(2q)))\) treats both boundary cases and the interior stationary point in one expression.
+
+\section{2. Declarations and axiom output}\label{declarations-and-axiom-output}
+
+Lean reports exactly \texttt{propext}, \texttt{Classical.\allowbreak{}choice}, and \texttt{Quot.\allowbreak{}sound} for each of the eleven declarations in the namespace \texttt{PSDPowered}. The compiler transcripts cover the \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/axiom-audit-9.txt}{triangle} and the \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/axiom-audit-2.txt}{prisms}.
+
+\par\noindent\begin{minipage}{\linewidth}\small\renewcommand{\arraystretch}{1.0}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.3600}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.6400}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Declaration
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mathematical content
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{best\allowbreak{}S\_\allowbreak{}mem} & The selected point belongs to the interval. \\
+\texttt{score\_\allowbreak{}mono\_\allowbreak{}nonneg} & The score is increasing in the weak sense on the nonnegative axis when \(q\ge0\). \\
+\texttt{score\_\allowbreak{}center\_\allowbreak{}diff} & The score difference at a stationary point is \(q(s-t)^2\). \\
+\texttt{clamp\_\allowbreak{}sq\_\allowbreak{}dist} & Projection onto the interval minimizes the squared distance to the center. \\
+\texttt{best\allowbreak{}S\_\allowbreak{}max} & The selected point maximizes the score on a nonnegative interval. \\
+\texttt{stationary\_\allowbreak{}value} & Substitution gives the value in (7.3) when \(abc\ne0\). \\
+\texttt{affine\_\allowbreak{}triangle\_\allowbreak{}det} & Expansion gives the determinant in (2.5). \\
+\texttt{reconstructed\_\allowbreak{}objective} & For \(s\ne0\), (7.4) attains \(s+ct\). \\
+\texttt{reconstructed\_\allowbreak{}det\_\allowbreak{}zero} & For \(s\ne0\), the reconstructed order-three determinant vanishes. \\
+\texttt{prism\_\allowbreak{}weighted\_\allowbreak{}bound} & The quadratic form in Appendix A is at most \(8126/945\) times the total loss. \\
+\texttt{prism\_\allowbreak{}threshold} & At total loss at most \(5/43\), the scalar angle comparison is strict. \\
+\end{longtable}
+
+\end{minipage}\par
+
+The order arguments use \texttt{linarith} and \texttt{nlinarith} after the relevant nonnegative products have been supplied. The polynomial identities use \texttt{ring}. The reconstruction first clears a nonzero denominator with \texttt{field\_\allowbreak{}simp}. The planar Gram construction in the manuscript also checks the order-two minors through its explicit unit vectors.
+
+\section{3. Source and reproduction}\label{source-and-reproduction}
+
+The frozen project uses Lean 4.35.0-rc3 and mathlib revision \texttt{c55e6e78\allowbreak{}6f49471c\allowbreak{}72fbddbe\allowbreak{}c5415808\allowbreak{}896aec1e}. The \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/FROZEN-LEAN-SHA256.txt}{five-file manifest} identifies the \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/05_formalization/lean/PaperIII/TriangleScalar.lean}{triangle module}, the \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/05_formalization/lean/PaperIII/PrismThreshold.lean}{prism module}, and their common build configuration. The complete source revision is \texttt{93d1d956\allowbreak{}05082016\allowbreak{}ca1b760b\allowbreak{}db6ece9f\allowbreak{}cac1351c}. Run these commands from the Lean project directory.
+
+\begin{verbatim}
+lake exe cache get
+lake build PaperIII.TriangleScalar PaperIII.PrismThreshold
+lake env lean -DwarningAsError=true PaperIII/TriangleScalar.lean
+lake env lean -DwarningAsError=true PaperIII/PrismThreshold.lean
+\end{verbatim}
+
+Both modules compiled with warnings treated as errors. The kernel replayed each from an empty environment. The independent checker \texttt{lean4lean} accepted each export, including its dependencies, with 6,717 declarations for the triangle and 6,450 for the prisms. The \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/formal-freeze.json}{verification record} identifies the sources and evidence.
+
+\section{4. Independent algebraic checks}\label{independent-algebraic-checks}
+
+CERTO verifies three polynomial identities by expanding explicit cofactors. They cover the determinant of the reconstructed Gram matrix, the reconstructed objective, and the exact loss for weights \((1,1,-1)\). For those weights the best full triangle state is \(5/4\), and after optimization over the first vector its loss from \(5/4\) is exactly \((s-1)^2/4\).
+
+A fourth specification checks the endpoint condition on a general interval. For \(q\ge0\) and \(l<u\), the upper endpoint maximizes the score exactly when \(1+q(l+u)\ge0\). Indeed, the difference between its value at \(u\) and at \(s\) is \((u-s)(1+q(u+s))\). The second factor is smallest at \(s=l\), which also proves necessity by comparison with the lower endpoint. A point interval is immediate. The hypothesis \(l\ge0\) used in the triangle application suffices here. CERTO replayed both a certificate of the inequality and an audit with a rational counterexample for each of the four assumptions removed in turn. The \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/03_reproducibility/certo/README.md}{specifications and replay records} give the exact scope of all five certificates.
+
+Six CERTO specifications check the inequalities used for one prism, the angle estimate after two prisms, and the passage from monochromatic edges to relative loss. One gives an exact rational counting certificate for \(1/585\). The symbolic six-vector check verifies the kernel relations and the span of the outer products in Proposition 2.4. The geometric and graph arguments appear in the manuscript. \href{https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/03_reproducibility/certo-prisms/README.md}{Specifications and evidence}
+
+\end{document}
