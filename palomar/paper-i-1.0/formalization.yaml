@@ -12,7 +12,8 @@ project:
     primal supremum (index type nonempty); with a compact feasible set the supremum is also a
     maximum. (2) Theorem 9.1, triangle-free form: for a nonnegative edge-supported envelope W, one
     diagonal of total mass 2 sum_i (sum_j W_ij^2)^(1/2), fixed in advance, completes every symmetric
-    request with |T_ij| <= W_ij + W_ji on the edges. (3) Theorem 10.1: for B > 0, every unit edge
+    request with |T_ij| <= W_ij + W_ji on the edges. (3) Theorem 10.1: on a nonempty vertex set
+    and for B > 0, every unit edge
     request (symmetric, |T_ij| <= 1 on edges) has a PSD completion of trace exactly B iff
     sum_ij |Y_ij| <= B for every edge-supported Y with I + Y PSD. (4) Theorem 10.2: for a diagonal d
     with sum d > 0, every unit edge request has a PSD completion with diagonal d iff
@@ -67,7 +68,7 @@ status:
     Gianini, authorizes this use. Eleven compared statements. Quantitative caps and hypotheses: Theorem 1.1 assumes symmetric C
     and D_i, a positive definite feasible matrix, a bounded-above objective (or a compact feasible
     set for primal attainment) and a nonempty index type. Theorem 10.1 is the characterisation
-    for budgets B > 0 (the edgeless zero-budget case and the existence of the maximum in (10.2)
+    for budgets B > 0 and requires a nonempty vertex set ([Nonempty V]) (the edgeless zero-budget case and the existence of the maximum in (10.2)
     are not separately stated); Theorem 10.2 requires sum d > 0. Corollary 11.2 requires B > 0 and
     takes a perfect elimination order (injective ord : V -> N whose later neighbours are pairwise
     adjacent) as hypothesis; the equivalence with chordality is the classical graph-class
