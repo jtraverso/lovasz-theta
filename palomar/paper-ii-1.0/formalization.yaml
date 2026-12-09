@@ -54,7 +54,10 @@ sources:
       The author's own preprint; manuscript, formal companion and frozen Lean source in
       preprints/PSD-EDMONDS-II/ of jtraverso/lovasz-theta (release paper-ii-v1.0). The frozen
       Lean source is jtraverso/edmonds-matching-polytope@94dd85abf873f58861bb0ab5bd24a83079c7a149.
-    license: "CC-BY-4.0"
+      In this repository snapshot the bundled Paper II materials (manuscripts, translations,
+      companions, figures, audits and archives) are licensed under Apache-2.0, like the rest of
+      the snapshot; the Zenodo edition is additionally available there under CC-BY-4.0.
+    license: "Apache-2.0"
     author_endorsement: "participated"
 
 status:

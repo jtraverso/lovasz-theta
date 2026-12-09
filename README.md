@@ -1,6 +1,6 @@
 # Lovász's bound on the Shannon capacity in Lean 4
 
-Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see `LICENSE`).
+Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see `LICENSE`). All contents of this repository, including the Paper II manuscripts, translations, formal companions, figures, audits and archives in `preprints/PSD-EDMONDS-II/`, are licensed under Apache-2.0; the Zenodo edition of Paper II is additionally available there under CC-BY-4.0 (see `preprints/PSD-EDMONDS-II/LICENSE.md`).
 
 ## Positive semidefinite completion and graph optimization · Serie de preprints
 
