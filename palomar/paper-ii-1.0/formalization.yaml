@@ -35,7 +35,10 @@ classification:
   msc2020: ["90C27", "90C22", "05C70", "52B12", "68V20"]
 
 repository:
-  role: "substantive-development"
+  role: "thin-wrapper"
+  substantive_formalization:
+    id: "jtraverso/edmonds-matching-polytope"
+    revision: "94dd85abf873f58861bb0ab5bd24a83079c7a149"
 
 sources:
   - title: "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization"
@@ -56,7 +59,9 @@ sources:
 
 status:
   scope: >-
-    Eleven compared statements. Hypotheses and caps: Theorem 1.1, Theorem 5.2 (r > 0) and
+    Thin wrapper over the substantive formalization jtraverso/edmonds-matching-polytope at
+    94dd85abf873f58861bb0ab5bd24a83079c7a149; its maintainer, the author Juan Pablo Traverso
+    Gianini, authorizes this use. Eleven compared statements. Hypotheses and caps: Theorem 1.1, Theorem 5.2 (r > 0) and
     Theorem 5.3 hold for every finite simple graph; Proposition 3.1, Corollary 5.1, (5.2) and
     Corollary 6.1 assume triangle-freeness. Theorem 5.3 is stated in the equivalent local form
     (every edge has an endpoint of degree at most one) rather than with the word "star forest".
@@ -124,8 +129,11 @@ related_formalizations:
   - id: "https://github.com/jtraverso/edmonds-matching-polytope/tree/94dd85abf873f58861bb0ab5bd24a83079c7a149"
     relationship: "builds-on"
     note: >-
-      Direct pinned dependency (repository root, no subDir): the certified Paper II source,
-      branch research/psd-edmonds-paper-ii, containing the 17 Paper II modules MatchingPolytope.PSD*.
+      Direct pinned dependency (repository root, no subDir) and substantive formalization of
+      this thin wrapper: the certified Paper II source, branch research/psd-edmonds-paper-ii,
+      containing the 17 Paper II modules MatchingPolytope.PSD*. The author, Juan Pablo Traverso
+      Gianini, is the maintainer of jtraverso/edmonds-matching-polytope and authorizes its use as
+      the substantive formalization of this entry.
   - id: "PALOMAR-2026-10-21-000003"
     relationship: "other"
     note: >-

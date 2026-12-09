@@ -1,10 +1,5 @@
 name: Palomar preflight — Paper II 1.0
 on:
-  push:
-    branches: [palomar/paper-ii]
-    paths:
-      - 'palomar/paper-ii-1.0/**'
-      - '.github/workflows/palomar-paper-ii.yml'
   workflow_dispatch:
 permissions:
   contents: read
