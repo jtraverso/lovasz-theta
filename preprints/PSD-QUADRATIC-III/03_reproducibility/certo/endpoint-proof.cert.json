@@ -1,0 +1,27 @@
+{
+  "schema": 5,
+  "kind": "unsat_core",
+  "solver_free": false,
+  "note_key": "cert.note.unsat_core",
+  "note_args": {},
+  "note": "Verifying requires re-solving, but only the core (far smaller).",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T00:45:16+00:00",
+    "spec_path": "endpoint.py",
+    "spec_sha256": "0f05ab56dc4d61a4175ebd8592c1424f485970bac46b01c790ab7fedd5f6524a"
+  },
+  "payload": {
+    "core_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun q () Real)\n(declare-fun s () Real)\n(declare-fun l () Real)\n(declare-fun u () Real)\n(assert\n (>= q 0.0))\n(assert\n (<= l s))\n(assert\n (<= s u))\n(assert\n (>= (+ 1.0 (* q (+ l u))) 0.0))\n(assert\n (let (($x24 (<= (+ s (* (* q s) s)) (+ u (* (* q u) u)))))\n(not $x24)))\n(check-sat)\n",
+    "names": [
+      "nonnegative_curvature",
+      "lower_endpoint",
+      "upper_endpoint",
+      "endpoint_secant",
+      "__goal__"
+    ],
+    "dropped": [],
+    "vacuous": false,
+    "clash": []
+  }
+}

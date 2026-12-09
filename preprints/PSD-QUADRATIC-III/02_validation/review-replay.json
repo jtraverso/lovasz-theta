@@ -1,0 +1,94 @@
+{
+  "scope": "Local editorial replay of the frozen scalar proofs and certificates for Preprint 1.0.",
+  "source_commit": "93d1d95605082016ca1b760bdb6ece9fcac1351c",
+  "lean": {
+    "TriangleScalar": {
+      "independent_checker_output": "checked 6717 declarations",
+      "kernel_transcript_sha256": "736980c7d15331b7ede5fa3b487a2f6ee48b718df66834310039ac0c14213557",
+      "export_sha256": "f70a27e64053e001b2feb5398872342c13bb5e451b324a3ab546732423dd3fd5"
+    },
+    "PrismThreshold": {
+      "independent_checker_output": "checked 6450 declarations",
+      "kernel_transcript_sha256": "93edbb40b91121464517c0aca4795278158820055191f2f506cd4eaf4c28db26",
+      "export_sha256": "e08ef1b7cc771954d37363958f7e5c5e6418678c219c0d8ef47d5bf86155386a"
+    },
+    "Verification": {
+      "independent_checker_output": "checked 6794 declarations",
+      "kernel_transcript_sha256": "5b434175ebd369bfe0878994132bf6f81312be2d70a98e05616d1d7b398c3919",
+      "export_sha256": "6e9ba55f395e4a4747c4476e5a6ff98675a11d753300a14477ef7b21a717aa06"
+    }
+  },
+  "axiom_check": [
+    "PASS: TriangleScalar.lean, 9 distinct declarations, each using exactly propext, Classical.choice, Quot.sound.",
+    "PASS: PrismThreshold.lean, 2 distinct declarations, each using exactly propext, Classical.choice, Quot.sound."
+  ],
+  "certo": [
+    {
+      "specification": "certo/determinant",
+      "result": "valid",
+      "method": "ideal",
+      "certificate_sha256": "1088f8e4824401b78cf685299aae1f858dd0d9b073e334b9bbbb60b52d86eb5c"
+    },
+    {
+      "specification": "certo/endpoint-proof",
+      "result": "valid",
+      "method": "unsat_core",
+      "certificate_sha256": "ee72747c21f9ba271c0b883b1f4ff6ba2236513f883ee4c7ac7c4d7b10a7e31a"
+    },
+    {
+      "specification": "certo/endpoint",
+      "result": "valid",
+      "method": "hypothesis_audit",
+      "certificate_sha256": "a3497d47ec5da01ab72573cd810979f33562ca7bd766d85440842a07265392c9"
+    },
+    {
+      "specification": "certo/objective",
+      "result": "valid",
+      "method": "ideal",
+      "certificate_sha256": "6724909aac9e155e77109ee3423459894119c31eb5bb57a2e5a92eb61ae86a18"
+    },
+    {
+      "specification": "certo/value",
+      "result": "valid",
+      "method": "ideal",
+      "certificate_sha256": "bc79c070aca3a0dad14cf89827972b1527f6f6a03a3f290fb0262b6e8325262c"
+    },
+    {
+      "specification": "certo-prisms/angular_budget",
+      "result": "valid",
+      "method": "unsat_core",
+      "certificate_sha256": "28c8aa0c58c49cc38aa8b8e58706a08aaaef3ae24cfe4c4072b29f81896ee095"
+    },
+    {
+      "specification": "certo-prisms/angular_chain",
+      "result": "valid",
+      "method": "unsat_core",
+      "certificate_sha256": "9e2ceae158cc8d679f135a2790469679a91240a08000bb99a5d24d810268e768"
+    },
+    {
+      "specification": "certo-prisms/count_family",
+      "result": "valid",
+      "method": "unsat_core",
+      "certificate_sha256": "f49ad4a6a36c19d83313293078f73f54d8cbc02e022f90f2bf128cd22a435532"
+    },
+    {
+      "specification": "certo-prisms/count_gap",
+      "result": "valid",
+      "method": "farkas",
+      "certificate_sha256": "2db5dac84a00f6405383c5230fd8f316661901e7a9023ce2767085a4d0523b2e"
+    },
+    {
+      "specification": "certo-prisms/distinct_rows",
+      "result": "valid",
+      "method": "unsat_core",
+      "certificate_sha256": "24977833690a0b7221ad376044f8befc86840fd07800d0becbfed7233402eb8b"
+    },
+    {
+      "specification": "certo-prisms/total_prism",
+      "result": "valid",
+      "method": "unsat_core",
+      "certificate_sha256": "bb08dbeed95e155c3b5f84c7af28adf5a80574fa005f9b6b494c769ca21edbbc"
+    }
+  ],
+  "status": "PASS"
+}

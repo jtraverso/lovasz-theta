@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "kind": "unsat_core",
+  "degree": "with_solver",
+  "verification": "valid",
+  "reason": "",
+  "timed_out": false,
+  "partial": [],
+  "assumed": [],
+  "solver_free": false,
+  "method": "",
+  "checks": [
+    {
+      "check": "the core really is unsatisfiable",
+      "ok": true,
+      "detail": "unsat"
+    },
+    {
+      "check": "one name per formula of the core, each once",
+      "ok": true,
+      "detail": "4 name(s) for 4 hypothesis formula(s)"
+    }
+  ],
+  "warnings": [
+    "checking it RE-SOLVES the core with z3: a second opinion from the same kind of tool, not a proof checked without one. For a boolean core, `prove --drat` gives a DRUP proof checked by unit propagation alone"
+  ],
+  "detail": "core of 4 formulas (includes the negated claim)",
+  "explained": [
+    {
+      "role": "used",
+      "name": "unit_components"
+    },
+    {
+      "role": "used",
+      "name": "positive_square_root"
+    },
+    {
+      "role": "used",
+      "name": "angle_test"
+    }
+  ],
+  "card": {
+    "kind": "unsat_core",
+    "evidence": "universal",
+    "conclusion": "core of 4 formulas (includes the negated claim)",
+    "scope": [],
+    "hypotheses_used": [
+      "unit_components",
+      "positive_square_root",
+      "angle_test"
+    ],
+    "cited": {},
+    "pending": [],
+    "role": null,
+    "link": null,
+    "declared": false,
+    "degree": "with_solver",
+    "provenance": {
+      "digest": "5eda348732de16c7",
+      "schema": 5,
+      "schema_known": 5,
+      "produced_by": "0.40.0",
+      "verified_by": "0.40.0",
+      "spec_path": "angular_chain.py",
+      "spec_sha256": "0b42cc82013668455735ad1a62b2b1fddf8749d33d3b53892dc33cb2d1f972ee",
+      "python": "3.12.16",
+      "interpreter": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/python",
+      "package": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/lib/python3.12/site-packages/certo"
+    },
+    "exact": true,
+    "external": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "kind": "hypothesis_audit",
+  "degree": "with_solver",
+  "verification": "valid",
+  "reason": "",
+  "timed_out": false,
+  "partial": [],
+  "assumed": [],
+  "solver_free": false,
+  "method": "verify.audit.method",
+  "checks": [
+    {
+      "check": "the tally matches the rows",
+      "ok": true,
+      "detail": "4 needed, 0 redundant, 0 domain obligations, 0 not settled"
+    },
+    {
+      "check": "every verdict in the rows is one the tally declares",
+      "ok": true,
+      "detail": "-"
+    },
+    {
+      "check": "one row per hypothesis of the formulas, each once",
+      "ok": true,
+      "detail": "4 / 4"
+    },
+    {
+      "check": "every witness satisfies the kept hypotheses and breaks the goal",
+      "ok": true,
+      "detail": "4 witnesses re-applied, failing: -"
+    },
+    {
+      "check": "every `redundant` and `domain` verdict is asked again: the goal still follows without it",
+      "ok": true,
+      "detail": "-"
+    },
+    {
+      "check": "every `needed` verdict carries its witness",
+      "ok": true,
+      "detail": "-"
+    },
+    {
+      "check": "the domain obligations are the ones the formulas actually contain",
+      "ok": true,
+      "detail": "0 divisor(s) that could vanish: -. Not declared: -"
+    },
+    {
+      "check": "every `domain` verdict names the obligation it carries",
+      "ok": true,
+      "detail": "-"
+    }
+  ],
+  "warnings": [
+    "this does NOT say the hypothesis set is minimal: hypotheses were dropped ONE at a time, and a pair can be jointly redundant with neither redundant alone."
+  ],
+  "detail": "4 hypotheses needed, 0 redundant, 0 domain obligations, 0 not settled",
+  "card": {
+    "kind": "hypothesis_audit",
+    "evidence": "audit",
+    "conclusion": "4 hypotheses needed, 0 redundant, 0 domain obligations, 0 not settled",
+    "scope": [],
+    "hypotheses_used": [],
+    "cited": {},
+    "pending": [],
+    "role": null,
+    "link": null,
+    "declared": false,
+    "degree": "with_solver",
+    "provenance": {
+      "digest": "140d80302d06e0c4",
+      "schema": 5,
+      "schema_known": 5,
+      "produced_by": "0.40.0",
+      "verified_by": "0.40.0",
+      "spec_path": "endpoint.py",
+      "spec_sha256": "0f05ab56dc4d61a4175ebd8592c1424f485970bac46b01c790ab7fedd5f6524a",
+      "python": "3.12.16",
+      "interpreter": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/python",
+      "package": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/lib/python3.12/site-packages/certo"
+    },
+    "exact": true,
+    "external": []
+  }
+}

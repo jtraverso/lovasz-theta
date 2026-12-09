@@ -1,0 +1,27 @@
+{
+  "schema": 5,
+  "kind": "unsat_core",
+  "solver_free": false,
+  "note_key": "cert.note.unsat_core",
+  "note_args": {},
+  "note": "Verifying requires re-solving, but only the core (far smaller).",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T01:20:12+00:00",
+    "spec_path": "angular_budget.py",
+    "spec_sha256": "38873f2689c4d8c0192f8cf8d64f52c4cbca2705ae3cbf755620b9494b732a76"
+  },
+  "payload": {
+    "core_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun sqrt_last_loss () Real)\n(declare-fun sqrt_middle_loss () Real)\n(declare-fun root_two () Real)\n(assert\n (let ((?x13 (* sqrt_last_loss sqrt_last_loss)))\n (let ((?x12 (* sqrt_middle_loss sqrt_middle_loss)))\n (<= (* 43.0 (+ ?x12 ?x13)) 5.0))))\n(assert\n (let ((?x20 (* root_two root_two)))\n (let (($x22 (= ?x20 2.0)))\n (and (> root_two 0.0) $x22))))\n(assert\n (let ((?x28 (+ (* (+ 1.0 root_two) sqrt_middle_loss) (* root_two sqrt_last_loss))))\n(let ((?x12 (* sqrt_middle_loss sqrt_middle_loss)))\n(let (($x34 (< (* 2.0 (^ (+ sqrt_middle_loss sqrt_last_loss) 2.0)) 1.0)))\n(let (($x39 (and $x34 (<= (* 8127.0 (+ ?x12 (^ ?x28 2.0))) 8126.0))))\n(not $x39))))))\n(check-sat)\n",
+    "names": [
+      "budget",
+      "positive_square_root",
+      "__goal__"
+    ],
+    "dropped": [
+      "loss_norms"
+    ],
+    "vacuous": false,
+    "clash": []
+  }
+}

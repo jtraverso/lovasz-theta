@@ -1,0 +1,43 @@
+{
+  "command": "prove",
+  "status": "unsat",
+  "verdict": "proved",
+  "outcome": {
+    "state": "THEOREM_PROVED",
+    "conclusive": true,
+    "basis": "the claim holds under the hypotheses"
+  },
+  "engine": "z3:5.4.1",
+  "elapsed_ms": 13.14,
+  "detail": "proved using 4 of 4 hypotheses",
+  "why": null,
+  "meta": {
+    "hypotheses_used": [
+      "nonnegative_curvature",
+      "lower_endpoint",
+      "upper_endpoint",
+      "endpoint_secant"
+    ],
+    "hypotheses_dropped": [],
+    "vacuous": false,
+    "clash": null
+  },
+  "certificate": {
+    "kind": "unsat_core",
+    "digest": "7af2401c0b466b9c",
+    "solver_free": false,
+    "bytes": 930,
+    "summarised": true
+  },
+  "scope": [],
+  "evidence": "universal",
+  "reading": {
+    "solver_status": "unsat",
+    "verification": "not_run",
+    "conclusion": "THEOREM_PROVED",
+    "conclusive": true,
+    "why": null,
+    "evidence": "universal",
+    "scope": []
+  }
+}

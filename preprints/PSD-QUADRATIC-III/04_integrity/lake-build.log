@@ -1,0 +1,15 @@
+ℹ [884/886] Built PaperIII.TriangleScalar (1.9s)
+info: PaperIII/TriangleScalar.lean:111:0: 'PSDPowered.bestS_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:112:0: 'PSDPowered.score_mono_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:113:0: 'PSDPowered.score_center_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:114:0: 'PSDPowered.clamp_sq_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:115:0: 'PSDPowered.bestS_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:116:0: 'PSDPowered.stationary_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:117:0: 'PSDPowered.affine_triangle_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:118:0: 'PSDPowered.reconstructed_objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/TriangleScalar.lean:119:0: 'PSDPowered.reconstructed_det_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [885/886] Built PaperIII.PrismThreshold (2.1s)
+info: PaperIII/PrismThreshold.lean:41:0: 'PSDPowered.prism_weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaperIII/PrismThreshold.lean:42:0: 'PSDPowered.prism_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [886/886] Built PaperIII.Verification (1.2s)
+Build completed successfully (886 jobs).

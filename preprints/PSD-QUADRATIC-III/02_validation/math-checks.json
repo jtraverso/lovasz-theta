@@ -1,0 +1,94 @@
+{
+  "K6_witness": {
+    "outer_product_span_dimension": 6,
+    "rank_R": 3,
+    "rank_shifted": 4,
+    "verified_independent_kernel_relations": 2
+  },
+  "block_recursion": {
+    "blocks": [
+      "K3",
+      "C4",
+      "K3",
+      "K3",
+      "K2"
+    ],
+    "test": "exact block recursion against exhaustive compatible-state enumeration",
+    "weight_assignments": 128
+  },
+  "perfect_matching_face": {
+    "rows": [
+      {
+        "N": 6,
+        "n": 2,
+        "orientations": 2,
+        "perfect_matchings_each": 1
+      },
+      {
+        "N": 12,
+        "n": 4,
+        "orientations": 64,
+        "perfect_matchings_each": 3
+      },
+      {
+        "N": 18,
+        "n": 6,
+        "orientations": 10,
+        "perfect_matchings_each": 15
+      },
+      {
+        "N": 24,
+        "n": 8,
+        "orientations": 10,
+        "perfect_matchings_each": 105
+      },
+      {
+        "N": 30,
+        "n": 10,
+        "orientations": 10,
+        "perfect_matchings_each": 945
+      }
+    ],
+    "test": "no triangles; exhaustive projection and inverse on all perfect matchings"
+  },
+  "prism_gap": {
+    "angular_score_factor_upper": "8126/945",
+    "angular_score_slack_at_least": "1/8127",
+    "angular_score_upper": "8126/8127",
+    "expected_monochromatic_probability_on_edges_meeting_bad": "1/3",
+    "local_loss_cutoff": "5/43",
+    "open_endpoint_for_relative_gap": "5/2924",
+    "open_endpoint_for_source_deficiency": "1/17",
+    "reachable_palette_lines": [
+      1,
+      2,
+      3
+    ],
+    "relative_gap": "1/585",
+    "relative_gap_per_unit_source_deficiency": "5/172",
+    "second_prism_total_residual_upper": "10/43",
+    "signed_zero_diagonal_permutations": 16,
+    "source_gap": "172/2925",
+    "sqrt_two_rational_upper": "99/70",
+    "two_hop_pairs": 256,
+    "young_parameter": "14/27"
+  },
+  "status": "PASS",
+  "symbolic_identities": {
+    "diamond": "sharp upper bound 9/4, attained; disjoint-clique value 2",
+    "path": "normalized F'' sign = z+1-p at z=s^p, pr=2",
+    "triangle_determinant": "identity (2.5), zero polynomial residual"
+  },
+  "sympy_version": "1.14.0",
+  "triangle": {
+    "grid": "[-15,15]^3",
+    "integer_branch_counts": {
+      "endpoint": 23964,
+      "interior": 5796,
+      "zero_norm": 31
+    },
+    "integer_triples": 29791,
+    "rational_triples": 1000,
+    "test": "rational primal and dual PSD certificates with equal objectives"
+  }
+}

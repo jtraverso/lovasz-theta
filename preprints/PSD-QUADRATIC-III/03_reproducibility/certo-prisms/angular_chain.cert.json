@@ -1,0 +1,26 @@
+{
+  "schema": 5,
+  "kind": "unsat_core",
+  "solver_free": false,
+  "note_key": "cert.note.unsat_core",
+  "note_args": {},
+  "note": "Verifying requires re-solving, but only the core (far smaller).",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T01:20:12+00:00",
+    "spec_path": "angular_chain.py",
+    "spec_sha256": "0b42cc82013668455735ad1a62b2b1fddf8749d33d3b53892dc33cb2d1f972ee"
+  },
+  "payload": {
+    "core_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun sin_second () Real)\n(declare-fun cos_second () Real)\n(declare-fun sin_first () Real)\n(declare-fun cos_first () Real)\n(declare-fun root_two () Real)\n(assert\n (let ((?x21 (* sin_second sin_second)))\n (let ((?x20 (* cos_second cos_second)))\n (let ((?x22 (+ ?x20 ?x21)))\n (let (($x23 (= ?x22 1.0)))\n (let ((?x16 (* sin_first sin_first)))\n (let ((?x15 (* cos_first cos_first)))\n (let ((?x17 (+ ?x15 ?x16)))\n (let (($x19 (= ?x17 1.0)))\n (let (($x14 (>= sin_second 0.0)))\n (let (($x13 (>= cos_second 0.0)))\n (let (($x12 (>= sin_first 0.0)))\n (let (($x11 (>= cos_first 0.0)))\n (and $x11 $x12 $x13 $x14 $x19 $x23))))))))))))))\n(assert\n (let ((?x26 (* root_two root_two)))\n (let (($x28 (= ?x26 2.0)))\n (and (> root_two 0.0) $x28))))\n(assert\n (> cos_first (+ sin_first (* root_two sin_second))))\n(assert\n (let ((?x36 (* root_two (- (* cos_first cos_second) (* sin_first sin_second)))))\n(let (($x37 (> ?x36 1.0)))\n(not $x37))))\n(check-sat)\n",
+    "names": [
+      "unit_components",
+      "positive_square_root",
+      "angle_test",
+      "__goal__"
+    ],
+    "dropped": [],
+    "vacuous": false,
+    "clash": []
+  }
+}

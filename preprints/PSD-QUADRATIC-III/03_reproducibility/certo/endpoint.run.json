@@ -1,0 +1,41 @@
+{
+  "command": "audit",
+  "status": "sat",
+  "verdict": "satisfiable",
+  "outcome": {
+    "state": "SATISFIABLE",
+    "conclusive": true,
+    "basis": "an object exists, and is exhibited"
+  },
+  "engine": "z3:5.4.1",
+  "elapsed_ms": 21.7,
+  "detail": "every one of the 4 hypotheses is NEEDED: dropping any one of them leaves a counterexample, and each carries the assignment that breaks it",
+  "why": null,
+  "meta": {
+    "needed": 4,
+    "redundant": 0,
+    "domain": 0,
+    "unknown": 0,
+    "redundant_names": [],
+    "domain_names": [],
+    "obligations": []
+  },
+  "certificate": {
+    "kind": "hypothesis_audit",
+    "digest": "140d80302d06e0c4",
+    "solver_free": false,
+    "bytes": 2114,
+    "summarised": true
+  },
+  "scope": [],
+  "evidence": "audit",
+  "reading": {
+    "solver_status": "sat",
+    "verification": "not_run",
+    "conclusion": "SATISFIABLE",
+    "conclusive": true,
+    "why": null,
+    "evidence": "audit",
+    "scope": []
+  }
+}

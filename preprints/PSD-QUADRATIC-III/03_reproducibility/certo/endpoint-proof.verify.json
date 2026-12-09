@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "kind": "unsat_core",
+  "degree": "with_solver",
+  "verification": "valid",
+  "reason": "",
+  "timed_out": false,
+  "partial": [],
+  "assumed": [],
+  "solver_free": false,
+  "method": "",
+  "checks": [
+    {
+      "check": "the core really is unsatisfiable",
+      "ok": true,
+      "detail": "unsat"
+    },
+    {
+      "check": "one name per formula of the core, each once",
+      "ok": true,
+      "detail": "5 name(s) for 5 hypothesis formula(s)"
+    }
+  ],
+  "warnings": [
+    "checking it RE-SOLVES the core with z3: a second opinion from the same kind of tool, not a proof checked without one. For a boolean core, `prove --drat` gives a DRUP proof checked by unit propagation alone"
+  ],
+  "detail": "core of 5 formulas (includes the negated claim)",
+  "explained": [
+    {
+      "role": "used",
+      "name": "nonnegative_curvature"
+    },
+    {
+      "role": "used",
+      "name": "lower_endpoint"
+    },
+    {
+      "role": "used",
+      "name": "upper_endpoint"
+    },
+    {
+      "role": "used",
+      "name": "endpoint_secant"
+    }
+  ],
+  "card": {
+    "kind": "unsat_core",
+    "evidence": "universal",
+    "conclusion": "core of 5 formulas (includes the negated claim)",
+    "scope": [],
+    "hypotheses_used": [
+      "nonnegative_curvature",
+      "lower_endpoint",
+      "upper_endpoint",
+      "endpoint_secant"
+    ],
+    "cited": {},
+    "pending": [],
+    "role": null,
+    "link": null,
+    "declared": false,
+    "degree": "with_solver",
+    "provenance": {
+      "digest": "7af2401c0b466b9c",
+      "schema": 5,
+      "schema_known": 5,
+      "produced_by": "0.40.0",
+      "verified_by": "0.40.0",
+      "spec_path": "endpoint.py",
+      "spec_sha256": "0f05ab56dc4d61a4175ebd8592c1424f485970bac46b01c790ab7fedd5f6524a",
+      "python": "3.12.16",
+      "interpreter": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/python",
+      "package": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/lib/python3.12/site-packages/certo"
+    },
+    "exact": true,
+    "external": []
+  }
+}

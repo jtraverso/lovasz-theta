@@ -1,0 +1,41 @@
+{
+  "command": "ideal",
+  "status": "unsat",
+  "verdict": "proved",
+  "outcome": {
+    "state": "THEOREM_PROVED",
+    "conclusive": true,
+    "basis": "the claim holds under the hypotheses"
+  },
+  "engine": "certo/groebner",
+  "elapsed_ms": 1.84,
+  "detail": "PROVED from the SUPPLIED cofactors: the combination of the 1 equations expands to the claim. No Groebner search was run",
+  "why": null,
+  "meta": {
+    "searched": false,
+    "equations": 1,
+    "self_check_ms": 0.15,
+    "phases_ms": {
+      "self_check": 0.15
+    },
+    "self_check": "ok"
+  },
+  "certificate": {
+    "kind": "ideal",
+    "digest": "a07dc11474603f26",
+    "solver_free": true,
+    "bytes": 843,
+    "summarised": true
+  },
+  "scope": [],
+  "evidence": "identity",
+  "reading": {
+    "solver_status": "unsat",
+    "verification": "valid",
+    "conclusion": "THEOREM_PROVED",
+    "conclusive": true,
+    "why": null,
+    "evidence": "identity",
+    "scope": []
+  }
+}

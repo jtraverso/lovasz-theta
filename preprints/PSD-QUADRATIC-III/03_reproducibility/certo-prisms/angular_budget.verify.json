@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "kind": "unsat_core",
+  "degree": "with_solver",
+  "verification": "valid",
+  "reason": "",
+  "timed_out": false,
+  "partial": [],
+  "assumed": [],
+  "solver_free": false,
+  "method": "",
+  "checks": [
+    {
+      "check": "the core really is unsatisfiable",
+      "ok": true,
+      "detail": "unsat"
+    },
+    {
+      "check": "one name per formula of the core, each once",
+      "ok": true,
+      "detail": "3 name(s) for 3 hypothesis formula(s)"
+    }
+  ],
+  "warnings": [
+    "checking it RE-SOLVES the core with z3: a second opinion from the same kind of tool, not a proof checked without one. For a boolean core, `prove --drat` gives a DRUP proof checked by unit propagation alone"
+  ],
+  "detail": "core of 3 formulas (includes the negated claim)",
+  "explained": [
+    {
+      "role": "used",
+      "name": "budget"
+    },
+    {
+      "role": "used",
+      "name": "positive_square_root"
+    },
+    {
+      "role": "unused",
+      "name": "loss_norms"
+    }
+  ],
+  "card": {
+    "kind": "unsat_core",
+    "evidence": "universal",
+    "conclusion": "core of 3 formulas (includes the negated claim)",
+    "scope": [],
+    "hypotheses_used": [
+      "budget",
+      "positive_square_root"
+    ],
+    "cited": {},
+    "pending": [],
+    "role": null,
+    "link": null,
+    "declared": false,
+    "degree": "with_solver",
+    "provenance": {
+      "digest": "d7ea3d7ffb8bc9f8",
+      "schema": 5,
+      "schema_known": 5,
+      "produced_by": "0.40.0",
+      "verified_by": "0.40.0",
+      "spec_path": "angular_budget.py",
+      "spec_sha256": "38873f2689c4d8c0192f8cf8d64f52c4cbca2705ae3cbf755620b9494b732a76",
+      "python": "3.12.16",
+      "interpreter": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/python",
+      "package": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/lib/python3.12/site-packages/certo"
+    },
+    "exact": true,
+    "external": []
+  }
+}

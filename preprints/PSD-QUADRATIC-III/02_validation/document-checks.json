@@ -1,0 +1,245 @@
+{
+  "status": "PASS",
+  "documents": {
+    "01_manuscript/paper-iii-en": {
+      "pages": 21,
+      "parsed_math_displays": 55,
+      "format": "A4",
+      "equation_labels": [
+        "1.1",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "3.1",
+        "3.2",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "5.1",
+        "5.2",
+        "5.3",
+        "6.1",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4"
+      ],
+      "distinct_link_destinations": 21,
+      "reader_urls": [
+        "https://arxiv.org/abs/1707.06512v2",
+        "https://doi.org/10.1007/BF01261326",
+        "https://doi.org/10.1016/0024-3795(88)90240-6",
+        "https://doi.org/10.1016/j.laa.2014.06.039",
+        "https://doi.org/10.1137/0617031",
+        "https://doi.org/10.1137/1107014",
+        "https://doi.org/10.1137/23M155760X",
+        "https://doi.org/10.1137/S0895479892240683",
+        "https://doi.org/10.1145/2537800",
+        "https://doi.org/10.1145/3127497",
+        "https://doi.org/10.1287/moor.7.1.67",
+        "https://doi.org/10.4086/toc.2013.v009a011",
+        "https://doi.org/10.5281/zenodo.24973117",
+        "https://doi.org/10.5281/zenodo.24988172",
+        "https://github.com/jtraverso/lovasz-theta",
+        "https://github.com/jtraverso/lovasz-theta/blob/3574e999c33ea384a369e5a2f5d35ba01a1e25d1/preprints/PSD-QUADRATIC-III/05_formalization/companion-en.pdf",
+        "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/MatchingPSD/AffineLift.lean",
+        "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "file_sha256": {
+        "md": "220ee6894e66d1749e8c74d4dbbb56b3393d3264ab82aa363fabc0133fd682fb",
+        "tex": "6c90aea910765f80b1c0d28467320a00bd6124738b36b82036144ba76c2a2cb2",
+        "pdf": "e033b6fdab44ac35c8d9e3f71e29794d474865ede80d7557a9d01c967c66d2c0"
+      },
+      "companion_links": {
+        "absolute": "https://github.com/jtraverso/lovasz-theta/blob/3574e999c33ea384a369e5a2f5d35ba01a1e25d1/preprints/PSD-QUADRATIC-III/05_formalization/companion-en.pdf"
+      },
+      "table_page": 6,
+      "figures": {
+        "Figure 1": {
+          "page": 8,
+          "print_asset": "figures/path-power-en.pdf"
+        },
+        "Figure 2": {
+          "page": 17,
+          "print_asset": "figures/two-prisms-en.pdf"
+        }
+      }
+    },
+    "01_manuscript/paper-iii-es": {
+      "pages": 23,
+      "parsed_math_displays": 55,
+      "format": "A4",
+      "equation_labels": [
+        "1.1",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "3.1",
+        "3.2",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "5.1",
+        "5.2",
+        "5.3",
+        "6.1",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4"
+      ],
+      "distinct_link_destinations": 21,
+      "reader_urls": [
+        "https://arxiv.org/abs/1707.06512v2",
+        "https://doi.org/10.1007/BF01261326",
+        "https://doi.org/10.1016/0024-3795(88)90240-6",
+        "https://doi.org/10.1016/j.laa.2014.06.039",
+        "https://doi.org/10.1137/0617031",
+        "https://doi.org/10.1137/1107014",
+        "https://doi.org/10.1137/23M155760X",
+        "https://doi.org/10.1137/S0895479892240683",
+        "https://doi.org/10.1145/2537800",
+        "https://doi.org/10.1145/3127497",
+        "https://doi.org/10.1287/moor.7.1.67",
+        "https://doi.org/10.4086/toc.2013.v009a011",
+        "https://doi.org/10.5281/zenodo.24973117",
+        "https://doi.org/10.5281/zenodo.24988172",
+        "https://github.com/jtraverso/lovasz-theta",
+        "https://github.com/jtraverso/lovasz-theta/blob/3574e999c33ea384a369e5a2f5d35ba01a1e25d1/preprints/PSD-QUADRATIC-III/05_formalization/companion-es.pdf",
+        "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Combinatorics/MatchingPSD/AffineLift.lean",
+        "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "file_sha256": {
+        "md": "c8c75b63591339b58bd4c1fce98fd2c99e47129c34e94d012464699675d2e117",
+        "tex": "29b76ed00d4c4faa907774496378f6713c249d4bfa0f996e2c45d49d8089b47f",
+        "pdf": "15430749a78c16d4ac3c42174d668d9c7182bfa27c2a987e19fdc7a0801dd914"
+      },
+      "companion_links": {
+        "absolute": "https://github.com/jtraverso/lovasz-theta/blob/3574e999c33ea384a369e5a2f5d35ba01a1e25d1/preprints/PSD-QUADRATIC-III/05_formalization/companion-es.pdf"
+      },
+      "table_page": 6,
+      "figures": {
+        "Figure 1": {
+          "page": 8,
+          "print_asset": "figures/path-power-es.pdf"
+        },
+        "Figure 2": {
+          "page": 18,
+          "print_asset": "figures/two-prisms-es.pdf"
+        }
+      }
+    },
+    "05_formalization/companion-en": {
+      "pages": 2,
+      "parsed_math_displays": 0,
+      "format": "A4",
+      "equation_labels": [],
+      "distinct_link_destinations": 13,
+      "reader_urls": [
+        "https://github.com/jtraverso/lovasz-theta",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/03_reproducibility/certo-prisms/README.md",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/03_reproducibility/certo/README.md",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/FROZEN-LEAN-SHA256.txt",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/axiom-audit-2.txt",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/axiom-audit-9.txt",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/formal-freeze.json",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/05_formalization/lean/PaperIII/PrismThreshold.lean",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/05_formalization/lean/PaperIII/TriangleScalar.lean",
+        "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "file_sha256": {
+        "md": "f61ea606fefa540818583b783a1b1c1eb318dd8f21fd9f3cdca63c1a5924cb68",
+        "tex": "36eb4a6a9bb855bec55be5c0051d83ed119c74c451266e23e0b8fe5ef4427dd9",
+        "pdf": "93262ca5846a9b298cfe7bccc53e994009c4c9a0b303a623acdbe05a54b55650"
+      },
+      "tagged_edition_files": [
+        "01_manuscript/paper-iii-en.pdf",
+        "03_reproducibility/certo-prisms/README.md",
+        "03_reproducibility/certo/README.md",
+        "04_integrity/FROZEN-LEAN-SHA256.txt",
+        "04_integrity/axiom-audit-2.txt",
+        "04_integrity/axiom-audit-9.txt",
+        "04_integrity/formal-freeze.json",
+        "05_formalization/lean/PaperIII/PrismThreshold.lean",
+        "05_formalization/lean/PaperIII/TriangleScalar.lean"
+      ]
+    },
+    "05_formalization/companion-es": {
+      "pages": 2,
+      "parsed_math_displays": 0,
+      "format": "A4",
+      "equation_labels": [],
+      "distinct_link_destinations": 13,
+      "reader_urls": [
+        "https://github.com/jtraverso/lovasz-theta",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/03_reproducibility/certo-prisms/README.md",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/03_reproducibility/certo/README.md",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/FROZEN-LEAN-SHA256.txt",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/axiom-audit-2.txt",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/axiom-audit-9.txt",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/04_integrity/formal-freeze.json",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/05_formalization/lean/PaperIII/PrismThreshold.lean",
+        "https://github.com/jtraverso/lovasz-theta/blob/paper-iii-v1.0/preprints/PSD-QUADRATIC-III/05_formalization/lean/PaperIII/TriangleScalar.lean",
+        "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0",
+        "https://orcid.org/0009-0003-6068-4096",
+        "mailto:jtraverso@gmail.com"
+      ],
+      "file_sha256": {
+        "md": "047d8903772f68e668b158c2009b968318c1547b77333811c1b60f9d464d59fb",
+        "tex": "08b25753ce52be249eb4d11baa34aad644616e9df9e0de4fc102dc257887f0ab",
+        "pdf": "d4bb1e76cf83b1298bddfd7622b3260377498a06a55a4ab22e1a5fe3fcffafcc"
+      },
+      "tagged_edition_files": [
+        "01_manuscript/paper-iii-es.pdf",
+        "03_reproducibility/certo-prisms/README.md",
+        "03_reproducibility/certo/README.md",
+        "04_integrity/FROZEN-LEAN-SHA256.txt",
+        "04_integrity/axiom-audit-2.txt",
+        "04_integrity/axiom-audit-9.txt",
+        "04_integrity/formal-freeze.json",
+        "05_formalization/lean/PaperIII/PrismThreshold.lean",
+        "05_formalization/lean/PaperIII/TriangleScalar.lean"
+      ]
+    }
+  }
+}

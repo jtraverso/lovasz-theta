@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "kind": "farkas",
+  "degree": "complete",
+  "verification": "valid",
+  "reason": "",
+  "timed_out": false,
+  "partial": [],
+  "assumed": [],
+  "solver_free": true,
+  "method": "",
+  "checks": [
+    {
+      "check": "every multiplier is non-negative",
+      "ok": true,
+      "detail": "5 of 6 non-zero"
+    },
+    {
+      "check": "the combination cancels every monomial",
+      "ok": true,
+      "detail": "left over: "
+    },
+    {
+      "check": "the remaining constant is a contradiction",
+      "ok": true,
+      "detail": "0 < 0 is false"
+    },
+    {
+      "check": "the declared constant and strictness match",
+      "ok": true,
+      "detail": "0"
+    }
+  ],
+  "warnings": [],
+  "detail": "6 rows combined; pure exact arithmetic",
+  "explained": [
+    {
+      "role": "term",
+      "name": "bad_incident_edges",
+      "times": "1/43",
+      "row": "-2925*bad_incident + 516*edges <= 0"
+    },
+    {
+      "role": "term",
+      "name": "degree_count",
+      "times": "2925/43",
+      "row": "-bad_degree + bad_incident <= 0"
+    },
+    {
+      "role": "term",
+      "name": "loss_per_bad_copy",
+      "times": "585/43",
+      "row": "5*bad_degree - 43*loss <= 0"
+    },
+    {
+      "role": "term",
+      "name": "target",
+      "times": "1",
+      "row": "-12*edges + target <= 0"
+    },
+    {
+      "role": "term",
+      "name": "__goal__",
+      "times": "1",
+      "row": "585*loss - target < 0"
+    },
+    {
+      "role": "sum",
+      "row": "0 < 0",
+      "constant": "0"
+    }
+  ],
+  "card": {
+    "kind": "farkas",
+    "evidence": "universal",
+    "conclusion": "6 rows combined; pure exact arithmetic",
+    "scope": [],
+    "hypotheses_used": [],
+    "cited": {},
+    "pending": [],
+    "role": null,
+    "link": null,
+    "declared": false,
+    "degree": "complete",
+    "provenance": {
+      "digest": "475fe2a7f74bc109",
+      "schema": 5,
+      "schema_known": 5,
+      "produced_by": "0.40.0",
+      "verified_by": "0.40.0",
+      "spec_path": "count_gap.py",
+      "spec_sha256": "eb2ecce30465097fb8e76eb9a5637073a857a35c06e89a5d13c22792961e1454",
+      "python": "3.12.16",
+      "interpreter": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/python",
+      "package": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/lib/python3.12/site-packages/certo"
+    },
+    "exact": true,
+    "external": []
+  },
+  "claim": {
+    "proves_claim": null,
+    "valid": true,
+    "timed_out": false,
+    "obligation": "not_given",
+    "evidence": "universal",
+    "expected": null,
+    "degree": "complete",
+    "solver_free": true,
+    "scope": [],
+    "reasons": []
+  }
+}

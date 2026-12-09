@@ -1,0 +1,25 @@
+{
+  "schema": 5,
+  "kind": "unsat_core",
+  "solver_free": false,
+  "note_key": "cert.note.unsat_core",
+  "note_args": {},
+  "note": "Verifying requires re-solving, but only the core (far smaller).",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T01:19:57+00:00",
+    "spec_path": "distinct_rows.py",
+    "spec_sha256": "0e16d1c8d395b6860e80e2b6dd0268f085ba59b62a8ee36edd0a460245ba2160"
+  },
+  "payload": {
+    "core_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun total () Real)\n(declare-fun second () Real)\n(declare-fun first () Real)\n(declare-fun product () Real)\n(assert\n (let (($x11 (>= second 0.0)))\n (let (($x10 (>= first 0.0)))\n (and $x10 $x11 (<= (+ first second) total) (< (* 2.0 total) 1.0)))))\n(assert\n (let (($x19 (>= product 0.0)))\n (and $x19 (<= (* product product) (* first second)))))\n(assert\n (let ((?x24 (* 2.0 product)))\n(let (($x26 (< ?x24 (- 1.0 total))))\n(not $x26))))\n(check-sat)\n",
+    "names": [
+      "total_residual",
+      "residual_product",
+      "__goal__"
+    ],
+    "dropped": [],
+    "vacuous": false,
+    "clash": []
+  }
+}

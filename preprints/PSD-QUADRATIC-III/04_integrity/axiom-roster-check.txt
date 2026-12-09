@@ -1,0 +1,2 @@
+PASS: TriangleScalar.lean, 9 distinct declarations, each using exactly propext, Classical.choice, Quot.sound.
+PASS: PrismThreshold.lean, 2 distinct declarations, each using exactly propext, Classical.choice, Quot.sound.

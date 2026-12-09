@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "method": "fresh directory; byte-for-byte SHA-256 comparison",
+  "identical_outputs": {
+    "01_manuscript/paper-iii-en.pdf": "e033b6fdab44ac35c8d9e3f71e29794d474865ede80d7557a9d01c967c66d2c0",
+    "01_manuscript/paper-iii-en.tex": "6c90aea910765f80b1c0d28467320a00bd6124738b36b82036144ba76c2a2cb2",
+    "01_manuscript/paper-iii-es.pdf": "15430749a78c16d4ac3c42174d668d9c7182bfa27c2a987e19fdc7a0801dd914",
+    "01_manuscript/paper-iii-es.tex": "29b76ed00d4c4faa907774496378f6713c249d4bfa0f996e2c45d49d8089b47f",
+    "05_formalization/companion-en.pdf": "93262ca5846a9b298cfe7bccc53e994009c4c9a0b303a623acdbe05a54b55650",
+    "05_formalization/companion-en.tex": "36eb4a6a9bb855bec55be5c0051d83ed119c74c451266e23e0b8fe5ef4427dd9",
+    "05_formalization/companion-es.pdf": "d4bb1e76cf83b1298bddfd7622b3260377498a06a55a4ab22e1a5fe3fcffafcc",
+    "05_formalization/companion-es.tex": "08b25753ce52be249eb4d11baa34aad644616e9df9e0de4fc102dc257887f0ab",
+    "01_manuscript/figures/path-power-en.pdf": "d68a170c68ee959de85666055ed7ce00f3db61895b03437582dba069d8e52e0c",
+    "01_manuscript/figures/path-power-en.png": "30769ec854cc44c01e4cba45e1f6b3ac9bc42535c91d837ba0e019e705247783",
+    "01_manuscript/figures/path-power-es.pdf": "92abea2d77ce122994ee27ba835672de7eb855d17583561cc93f41e345c96ea2",
+    "01_manuscript/figures/path-power-es.png": "0b07f908ed43d5203dd77e2cea73faf32b0672891146e182f06e8977729b6257",
+    "01_manuscript/figures/two-prisms-en.pdf": "d79f7dda3e45bdef5ab95c338f123825f243ac386b71f21a34d5056cdf40d239",
+    "01_manuscript/figures/two-prisms-en.png": "c7ae5517d05f51ce9733acc5cf80dc5e6a0287772c11e710e29fd1214ed3d7d2",
+    "01_manuscript/figures/two-prisms-es.pdf": "017554bb5452e81a4a1fb127c2b14241234971db546fd03352f4b5d72d905067",
+    "01_manuscript/figures/two-prisms-es.png": "8ff4aa5ba4bf9cdf86c794dff6946d1f2b5a9b69b25a1590dfd474bb09d3c6c8"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "commit": "4384b7e2b0852e552af7929a1363debde875dde3",
+  "run": 48198144656,
+  "attempt": 2,
+  "runner_id": 0,
+  "runner_name": "",
+  "steps": [],
+  "conclusion": "failure",
+  "timing": {
+    "billable": {
+      "UBUNTU": {
+        "total_ms": 0,
+        "jobs": 2,
+        "job_runs": [
+          {
+            "job_id": 147943212032,
+            "duration_ms": 0
+          },
+          {
+            "job_id": 147943619462,
+            "duration_ms": 0
+          }
+        ]
+      }
+    },
+    "run_duration_ms": 4000
+  },
+  "checked_job_id": 147943619462
+}

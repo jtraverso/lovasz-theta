@@ -1,0 +1,107 @@
+{
+  "schema_version": 2,
+  "source_commit": "93d1d95605082016ca1b760bdb6ece9fcac1351c",
+  "triangle_source_origin_commit": "7b897eec1e51b933e173ce137ff1466dac0640d5",
+  "git_blobs": {
+    "PaperIII/TriangleScalar.lean": "8cde376e3cea82113d8fa0388c84a594e9dc77db",
+    "PaperIII/PrismThreshold.lean": "867a18bcabc28cb9c071c69e1bddf1d5978e97b2",
+    "lake-manifest.json": "3a2e89a4f8ad6ae6614df126af9cd55585408b09",
+    "lakefile.toml": "8ee3be5bd3ca3b4290a12134755243c3ce355835",
+    "lean-toolchain": "f0e00b3338bac0d6f050d9a64e277314a9f7830f"
+  },
+  "compiler": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lake": "Lake version 5.0.0-src+470d5ce (Lean version 4.35.0-rc3)",
+  "packages": {
+    "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+    "plausible": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+    "LeanSearchClient": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+    "importGraph": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+    "proofwidgets": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1",
+    "aesop": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+    "Qq": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+    "batteries": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+    "Cli": "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+  },
+  "scope": "Eleven named scalar inequalities and identities in two modules. The Verification import target adds zero theorems.",
+  "execution": "Local pinned Linux toolchain",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checks": [
+    {
+      "command": "lake build PaperIII.Verification",
+      "exit": 0,
+      "output": "lake-build.log"
+    },
+    {
+      "command": "lake env lean -DwarningAsError=true PaperIII/TriangleScalar.lean",
+      "exit": 0,
+      "output": "axiom-audit-9.txt"
+    },
+    {
+      "command": "lake env lean -DwarningAsError=true PaperIII/PrismThreshold.lean",
+      "exit": 0,
+      "output": "axiom-audit-2.txt"
+    },
+    {
+      "command": "lake env leanchecker --fresh --verbose PaperIII.TriangleScalar",
+      "exit": 0,
+      "output": "kernel-fresh.log"
+    },
+    {
+      "command": "lake env lean4lean --import nine.export",
+      "exit": 0,
+      "output": "lean4lean.log"
+    },
+    {
+      "command": "lake env leanchecker --fresh --verbose PaperIII.PrismThreshold",
+      "exit": 0,
+      "output": "prism-kernel-fresh.log"
+    },
+    {
+      "command": "lake env lean4lean --import prism.export",
+      "exit": 0,
+      "output": "prism-lean4lean.log"
+    },
+    {
+      "command": "lake env leanchecker --fresh --verbose PaperIII.Verification",
+      "exit": 0,
+      "output": "joint-kernel-fresh.log"
+    },
+    {
+      "command": "lake env lean4lean --import joint.export",
+      "exit": 0,
+      "output": "joint-lean4lean.log"
+    }
+  ],
+  "exports": {
+    "TriangleScalar": {
+      "named_declarations": 9,
+      "closure_declarations": 6717,
+      "bytes": 29112666,
+      "sha256_this_run": "f70a27e64053e001b2feb5398872342c13bb5e451b324a3ab546732423dd3fd5"
+    },
+    "PrismThreshold": {
+      "named_declarations": 2,
+      "closure_declarations": 6450,
+      "bytes": 27737714,
+      "sha256_this_run": "e08ef1b7cc771954d37363958f7e5c5e6418678c219c0d8ef47d5bf86155386a"
+    },
+    "Verification": {
+      "named_declarations": 11,
+      "closure_declarations": 6794,
+      "bytes": 30341743,
+      "sha256_this_run": "6e9ba55f395e4a4747c4476e5a6ff98675a11d753300a14477ef7b21a717aa06"
+    }
+  },
+  "historical_hosted_run": {
+    "source_commit": "7b897eec1e51b933e173ce137ff1466dac0640d5",
+    "id": 48199344419,
+    "job_id": 147947331296,
+    "runner_id": 0,
+    "steps": [],
+    "conclusion": "failure-before-runner"
+  }
+}

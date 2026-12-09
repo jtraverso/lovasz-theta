@@ -1,0 +1,29 @@
+{
+  "schema": 5,
+  "kind": "unsat_core",
+  "solver_free": false,
+  "note_key": "cert.note.unsat_core",
+  "note_args": {},
+  "note": "Verifying requires re-solving, but only the core (far smaller).",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T01:19:58+00:00",
+    "spec_path": "total_prism.py",
+    "spec_sha256": "e4186948b5d10cf3032c79851f0434b81d0a2abd439de494966d00dadfec53dd"
+  },
+  "payload": {
+    "core_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun total () Real)\n(declare-fun other () Real)\n(declare-fun first () Real)\n(declare-fun small () Real)\n(declare-fun large () Real)\n(declare-fun neighbor () Real)\n(assert\n (let (($x17 (>= other 0.0)))\n (let (($x16 (>= first 0.0)))\n (and $x16 $x17 (<= (+ first other) total) (< (* 2.0 total) 1.0)))))\n(assert\n (= (+ large small) (- 1.0 first)))\n(assert\n (let ((?x28 (* 2.0 neighbor)))\n (>= ?x28 (- 1.0 other))))\n(assert\n (let ((?x32 (* first other)))\n (let ((?x31 (* small neighbor)))\n (<= ?x31 ?x32))))\n(assert\n (let (($x35 (>= large (- 1.0 total))))\n(not $x35)))\n(check-sat)\n",
+    "names": [
+      "total_residual",
+      "column_norm",
+      "neighbor_maximum",
+      "single_overlap",
+      "__goal__"
+    ],
+    "dropped": [
+      "squared_entries"
+    ],
+    "vacuous": false,
+    "clash": []
+  }
+}

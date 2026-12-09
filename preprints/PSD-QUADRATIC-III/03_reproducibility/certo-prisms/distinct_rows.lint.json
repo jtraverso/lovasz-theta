@@ -1,0 +1,17 @@
+{
+  "spec": "distinct_rows.py",
+  "kind": "Spec",
+  "command": "prove / check / core",
+  "findings": [
+    {
+      "level": "note",
+      "key": "no_title",
+      "text": "no title: `status` will list this by filename"
+    }
+  ],
+  "errors": 0,
+  "warnings": 0,
+  "notes": 1,
+  "ok": true,
+  "checked": true
+}

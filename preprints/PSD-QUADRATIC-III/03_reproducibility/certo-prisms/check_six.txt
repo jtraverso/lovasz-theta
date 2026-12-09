@@ -1,0 +1,2 @@
+PASS: rank(U)=3, rank(X)=4, XZ=0, rank(Z)=2, outer-product determinant=1/8.
+PASS: one or two randomly colored endpoints give 1/3; angular score slack at least 1/8127; relative gap 1/585.

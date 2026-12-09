@@ -1,0 +1,88 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T01:20:13+00:00",
+    "spec_path": "count_gap.py",
+    "spec_sha256": "eb2ecce30465097fb8e76eb9a5637073a857a35c06e89a5d13c22792961e1454"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "bad_incident_edges",
+        "poly": {
+          "edges": "516",
+          "bad_incident": "-2925"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "degree_count",
+        "poly": {
+          "bad_incident": "1",
+          "bad_degree": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "loss_per_bad_copy",
+        "poly": {
+          "bad_degree": "5",
+          "loss": "-43"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "target",
+        "poly": {
+          "target": "1",
+          "edges": "-12"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "target_rev",
+        "poly": {
+          "target": "-1",
+          "edges": "12"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "target": "-1",
+          "loss": "585"
+        },
+        "rel": "<"
+      }
+    ],
+    "multipliers": [
+      "1/43",
+      "2925/43",
+      "585/43",
+      "1",
+      "0",
+      "1"
+    ],
+    "constant": "0",
+    "strict": true,
+    "nonlinear": false,
+    "base_rows": 6,
+    "sorts": {
+      "bad_degree": "Real",
+      "bad_incident": "Real",
+      "edges": "Real",
+      "loss": "Real",
+      "target": "Real"
+    },
+    "vacuous": false,
+    "derived": {},
+    "spec_path": "count_gap.py"
+  }
+}

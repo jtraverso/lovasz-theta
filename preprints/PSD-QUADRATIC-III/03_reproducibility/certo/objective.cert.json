@@ -1,0 +1,44 @@
+{
+  "schema": 5,
+  "kind": "ideal",
+  "solver_free": true,
+  "note_key": "cert.note.ideal",
+  "note_args": {},
+  "note": "Cofactors h_i with f = sum h_i g_i. Finding them is a Groebner basis computation; checking them is expanding a product and comparing coefficients, in exact rationals. With f = 1 the system has no common solution over the complex numbers, hence over the reals, the rationals and the integers.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T00:42:44+00:00",
+    "spec_path": "objective.py",
+    "spec_sha256": "679bb4648949198590fae40e042ed05c26e8aa6dd482b3e5e4402e16064c1d59"
+  },
+  "payload": {
+    "variables": [
+      "a",
+      "b",
+      "c",
+      "s",
+      "t"
+    ],
+    "equations": [
+      {
+        "0 0 0 2 0": "1",
+        "2 0 0 0 0": "-1",
+        "0 2 0 0 0": "-1",
+        "1 1 0 0 1": "-2"
+      }
+    ],
+    "claim": {
+      "2 0 0 0 0": "1",
+      "1 1 0 0 1": "2",
+      "0 2 0 0 0": "1",
+      "0 0 0 2 0": "-1"
+    },
+    "cofactors": [
+      {
+        "0 0 0 0 0": "-1"
+      }
+    ],
+    "inconsistent": false,
+    "title": "Reconstructed objective"
+  }
+}

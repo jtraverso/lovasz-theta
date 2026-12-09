@@ -1,0 +1,27 @@
+{
+  "schema": 5,
+  "kind": "unsat_core",
+  "solver_free": false,
+  "note_key": "cert.note.unsat_core",
+  "note_args": {},
+  "note": "Verifying requires re-solving, but only the core (far smaller).",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-09T01:20:14+00:00",
+    "spec_path": "count_family.py",
+    "spec_sha256": "956ca3fae28b218a36bf886a5659a6cb282b89d1f232395009f43c746f6dbd0b"
+  },
+  "payload": {
+    "core_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun bad_incident () Real)\n(declare-fun edges () Real)\n(declare-fun delta () Real)\n(declare-fun bad_degree () Real)\n(declare-fun loss () Real)\n(declare-fun target () Real)\n(assert\n (<= (* (* 3.0 delta) edges) bad_incident))\n(assert\n (<= bad_incident bad_degree))\n(assert\n (let ((?x17 (* 5.0 bad_degree)))\n (<= ?x17 (* 43.0 loss))))\n(assert\n (let ((?x22 (* 12.0 edges)))\n (= target ?x22)))\n(assert\n (let ((?x27 (* 172.0 loss)))\n(let (($x28 (<= (* (* 5.0 delta) target) ?x27)))\n(not $x28))))\n(check-sat)\n",
+    "names": [
+      "bad_incident_edges",
+      "degree_count",
+      "loss_per_bad_copy",
+      "target",
+      "__goal__"
+    ],
+    "dropped": [],
+    "vacuous": false,
+    "clash": []
+  }
+}

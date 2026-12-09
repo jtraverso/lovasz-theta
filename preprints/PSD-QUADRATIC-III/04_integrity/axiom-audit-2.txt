@@ -1,0 +1,2 @@
+'PSDPowered.prism_weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSDPowered.prism_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

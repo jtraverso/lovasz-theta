@@ -1,0 +1,11 @@
+{
+  "spec": "determinant.py",
+  "kind": "IdealSpec",
+  "command": "ideal",
+  "findings": [],
+  "errors": 0,
+  "warnings": 0,
+  "notes": 0,
+  "ok": true,
+  "checked": true
+}

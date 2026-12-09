@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "kind": "ideal",
+  "degree": "complete",
+  "verification": "valid",
+  "reason": "",
+  "timed_out": false,
+  "partial": [],
+  "assumed": [],
+  "solver_free": true,
+  "method": "",
+  "checks": [
+    {
+      "check": "one cofactor per equation",
+      "ok": true,
+      "detail": "1 cofactors, 1 equations"
+    },
+    {
+      "check": "the combination expands to the claim",
+      "ok": true,
+      "detail": "left over: 0"
+    }
+  ],
+  "warnings": [],
+  "detail": "1 equations, the claim vanishes on every common root",
+  "card": {
+    "kind": "ideal",
+    "evidence": "identity",
+    "conclusion": "1 equations, the claim vanishes on every common root",
+    "scope": [],
+    "hypotheses_used": [],
+    "cited": {},
+    "pending": [],
+    "role": null,
+    "link": null,
+    "declared": false,
+    "degree": "complete",
+    "provenance": {
+      "digest": "a07dc11474603f26",
+      "schema": 5,
+      "schema_known": 5,
+      "produced_by": "0.40.0",
+      "verified_by": "0.40.0",
+      "spec_path": "value.py",
+      "spec_sha256": "7bc3cc958385b42355c16f021d18c5bfcd4c2c252bf675d459b46adb3f7df8cc",
+      "python": "3.12.16",
+      "interpreter": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/python",
+      "package": "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/lib/python3.12/site-packages/certo"
+    },
+    "exact": true,
+    "external": []
+  },
+  "obligation": "3161f6c2e77c5d7694649ebaae59ca54f2fe1685a629dc6fe9fb5d0f691288eb"
+}

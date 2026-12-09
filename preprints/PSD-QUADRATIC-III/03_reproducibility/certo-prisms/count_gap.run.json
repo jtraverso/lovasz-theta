@@ -1,0 +1,53 @@
+{
+  "command": "farkas",
+  "status": "unsat",
+  "verdict": "proved",
+  "outcome": {
+    "state": "THEOREM_PROVED",
+    "conclusive": true,
+    "basis": "the claim holds under the hypotheses"
+  },
+  "engine": "certo/farkas",
+  "elapsed_ms": 333.24,
+  "detail": "Farkas (linarith) certificate found: 5 hypotheses with a non-zero multiplier",
+  "why": null,
+  "meta": {
+    "multipliers": {
+      "bad_incident_edges": "1/43",
+      "degree_count": "2925/43",
+      "loss_per_bad_copy": "585/43",
+      "target": "1",
+      "__goal__": "1"
+    },
+    "rows": 6,
+    "degree": 1,
+    "vacuous": false,
+    "infeasible": false,
+    "constant": "0",
+    "strict": true,
+    "hint": "linarith [bad_incident_edges, degree_count, loss_per_bad_copy, target]",
+    "self_check_ms": 0.24,
+    "phases_ms": {
+      "self_check": 0.24
+    },
+    "self_check": "ok"
+  },
+  "certificate": {
+    "kind": "farkas",
+    "digest": "475fe2a7f74bc109",
+    "solver_free": true,
+    "bytes": 1437,
+    "summarised": true
+  },
+  "scope": [],
+  "evidence": "universal",
+  "reading": {
+    "solver_status": "unsat",
+    "verification": "valid",
+    "conclusion": "THEOREM_PROVED",
+    "conclusive": true,
+    "why": null,
+    "evidence": "universal",
+    "scope": []
+  }
+}

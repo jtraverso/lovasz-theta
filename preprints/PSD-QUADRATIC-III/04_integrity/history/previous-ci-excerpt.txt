@@ -1,0 +1,16 @@
+2026-12-09T00:27:50.3102250Z PaperIII/TriangleScalar.lean:103:42: error: Application type mismatch: The argument
+2026-12-09T00:27:50.3102953Z   pow_ne_zero 2 hs
+2026-12-09T00:27:50.3103334Z has type
+2026-12-09T00:27:50.3176222Z   s ^ 2 ≠ 0
+2026-12-09T00:27:50.3176720Z but is expected to have type
+2026-12-09T00:27:50.3177450Z   ¬a ^ 2 + b ^ 2 + 2 * a * b * t = 0
+2026-12-09T00:27:50.3271817Z   Or.resolve_right (mul_eq_zero.mp hR) (pow_ne_zero 2 hs)
+2026-12-09T00:27:50.3272722Z 'PSDPowered.bestS_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3273594Z 'PSDPowered.score_mono_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3274573Z 'PSDPowered.score_center_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3275539Z 'PSDPowered.clamp_sq_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3276440Z 'PSDPowered.bestS_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3277452Z 'PSDPowered.stationary_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3278298Z 'PSDPowered.affine_triangle_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3279262Z 'PSDPowered.reconstructed_objective' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-09T00:27:50.3280323Z 'PSDPowered.reconstructed_det_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
