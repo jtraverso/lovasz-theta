@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "repository": "jtraverso/lovasz-theta",
+  "path_base": "repository root",
+  "package_directories": [
+    "01_manuscript",
+    "02_validation",
+    "03_reproducibility",
+    "04_integrity",
+    "05_formalization"
+  ],
+  "papers": [
+    {
+      "number": 1,
+      "label": "I",
+      "title": "Robust positive semidefinite completion: compatible reserves and attained duality in Lean",
+      "version": "1.0.1",
+      "path": "preprints/THETA-SDP",
+      "tag": "paper-i-v1.0.1",
+      "published_commit": "6abeba9fd29febb63a0d9e260be50c7e3a1e712b",
+      "published_tree": "4778724fd89818f75fcb92b9547f553ae8f69dad",
+      "doi": "10.5281/zenodo.24973117",
+      "alphaxiv": "https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean",
+      "manuscript": {
+        "en": {
+          "md": "preprints/THETA-SDP/01_manuscript/paper-i-en.md",
+          "tex": "preprints/THETA-SDP/01_manuscript/paper-i-en.tex",
+          "pdf": "preprints/THETA-SDP/01_manuscript/paper-i-en.pdf"
+        },
+        "es": {
+          "md": "preprints/THETA-SDP/01_manuscript/paper-i-es.md",
+          "tex": "preprints/THETA-SDP/01_manuscript/paper-i-es.tex",
+          "pdf": "preprints/THETA-SDP/01_manuscript/paper-i-es.pdf"
+        }
+      },
+      "companion": {
+        "en": {
+          "md": "preprints/THETA-SDP/05_formalization/companion-en.md",
+          "tex": "preprints/THETA-SDP/05_formalization/companion-en.tex",
+          "pdf": "preprints/THETA-SDP/05_formalization/companion-en.pdf"
+        },
+        "es": {
+          "md": "preprints/THETA-SDP/05_formalization/companion-es.md",
+          "tex": "preprints/THETA-SDP/05_formalization/companion-es.tex",
+          "pdf": "preprints/THETA-SDP/05_formalization/companion-es.pdf"
+        }
+      },
+      "audit": "preprints/THETA-SDP/02_validation/AUDIT.md",
+      "release": {
+        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1",
+        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip",
+        "sha256": "c3cdd9434253eca43ae0ceaddb72ac860bc3f0ddd62bd9dd86f79590fbc60b8a",
+        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip.sha256"
+      }
+    },
+    {
+      "number": 2,
+      "label": "II",
+      "title": "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization",
+      "version": "1.0",
+      "path": "preprints/PSD-EDMONDS-II",
+      "tag": "paper-ii-v1.0",
+      "published_commit": "507d3a011fc6b6df4869d0366bdb773551510584",
+      "published_tree": "d97552429b5b13837b76ea32cc0b43fef17c5c23",
+      "doi": "10.5281/zenodo.24988172",
+      "alphaxiv": "https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes",
+      "manuscript": {
+        "en": {
+          "md": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.md",
+          "tex": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.tex",
+          "pdf": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf"
+        },
+        "es": {
+          "md": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.md",
+          "tex": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.tex",
+          "pdf": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf"
+        }
+      },
+      "companion": {
+        "en": {
+          "md": "preprints/PSD-EDMONDS-II/05_formalization/companion-en.md",
+          "tex": "preprints/PSD-EDMONDS-II/05_formalization/companion-en.tex",
+          "pdf": "preprints/PSD-EDMONDS-II/05_formalization/companion-en.pdf"
+        },
+        "es": {
+          "md": "preprints/PSD-EDMONDS-II/05_formalization/companion-es.md",
+          "tex": "preprints/PSD-EDMONDS-II/05_formalization/companion-es.tex",
+          "pdf": "preprints/PSD-EDMONDS-II/05_formalization/companion-es.pdf"
+        }
+      },
+      "audit": "preprints/PSD-EDMONDS-II/02_validation/AUDIT.md",
+      "release": {
+        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-ii-v1.0",
+        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-ii-v1.0/psd-edmonds-paper-ii-v1.0.zip",
+        "sha256": "0eb2e9743644d3347d9b76cd04c7fa4759df5260df181a16fbf2c1dd1642d3d0",
+        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-ii-v1.0/psd-edmonds-paper-ii-v1.0.zip.sha256"
+      }
+    },
+    {
+      "number": 3,
+      "label": "III",
+      "title": "Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity",
+      "version": "1.0",
+      "path": "preprints/PSD-QUADRATIC-III",
+      "tag": "paper-iii-v1.0",
+      "published_commit": "dccdab705f88e41f621b47f4124913842c1272f1",
+      "published_tree": "656dc005a01207b60478444d84ca91be229da3df",
+      "doi": "10.5281/zenodo.24989840",
+      "manuscript": {
+        "en": {
+          "md": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.md",
+          "tex": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.tex",
+          "pdf": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf"
+        },
+        "es": {
+          "md": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.md",
+          "tex": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.tex",
+          "pdf": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf"
+        }
+      },
+      "companion": {
+        "en": {
+          "md": "preprints/PSD-QUADRATIC-III/05_formalization/companion-en.md",
+          "tex": "preprints/PSD-QUADRATIC-III/05_formalization/companion-en.tex",
+          "pdf": "preprints/PSD-QUADRATIC-III/05_formalization/companion-en.pdf"
+        },
+        "es": {
+          "md": "preprints/PSD-QUADRATIC-III/05_formalization/companion-es.md",
+          "tex": "preprints/PSD-QUADRATIC-III/05_formalization/companion-es.tex",
+          "pdf": "preprints/PSD-QUADRATIC-III/05_formalization/companion-es.pdf"
+        }
+      },
+      "audit": "preprints/PSD-QUADRATIC-III/02_validation/AUDIT.md",
+      "release": {
+        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0",
+        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iii-v1.0/psd-quadratic-paper-iii-v1.0.zip",
+        "sha256": "5ee037ba142d22fdcfc2e35e97ac146ba27363ea44eb440fa0ea58488311cd4c",
+        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iii-v1.0/psd-quadratic-paper-iii-v1.0.zip.sha256"
+      }
+    },
+    {
+      "number": 4,
+      "label": "IV",
+      "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
+      "version": "1.0",
+      "path": "preprints/PSD-QUADRATIC-IV",
+      "tag": "paper-iv-v1.0",
+      "published_commit": "42bb920360ece109f8959f82b72b53eae06855a9",
+      "published_tree": "26eb81b92c36ceb8174c2bf795da272d3c47ec07",
+      "doi": "10.5281/zenodo.25058093",
+      "doi_status": "reserved",
+      "manuscript": {
+        "en": {
+          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.md",
+          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.tex",
+          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf"
+        },
+        "es": {
+          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.md",
+          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.tex",
+          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf"
+        }
+      },
+      "companion": {
+        "en": {
+          "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md",
+          "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.tex",
+          "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.pdf"
+        },
+        "es": {
+          "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md",
+          "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.tex",
+          "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.pdf"
+        }
+      },
+      "audit": "preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md",
+      "release": {
+        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0",
+        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0/psd-quadratic-paper-iv-v1.0.zip",
+        "sha256": "2a469de516cf2be06e8891bb71f31dedb97d974604c33aa81199100da4e2300e",
+        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0/psd-quadratic-paper-iv-v1.0.zip.sha256"
+      }
+    }
+  ]
+}

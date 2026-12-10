@@ -1,44 +1,40 @@
-# Lovász's bound on the Shannon capacity in Lean 4
+# Positive semidefinite completion and graph optimization
 
-Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see `LICENSE`).
+Author and maintainer: **Juan Pablo Traverso Gianini**.
 
-## Positive semidefinite completion and graph optimization · Serie de preprints
+This repository contains the four-paper series on positive semidefinite completion and graph optimization, together with the original Lean formalization of Lovász's bound on Shannon capacity.
 
-**Paper I. Robust positive semidefinite completion: compatible reserves and attained duality in Lean** · Preprint 1.0.1 · [DOI](https://doi.org/10.5281/zenodo.24973117) · [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean)
+Este repositorio reúne los cuatro artículos de la serie sobre completación semidefinida positiva y optimización en grafos, junto con la formalización original en Lean de la cota de Lovász para la capacidad de Shannon.
 
-| Work / Obra | English | Español |
-|---|---|---|
-| Mathematical manuscript / Manuscrito | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/paper-i-en.pdf) | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/paper-i-es.pdf) |
-| Formal companion / Complemento formal | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/companion-en.pdf) | [PDF](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/companion-es.pdf) |
+## Papers I–IV / Artículos I–IV
 
-[Complete edition / Edición completa](https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1) · [TeX, Markdown, source, audits, and series index](https://github.com/jtraverso/lovasz-theta/tree/paper-i-v1.0.1/preprints/THETA-SDP).
+All four published editions are under `preprints/` and use the same five-part package layout. The [series index](preprints/README.md) provides manuscripts, bilingual formal companions, audits, identifiers, and release links for every paper.
 
-**Paper II. Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization** · Preprint 1.0 · [DOI](https://doi.org/10.5281/zenodo.24988172) · [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes)
+Las cuatro ediciones publicadas están en `preprints/` y comparten la misma estructura de cinco carpetas. El [índice de la serie](preprints/README.md) reúne manuscritos, companions bilingües, auditorías, identificadores y releases.
 
-| Work / Obra | English | Español |
-|---|---|---|
-| Mathematical manuscript / Manuscrito | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf) | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf) |
-| Formal companion / Complemento formal | [PDF](preprints/PSD-EDMONDS-II/05_formalization/companion-en.pdf) | [PDF](preprints/PSD-EDMONDS-II/05_formalization/companion-es.pdf) |
+| Paper | Title / Título | Version | English | Español |
+|---|---|---|---|---|
+| I | [Robust positive semidefinite completion: compatible reserves and attained duality in Lean](preprints/THETA-SDP/) | 1.0.1 | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-en.pdf) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-en.md) | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-es.pdf) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-es.md) |
+| II | [Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization](preprints/PSD-EDMONDS-II/) | 1.0 | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf) · [MD](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.md) | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf) · [MD](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.md) |
+| III | [Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity](preprints/PSD-QUADRATIC-III/) | 1.0 | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf) · [MD](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.md) | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf) · [MD](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.md) |
+| IV | [Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws](preprints/PSD-QUADRATIC-IV/) | 1.0 | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.md) | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.md) |
 
-[Complete edition / Edición completa](preprints/PSD-EDMONDS-II/) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-ii-v1.0) · [Audit / Auditoría](preprints/PSD-EDMONDS-II/02_validation/AUDIT.md) · [Frozen Lean sources / Fuentes congeladas](preprints/PSD-EDMONDS-II/05_formalization/psd-edmonds-lean-94dd85a.zip).
+[Series index / Índice de la serie](preprints/README.md) · [Complete editions and checksums / Ediciones completas y hashes](distributions/README.md) · [Machine-readable catalogue / Catálogo estructurado](preprints/catalog.json)
 
-**Paper III. Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity** · Preprint 1.0 · DOI: 10.5281/zenodo.24989840
+## Repository layout / Estructura del repositorio
 
-| Work / Obra | English | Español |
-|---|---|---|
-| Mathematical manuscript / Manuscrito | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf) | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf) |
-| Formal companion / Complemento formal | [PDF](preprints/PSD-QUADRATIC-III/05_formalization/companion-en.pdf) | [PDF](preprints/PSD-QUADRATIC-III/05_formalization/companion-es.pdf) |
+| Location | Contents / Contenido |
+|---|---|
+| `preprints/` | Papers I–IV: manuscripts, validation, reproduction, integrity, and formal companions. / Artículos I–IV con manuscritos, validación, reproducción, integridad y companions formales. |
+| `distributions/` | Download index for all four complete editions and release archives used by the publication workflows. / Índice de descarga de las cuatro ediciones y archivos usados por los flujos de publicación. |
+| `ThetaLib/`, `Challenge.lean`, `Solution.lean` | Original Lovász–Shannon formalization, described below. / Formalización original de Lovász–Shannon, descrita más abajo. |
+| `.github/` | Repository verification and publication workflows. / Flujos de verificación y publicación. |
 
-[Complete edition / Edición completa](preprints/PSD-QUADRATIC-III/) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0) · [Audit / Auditoría](preprints/PSD-QUADRATIC-III/02_validation/AUDIT.md) · [Lean sources / Fuentes Lean](preprints/PSD-QUADRATIC-III/05_formalization/lean/).
+Each paper's `05_formalization/` directory contains its formal companion and frozen-source documentation. Use that edition's `03_reproducibility/` instructions and pinned toolchain to reproduce it. The build instructions below apply to the original Lovász–Shannon project at the repository root.
 
-**Paper IV. Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws** · Preprint 1.0 · Reserved DOI / DOI reservado: 10.5281/zenodo.25058093
+Cada artículo conserva su companion y la documentación de sus fuentes congeladas en `05_formalization/`. Para reproducir una edición, consulta su carpeta `03_reproducibility/` y la versión de herramientas allí indicada. Las instrucciones de compilación de esta portada corresponden al proyecto Lovász–Shannon de la raíz.
 
-| Work / Obra | English | Español |
-|---|---|---|
-| Mathematical manuscript / Manuscrito | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf) | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf) |
-| Formal companion / Complemento formal | [PDF](preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.pdf) | [PDF](preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.pdf) |
-
-[Complete edition / Edición completa](preprints/PSD-QUADRATIC-IV/) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0) · [Audit / Auditoría](preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md) · [Lean sources / Fuentes Lean](preprints/PSD-QUADRATIC-IV/05_formalization/source/lean/).
+The root [Apache-2.0 license](LICENSE) covers the original formalization. Each preprint package includes its own licensing and attribution files.
 
 ## The Lovász–Shannon formalization / Formalización de Lovász–Shannon
 

@@ -1,0 +1,216 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+% Layout provenance is recorded in 02_validation; the Markdown is semantic authority.
+\documentclass[spanish,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{enumitem}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.23em,parsep=0pt}
+\newcommand{\passthrough}[1]{#1}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpost}{0.3\baselineskip}
+\renewcommand{\arraystretch}{1.08}
+\raggedbottom
+\widowpenalty=7000 \clubpenalty=7000
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini},pdftitle={Complemento formal de Completación semidefinida positiva robusta: reservas compatibles y dualidad con óptimo alcanzado en Lean}}
+\begin{document}
+\begin{center}{\LARGE\bfseries Complemento formal de \emph{Completación semidefinida positiva robusta: reservas compatibles y dualidad con óptimo alcanzado en Lean}\par}\vspace{2mm}
+
+\textbf{Juan Pablo Traverso Gianini · Artículo I · Preprint 1.0.1 · 8 de diciembre de 2026}
+
+DOI: \href{https://doi.org/10.5281/zenodo.24973117}{10.5281/zenodo.24973117}.
+
+\end{center}
+
+\section{1. Alcance y verificación}\label{alcance-y-verificaciuxf3n}
+
+El desarrollo en Lean demuestra que se alcanza el óptimo dual en programas cónicos y matriciales, aplica el resultado a theta y Max-Cut y establece criterios duales para los presupuestos adaptativo y reservado de completación semidefinida positiva. También comprueba las hipótesis y construcciones que dan los valores exactos en bosques, grafos split completos y grafos bipartitos con dos vértices en una de las partes. Las secciones y los teoremas citados a continuación corresponden al Artículo I. La Tabla 1 identifica las 153 declaraciones auditadas.
+
+El código verificado corresponde al commit \texttt{33586aee\allowbreak{}e4a71339\allowbreak{}17566e82\allowbreak{}11d2c3f6\allowbreak{}302a6051}, con Lean 4.36.0 {[}1{]} y mathlib {[}2{]} en \texttt{fc4f59e5\allowbreak{}77feb1a4\allowbreak{}956671bc\allowbreak{}04ac18aa\allowbreak{}af8cd842}. En la ejecución pública se completaron la compilación de la biblioteca y las 153 consultas de axiomas. La transcripción registra la lista exacta \texttt{[propext, Classical.\allowbreak{}choice, Quot.\allowbreak{}sound]} para cada declaración. Son, respectivamente, la extensionalidad proposicional, la elección clásica y el principio que identifica en el cociente a los representantes relacionados. El número de apariciones de \texttt{sorry\allowbreak{}Ax} en estas listas de dependencias es cero. \href{https://github.com/jtraverso/lovasz-theta/tree/33586aeee4a7133917566e8211d2c3f6302a6051}{Código congelado} · \href{https://github.com/jtraverso/lovasz-theta/actions/runs/48111519891}{Ejecución de verificación} · \href{https://github.com/jtraverso/lovasz-theta/blob/33586aeee4a7133917566e8211d2c3f6302a6051/ThetaSDP/Audit.lean}{Consultas de axiomas} · \href{https://github.com/jtraverso/lovasz-theta/blob/a2b0e9829f60a3977a6f81e5345c3687c117d8b6/preprints/THETA-SDP/04_integrity/axiom-audit-153.txt}{Resultados registrados}
+
+\subsection{De la separación a los certificados dispersos}\label{de-la-separaciuxf3n-a-los-certificados-dispersos}
+
+El argumento del hiperplano de apoyo del Lema 2.1 utiliza \texttt{geometric\_\allowbreak{}hahn\_\allowbreak{}banach\_\allowbreak{}of\_\allowbreak{}nonempty\_\allowbreak{}interior\_\allowbreak{}point} de mathlib. En el Teorema 2.2, el caso de supremo finito corresponde a \texttt{conic\_\allowbreak{}exists\_\allowbreak{}support\_\allowbreak{}sup} y \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}of\_\allowbreak{}local\_\allowbreak{}lift\_\allowbreak{}sup}. Para el Teorema 2.3, \texttt{conic\_\allowbreak{}slater\_\allowbreak{}local\_\allowbreak{}lift} construye las perturbaciones en la imagen de la aplicación que define las igualdades. Así se admiten coordenadas de igualdad redundantes. El argumento de separación y la extensión del funcional dan \texttt{conic\_\allowbreak{}slater\_\allowbreak{}dual\_\allowbreak{}bdd\allowbreak{}Above}. \href{https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/LocallyConvex/Separation.lean\#L149-L192}{Teorema del hiperplano de apoyo en mathlib}
+
+La versión matricial con supremo finito es \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater\_\allowbreak{}bdd\allowbreak{}Above} (Teorema 1.1). Bajo la hipótesis de compacidad, \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater} da además un óptimo primal. Sus aplicaciones a grafos y al elíptopo dan los Corolarios 4.1 y 5.1. El criterio normalizado de rango uno utiliza \(vv^T/(v^Tv)\) para \(v\ne0\). El objetivo laplaciano ponderado de \texttt{max\allowbreak{}Cut\_\allowbreak{}sdp\_\allowbreak{}attained} admite pesos reales simétricos arbitrarios. La interpretación mediante cortes en §5 utiliza pesos no negativos.
+
+Una segunda demostración del certificado de theta aplica separación directamente en las coordenadas del grafo. Una caja de radio \(1/n^2\) alrededor del punto factible de traza uno y una cota inferior común \(L\) para el objetivo dan un funcional de apoyo \((\ell,\beta)\) con \(\beta>0\). Si \(H\) representa sus coordenadas de arista, la matriz \(Y=-(H+H^T)/(2\beta)\) tiene el soporte prescrito. El criterio de rango uno da la factibilidad dual. Las declaraciones auditadas son \texttt{exists\_\allowbreak{}weighted\_\allowbreak{}edge\_\allowbreak{}support} y \texttt{exists\_\allowbreak{}matrix\_\allowbreak{}dual\_\allowbreak{}certificate}. La aplicación que define las igualdades del programa theta utiliza las dos orientaciones de cada arista.
+
+\subsection{Cajas de perturbación y reservas compatibles}\label{cajas-de-perturbaciuxf3n-y-reservas-compatibles}
+
+El criterio diagonal de intervalos (6.3) es \texttt{robust\_\allowbreak{}diagonal\_\allowbreak{}center\_\allowbreak{}psd\_\allowbreak{}iff}. La cota local para los multiplicadores del Teorema 6.4 es \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound\_\allowbreak{}local}. Las declaraciones que corresponden a la Proposición 6.5 dan las estimaciones por entrada y por media geométrica, junto con la cota global resultante. La comparación espectral y la implicación de que la igualdad exige regularidad son \texttt{twice\_\allowbreak{}edges\_\allowbreak{}le\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius} y \texttt{regular\_\allowbreak{}of\_\allowbreak{}twice\_\allowbreak{}edges\_\allowbreak{}eq\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius}. El recíproco se obtiene del argumento del grado máximo de §6.3. El Corolario 6.7 aplica las cotas a theta.
+
+En el Teorema 7.1, \texttt{weighted\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}budget\_\allowbreak{}iff} y \texttt{diagonal\_\allowbreak{}box\_\allowbreak{}reserve\_\allowbreak{}budget\_\allowbreak{}iff} dan los umbrales exactos, y \texttt{weighted\_\allowbreak{}laplacian\_\allowbreak{}psd} aporta la matriz que los alcanza. El caso de igualdad corresponde a \texttt{diagonal\_\allowbreak{}center\_\allowbreak{}eq\_\allowbreak{}rows\_\allowbreak{}of\_\allowbreak{}full\_\allowbreak{}budget}. El Corolario 7.2 da el radio óptimo para el grafo. En el Teorema 7.3, \texttt{star\_\allowbreak{}completion\_\allowbreak{}fixed\_\allowbreak{}diagonal} construye una completación con la diagonal elegida y \texttt{star\_\allowbreak{}fixed\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff} caracteriza la caja completa. Las declaraciones \texttt{star\_\allowbreak{}row\_\allowbreak{}completion\_\allowbreak{}iff} y \texttt{star\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff} permiten variar la diagonal. La fórmula (7.9) se obtiene tomando la raíz cuadrada positiva en \texttt{uniform\_\allowbreak{}star\_\allowbreak{}completion\_\allowbreak{}iff}.
+
+El Lema 8.1 acota la suma de cuadrados de una fila sobre una vecindad independiente. La desigualdad de cubiertas fraccionales del Corolario 8.3 resulta de sumar las estimaciones por fila. En el Teorema 9.1, \texttt{indexed\_\allowbreak{}star\_\allowbreak{}reserve\_\allowbreak{}compose} suma matrices locales compatibles. Las aplicaciones a grafos y a cubiertas fraccionales son \texttt{triangle\allowbreak{}Free\_\allowbreak{}star\_\allowbreak{}box\_\allowbreak{}completion} y \texttt{fractional\_\allowbreak{}cover\_\allowbreak{}to\_\allowbreak{}star\_\allowbreak{}split}. Junto con el criterio del presupuesto adaptativo, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}star\_\allowbreak{}split} da (10.4).
+
+\subsection{Presupuestos exactos y clases de grafos}\label{presupuestos-exactos-y-clases-de-grafos}
+
+El criterio adaptativo (Teorema 10.1) es \texttt{free\_\allowbreak{}completion\_\allowbreak{}budget\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}l1}. Para una diagonal fija, \texttt{fixed\_\allowbreak{}partial\_\allowbreak{}completion\_\allowbreak{}iff} comprueba una solicitud individual y \texttt{reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}psd} caracteriza la caja completa de solicitudes de arista (Teorema 10.2). El caso de los bosques corresponde a \texttt{forest\_\allowbreak{}weighted\_\allowbreak{}reserve} y \texttt{forest\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive}.
+
+Para el resultado sobre grafos cordales (Corolario 11.2), la hipótesis formal es la eliminación simplicial en subgrafos inducidos. El pivote semidefinido positivo, el criterio de positividad del producto interno por cliques y el teorema de completación dan \texttt{elimination\_\allowbreak{}weighted\_\allowbreak{}reserve} y \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive}. La declaración \texttt{simplicial\allowbreak{}Elimination\_\allowbreak{}of\_\allowbreak{}order} parte de un orden de eliminación perfecto, y \texttt{split\_\allowbreak{}simplicial\allowbreak{}Elimination} proporciona la hipótesis para los grafos split. El paso de la cordalidad a la existencia de tal orden utiliza el teorema clásico sobre clases de grafos. Su demostración registrada por separado en Lean {[}7{]} utiliza otra versión de las herramientas. Los enunciados con traza positiva cubren los presupuestos positivos. Para un grafo sin aristas o una envolvente nula, una completación directa da presupuesto cero.
+
+En la Proposición 11.3, \texttt{diagonal\_\allowbreak{}sub\_\allowbreak{}ones\_\allowbreak{}psd\_\allowbreak{}iff} demuestra el criterio matricial y \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}reciprocals} lo aplica a las cliques. El cambio de variables y la minimización sobre la parte independiente corresponden a \texttt{reciprocal\_\allowbreak{}diagonal\_\allowbreak{}change} y \texttt{split\_\allowbreak{}profile\_\allowbreak{}leaf\_\allowbreak{}minimum}. El manuscrito identifica las cliques maximales de una partición split. Para la Proposición 11.4, el código utiliza los certificados directos \texttt{complete\allowbreak{}Split\_\allowbreak{}negative\_\allowbreak{}trace\_\allowbreak{}lower} y \texttt{complete\allowbreak{}Split\_\allowbreak{}reserved\_\allowbreak{}upper} para las cotas inferior y superior.
+
+En el Teorema 11.5, el grafo con dos vértices en una parte se representa por el bloque cruzado sobre \texttt{Bool \ensuremath{\oplus} J}. Las declaraciones \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}trace\_\allowbreak{}lower} y \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}attains\_\allowbreak{}cost} dan el costo exacto de un vértice de la caja de signos. El umbral adaptativo \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}exact} utiliza una cota superior para la traza. Al añadir masa diagonal no negativa se obtiene la versión con traza prescrita del manuscrito. El umbral con diagonal común es \texttt{two\allowbreak{}Hub\_\allowbreak{}reserved\_\allowbreak{}exact}. La separación estricta para un número impar de hojas es \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}lt\_\allowbreak{}reserve\_\allowbreak{}iff\_\allowbreak{}odd}. La construcción general de la cota superior bipartita es \texttt{bipartite\_\allowbreak{}reserved\_\allowbreak{}upper}.
+
+El manuscrito demuestra las identidades generales con las normas nuclear y max y con los números de inclusión de conos, el criterio de Hadamard parcial y su obstrucción aritmética (§11.3), y la fórmula de los ciclos (§11.4). Los resultados auxiliares de optimización y existencia del mínimo se justifican mediante los argumentos del manuscrito. La Tabla 1 delimita el alcance de la auditoría de Lean.
+
+\section{2. Índice de declaraciones auditadas}\label{uxedndice-de-declaraciones-auditadas}
+
+Todos los nombres pertenecen al espacio de nombres \texttt{Theta\allowbreak{}SDP}. En la última columna, \(\mathcal A_0\) representa la lista exacta \texttt{[propext, Classical.\allowbreak{}choice, Quot.\allowbreak{}sound]}. El nombre completo \texttt{Theta\allowbreak{}SDP.\allowbreak{}exists\_\allowbreak{}dual\_\allowbreak{}certificate} distingue el teorema sobre grafos del que figura con el mismo nombre corto en la biblioteca de Mu {[}3{]}.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3300}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5700}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Enunciado o ingrediente
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Declaraciones de Lean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Axiomas
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Cota por entrada y compacidad con traza uno & \texttt{entry\_\allowbreak{}mem\_\allowbreak{}Icc}, \texttt{feasible\_\allowbreak{}is\allowbreak{}Compact} & \(\mathcal A_0\) \\
+Óptimo primal de theta y certificados superiores & \texttt{exists\_\allowbreak{}theta\_\allowbreak{}maximizer}, \texttt{theta\_\allowbreak{}le\_\allowbreak{}of\_\allowbreak{}majorant} & \(\mathcal A_0\) \\
+Hiperplano de apoyo no degenerado & \texttt{support\_\allowbreak{}positive\_\allowbreak{}objective} & \(\mathcal A_0\) \\
+Perturbación semidefinida positiva uniforme & \texttt{psd\_\allowbreak{}diagonal\_\allowbreak{}add\_\allowbreak{}of\_\allowbreak{}entry\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Hipógrafo original de theta & \texttt{box\_\allowbreak{}mem\_\allowbreak{}hypograph}, \texttt{exists\_\allowbreak{}edge\_\allowbreak{}support} & \(\mathcal A_0\) \\
+Criterio de rango uno con traza uno & \texttt{psd\_\allowbreak{}of\_\allowbreak{}nonneg\_\allowbreak{}on\_\allowbreak{}trace\_\allowbreak{}one} & \(\mathcal A_0\) \\
+Primera demostración del logro del óptimo dual de theta & \texttt{Theta\allowbreak{}SDP.\allowbreak{}exists\_\allowbreak{}dual\_\allowbreak{}certificate} & \(\mathcal A_0\) \\
+Matriz de unos y cotas de cardinalidad & \texttt{pos\allowbreak{}Semidef\_\allowbreak{}all\allowbreak{}Ones}, \texttt{objective\_\allowbreak{}all\allowbreak{}Ones}, \texttt{theta\_\allowbreak{}le\_\allowbreak{}card} & \(\mathcal A_0\) \\
+Objetivo general en grafos, óptimo primal y funcional de apoyo & \texttt{exists\_\allowbreak{}matrix\allowbreak{}Opt\_\allowbreak{}maximizer}, \texttt{exists\_\allowbreak{}weighted\_\allowbreak{}edge\_\allowbreak{}support} & \(\mathcal A_0\) \\
+Objetivo general en grafos, primera prueba de dualidad & \texttt{matrix\allowbreak{}Opt\_\allowbreak{}le\_\allowbreak{}of\_\allowbreak{}dual\_\allowbreak{}certificate}, \texttt{exists\_\allowbreak{}matrix\_\allowbreak{}dual\_\allowbreak{}certificate}, \texttt{matrix\allowbreak{}Opt\_\allowbreak{}is\allowbreak{}Least\_\allowbreak{}dual} & \(\mathcal A_0\) \\
+Especialización a theta & \texttt{matrix\allowbreak{}Opt\_\allowbreak{}all\allowbreak{}Ones} & \(\mathcal A_0\) \\
+Criterios para intervalos y cajas de aristas & \texttt{robust\_\allowbreak{}diagonal\_\allowbreak{}psd\_\allowbreak{}iff}, \texttt{edge\_\allowbreak{}box\_\allowbreak{}psd\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Soporte del hipógrafo cónico y levantamiento local & \texttt{conic\_\allowbreak{}exists\_\allowbreak{}support}, \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}of\_\allowbreak{}local\_\allowbreak{}lift} & \(\mathcal A_0\) \\
+Teorema de Slater para aplicaciones de igualdad sobreyectivas y generales & \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}surjective}, \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual} & \(\mathcal A_0\) \\
+Cota del funcional de apoyo normalizado & \texttt{normalized\_\allowbreak{}support\_\allowbreak{}l1\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Margen definido positivo e interior & \texttt{pos\allowbreak{}Def\_\allowbreak{}has\_\allowbreak{}scalar\_\allowbreak{}margin}, \texttt{pos\allowbreak{}Def\_\allowbreak{}mem\_\allowbreak{}symmetric\allowbreak{}PSD\_\allowbreak{}interior} & \(\mathcal A_0\) \\
+Adjunto matricial y logro del óptimo bajo Slater & \texttt{matrix\allowbreak{}Adjoint\_\allowbreak{}pairing}, \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater} & \(\mathcal A_0\) \\
+Compacidad del elíptopo y dualidad de la diagonal & \texttt{elliptope\_\allowbreak{}is\allowbreak{}Compact}, \texttt{elliptope\_\allowbreak{}attained\_\allowbreak{}dual} & \(\mathcal A_0\) \\
+Relajación de Max-Cut & \texttt{max\allowbreak{}Cut\_\allowbreak{}sdp\_\allowbreak{}attained} & \(\mathcal A_0\) \\
+Cotas para los coeficientes duales & \texttt{optimal\_\allowbreak{}multiplier\_\allowbreak{}l1\_\allowbreak{}of\_\allowbreak{}box}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound}, \texttt{exists\_\allowbreak{}theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Igualdades del grafo y compacidad & \texttt{graph\allowbreak{}Equalities\_\allowbreak{}iff}, \texttt{graph\_\allowbreak{}symmetric\_\allowbreak{}feasible\_\allowbreak{}is\allowbreak{}Compact} & \(\mathcal A_0\) \\
+Dualidad en grafos a partir de Slater & \texttt{graph\_\allowbreak{}dual\_\allowbreak{}via\_\allowbreak{}slater} & \(\mathcal A_0\) \\
+Desplazamiento espectral y criterio de intervalos & \texttt{scalar\_\allowbreak{}sub\_\allowbreak{}smul\_\allowbreak{}psd\_\allowbreak{}iff}, \texttt{nonneg\_\allowbreak{}envelope\_\allowbreak{}psd\_\allowbreak{}iff\_\allowbreak{}radius} & \(\mathcal A_0\) \\
+Positividad del radio espectral del grafo & \texttt{graph\allowbreak{}Spectral\allowbreak{}Radius\_\allowbreak{}pos\_\allowbreak{}of\_\allowbreak{}edge} & \(\mathcal A_0\) \\
+Caja espectral exacta y radio & \texttt{edge\_\allowbreak{}box\_\allowbreak{}psd\_\allowbreak{}iff\_\allowbreak{}spectral\allowbreak{}Radius}, \texttt{edge\_\allowbreak{}box\_\allowbreak{}sharp\_\allowbreak{}radius} & \(\mathcal A_0\) \\
+Cota espectral para el certificado de theta & \texttt{exists\_\allowbreak{}theta\_\allowbreak{}dual\_\allowbreak{}spectral\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Cota semidefinida positiva por entrada y estimación dual & \texttt{psd\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}mean}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}le} & \(\mathcal A_0\) \\
+Cota inferior global del objetivo y corrección semidefinida positiva & \texttt{edge\allowbreak{}Correction\_\allowbreak{}psd\_\allowbreak{}of\_\allowbreak{}global\_\allowbreak{}lower}, \texttt{edge\allowbreak{}Correction\_\allowbreak{}abs\_\allowbreak{}le\_\allowbreak{}of\_\allowbreak{}global\_\allowbreak{}lower} & \(\mathcal A_0\) \\
+Recuento de aristas orientadas y cota global de la norma & \texttt{supported\_\allowbreak{}l1\_\allowbreak{}le\_\allowbreak{}edge\_\allowbreak{}count}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound\_\allowbreak{}global\_\allowbreak{}elementary} & \(\mathcal A_0\) \\
+Cotas elementales para el certificado de theta & \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}edge\_\allowbreak{}count}, \texttt{exists\_\allowbreak{}theta\_\allowbreak{}dual\_\allowbreak{}edge\_\allowbreak{}count\_\allowbreak{}bound} & \(\mathcal A_0\) \\
+Comparación espectral con el grado medio y caso de igualdad & \texttt{twice\_\allowbreak{}edges\_\allowbreak{}le\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius}, \texttt{regular\_\allowbreak{}of\_\allowbreak{}twice\_\allowbreak{}edges\_\allowbreak{}eq\_\allowbreak{}card\_\allowbreak{}spectral\allowbreak{}Radius}, \texttt{global\_\allowbreak{}elementary\_\allowbreak{}le\_\allowbreak{}spectral} & \(\mathcal A_0\) \\
+Estimación local de la perturbación del grafo & \texttt{edge\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}bound\_\allowbreak{}local} & \(\mathcal A_0\) \\
+Funcional de apoyo y dualidad local con supremo finito & \texttt{conic\_\allowbreak{}exists\_\allowbreak{}support\_\allowbreak{}sup}, \texttt{attained\_\allowbreak{}conic\_\allowbreak{}dual\_\allowbreak{}of\_\allowbreak{}local\_\allowbreak{}lift\_\allowbreak{}sup} & \(\mathcal A_0\) \\
+Levantamiento en la imagen de dimensión finita y Slater cónico & \texttt{conic\_\allowbreak{}slater\_\allowbreak{}local\_\allowbreak{}lift}, \texttt{conic\_\allowbreak{}slater\_\allowbreak{}dual\_\allowbreak{}sup}, \texttt{conic\_\allowbreak{}slater\_\allowbreak{}dual\_\allowbreak{}bdd\allowbreak{}Above} & \(\mathcal A_0\) \\
+Slater matricial con supremo finito & \texttt{attained\_\allowbreak{}matrix\_\allowbreak{}slater\_\allowbreak{}bdd\allowbreak{}Above} & \(\mathcal A_0\) \\
+Criterio general de intervalos con centro diagonal & \texttt{robust\_\allowbreak{}diagonal\_\allowbreak{}center\_\allowbreak{}psd\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Laplaciano ponderado y presupuesto diagonal exacto & \texttt{weighted\_\allowbreak{}laplacian\_\allowbreak{}psd}, \texttt{weighted\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}budget\_\allowbreak{}iff}, \texttt{diagonal\_\allowbreak{}center\_\allowbreak{}eq\_\allowbreak{}rows\_\allowbreak{}of\_\allowbreak{}full\_\allowbreak{}budget} & \(\mathcal A_0\) \\
+Radio óptimo del grafo y comparación & \texttt{graph\_\allowbreak{}adaptive\_\allowbreak{}box\_\allowbreak{}iff}, \texttt{graph\_\allowbreak{}adaptive\_\allowbreak{}sharp\_\allowbreak{}radius}, \texttt{scalar\_\allowbreak{}radius\_\allowbreak{}le\_\allowbreak{}adaptive\_\allowbreak{}radius} & \(\mathcal A_0\) \\
+Cotas cuadráticas y geométricas por entrada & \texttt{psd\_\allowbreak{}entry\_\allowbreak{}sq\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}product}, \texttt{psd\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}geom}, \texttt{diag\_\allowbreak{}geom\_\allowbreak{}le\_\allowbreak{}diag\_\allowbreak{}mean}, \texttt{edge\_\allowbreak{}dual\_\allowbreak{}abs\_\allowbreak{}entry\_\allowbreak{}geometric} & \(\mathcal A_0\) \\
+Estimaciones por fila sobre vecindades independientes & \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}row\_\allowbreak{}sq\_\allowbreak{}le}, \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}row\_\allowbreak{}l1\_\allowbreak{}le}, \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}l1\_\allowbreak{}le\_\allowbreak{}sqrt\_\allowbreak{}degrees}, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}triangle\allowbreak{}Free} & \(\mathcal A_0\) \\
+Estimaciones por cubiertas fraccionales de vértices & \texttt{supported\_\allowbreak{}symm\_\allowbreak{}l1\_\allowbreak{}le\_\allowbreak{}fractional\_\allowbreak{}cover}, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}fractional\_\allowbreak{}cover} & \(\mathcal A_0\) \\
+Presupuesto de traza con reserva diagonal prescrita & \texttt{diagonal\_\allowbreak{}box\_\allowbreak{}reserve\_\allowbreak{}budget\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Traza de una estrella y completación con diagonal libre & \texttt{star\_\allowbreak{}row\_\allowbreak{}trace\_\allowbreak{}sq\_\allowbreak{}bound}, \texttt{star\_\allowbreak{}row\_\allowbreak{}completion\_\allowbreak{}iff}, \texttt{star\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff}, \texttt{uniform\_\allowbreak{}star\_\allowbreak{}completion\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Completación con diagonal fijada antes de la solicitud & \texttt{star\_\allowbreak{}completion\_\allowbreak{}fixed\_\allowbreak{}diagonal}, \texttt{star\_\allowbreak{}fixed\_\allowbreak{}diagonal\_\allowbreak{}box\_\allowbreak{}completion\_\allowbreak{}iff} & \(\mathcal A_0\) \\
+Costo de las reservas compatibles y matrices locales & \texttt{star\allowbreak{}Reserve\allowbreak{}Diag\_\allowbreak{}sum}, \texttt{star\allowbreak{}Reserve\allowbreak{}Diag\_\allowbreak{}optimal\_\allowbreak{}cost}, \texttt{compatible\_\allowbreak{}star\_\allowbreak{}patch}, \texttt{psd\_\allowbreak{}sum\_\allowbreak{}patches} & \(\mathcal A_0\) \\
+Composición y reparto de aristas & \texttt{compatible\_\allowbreak{}star\_\allowbreak{}reserve\_\allowbreak{}compose}, \texttt{compatible\_\allowbreak{}star\_\allowbreak{}box\_\allowbreak{}completion}, \texttt{triangle\allowbreak{}Free\_\allowbreak{}star\_\allowbreak{}box\_\allowbreak{}completion} & \(\mathcal A_0\) \\
+Completación y cotas de normas dispersas & \texttt{correction\_\allowbreak{}l1\_\allowbreak{}of\_\allowbreak{}unit\_\allowbreak{}completion}, \texttt{compatible\_\allowbreak{}split\_\allowbreak{}dual\_\allowbreak{}l1}, \texttt{triangle\allowbreak{}Free\_\allowbreak{}split\_\allowbreak{}dual\_\allowbreak{}l1}, \texttt{theta\_\allowbreak{}dual\_\allowbreak{}l1\_\allowbreak{}star\_\allowbreak{}split} & \(\mathcal A_0\) \\
+Matrices locales indexadas y comparación con la programación lineal & \texttt{indexed\_\allowbreak{}star\_\allowbreak{}reserve\_\allowbreak{}compose}, \texttt{fractional\_\allowbreak{}cover\_\allowbreak{}to\_\allowbreak{}star\_\allowbreak{}split} & \(\mathcal A_0\) \\
+Proyección adaptativa y polaridad & \texttt{completion\allowbreak{}Projection\_\allowbreak{}compact}, \texttt{completion\allowbreak{}Projection\_\allowbreak{}convex}, \texttt{completion\allowbreak{}Mask\_\allowbreak{}functional\_\allowbreak{}pairing}, \texttt{free\_\allowbreak{}completion\_\allowbreak{}budget\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}l1} & \(\mathcal A_0\) \\
+Proyección con diagonal fija y polaridad & \texttt{completion\allowbreak{}Diag\allowbreak{}Projection\_\allowbreak{}compact}, \texttt{completion\allowbreak{}Diag\allowbreak{}Projection\_\allowbreak{}convex}, \texttt{completion\allowbreak{}Diag\allowbreak{}Mask\_\allowbreak{}functional\_\allowbreak{}pairing}, \texttt{fixed\_\allowbreak{}partial\_\allowbreak{}completion\_\allowbreak{}iff}, \texttt{supported\_\allowbreak{}pairing\_\allowbreak{}diag\_\allowbreak{}edges}, \texttt{reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}sparse\_\allowbreak{}psd} & \(\mathcal A_0\) \\
+Correlaciones para aristas puente de un bosque & \texttt{bridge\_\allowbreak{}cut\_\allowbreak{}sign}, \texttt{bridge\_\allowbreak{}correlation\_\allowbreak{}patch}, \texttt{psd\_\allowbreak{}entry\_\allowbreak{}product}, \texttt{forest\_\allowbreak{}unit\_\allowbreak{}correlation} & \(\mathcal A_0\) \\
+Reservas ponderadas en bosques & \texttt{forest\_\allowbreak{}weighted\_\allowbreak{}reserve}, \texttt{forest\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive} & \(\mathcal A_0\) \\
+Traza exacta de un vértice de la caja con dos centros & \texttt{two\allowbreak{}Hub\_\allowbreak{}partition}, \texttt{twice\_\allowbreak{}sqrt\_\allowbreak{}le\_\allowbreak{}half\_\allowbreak{}add}, \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}trace\_\allowbreak{}lower}, \texttt{two\allowbreak{}Hub\_\allowbreak{}type\_\allowbreak{}patch}, \texttt{two\allowbreak{}Hub\_\allowbreak{}pattern\_\allowbreak{}attains\_\allowbreak{}cost} & \(\mathcal A_0\) \\
+Caja convexa y costo de una partición equilibrada & \texttt{unit\_\allowbreak{}box\_\allowbreak{}of\_\allowbreak{}corners}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}le\_\allowbreak{}balanced}, \texttt{sign\_\allowbreak{}switch\_\allowbreak{}psd}, \texttt{two\allowbreak{}Hub\_\allowbreak{}sign\_\allowbreak{}completion\_\allowbreak{}upper}, \texttt{two\allowbreak{}Hub\allowbreak{}Completion\allowbreak{}Set\_\allowbreak{}convex}, \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}upper}, \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}exact\_\allowbreak{}of\_\allowbreak{}balanced} & \(\mathcal A_0\) \\
+Reserva común en grafos bipartitos & \texttt{bipartite\_\allowbreak{}reserved\_\allowbreak{}upper}, \texttt{two\allowbreak{}Hub\_\allowbreak{}mixed\_\allowbreak{}pair\_\allowbreak{}budget}, \texttt{two\allowbreak{}Hub\_\allowbreak{}reserved\_\allowbreak{}lower}, \texttt{two\allowbreak{}Hub\_\allowbreak{}reserved\_\allowbreak{}exact} & \(\mathcal A_0\) \\
+Umbral adaptativo exacto y paridad & \texttt{exists\_\allowbreak{}two\allowbreak{}Hub\_\allowbreak{}balanced\_\allowbreak{}partition}, \texttt{two\allowbreak{}Hub\_\allowbreak{}adaptive\_\allowbreak{}exact}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}le\_\allowbreak{}reserve}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}eq\_\allowbreak{}reserve\_\allowbreak{}iff\_\allowbreak{}even}, \texttt{two\allowbreak{}Hub\allowbreak{}Cost\_\allowbreak{}lt\_\allowbreak{}reserve\_\allowbreak{}iff\_\allowbreak{}odd} & \(\mathcal A_0\) \\
+Pivote semidefinido positivo disperso y criterios por cliques & \texttt{psd\_\allowbreak{}pivot\_\allowbreak{}residual}, \texttt{clique\_\allowbreak{}vector\_\allowbreak{}pairing\_\allowbreak{}nonneg}, \texttt{sparse\_\allowbreak{}psd\_\allowbreak{}pairing\_\allowbreak{}of\_\allowbreak{}cliques} & \(\mathcal A_0\) \\
+Completación bajo eliminación simplicial & \texttt{partial\_\allowbreak{}completion\_\allowbreak{}of\_\allowbreak{}cliques}, \texttt{elimination\_\allowbreak{}weighted\_\allowbreak{}reserve}, \texttt{simplicial\allowbreak{}Elimination\_\allowbreak{}of\_\allowbreak{}order} & \(\mathcal A_0\) \\
+Criterio matricial recíproco y cotas para grafos split completos & \texttt{diagonal\_\allowbreak{}sub\_\allowbreak{}ones\_\allowbreak{}psd\_\allowbreak{}iff}, \texttt{complete\allowbreak{}Split\_\allowbreak{}negative\_\allowbreak{}trace\_\allowbreak{}lower}, \texttt{complete\allowbreak{}Split\_\allowbreak{}reserved\_\allowbreak{}upper} & \(\mathcal A_0\) \\
+Eliminación en grafos split y presupuesto recíproco en cliques & \texttt{split\_\allowbreak{}simplicial\allowbreak{}Elimination}, \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}iff\_\allowbreak{}adaptive}, \texttt{elimination\_\allowbreak{}reserved\_\allowbreak{}diagonal\_\allowbreak{}iff\_\allowbreak{}reciprocals} & \(\mathcal A_0\) \\
+Costo recíproco en la parte independiente y cambio de coordenadas & \texttt{reciprocal\_\allowbreak{}leaf\_\allowbreak{}cost\_\allowbreak{}lower}, \texttt{reciprocal\_\allowbreak{}leaf\_\allowbreak{}cost\_\allowbreak{}attained}, \texttt{split\_\allowbreak{}profile\_\allowbreak{}leaf\_\allowbreak{}minimum}, \texttt{reciprocal\_\allowbreak{}diagonal\_\allowbreak{}change} & \(\mathcal A_0\) \\
+\end{longtable}
+
+\emph{Tabla 1. Declaraciones auditadas y axiomas de los que dependen.}
+
+\section{3. Reproducción}\label{reproducciuxf3n}
+
+Una copia del código congelado se compila con la versión de Lean indicada en \texttt{lean-toolchain}. Los siguientes comandos compilan la biblioteca e imprimen las dependencias axiomáticas de las declaraciones.
+
+\begin{verbatim}
+git clone https://github.com/jtraverso/lovasz-theta.git theta-sdp
+cd theta-sdp
+git checkout --detach 33586aeee4a7133917566e8211d2c3f6302a6051
+lake exe cache get
+lake build ThetaSDP
+lake env lean ThetaSDP/Audit.lean
+\end{verbatim}
+
+El archivo de auditoría importa los módulos y ejecuta las 153 consultas individuales \texttt{\#print axioms}. El flujo de verificación cuenta las declaraciones y comprueba que cada lista de dependencias esté contenida en el conjunto de los tres axiomas clásicos. Las listas exactas de la Tabla 1 proceden de la salida impresa. La distribución del Artículo I incluye la transcripción en \texttt{04\_\allowbreak{}integrity/\allowbreak{}axiom-audit-153.\allowbreak{}txt}.
+
+\section{4. Atribución y desarrollos relacionados}\label{atribuciuxf3n-y-desarrollos-relacionados}
+
+Mu {[}3{]} obtiene certificados para cada \(t>\vartheta(G)\) en \texttt{approx\_\allowbreak{}dual} y extrae una subsucesión convergente en \texttt{exists\_\allowbreak{}dual\_\allowbreak{}certificate}. La construcción auditada en este complemento utiliza un funcional de apoyo en el óptimo. Qatlib {[}4{]} formaliza la existencia del óptimo dual para programas semidefinidos hermíticos complejos que satisfacen la condición primal de Slater y tienen supremo finito. Chen {[}5{]} trata desigualdades cónicas bajo la condición de Slater generalizada con filas de igualdad afines linealmente independientes. El teorema cónico real del Artículo I admite filas de igualdad redundantes mediante un levantamiento de perturbaciones en la imagen de la aplicación de restricciones.
+
+Una formalización anterior verifica la cota ortonormal de theta y la capacidad del pentágono {[}6{]}. El desarrollo sobre grafos de Mycielski generalizados utiliza la especialización de theta correspondiente a la revisión \texttt{a5cacd7} para las coloraciones vectoriales estrictas. Su ejecución de verificación comprobó 76 declaraciones. Las 153 declaraciones de la Tabla 1 pertenecen al código congelado del Artículo I. \href{https://github.com/jtraverso/generalized-mycielski-theta/tree/f0464861030c54f1021b1955b4e84526e2f72be9}{Código de Mycielski} · \href{https://github.com/jtraverso/generalized-mycielski-theta/actions/runs/48045639942}{Verificación de Mycielski}
+
+\section{Referencias}\label{referencias}
+
+\begingroup\small
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  L. de Moura and S. Ullrich. The Lean 4 theorem prover and programming language. In \emph{Automated Deduction --- CADE 28}, LNCS 12699, 2021, 625--635. \href{https://doi.org/10.1007/978-3-030-79876-5_37}{DOI}.
+\item
+  The mathlib Community. The Lean mathematical library. In \emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020)}, 367--381. \href{https://doi.org/10.1145/3372885.3373824}{DOI}.
+\item
+  J. Mu. \emph{LovaszTheta}. Lean library, revision 37019ecfa2c34ce22c8a9fe9f54e97efb01c71df. \href{https://github.com/jinshanmu/LovaszTheta/blob/37019ecfa2c34ce22c8a9fe9f54e97efb01c71df/Lean/LovaszTheta/Duality.lean\#L129-L277}{Duality.lean}.
+\item
+  Qatlib project. Semidefinite duality and diamond norm optimization. Lean library documentation, module \texttt{Qatlib.\allowbreak{}Concepts.\allowbreak{}Sdp\allowbreak{}Duality.\allowbreak{}Strong\allowbreak{}Duality.\allowbreak{}Sdp\allowbreak{}Duality}, especially \texttt{Program.\allowbreak{}primal\allowbreak{}Slater\_\allowbreak{}dual\_\allowbreak{}attained}. \href{https://quantum-atlas-ai.github.io/qatlib/docs/Qatlib/Concepts/SdpDuality/StrongDuality/SdpDuality.html}{Documentation} (accessed December 8, 2026).
+\item
+  S. Chen. Conic strong duality under generalized Slater. Prove2Me, August 13, 2026, declaration \texttt{Convex\allowbreak{}Optimization.\allowbreak{}conic\_\allowbreak{}slater\_\allowbreak{}strong\_\allowbreak{}duality}. \href{https://prove2.me/theorems/78641e60-4f5b-4ab6-bcc6-786f0c71b904}{Formalization}.
+\item
+  J. P. Traverso Gianini. \emph{Lovász's bound on the Shannon capacity}. Lean formalization, 2026. \href{https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7}{Source}.
+\item
+  J. P. Traverso Gianini. \emph{Chordal, split, threshold and cograph structure}. Lean formalization of the classical graph-class results, 2026. \href{https://github.com/jtraverso/chordal-split-threshold-graphs/tree/ed65dcdc7339767d3e8e412420abbf54eae65ddb}{Source revision ed65dcd} · \href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000006&version=1}{Palomar record}.
+\end{enumerate}
+
+\endgroup
+
+\end{document}
