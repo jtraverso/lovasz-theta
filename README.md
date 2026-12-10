@@ -1,5 +1,9 @@
 # Positive semidefinite completion and graph optimization
 
+> **Paper IV — formal completion in progress.** Preprint 1.0 has a partial Lean companion and does not yet meet the author's complete-formalization requirement. [Status and correction](preprints/PAPER-IV-FORMAL-STATUS.md).
+>
+> **Paper IV — cierre formal en curso.** Preprint 1.0 tiene un companion Lean parcial y todavía no cumple el requisito de formalización completa del autor. [Estado y corrección](preprints/PAPER-IV-FORMAL-STATUS.md).
+
 Author and maintainer: **Juan Pablo Traverso Gianini**.
 
 This repository contains the four-paper series on positive semidefinite completion and graph optimization, together with the original Lean formalization of Lovász's bound on Shannon capacity.

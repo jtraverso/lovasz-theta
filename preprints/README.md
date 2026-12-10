@@ -1,5 +1,7 @@
 # Papers I–IV · Series index / Índice de la serie
 
+> **Paper IV: formal completion in progress / cierre formal en curso.** The published 1.0 companion is partial. / El companion publicado de 1.0 es parcial. [Correction and publication status / Corrección y estado](PAPER-IV-FORMAL-STATUS.md).
+
 The four published editions are available together in this directory. All use the same five-part layout and provide English and Spanish manuscripts and formal companions.
 
 Las cuatro ediciones publicadas se encuentran juntas en este directorio. Todas comparten la misma estructura de cinco carpetas e incluyen manuscrito y companion formal en inglés y español.
