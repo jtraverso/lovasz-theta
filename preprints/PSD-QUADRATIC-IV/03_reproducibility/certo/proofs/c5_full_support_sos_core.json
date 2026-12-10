@@ -1,0 +1,94 @@
+{
+  "schema": 5,
+  "kind": "sos",
+  "solver_free": true,
+  "note_key": "cert.note.sos",
+  "note_args": {},
+  "note": "p = sum d_i q_i^2 with rational d_i and rational linear forms q_i. The Gram matrix was found in floating point and is not here -- it was the search. Checking this is multiplying polynomials.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-10T09:49:48+00:00",
+    "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_sos_core.py",
+    "spec_sha256": "35e2a8d6402a65ebce062b39dc348a47db330dabebd602c22261f9138f64f16e"
+  },
+  "payload": {
+    "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "poly": {
+      "2 0 0 0 0": "2",
+      "1 1 0 0 0": "2",
+      "1 0 1 0 0": "2",
+      "1 0 0 1 0": "2",
+      "1 0 0 0 1": "2",
+      "1 0 0 0 0": "-2",
+      "0 2 0 0 0": "2",
+      "0 1 1 0 0": "2",
+      "0 1 0 1 0": "2",
+      "0 1 0 0 1": "2",
+      "0 1 0 0 0": "-2",
+      "0 0 2 0 0": "2",
+      "0 0 1 1 0": "2",
+      "0 0 1 0 1": "2",
+      "0 0 1 0 0": "-2",
+      "0 0 0 2 0": "2",
+      "0 0 0 1 1": "2",
+      "0 0 0 1 0": "-2",
+      "0 0 0 0 2": "2",
+      "0 0 0 0 1": "-2",
+      "0 0 0 0 0": "1"
+    },
+    "terms": [
+      {
+        "coef": "1",
+        "form": {
+          "0 0 0 0 0": "1",
+          "0 0 0 0 1": "-1",
+          "0 0 0 1 0": "-1",
+          "0 0 1 0 0": "-1",
+          "0 1 0 0 0": "-1",
+          "1 0 0 0 0": "-1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "0 0 0 0 1": "1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "0 0 0 1 0": "1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "0 0 1 0 0": "1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "0 1 0 0 0": "1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "1 0 0 0 0": "1"
+        }
+      }
+    ],
+    "squares": 6,
+    "basis_size": 6,
+    "denominator": 1,
+    "title": "C5 full-support decomposition: global sum-of-squares core",
+    "backend": "clarabel"
+  }
+}

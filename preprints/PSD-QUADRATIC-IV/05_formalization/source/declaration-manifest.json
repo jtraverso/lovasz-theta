@@ -1,0 +1,2846 @@
+{
+  "status": "PASS",
+  "audited_declaration_count": 259,
+  "kind_counts": {
+    "def": 60,
+    "theorem": 195,
+    "abbrev": 2,
+    "instance": 1,
+    "structure": 1
+  },
+  "layer_counts": {
+    "inherited_original": 155,
+    "inherited_GemPolynomial": 12,
+    "inherited_GemPositiveRoot": 11,
+    "inherited_HouseScalar": 42,
+    "HouseCertificate": 6,
+    "RetentionCertificates": 13,
+    "AllocationPrinciple": 8,
+    "GraphAllocation": 9,
+    "certo_export": 3
+  },
+  "axiom_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "standard_axioms_only": true,
+  "declarations": [
+    {
+      "name": "UnifiedPSD.BlockComposition.restrictedTensor",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.restrictedTensor_le_product",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.restrictedTensor_mono",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.restrictedTensor_le_exp_sum",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight_sum",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight_product_expectation",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight_coordinate_expectation",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight_coordinate_marginal",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.independentWeight_two_coordinate_expectation",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.finiteMass",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.finiteMass_disjoint_origins",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.matchingSupport",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": []
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.retainedSupport",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": []
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.retainedSupport_matching",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": []
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.edgeOrigin",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": []
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.edgeOrigin_unique",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": []
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.edgeOrigin_mass",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.retainedEdge_marginal",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.categoricalWeight",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.categoricalWeight_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.categoricalWeight_sum",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.budget_coordinate_le_one",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.rpow_budget",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BlockComposition.rpow_edge_factorization",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.singleState",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.singleWeight",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.singleState_card_le_one",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.singleWeight_normalized",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.singleWeight_marginal",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.singleWeight_transform",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.lawOfTotalMass",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.BookEdge",
+      "kind": "abbrev",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": []
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookSquares",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookSquares_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.hub_square_sum_le_one",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.unit_inner_sq_le_one",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookSquares_sum",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookSquares_total_le_three",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.book_one_third_poisson",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookPowers",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.unit_inner_rpow_le_sq",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookPowers_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.bookPowers_le_squares",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.BookPoisson.book_power_one_third_poisson",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4ThinWeight",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4ThinWeight_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4ThinWeight_sum",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4ThinWeight_marginal",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4ThinWeight_transform",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4ThinnedLaw",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.law_marginal_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4_poisson_downward",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.opposite_maxima_sum_le_one",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4_budget_seven_eighths_poisson",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.two_orthogonal_square_sum_le_one",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4GramSquares",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4GramSquares_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4GramSquares_budgets",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4_gram_seven_eighths_poisson",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4Rotation",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4Rotation_unit",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4Rotation_nonedges",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4Rotation_squares",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.C4Gram.c4_sharp_gram_witness",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.DeterministicSelection.exists_score_ge_average",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/DeterministicSelection.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.DeterministicSelection.exists_linear_objective_ge_barycenter",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/DeterministicSelection.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gemH",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_pair_sum_lower",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_singular_sum_lower",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_cross_bound",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_objective_le",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_gap_identity",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gemH_lt_five_halves",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_rational_lower_witness",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemAlgebra.gem_lower_witness_gt_nine_quarters",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.familySpan",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.familySpan_finiteDimensional",
+      "kind": "instance",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutProjection",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutRemainder",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.family_mem_span",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutProjection_mem_span",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.inner_eq_zero_of_mem_familySpan",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutProjection_add_cutRemainder",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutRemainder_orthogonal_left",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutProjection_orthogonal_right",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutProjection_orthogonal_cutRemainder",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutProjection_inner_left",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cutRemainder_inner_right",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cut_norm_sq_add",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.cut_diagonal_budgets",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.exists_gram_cut_split",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GramSplit.exists_unit_gram_cut_split",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.inclusionMass",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.state_product_expansion",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.generating_eq_inclusion",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.generating_le_product_of_inclusion",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.finite_product_le_exp",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.independentWeight_event_mass",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categoricalState",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.vertexDemand",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categorical_subset_iff",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categorical_inclusion_exact",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categorical_marginal",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.SeparatedColors",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.finiteMass_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.vertexDemand_mass_le",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categorical_inclusion_le",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categorical_generating_le_product",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.categoricalState_matching",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.BlockCandidate",
+      "kind": "abbrev",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState_mem_iff",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState_matching",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.blockCandidate_separated",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.candidate_projection_injective",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.candidate_product_by_blocks",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState_conditional_product",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.retentionFactor",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.retentionFactor_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState_poisson",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState_two_endpoint_event",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.finiteMass_eq_sum",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.glueFinitePoissonLaw",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.FinitePoissonLaw",
+      "kind": "structure",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4State",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.C4Compatible",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.C4IsMatching",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4State_is_matching",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4State_complete",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4State_card_le_two",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4Weight",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4Weight_normalized",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4Weight_marginal",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4Weight_transform",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.quadratic_envelope_le_exp",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_quadratic_bound",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4LawOfPairMasses",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.pairCapacity",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.pairCapacity_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.pairCapacity_le_left",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.pairCapacity_le_right",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.pairCapacity_le_quadratic",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_poisson_of_capacity",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.quadratic_coefficient_le_two",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.pair_mass_le_of_product_bound",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_weight_eq",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_capacity_of_poisson",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_poisson_iff_capacity",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.opposite_capacity_of_sum_le_seven_eighths",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4Alternating",
+      "kind": "def",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_retained_law",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.sharp_retention_gap",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.PoissonRankTwo.c4_no_law_above_retention",
+      "kind": "theorem",
+      "layer": "inherited_original",
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemP",
+      "kind": "def",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemQ",
+      "kind": "def",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemJ",
+      "kind": "def",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gem_polynomial_identity",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemQ_gemH_eq_zero",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemScaledQ",
+      "kind": "def",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemScaledQ_monic",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemQ_rat_four_mul_integer",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemQ_root_irrational",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemH_irrational_of_stationary_and_interval",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gemH_irrational_of_nonneg_stationary_lower",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPolynomial.gem_scalar_endpoint_irrational",
+      "kind": "theorem",
+      "layer": "inherited_GemPolynomial",
+      "source": "lean/GemPolynomial.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_strictMonoOn_nonneg",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_lower_bracket_value",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_upper_bracket_value",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_bracket",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemH_lower_gap_identity",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemH_gt_nine_quarters_of_bracket",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_value_bracket",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemH_irrational_of_nonneg_root",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gem_scalar_endpoint_irrational_of_root",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_existsUnique_nonneg_root",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gem_exists_positive_root_irrational_value",
+      "kind": "theorem",
+      "layer": "inherited_GemPositiveRoot",
+      "source": "lean/GemPositiveRoot.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseH",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseY",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseT",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseV",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseDiagonal",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseRational",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseD",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseB",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseSide",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseH_sq",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseH_bounds",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseY_bounds",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseT_bounds",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseV_gt_three",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseV_irrational",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_gap_identity",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseDiagonal_le",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseDiagonal_witness",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_fixed_product_gap_identity",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseRational_le_diagonal",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseRational_le",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseB_sq",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_quadratic_gap_identity",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseSide_le_of_pos",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseSide_le",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_witness_center",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_witness_stationary",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_witness_objective",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseB_witness",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseSide_witness",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_scalar_maximum",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseDot",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseU1",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseU2",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseU3",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseU4",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.houseU5",
+      "kind": "def",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_witness_square_roots",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_coordinate_unit_norms",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_coordinate_nonedges",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_coordinate_edges",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseScalar.house_coordinate_objective",
+      "kind": "theorem",
+      "layer": "inherited_HouseScalar",
+      "source": "lean/HouseScalar.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_polynomial_sos",
+      "kind": "theorem",
+      "layer": "HouseCertificate",
+      "source": "lean/HouseCertificate.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_global_sos",
+      "kind": "theorem",
+      "layer": "HouseCertificate",
+      "source": "lean/HouseCertificate.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_upper_from_sos_of_pos",
+      "kind": "theorem",
+      "layer": "HouseCertificate",
+      "source": "lean/HouseCertificate.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_upper_from_sos",
+      "kind": "theorem",
+      "layer": "HouseCertificate",
+      "source": "lean/HouseCertificate.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_scalar_maximum_from_sos",
+      "kind": "theorem",
+      "layer": "HouseCertificate",
+      "source": "lean/HouseCertificate.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_scalar_equality_iff",
+      "kind": "theorem",
+      "layer": "HouseCertificate",
+      "source": "lean/HouseCertificate.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_corner_margin_identity",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_corner_margin",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_four_edge_numerator",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_four_edge_nonneg_of_pos",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_four_edge_nonneg_of_zero",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_four_edge_nonneg",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.pentagonSlack",
+      "kind": "def",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_full_support_sos",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_full_support_nonneg",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.k2m_three_column_identity",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.k2m_three_column_nonneg",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_half_cube_identity",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.RetentionCertificates.c5_half_cube_nonneg",
+      "kind": "theorem",
+      "layer": "RetentionCertificates",
+      "source": "lean/RetentionCertificates.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.heterogeneous_rpow_budget",
+      "kind": "theorem",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.allocatedCoordinate",
+      "kind": "def",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.targetCoordinate",
+      "kind": "def",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.endpoint_indicator_moment",
+      "kind": "theorem",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.allocated_barycenter",
+      "kind": "theorem",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.allocated_signed_selection",
+      "kind": "theorem",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.allocatedPoissonLaw",
+      "kind": "def",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.common_budget_principle",
+      "kind": "theorem",
+      "layer": "AllocationPrinciple",
+      "source": "lean/AllocationPrinciple.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.SupportedCorrelation",
+      "kind": "def",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.allocatedMatrix",
+      "kind": "def",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.maskMatrix",
+      "kind": "def",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.allocatedMatrix_decomposition",
+      "kind": "theorem",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.allocatedMatrix_supported",
+      "kind": "theorem",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.allocatedMatrix_sq",
+      "kind": "theorem",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.allocatedMatrix_barycenter",
+      "kind": "theorem",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.exists_supported_signed_selection",
+      "kind": "theorem",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.supported_common_budget_principle",
+      "kind": "theorem",
+      "layer": "GraphAllocation",
+      "source": "lean/GraphAllocation.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "house_weighted_sos_identity_certificate",
+      "kind": "theorem",
+      "layer": "certo_export",
+      "source": "lean/HouseWeightedSos.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "c5_four_edge_identity_certificate",
+      "kind": "theorem",
+      "layer": "certo_export",
+      "source": "lean/C5FourEdge.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "c5_full_support_identity_certificate",
+      "kind": "theorem",
+      "layer": "certo_export",
+      "source": "lean/C5FullSupport.lean",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

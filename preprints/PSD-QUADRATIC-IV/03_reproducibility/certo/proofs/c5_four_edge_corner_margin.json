@@ -1,0 +1,43 @@
+{
+  "schema": 5,
+  "kind": "polynomial_nonneg",
+  "solver_free": true,
+  "note_key": "cert.note.polynomial_nonneg",
+  "note_args": {},
+  "note": "A polynomial >= 0 on a box, cut by a region: Bernstein coefficients on every leaf of a subdivision, with constant multipliers of the region's conditions -- or the point where it is negative.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-10T09:49:47+00:00",
+    "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_corner_margin.py",
+    "spec_sha256": "5c4b93d9e0b7b55b86dc8199f58f33f84806196f496891804af0cd9d67091b7d"
+  },
+  "payload": {
+    "parameters": [
+      "s",
+      "delta"
+    ],
+    "poly": {
+      "0 0": "3/4",
+      "2 0": "-3/4",
+      "0 2": "3/4"
+    },
+    "box": {
+      "s": [
+        "0",
+        "1"
+      ],
+      "delta": [
+        "-1",
+        "1"
+      ]
+    },
+    "region": {},
+    "title": "C5 corner margin: 1-3bc >= 1/4 via s=b+c, delta=b-c",
+    "holds": true,
+    "tree": [
+      "delta",
+      null,
+      null
+    ]
+  }
+}

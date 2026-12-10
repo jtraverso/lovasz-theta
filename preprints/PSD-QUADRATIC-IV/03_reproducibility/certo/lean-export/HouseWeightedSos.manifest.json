@@ -1,0 +1,24 @@
+{
+  "certo_version": "0.40.0",
+  "files": [
+    {
+      "path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/house_weighted_sos_identity.json",
+      "sha256": "12952975382f24610a4f905842cf84fa26cb8c45d66107e8de8f9be8f21d1487",
+      "bytes": 1547,
+      "kind": "ideal",
+      "digest": "23ec8ef94fdf12d7",
+      "provenance": {
+        "certo_version": "0.40.0",
+        "created": "2026-12-10T09:49:47+00:00",
+        "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/house_weighted_sos_identity.py",
+        "spec_sha256": "ecf7532f5165b019c5bff41edc633da2162bc227066489358ca0d02b508b893d"
+      }
+    },
+    {
+      "path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/HouseWeightedSos.lean",
+      "sha256": "bd44ab57c0b82fdaceb2102aca3102c5ed5da4f3bd76e1316683fa4b7a86c579",
+      "bytes": 1333,
+      "hollow": 0
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "UnifiedPSD.BlockComposition.restrictedTensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.restrictedTensor_le_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.restrictedTensor_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.restrictedTensor_le_exp_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight_product_expectation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight_coordinate_expectation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight_coordinate_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.independentWeight_two_coordinate_expectation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.finiteMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.finiteMass_disjoint_origins": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.edgeOrigin_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.retainedEdge_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.categoricalWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.categoricalWeight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.categoricalWeight_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.budget_coordinate_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.rpow_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.rpow_edge_factorization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.singleState": [
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.singleWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.singleState_card_le_one": [
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.singleWeight_normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.singleWeight_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.singleWeight_transform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.lawOfTotalMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookSquares": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookSquares_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.hub_square_sum_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.unit_inner_sq_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookSquares_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookSquares_total_le_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.book_one_third_poisson": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookPowers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.unit_inner_rpow_le_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookPowers_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.bookPowers_le_squares": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BookPoisson.book_power_one_third_poisson": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4ThinWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4ThinWeight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4ThinWeight_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4ThinWeight_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4ThinWeight_transform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4ThinnedLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.law_marginal_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4_poisson_downward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.opposite_maxima_sum_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4_budget_seven_eighths_poisson": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.two_orthogonal_square_sum_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4GramSquares": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4GramSquares_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4GramSquares_budgets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4_gram_seven_eighths_poisson": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4Rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4Rotation_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4Rotation_nonedges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4Rotation_squares": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.C4Gram.c4_sharp_gram_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.DeterministicSelection.exists_score_ge_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.DeterministicSelection.exists_linear_objective_ge_barycenter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gemH": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_pair_sum_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_singular_sum_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_cross_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_objective_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_gap_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gemH_lt_five_halves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_rational_lower_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemAlgebra.gem_lower_witness_gt_nine_quarters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.familySpan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.familySpan_finiteDimensional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutProjection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutRemainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.family_mem_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutProjection_mem_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.inner_eq_zero_of_mem_familySpan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutProjection_add_cutRemainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutRemainder_orthogonal_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutProjection_orthogonal_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutProjection_orthogonal_cutRemainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutProjection_inner_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cutRemainder_inner_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cut_norm_sq_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.cut_diagonal_budgets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.exists_gram_cut_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GramSplit.exists_unit_gram_cut_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.inclusionMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.state_product_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.generating_eq_inclusion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.generating_le_product_of_inclusion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.finite_product_le_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.independentWeight_event_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categoricalState": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.vertexDemand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categorical_subset_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categorical_inclusion_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categorical_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.SeparatedColors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.finiteMass_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.vertexDemand_mass_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categorical_inclusion_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categorical_generating_le_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.categoricalState_matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.BlockCandidate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.gluedState": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.gluedState_mem_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.gluedState_matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.blockCandidate_separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.candidate_projection_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.candidate_product_by_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.gluedState_conditional_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.retentionFactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.retentionFactor_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.gluedState_poisson": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.gluedState_two_endpoint_event": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.finiteMass_eq_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.MatchingGenerating.glueFinitePoissonLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.FinitePoissonLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4State": [
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.C4Compatible": [
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.C4IsMatching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4State_is_matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4State_complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4State_card_le_two": [
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4Weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4Weight_normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4Weight_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4Weight_transform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.quadratic_envelope_le_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_quadratic_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4LawOfPairMasses": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.pairCapacity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.pairCapacity_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.pairCapacity_le_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.pairCapacity_le_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.pairCapacity_le_quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_poisson_of_capacity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.quadratic_coefficient_le_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.pair_mass_le_of_product_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_weight_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_capacity_of_poisson": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_poisson_iff_capacity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.opposite_capacity_of_sum_le_seven_eighths": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4Alternating": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_retained_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.sharp_retention_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.PoissonRankTwo.c4_no_law_above_retention": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemQ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemJ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gem_polynomial_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemQ_gemH_eq_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemScaledQ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemScaledQ_monic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemQ_rat_four_mul_integer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemQ_root_irrational": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemH_irrational_of_stationary_and_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gemH_irrational_of_nonneg_stationary_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPolynomial.gem_scalar_endpoint_irrational": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemP_strictMonoOn_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemP_lower_bracket_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemP_upper_bracket_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemH_lower_gap_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemH_gt_nine_quarters_of_bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_value_bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemH_irrational_of_nonneg_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gem_scalar_endpoint_irrational_of_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gemP_existsUnique_nonneg_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GemPositiveRoot.gem_exists_positive_root_irrational_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseH": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseY": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseT": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseV": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseDiagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseRational": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseSide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseH_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseH_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseY_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseT_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseV_gt_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseV_irrational": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_gap_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseDiagonal_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseDiagonal_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_fixed_product_gap_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseRational_le_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseRational_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseB_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_quadratic_gap_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseSide_le_of_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseSide_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_witness_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_witness_stationary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_witness_objective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseB_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseSide_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_scalar_maximum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseDot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseU1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseU2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseU3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseU4": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.houseU5": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_witness_square_roots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_coordinate_unit_norms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_coordinate_nonedges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_coordinate_edges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseScalar.house_coordinate_objective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseCertificate.house_polynomial_sos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseCertificate.house_global_sos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseCertificate.house_upper_from_sos_of_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseCertificate.house_upper_from_sos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseCertificate.house_scalar_maximum_from_sos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.HouseCertificate.house_scalar_equality_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_corner_margin_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_corner_margin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_four_edge_numerator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_four_edge_nonneg_of_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_four_edge_nonneg_of_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_four_edge_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.pentagonSlack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_full_support_sos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_full_support_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.k2m_three_column_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.k2m_three_column_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_half_cube_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.RetentionCertificates.c5_half_cube_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.heterogeneous_rpow_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.allocatedCoordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.targetCoordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.endpoint_indicator_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.allocated_barycenter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.allocated_signed_selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.allocatedPoissonLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.AllocationPrinciple.common_budget_principle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.SupportedCorrelation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.allocatedMatrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.maskMatrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.allocatedMatrix_decomposition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.allocatedMatrix_supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.allocatedMatrix_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.allocatedMatrix_barycenter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.exists_supported_signed_selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.GraphAllocation.supported_common_budget_principle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "house_weighted_sos_identity_certificate": [
+    "Quot.sound",
+    "propext"
+  ],
+  "c5_four_edge_identity_certificate": [
+    "Quot.sound",
+    "propext"
+  ],
+  "c5_full_support_identity_certificate": [
+    "Quot.sound",
+    "propext"
+  ],
+  "UnifiedPSD.BlockComposition.matchingSupport": [],
+  "UnifiedPSD.BlockComposition.retainedSupport": [],
+  "UnifiedPSD.BlockComposition.retainedSupport_matching": [],
+  "UnifiedPSD.BlockComposition.edgeOrigin": [],
+  "UnifiedPSD.BlockComposition.edgeOrigin_unique": [],
+  "UnifiedPSD.BookPoisson.BookEdge": []
+}

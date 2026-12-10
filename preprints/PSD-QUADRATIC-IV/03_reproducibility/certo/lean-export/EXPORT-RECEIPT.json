@@ -1,0 +1,59 @@
+[
+  {
+    "name": "house_weighted_sos_identity",
+    "command": [
+      "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+      "export",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/house_weighted_sos_identity.json",
+      "--lean",
+      "--theorem",
+      "house_weighted_sos_identity_certificate",
+      "--out",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/HouseWeightedSos.lean",
+      "--manifest",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/HouseWeightedSos.manifest.json",
+      "--oneline"
+    ],
+    "exit_code": 0,
+    "output_sha256": "bd44ab57c0b82fdaceb2102aca3102c5ed5da4f3bd76e1316683fa4b7a86c579",
+    "scope": "exported, not compiled by this command"
+  },
+  {
+    "name": "c5_four_edge_identity",
+    "command": [
+      "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+      "export",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_identity.json",
+      "--lean",
+      "--theorem",
+      "c5_four_edge_identity_certificate",
+      "--out",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/C5FourEdge.lean",
+      "--manifest",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/C5FourEdge.manifest.json",
+      "--oneline"
+    ],
+    "exit_code": 0,
+    "output_sha256": "481fc849a397db0e3a8c11311378aca33d9421344a258406339dca34bf750211",
+    "scope": "exported, not compiled by this command"
+  },
+  {
+    "name": "c5_full_support_identity",
+    "command": [
+      "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+      "export",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_identity.json",
+      "--lean",
+      "--theorem",
+      "c5_full_support_identity_certificate",
+      "--out",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/C5FullSupport.lean",
+      "--manifest",
+      "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/C5FullSupport.manifest.json",
+      "--oneline"
+    ],
+    "exit_code": 0,
+    "output_sha256": "ab5eb467668816285a62478f465796392ffe50d6864e5bb6329b4dae14563211",
+    "scope": "exported, not compiled by this command"
+  }
+]

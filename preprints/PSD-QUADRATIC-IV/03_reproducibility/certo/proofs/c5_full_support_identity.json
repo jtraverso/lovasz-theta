@@ -1,0 +1,86 @@
+{
+  "schema": 5,
+  "kind": "ideal",
+  "solver_free": true,
+  "note_key": "cert.note.ideal",
+  "note_args": {},
+  "note": "Cofactors h_i with f = sum h_i g_i. Finding them is a Groebner basis computation; checking them is expanding a product and comparing coefficients, in exact rationals. With f = 1 the system has no common solution over the complex numbers, hence over the reals, the rationals and the integers.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-10T09:49:47+00:00",
+    "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_identity.py",
+    "spec_sha256": "cd2103a0b0a7aeda2a6211e009e6b0b9ab4485ef256e8e254185fe680f22fe20"
+  },
+  "payload": {
+    "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "m",
+      "F"
+    ],
+    "equations": [
+      {
+        "0 0 0 0 0 1 0": "1",
+        "1 0 0 0 0 0 0": "-1",
+        "0 1 0 0 0 0 0": "-1",
+        "0 0 1 0 0 0 0": "-1",
+        "0 0 0 1 0 0 0": "-1",
+        "0 0 0 0 1 0 0": "-1"
+      },
+      {
+        "0 0 0 0 0 0 1": "1",
+        "0 0 0 0 0 0 0": "-1",
+        "1 0 0 0 0 0 0": "1",
+        "0 1 0 0 0 0 0": "1",
+        "0 0 1 0 0 0 0": "1",
+        "0 0 0 1 0 0 0": "1",
+        "0 0 0 0 1 0 0": "1",
+        "1 0 1 0 0 0 0": "-2",
+        "0 1 0 1 0 0 0": "-2",
+        "0 0 1 0 1 0 0": "-2",
+        "1 0 0 1 0 0 0": "-2",
+        "0 1 0 0 1 0 0": "-2"
+      }
+    ],
+    "claim": {
+      "0 0 0 0 0 0 1": "1",
+      "0 0 0 0 0 2 0": "-1",
+      "0 0 0 0 0 1 0": "2",
+      "0 0 0 0 0 0 0": "-1",
+      "2 0 0 0 0 0 0": "1",
+      "0 2 0 0 0 0 0": "1",
+      "0 0 2 0 0 0 0": "1",
+      "0 0 0 2 0 0 0": "1",
+      "0 0 0 0 2 0 0": "1",
+      "1 0 0 0 0 0 0": "-1",
+      "1 1 0 0 0 0 0": "2",
+      "0 1 0 0 0 0 0": "-1",
+      "0 1 1 0 0 0 0": "2",
+      "0 0 1 0 0 0 0": "-1",
+      "0 0 1 1 0 0 0": "2",
+      "0 0 0 1 0 0 0": "-1",
+      "0 0 0 1 1 0 0": "2",
+      "0 0 0 0 1 0 0": "-1",
+      "1 0 0 0 1 0 0": "2"
+    },
+    "cofactors": [
+      {
+        "0 0 0 0 0 1 0": "-1",
+        "1 0 0 0 0 0 0": "-1",
+        "0 1 0 0 0 0 0": "-1",
+        "0 0 1 0 0 0 0": "-1",
+        "0 0 0 1 0 0 0": "-1",
+        "0 0 0 0 1 0 0": "-1",
+        "0 0 0 0 0 0 0": "2"
+      },
+      {
+        "0 0 0 0 0 0 0": "1"
+      }
+    ],
+    "inconsistent": false,
+    "title": "C5 full-support SOS and adjacent-budget decomposition"
+  }
+}

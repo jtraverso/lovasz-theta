@@ -1,0 +1,53 @@
+{
+  "schema": 5,
+  "kind": "sos",
+  "solver_free": true,
+  "note_key": "cert.note.sos",
+  "note_args": {},
+  "note": "p = sum d_i q_i^2 with rational d_i and rational linear forms q_i. The Gram matrix was found in floating point and is not here -- it was the search. Checking this is multiplying polynomials.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-10T09:49:47+00:00",
+    "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/weighted_sos_core.py",
+    "spec_sha256": "1763bde729f6ed1ffcba952e2a604933f67a2a7b47eab0c02553bf4b5b850d96"
+  },
+  "payload": {
+    "variables": [
+      "u",
+      "v",
+      "w",
+      "a",
+      "b"
+    ],
+    "poly": {
+      "2 0 0 0 0": "2",
+      "0 2 0 2 0": "1",
+      "0 0 2 0 2": "1"
+    },
+    "terms": [
+      {
+        "coef": "2",
+        "form": {
+          "1 0 0 0 0": "1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "0 0 1 0 1": "1"
+        }
+      },
+      {
+        "coef": "1",
+        "form": {
+          "0 1 0 1 0": "1"
+        }
+      }
+    ],
+    "squares": 3,
+    "basis_size": 21,
+    "denominator": 1,
+    "title": "House weighted SOS after nonnegative weights are squares",
+    "backend": "clarabel"
+  }
+}

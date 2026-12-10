@@ -1,0 +1,72 @@
+{
+  "equations": 84,
+  "unique_equations": 84,
+  "missing_equation_refs": [],
+  "substantive_numbered_equation_changes": [
+    {
+      "old": "6.1",
+      "new": "5.6"
+    },
+    {
+      "old": "C.7",
+      "new": "C.7"
+    },
+    {
+      "old": "D.4",
+      "new": "D.4"
+    },
+    {
+      "old": "D.5",
+      "new": "D.5"
+    }
+  ],
+  "presentation_only_equation_changes": [
+    {
+      "old": "3.5",
+      "new": "2.9"
+    },
+    {
+      "old": "5.6",
+      "new": "4.6"
+    },
+    {
+      "old": "5.7",
+      "new": "4.7"
+    },
+    {
+      "old": "B.1",
+      "new": "B.1"
+    }
+  ],
+  "superseded_equations": {
+    "C.8": {
+      "replaced_by": "C.7",
+      "reason": "The single weighted sum-of-squares identity replaces the three-gap argument."
+    },
+    "C.9": {
+      "replaced_by": "C.7",
+      "reason": "The single weighted sum-of-squares identity replaces the three-gap argument."
+    }
+  },
+  "bibliography_entries": 20,
+  "boxed_remaining_en": 0,
+  "boxed_remaining_es": 0,
+  "math_spans_en": 1482,
+  "math_spans_es": 1482,
+  "math_parity": true,
+  "paragraphs_en": 676,
+  "paragraphs_es": 676,
+  "paragraph_math_mismatches": [],
+  "sha256_en": "0de3fc87c433693656af2e3ee3646232f4d109c6be0b85d9c0a93bea5d249897",
+  "sha256_es": "c86dff89964b5d4b20434f7a1a6d9c2ff25320260b979c6f21435db028962eef",
+  "unwanted_tokens": [],
+  "final_formal_section": "Updated with compiled GraphAllocation.supported_common_budget_principle; recursive graph arguments, Proposition 2.7 and Theorem 2.8 explicitly remain prose. No aggregate counts in the manuscript.",
+  "formal_section_code_span_parity": true,
+  "final_editorial_date": "2026-12-10",
+  "final_editorial_numbered_equation_changes": [],
+  "historical_equation_change_lists_scope": "Earlier reorganization into the block-allocation manuscript; the final editorial pass changes no numbered equation.",
+  "relative_companion_links": true,
+  "relative_source_links": true,
+  "doi": "10.5281/zenodo.25058093",
+  "visual_review": "PASS"
+}

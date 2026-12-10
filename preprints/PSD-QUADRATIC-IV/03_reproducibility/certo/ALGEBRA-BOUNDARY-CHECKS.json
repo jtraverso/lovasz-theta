@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "engine": "SymPy 1.14.0",
+  "scope": "Supplementary exact identities and boundary substitutions; distinct from the real Certo receipt and Lean build.",
+  "checks": {
+    "C5_four_edge_identity": true,
+    "C5_margin_identity": true,
+    "C5_boundary_b_one": true,
+    "C5_boundary_c_one": true,
+    "C5_boundary_b_c_interior": true,
+    "C5_full_support_identity": true,
+    "C5_large_adjacent_pair_step": true,
+    "house_certificate_cofactors": true,
+    "house_boundary_D_zero": true,
+    "house_attainment_stationarity": true,
+    "house_attainment_value": true,
+    "K2m_corner_decomposition": true
+  }
+}

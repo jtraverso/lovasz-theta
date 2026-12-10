@@ -1,0 +1,130 @@
+{
+  "schema": 5,
+  "kind": "ideal",
+  "solver_free": true,
+  "note_key": "cert.note.ideal",
+  "note_args": {},
+  "note": "Cofactors h_i with f = sum h_i g_i. Finding them is a Groebner basis computation; checking them is expanding a product and comparing coefficients, in exact rationals. With f = 1 the system has no common solution over the complex numbers, hence over the reals, the rationals and the integers.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-10T09:49:47+00:00",
+    "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_identity.py",
+    "spec_sha256": "2c078962afd533e5777c230ce0deca50744739b85e9aa598a7c416ac8d4936f6"
+  },
+  "payload": {
+    "variables": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "x",
+      "u",
+      "v",
+      "F"
+    ],
+    "equations": [
+      {
+        "0 0 0 0 1 0 0 0": "1",
+        "0 0 0 0 0 0 0 0": "-1",
+        "0 1 0 0 0 0 0 0": "1",
+        "0 0 1 0 0 0 0 0": "1"
+      },
+      {
+        "0 0 0 0 0 1 0 0": "1",
+        "0 0 0 0 1 0 0 0": "-1",
+        "1 0 0 0 0 0 0 0": "1",
+        "1 0 1 0 0 0 0 0": "-1"
+      },
+      {
+        "0 0 0 0 0 0 1 0": "1",
+        "0 0 0 0 1 0 0 0": "-1",
+        "0 0 0 1 0 0 0 0": "1",
+        "0 1 0 1 0 0 0 0": "-1"
+      },
+      {
+        "0 0 0 0 0 0 0 1": "1",
+        "0 0 0 0 1 0 0 0": "-1",
+        "1 0 0 0 0 0 0 0": "1",
+        "1 0 1 0 0 0 0 0": "-2",
+        "0 0 0 1 0 0 0 0": "1",
+        "0 1 0 1 0 0 0 0": "-2",
+        "1 0 0 1 0 0 0 0": "-2"
+      }
+    ],
+    "claim": {
+      "0 0 0 0 1 0 0 1": "1",
+      "0 0 0 0 0 1 1 0": "-1",
+      "1 0 1 0 0 0 1 0": "-1",
+      "0 1 0 1 0 1 0 0": "-1",
+      "1 0 0 1 0 0 0 0": "-1",
+      "1 1 1 1 0 0 0 0": "3"
+    },
+    "cofactors": [
+      {
+        "1 0 0 1 0 0 0 0": "2"
+      },
+      {
+        "0 0 0 0 0 0 0 1": "-1",
+        "1 0 1 0 0 0 0 0": "2",
+        "1 0 0 0 0 0 0 0": "-1",
+        "1 0 0 1 0 0 0 0": "2"
+      },
+      {
+        "0 0 0 0 0 1 0 0": "-1",
+        "1 0 1 0 0 0 0 0": "-1"
+      },
+      {
+        "0 0 0 0 0 1 0 0": "1",
+        "1 0 0 0 0 0 0 0": "1",
+        "1 0 1 0 0 0 0 0": "-1"
+      }
+    ],
+    "inconsistent": false,
+    "title": "C5 four-edge gap identity from its exact definitions",
+    "eliminated": [
+      {
+        "equation": 0,
+        "var": "b",
+        "by": {
+          "0 0 0 0 1 0 0 0": "-1",
+          "0 0 0 0 0 0 0 0": "1",
+          "0 0 1 0 0 0 0 0": "-1"
+        }
+      },
+      {
+        "equation": 1,
+        "var": "x",
+        "by": {
+          "0 0 0 0 0 1 0 0": "1",
+          "1 0 0 0 0 0 0 0": "1",
+          "1 0 1 0 0 0 0 0": "-1"
+        }
+      },
+      {
+        "equation": 2,
+        "var": "v",
+        "by": {
+          "0 0 0 0 0 1 0 0": "1",
+          "1 0 0 0 0 0 0 0": "1",
+          "1 0 1 0 0 0 0 0": "-1",
+          "0 0 0 1 0 1 0 0": "-1",
+          "1 0 0 1 0 0 0 0": "-1",
+          "1 0 1 1 0 0 0 0": "1",
+          "0 0 1 1 0 0 0 0": "-1"
+        }
+      },
+      {
+        "equation": 3,
+        "var": "F",
+        "by": {
+          "0 0 0 0 0 1 0 0": "1",
+          "1 0 1 0 0 0 0 0": "1",
+          "0 0 0 1 0 0 0 0": "1",
+          "0 0 0 1 0 1 0 0": "-2",
+          "1 0 1 1 0 0 0 0": "2",
+          "0 0 1 1 0 0 0 0": "-2"
+        }
+      }
+    ]
+  }
+}

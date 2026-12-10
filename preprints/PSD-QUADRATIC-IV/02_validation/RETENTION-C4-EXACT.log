@@ -1,0 +1,6 @@
+PASS: lower exponent has an exact positive obstruction gap.
+PASS: upper exponent has its unique interior local maximum in the certified box.
+PASS: the whole certified box has F_p(x)<1.
+PASS: 2.457914286470267 < r_0 < 2.457914286470268.
+PASS: kappa_2(C4)=7/8.
+Wrote c4_power_curve_certificate.json.

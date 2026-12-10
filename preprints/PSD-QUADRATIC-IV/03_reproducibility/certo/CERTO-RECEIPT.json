@@ -1,0 +1,277 @@
+{
+  "certo": "certo 0.40.0  (commit df0ec25, clean tree, built 2026-11-12, certificate schema 5)",
+  "status": "PASS",
+  "certificates": [
+    {
+      "name": "house_weighted_sos_identity",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "ideal",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/house_weighted_sos_identity.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/house_weighted_sos_identity.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tideal\t23ec8ef94fdf12d7\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/house_weighted_sos_identity.json\tPROVED from the SUPPLIED cofactors: the combination of the 2 equations expands to the claim. No Groebner search was run",
+      "seconds": 0.12,
+      "spec_sha256": "ecf7532f5165b019c5bff41edc633da2162bc227066489358ca0d02b508b893d",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/house_weighted_sos_identity.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/house_weighted_sos_identity.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tideal\t23ec8ef94fdf12d7\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/house_weighted_sos_identity.json\t2 equations, the claim vanishes on every common root",
+      "certificate_sha256": "12952975382f24610a4f905842cf84fa26cb8c45d66107e8de8f9be8f21d1487",
+      "status": "PASS"
+    },
+    {
+      "name": "weighted_sos_core",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "sos",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/weighted_sos_core.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/weighted_sos_core.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tsos\t60957856c1342357\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/weighted_sos_core.json\ta sum of 3 squares, exact, with denominator 1",
+      "seconds": 0.354,
+      "spec_sha256": "1763bde729f6ed1ffcba952e2a604933f67a2a7b47eab0c02553bf4b5b850d96",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/weighted_sos_core.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/weighted_sos_core.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tsos\t60957856c1342357\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/weighted_sos_core.json\ta sum of 3 squares, in exact rationals",
+      "certificate_sha256": "adca73583c71442d49c240a46c92c7f50df2b4850433f3196480ef3cdae3d982",
+      "status": "PASS"
+    },
+    {
+      "name": "c5_four_edge_corner_margin",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "nonneg",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_corner_margin.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_corner_margin.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tpolynomial_nonneg\ta9f988439de12364\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_corner_margin.json\t-3/4*s^2 + 3/4*delta^2 + 3/4 >= 0 for s in [0, 1], delta in [-1, 1]",
+      "seconds": 0.06,
+      "spec_sha256": "5c4b93d9e0b7b55b86dc8199f58f33f84806196f496891804af0cd9d67091b7d",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_corner_margin.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_corner_margin.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tpolynomial_nonneg\ta9f988439de12364\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_corner_margin.json\t-3/4*s^2 + 3/4*delta^2 + 3/4 >= 0 for s in [0, 1], delta in [-1, 1]",
+      "certificate_sha256": "4c7491d584efac6877fe18e2f2daeafa7b81d0fa640fbdf5302d46e9dc41b675",
+      "status": "PASS"
+    },
+    {
+      "name": "c5_four_edge_identity",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "ideal",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_identity.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_identity.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tideal\t641831c4ab29888e\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_identity.json\tthe claim vanishes on every common root of the system, certified by 4 cofactors. 4 linear definition(s) substituted first (b, x, v, F) and the cofactors put back on the original equations.",
+      "seconds": 0.075,
+      "spec_sha256": "2c078962afd533e5777c230ce0deca50744739b85e9aa598a7c416ac8d4936f6",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_identity.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_identity.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tideal\t641831c4ab29888e\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_identity.json\t4 equations, the claim vanishes on every common root",
+      "certificate_sha256": "6c68fdbd69730dc18bc13e8e88356d179a07ea643b0781048510535add73e372",
+      "status": "PASS"
+    },
+    {
+      "name": "c5_four_edge_numerator",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "nonneg",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_numerator.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_numerator.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tpolynomial_nonneg\t1f4cb1cbcfb81912\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_numerator.json\t-2*a*b*c - 2*a*c^2 - 2*a*b*d - 2*b^2*d - 2*a*c*d - 2*b*c*d + a*b + b^2 + 3*a*c + 2*b*c + c^2 + 2*a*d + 3*b*d + c*d - a - 2*b - 2*c - d + 1 >= 0 for a in [0, 1], b in [0, 1], c in [0, 1], d in [0, 1]; a >= 0; b >= 0; c >= 0; d >= 0; a*c - a - b - c + 1 >= 0; b*d - b - c - d + 1 >= 0; -3*b*c + 1 >= 0. The 4 supplied multiplier(s) were checked, not searched for",
+      "seconds": 0.062,
+      "spec_sha256": "57b3ada1d01283b17f24a1444eff2a061a36e2bd0ec94447aace700d9ecc1747",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_numerator.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_numerator.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tpolynomial_nonneg\t1f4cb1cbcfb81912\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_numerator.json\t-2*a*b*c - 2*a*c^2 - 2*a*b*d - 2*b^2*d - 2*a*c*d - 2*b*c*d + a*b + b^2 + 3*a*c + 2*b*c + c^2 + 2*a*d + 3*b*d + c*d - a - 2*b - 2*c - d + 1 >= 0 for a in [0, 1], b in [0, 1], c in [0, 1], d in [0, 1]; a*c - a - b - c + 1 >= 0; b*d - b - c - d + 1 >= 0; -3*b*c + 1 >= 0; a >= 0; b >= 0; c >= 0; d >= 0",
+      "certificate_sha256": "bacf81771e0f90719e10e7e421c39b7371372a8461e07f947d0ee7fe4d2df22b",
+      "status": "PASS"
+    },
+    {
+      "name": "c5_full_support_identity",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "ideal",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_identity.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_identity.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tideal\t5ceaa437672120be\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_identity.json\tPROVED from the SUPPLIED cofactors: the combination of the 2 equations expands to the claim. No Groebner search was run",
+      "seconds": 0.072,
+      "spec_sha256": "cd2103a0b0a7aeda2a6211e009e6b0b9ab4485ef256e8e254185fe680f22fe20",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_identity.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_identity.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tideal\t5ceaa437672120be\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_identity.json\t2 equations, the claim vanishes on every common root",
+      "certificate_sha256": "0bab02f1b02b2dc167a80217ef6cb50cb3b6b92d49e3407a4b9581a09550d1e2",
+      "status": "PASS"
+    },
+    {
+      "name": "c5_full_support_half_box",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "nonneg",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_half_box.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_half_box.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tpolynomial_nonneg\t802a14cf2c48bd17\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_half_box.json\t2*a*c + 2*a*d + 2*b*d + 2*b*e + 2*c*e - a - b - c - d - e + 1 >= 0 for a in [0, 1/2], b in [0, 1/2], c in [0, 1/2], d in [0, 1/2], e in [0, 1/2]",
+      "seconds": 0.065,
+      "spec_sha256": "996293483b46a8b93ef3ee1b4bfd35cc8851e1f82c409de313d1667609af2480",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_half_box.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_half_box.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tpolynomial_nonneg\t802a14cf2c48bd17\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_half_box.json\t2*a*c + 2*a*d + 2*b*d + 2*b*e + 2*c*e - a - b - c - d - e + 1 >= 0 for a in [0, 1/2], b in [0, 1/2], c in [0, 1/2], d in [0, 1/2], e in [0, 1/2]",
+      "certificate_sha256": "9fe07a5ab489b4553d24efcc887c9ff4109e6af87836bd490b5a93e4933b9d09",
+      "status": "PASS"
+    },
+    {
+      "name": "c5_full_support_sos_core",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "sos",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_sos_core.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_sos_core.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tsos\tb958e557ce697f38\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_sos_core.json\ta sum of 6 squares, exact, with denominator 1",
+      "seconds": 0.302,
+      "spec_sha256": "35e2a8d6402a65ebce062b39dc348a47db330dabebd602c22261f9138f64f16e",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_sos_core.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_sos_core.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tsos\tb958e557ce697f38\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_sos_core.json\ta sum of 6 squares, in exact rationals",
+      "certificate_sha256": "0d420107e2ce26da40319c11bceec20d7297c8535290d4c600e5305696a404af",
+      "status": "PASS"
+    },
+    {
+      "name": "k2m_three_column_corner",
+      "command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "nonneg",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/k2m_three_column_corner.py",
+        "--oneline",
+        "--self-check",
+        "--deadline",
+        "50",
+        "--cert",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/k2m_three_column_corner.json"
+      ],
+      "exit_code": 0,
+      "generation": "proved\tunsat\tpolynomial_nonneg\t194271490230ec93\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/k2m_three_column_corner.json\t2*b*U + 2*a*V + 2*U*V - a - b - U - V + 1 >= 0 for a in [0, 1], b in [0, 1], U in [0, 1], V in [0, 1]; -a - U + 1 >= 0; -b - V + 1 >= 0; -a + U >= 0; b >= 0; a + U >= 0; V >= 0. The 3 supplied multiplier(s) were checked, not searched for",
+      "seconds": 0.06,
+      "spec_sha256": "bc83b67d5885ddb9471eaed5b9ff3c62a8d93126e918823bf579b20b71512824",
+      "verify_command": [
+        "/workspace/scratch/1067b74a4454/tmp/preprint10/check-env/bin/certo",
+        "verify",
+        "--oneline",
+        "--spec",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/k2m_three_column_corner.py",
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/k2m_three_column_corner.json"
+      ],
+      "verify_exit_code": 0,
+      "verify": "valid\tcomplete\tpolynomial_nonneg\t194271490230ec93\t/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/k2m_three_column_corner.json\t2*b*U + 2*a*V + 2*U*V - a - b - U - V + 1 >= 0 for a in [0, 1], b in [0, 1], U in [0, 1], V in [0, 1]; a + U >= 0; V >= 0; b >= 0; -a + U >= 0; -a - U + 1 >= 0; -b - V + 1 >= 0",
+      "certificate_sha256": "34e45f7fae22ca99e121e77331b970ee7d2d22335fb7a9cb757b87d8d7f42a7e",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Exact algebra, nonnegative polynomials and SOS cores; graph reductions, dual LP arguments and global theorems are separate prose/Lean obligations."
+}

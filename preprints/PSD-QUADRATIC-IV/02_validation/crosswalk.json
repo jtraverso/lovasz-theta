@@ -1,0 +1,308 @@
+{
+  "source": "/workspace/scratch/39dee16d8649/preprint-1.0/01_manuscript/paper-iv-preprint-1.0-en.md",
+  "target": "/workspace/scratch/39dee16d8649/round-locality-20261210/manuscript-en.md",
+  "section_map": {
+    "1": [
+      "1"
+    ],
+    "2": [
+      "2"
+    ],
+    "3": [
+      "2"
+    ],
+    "4": [
+      "2",
+      "3"
+    ],
+    "5": [
+      "4"
+    ],
+    "6": [
+      "4",
+      "5"
+    ],
+    "7": [
+      "6"
+    ],
+    "8": [
+      "3",
+      "7"
+    ],
+    "A": [
+      "A"
+    ],
+    "B": [
+      "B"
+    ],
+    "C": [
+      "C"
+    ],
+    "D": [
+      "D"
+    ]
+  },
+  "block_assembly": [
+    {
+      "from": "Introduction notation",
+      "to": "1",
+      "action": "Retain; add definition of universal rationality."
+    },
+    {
+      "from": "Introduction Corollary 1.1",
+      "to": "4.5",
+      "action": "Move Chernoff statement and complete proof."
+    },
+    {
+      "from": "Introduction equation 1.3",
+      "to": "2.2",
+      "action": "Move homogeneous bounds immediately before their composition corollary."
+    },
+    {
+      "from": "2",
+      "to": "2.1–2.2",
+      "action": "Retain categorical allocation, both moment arguments, and nonconvexity example."
+    },
+    {
+      "from": "3",
+      "to": "2.3–2.4",
+      "action": "Retain closure, PSD budgets, product retention region, and sharp exponent range."
+    },
+    {
+      "from": "4.4 allocation identity and first proof paragraph",
+      "to": "2.4",
+      "action": "Move with equation 4.8; attribute Paper III and add new rationality-locality proposition."
+    },
+    {
+      "from": "4.1–4.5",
+      "to": "3.1–3.5",
+      "action": "Retain complete mathematical arguments; replace duplicate diagonal-coupling paragraph by Lemma C.1 reference; add Schmidt credit."
+    },
+    {
+      "from": "8.1 house proposition, sandwich, and Figure 2",
+      "to": "3.6",
+      "action": "Move proved obstruction out of questions; remove obsolete Conjecture B label."
+    },
+    {
+      "from": "6.1",
+      "to": "4.1",
+      "action": "Move book and bridge laws."
+    },
+    {
+      "from": "5",
+      "to": "4.2–4.3",
+      "action": "Retain criterion, square theorem, curve proof, and figure."
+    },
+    {
+      "from": "6.7",
+      "to": "4.4",
+      "action": "Move pentagon and width-two results."
+    },
+    {
+      "from": "6.6",
+      "to": "5.1",
+      "action": "Move finite-threshold characterization."
+    },
+    {
+      "from": "6.5",
+      "to": "5.2",
+      "action": "Retain all local-minimum proof; remove unpublished-note citation."
+    },
+    {
+      "from": "6.2",
+      "to": "5.3",
+      "action": "Extend to C5 and K2m and to real exponents >= 2; retain rational description only for r = 2 and rational R."
+    },
+    {
+      "from": "6.3–6.4",
+      "to": "5.4–5.5",
+      "action": "Retain complete clique arguments with requested final-sentence edit."
+    },
+    {
+      "from": "Table 1",
+      "to": "End of 5",
+      "action": "Retain all rows and revise common-locality explanation."
+    },
+    {
+      "from": "7",
+      "to": "6",
+      "action": "Retain old formal scope until root integrates verified new declarations."
+    },
+    {
+      "from": "8.1 live conjecture and discussion",
+      "to": "7.1",
+      "action": "Keep only open rationality questions; number Conjecture 7.1."
+    },
+    {
+      "from": "8.2",
+      "to": "7.2",
+      "action": "Retain open retention questions."
+    }
+  ],
+  "results": {
+    "Lemma 2.1": "Lemma 2.1",
+    "Theorem 2.2": "Theorem 2.2",
+    "Corollary 2.3": "Corollary 2.3",
+    "Example 2.4": "Example 2.4",
+    "Lemma 3.1": "Lemma 2.5",
+    "Lemma 3.2": "Lemma 2.6",
+    "Proposition 2.99": "Proposition 2.7",
+    "Theorem 3.3": "Theorem 2.8",
+    "Corollary 3.4": "Corollary 2.9",
+    "Lemma 4.1": "Lemma 3.1",
+    "Proposition 4.2": "Proposition 3.2",
+    "Proposition 4.3": "Proposition 3.3",
+    "Theorem 4.4": "Theorem 3.4",
+    "Theorem 4.5": "Theorem 3.5",
+    "Proposition 8.1": "Proposition 3.6",
+    "Proposition 6.1": "Proposition 4.1",
+    "Lemma 5.1": "Lemma 4.2",
+    "Theorem 5.2": "Theorem 4.3",
+    "Corollary 5.3": "Corollary 4.4",
+    "Corollary 5.4": "Corollary 4.5",
+    "Theorem 5.5": "Theorem 4.6",
+    "Theorem 5.6": "Theorem 4.7",
+    "Proposition 6.7": "Proposition 4.8",
+    "Corollary 6.8": "Corollary 4.9",
+    "Corollary 1.1": "Corollary 4.10",
+    "Proposition 6.6": "Proposition 5.1",
+    "Proposition 6.5": "Proposition 5.2",
+    "Corollary 6.2": "Corollary 5.3",
+    "Corollary 6.3": "Corollary 5.4",
+    "Corollary 6.4": "Corollary 5.5",
+    "Conjecture 7.99": "Conjecture 7.1",
+    "Proposition A.1": "Proposition A.1",
+    "Corollary A.2": "Corollary A.2",
+    "Proposition B.1": "Proposition B.1",
+    "Lemma C.1": "Lemma C.1",
+    "Proposition C.2": "Proposition C.2"
+  },
+  "new_results": {
+    "Proposition 2.99": "Proposition 2.7",
+    "Conjecture 7.99": "Conjecture 7.1"
+  },
+  "equations": {
+    "1.1": "1.1",
+    "2.1": "2.1",
+    "2.2": "2.2",
+    "1.3": "2.3",
+    "3.1": "2.4",
+    "3.2": "2.5",
+    "3.3": "2.6",
+    "4.8": "2.7",
+    "3.4": "2.8",
+    "3.5": "2.9",
+    "4.1": "3.1",
+    "4.2": "3.2",
+    "4.3": "3.3",
+    "4.4": "3.4",
+    "4.5": "3.5",
+    "4.6": "3.6",
+    "4.7": "3.7",
+    "4.9": "3.8",
+    "4.10": "3.9",
+    "4.11": "3.10",
+    "4.12": "3.11",
+    "4.13": "3.12",
+    "8.1": "3.13",
+    "5.1": "4.1",
+    "5.2": "4.2",
+    "5.3": "4.3",
+    "5.4": "4.4",
+    "5.5": "4.5",
+    "5.6": "4.6",
+    "5.7": "4.7",
+    "5.8": "4.8",
+    "5.9": "4.9",
+    "5.10": "4.10",
+    "5.11": "4.11",
+    "5.12": "4.12",
+    "5.13": "4.13",
+    "6.10": "4.14",
+    "6.11": "4.15",
+    "1.2": "4.16",
+    "6.7": "5.1",
+    "6.8": "5.2",
+    "6.9": "5.3",
+    "6.5": "5.4",
+    "6.6": "5.5",
+    "6.1": "5.6",
+    "6.2": "5.7",
+    "6.3": "5.8",
+    "6.4": "5.9",
+    "A.1": "A.1",
+    "A.2": "A.2",
+    "A.3": "A.3",
+    "A.4": "A.4",
+    "A.5": "A.5",
+    "A.6": "A.6",
+    "A.7": "A.7",
+    "A.8": "A.8",
+    "A.9": "A.9",
+    "A.10": "A.10",
+    "A.11": "A.11",
+    "A.12": "A.12",
+    "B.1": "B.1",
+    "B.2": "B.2",
+    "B.3": "B.3",
+    "B.4": "B.4",
+    "B.5": "B.5",
+    "B.6": "B.6",
+    "C.1": "C.1",
+    "C.2": "C.2",
+    "C.3": "C.3",
+    "C.4": "C.4",
+    "C.5": "C.5",
+    "C.6": "C.6",
+    "C.7": "C.7",
+    "C.10": "C.8",
+    "C.11": "C.9",
+    "D.1": "D.1",
+    "D.2": "D.2",
+    "D.3": "D.3",
+    "D.4": "D.4",
+    "D.5": "D.5",
+    "D.6": "D.6",
+    "D.7": "D.7",
+    "D.8": "D.8",
+    "D.9": "D.9"
+  },
+  "superseded_equations": {
+    "C.8": {
+      "replaced_by": "C.7",
+      "reason": "The single weighted sum-of-squares identity replaces the three-gap argument."
+    },
+    "C.9": {
+      "replaced_by": "C.7",
+      "reason": "The single weighted sum-of-squares identity replaces the three-gap argument."
+    }
+  },
+  "figures": {
+    "2": "1",
+    "1": "2"
+  },
+  "tables": {
+    "1": "1",
+    "2": "2"
+  },
+  "conjectures": {
+    "A": "7.1",
+    "B": "Removed obsolete label; its proposed characterization is disproved in Proposition 3.6."
+  },
+  "references": {
+    "1–19": "Numbers retained; metadata cleaned.",
+    "20": "Old unpublished local-minimum note removed; verified Schmidt article now occupies reference 20."
+  },
+  "source_equation_count": 86,
+  "target_equation_count": 84,
+  "notes": [
+    "Old equation 4.8 and its proof moved to the common allocation section.",
+    "Old Proposition 8.1 and Figure 2 moved from questions to the rationality section.",
+    "Old Corollary 6.2 now includes C5 and K2m and real exponents r >= 2; its rational-description statement remains restricted to r = 2 and rational supplied R.",
+    "The diagonal-coupling paragraph after old Lemma 4.1 is replaced by a cross-reference to the complete proof in Lemma C.1.",
+    "Old reference 20, the unpublished local-minimum note, was replaced by Schmidt after root verified the original source.",
+    "Five boxed wrappers were removed; the enclosed formulas and equation tags are preserved.",
+    "The scalar equality case in Appendix C.3 is added after HouseCertificate.house_scalar_equality_iff passed compilation; no uniqueness of the Gram realization is asserted.",
+    "The formal-companion section retains its recorded scope pending the root agent's integration of new verified declarations."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact SymPy radicals and rational identities",
+  "scope": "Arithmetic and explicit Gram witness; graph-to-scalar reduction proved in Appendix C",
+  "value": "20 - 12*sqrt(2)",
+  "checks": {
+    "unit_norm_1": true,
+    "unit_norm_2": true,
+    "unit_norm_3": true,
+    "unit_norm_4": true,
+    "unit_norm_5": true,
+    "nonedge_13": true,
+    "nonedge_24": true,
+    "nonedge_35": true,
+    "nonedge_45": true,
+    "coordinate_objective": true,
+    "center_square": true,
+    "side_square": true,
+    "roof_square": true,
+    "quadratic_gap": true,
+    "fixed_product_gap": true,
+    "diagonal_gap": true,
+    "stationary_point": true,
+    "attainment_side": true,
+    "triangle_bound": true,
+    "parameters_inside_unit_interval": true,
+    "value_above_rational_branches": true
+  },
+  "sympy_version": "1.14.0"
+}

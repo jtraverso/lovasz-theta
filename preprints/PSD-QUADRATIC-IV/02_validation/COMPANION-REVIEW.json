@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "Bilingual textual parity and consistency with completed Lean declaration manifest; not a mathematical proof or PDF layout audit.",
+  "files": {
+    "companion-en.md": {
+      "sha256": "1530b8f4160504989370f2523de5ef1cd432aeed7201da6880205bd3fe231fa1",
+      "word_count": 1357
+    },
+    "companion-es.md": {
+      "sha256": "a7d18c3b63e06fecdabc0ce568b09629fc734ac3bf67e162c4a9443563aaf763",
+      "word_count": 1554
+    }
+  },
+  "mathematical_fragments_identical": true,
+  "mathematical_fragment_count": 66,
+  "paragraph_blocks": 71,
+  "lean_declarations": 259,
+  "lean_theorems": 195,
+  "axiom_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "private_review": false,
+  "poisson_rhs_checked_against": "UnifiedPSD.PoissonRankTwo.FinitePoissonLaw.poisson: exp(sum z*a)",
+  "portable_rebuild_status": "PASS",
+  "publication_metadata": {
+    "version": "1.0",
+    "doi": "10.5281/zenodo.25058093",
+    "repository": "https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV"
+  },
+  "metadata_only_changes_to_formal_companion": true
+}

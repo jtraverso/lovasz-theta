@@ -1,0 +1,24 @@
+{
+  "certo_version": "0.40.0",
+  "files": [
+    {
+      "path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_full_support_identity.json",
+      "sha256": "0bab02f1b02b2dc167a80217ef6cb50cb3b6b92d49e3407a4b9581a09550d1e2",
+      "bytes": 2412,
+      "kind": "ideal",
+      "digest": "5ceaa437672120be",
+      "provenance": {
+        "certo_version": "0.40.0",
+        "created": "2026-12-10T09:49:47+00:00",
+        "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_full_support_identity.py",
+        "spec_sha256": "cd2103a0b0a7aeda2a6211e009e6b0b9ab4485ef256e8e254185fe680f22fe20"
+      }
+    },
+    {
+      "path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/C5FullSupport.lean",
+      "sha256": "ab5eb467668816285a62478f465796392ffe50d6864e5bb6329b4dae14563211",
+      "bytes": 1572,
+      "hollow": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "Exact rational series bounds plus the analytic argument in the manuscript (Theorem 4.7 and Appendix B); not Lean certified",
+  "r_threshold_strict_lower": "2.457914286470267",
+  "r_threshold_strict_upper": "2.457914286470268",
+  "lower_witness_x": "12144592465005591/50000000000000000",
+  "lower_F_minus_one_certified_lower": "0.000000000000000233040426467410877743919997852994",
+  "upper_exponent_local_maximum_x_box": [
+    "24289184930011180707/100000000000000000000",
+    "24289184930011180709/100000000000000000000"
+  ],
+  "upper_exponent_F_derivative_over_p_at_x_lower": {
+    "lower": "0.000000000000000000010785362671444016236126255112",
+    "upper": "0.000000000000000000010785362671444016236126255113"
+  },
+  "upper_exponent_F_derivative_over_p_at_x_upper": {
+    "lower": "-0.000000000000000000017278588559962842861097950819",
+    "upper": "-0.000000000000000000017278588559962842861097950818"
+  },
+  "upper_F_minus_one_on_box_certified_upper": "-0.000000000000000027023173668676123536703048492039",
+  "power_enclosures": {
+    "arithmetic": "fractions.Fraction; all interval rounding is outward",
+    "log_series_terms": 110,
+    "exp_series_terms": 90,
+    "rounding_denominator": "1000000000000000000000000000000000000000000000000000000000000"
+  },
+  "kappa_at_r_two": "7/8"
+}

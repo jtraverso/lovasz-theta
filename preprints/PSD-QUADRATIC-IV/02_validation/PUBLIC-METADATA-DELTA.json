@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "doi": "10.5281/zenodo.25058093",
+  "doi_status_at_preparation": "officially reserved in Zenodo draft; activation not asserted",
+  "repository": "https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV",
+  "baseline": "f0902fa31f29138f1a987f6a084b5801ded8ec7d",
+  "files": {
+    "01_manuscript/paper-iv-preprint-1.0-en.md": {
+      "baseline_sha256": "b0f8a524fe162ad103ab1316f35d0015e3f09fe2b3bbc820204c3bb6bcd410e8",
+      "editorial_private_sha256": "79d5c644f17ff76ca68f2410feb78cce9fb2c1184e9ef5665c7b189e98fa7a32",
+      "public_sha256": "0de3fc87c433693656af2e3ee3646232f4d109c6be0b85d9c0a93bea5d249897"
+    },
+    "05_formalization/companion-en.md": {
+      "baseline_sha256": "32db34c1417c991f35e7e93a5b7d63506fb5edc18823d113a912d70cf45be5b8",
+      "public_sha256": "1530b8f4160504989370f2523de5ef1cd432aeed7201da6880205bd3fe231fa1"
+    },
+    "01_manuscript/paper-iv-preprint-1.0-es.md": {
+      "baseline_sha256": "ba06c1ac0976bb74cf34b4b40e232820768657c4ba9d809f18cf272f662a353a",
+      "editorial_private_sha256": "0b9bc89555645cd74f793fb0bf4b2c20798464b8c789363c41198ef4c9efb2dd",
+      "public_sha256": "c86dff89964b5d4b20434f7a1a6d9c2ff25320260b979c6f21435db028962eef"
+    },
+    "05_formalization/companion-es.md": {
+      "baseline_sha256": "cb3f842f26b72d949e58452ec807a4c3804412a499f8fc4bb4509a80c3098d39",
+      "public_sha256": "a7d18c3b63e06fecdabc0ce568b09629fc734ac3bf67e162c4a9443563aaf763"
+    },
+    "03_reproducibility/build_documents.py": {
+      "public_sha256": "56dcd1c1f3d4f53b6ae9ddb95be90efe2c45456c15ea84104a3305d9a8956454"
+    }
+  },
+  "visual_review": "PUBLIC-PDF-REVIEW.json",
+  "math_parity": {
+    "manuscripts": 1482,
+    "companions": 66
+  },
+  "numbered_equations_unchanged": 84,
+  "formal_scope_paragraph_unchanged": true,
+  "core_composition_statement_and_proof_unchanged": true,
+  "current_private_review_language": false,
+  "pdf_builds": "PASS",
+  "paragraph_parity": true
+}

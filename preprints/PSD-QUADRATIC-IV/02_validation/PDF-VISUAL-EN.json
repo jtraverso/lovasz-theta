@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "review_date": "2026-12-10",
+  "review_type": "manual rendered-page inspection",
+  "renderer": "Poppler pdftoppm",
+  "contact_render_dpi": 65,
+  "detail_render_dpi": 120,
+  "manuscript": {
+    "sha256": "9fd4840b30c3ce734865ba95a5b28643b500c2d18adc2988d54a51c5baa6dc60",
+    "pages": 48,
+    "contact_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "detail_pages": [
+      1,
+      7,
+      9,
+      19,
+      26,
+      33,
+      34,
+      35,
+      47,
+      48
+    ],
+    "source_sha256": "0de3fc87c433693656af2e3ee3646232f4d109c6be0b85d9c0a93bea5d249897",
+    "tex_sha256": "aed8ad519607b91d3b14bb6f345a071bd884904f7ddbc01b9564b74d1132d159",
+    "math_expressions": 1482,
+    "math_fingerprint": "f24bb01ce2b590a7c05e33cd202aaa691894edaa6b71521f70935fa261c91840",
+    "links": [
+      {
+        "source_page": 1,
+        "kind": 2,
+        "destination": "https://doi.org/10.5281/zenodo.25058093"
+      },
+      {
+        "source_page": 1,
+        "kind": 2,
+        "destination": "https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV"
+      },
+      {
+        "source_page": 34,
+        "kind": 5,
+        "destination": "../05_formalization/companion-en.pdf",
+        "target_exists_in_package": true
+      },
+      {
+        "source_page": 34,
+        "kind": 3,
+        "destination": "../05_formalization/source/README.md",
+        "target_exists_in_package": true
+      },
+      {
+        "source_page": 34,
+        "kind": 3,
+        "destination": "../05_formalization/source/README.md",
+        "target_exists_in_package": true
+      }
+    ],
+    "vector_figure_inputs": [
+      "figures/rationality-obstructions.pdf",
+      "figures/c4-retention-curve.pdf"
+    ],
+    "numbered_equations_unchanged": 84,
+    "path": "01_manuscript/paper-iv-preprint-1.0-en.pdf"
+  },
+  "companion": {
+    "sha256": "a0d9b75c5a677d6ff726b56095bf174851545e82a39ffefbafc86938bea8be31",
+    "pages": 5,
+    "contact_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "detail_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "source_sha256": "1530b8f4160504989370f2523de5ef1cd432aeed7201da6880205bd3fe231fa1",
+    "tex_sha256": "bc122515fa33386f7d2a8722c795c02d8653092ebc58b37a2baa89340b318bf9",
+    "math_expressions": 66,
+    "math_fingerprint": "a235774e9d7c08208d397a20cde882bb4cb13b98b78a2f5161517fee2fd79920",
+    "links": [
+      {
+        "source_page": 1,
+        "kind": 2,
+        "destination": "https://doi.org/10.5281/zenodo.25058093"
+      },
+      {
+        "source_page": 1,
+        "kind": 2,
+        "destination": "https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV"
+      }
+    ],
+    "path": "05_formalization/companion-en.pdf"
+  },
+  "observed_defects": [],
+  "mathematical_parity": true,
+  "publication_metadata": "Preprint 1.0; reserved DOI included"
+}

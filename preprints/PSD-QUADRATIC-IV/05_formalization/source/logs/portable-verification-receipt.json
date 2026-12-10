@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "stages": [
+    {
+      "stage": "lean-version",
+      "argv": [
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/formal/lean-4.35.0-rc3-linux/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 1.592,
+      "log": "lean-version.log"
+    },
+    {
+      "stage": "build",
+      "argv": [
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/formal/lean-4.35.0-rc3-linux/bin/lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "seconds": 14.374,
+      "log": "build.log"
+    },
+    {
+      "stage": "axiom-audit",
+      "argv": [
+        "/workspace/scratch/39dee16d8649/round-locality-20261210/formal/lean-4.35.0-rc3-linux/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "ReleaseAudit.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 1.988,
+      "log": "axiom-audit.log"
+    }
+  ],
+  "source_files_verified": 27,
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "dependency_pins": [
+    {
+      "name": "mathlib",
+      "revision": "c55e6e786f49471c72fbddbec5415808896aec1e"
+    },
+    {
+      "name": "plausible",
+      "revision": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b"
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "29ff470276c725ae01505d55b17148c18fc7dfd3"
+    },
+    {
+      "name": "importGraph",
+      "revision": "7e81a29bda33a6b257bd37557a6aa6aebe175d96"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1"
+    },
+    {
+      "name": "aesop",
+      "revision": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea"
+    },
+    {
+      "name": "Qq",
+      "revision": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9"
+    },
+    {
+      "name": "batteries",
+      "revision": "3b7c8101932390d60e92a3f3d917901d5b5a773b"
+    },
+    {
+      "name": "Cli",
+      "revision": "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+    }
+  ],
+  "audited_declarations": 259,
+  "kind_counts": {
+    "def": 60,
+    "theorem": 195,
+    "abbrev": 2,
+    "instance": 1,
+    "structure": 1
+  },
+  "layer_counts": {
+    "inherited_original": 155,
+    "inherited_GemPolynomial": 12,
+    "inherited_GemPositiveRoot": 11,
+    "inherited_HouseScalar": 42,
+    "HouseCertificate": 6,
+    "RetentionCertificates": 13,
+    "AllocationPrinciple": 8,
+    "GraphAllocation": 9,
+    "certo_export": 3
+  },
+  "axiom_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "standard_axioms_only": true,
+  "native_or_external_kernel_replay": false
+}

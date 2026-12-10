@@ -1,0 +1,24 @@
+{
+  "certo_version": "0.40.0",
+  "files": [
+    {
+      "path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_identity.json",
+      "sha256": "6c68fdbd69730dc18bc13e8e88356d179a07ea643b0781048510535add73e372",
+      "bytes": 3294,
+      "kind": "ideal",
+      "digest": "641831c4ab29888e",
+      "provenance": {
+        "certo_version": "0.40.0",
+        "created": "2026-12-10T09:49:47+00:00",
+        "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/c5_four_edge_identity.py",
+        "spec_sha256": "2c078962afd533e5777c230ce0deca50744739b85e9aa598a7c416ac8d4936f6"
+      }
+    },
+    {
+      "path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/lean-export/C5FourEdge.lean",
+      "sha256": "481fc849a397db0e3a8c11311378aca33d9421344a258406339dca34bf750211",
+      "bytes": 1526,
+      "hollow": 0
+    }
+  ]
+}

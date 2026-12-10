@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "date": "2026-12-10",
+  "archive": "psd-quadratic-paper-iv-v1.0.zip",
+  "edition": "Preprint 1.0",
+  "private_review_only": false,
+  "release_candidate_verified": true,
+  "doi": "10.5281/zenodo.25058093",
+  "doi_reserved": true,
+  "publication_status": "See the separate publication receipt for repository release and Zenodo deposit status.",
+  "bytes": 1342853,
+  "sha256": "2a469de516cf2be06e8891bb71f31dedb97d974604c33aa81199100da4e2300e",
+  "entries": 204,
+  "checksummed_files": 203,
+  "zip_crc": "PASS",
+  "fresh_extraction_byte_comparison": "PASS",
+  "verification_on_original_and_extracted_copy": {
+    "status": "PASS",
+    "scope": "Artifact integrity and bilingual parity; no Lean recompilation",
+    "checks": {
+      "official_doi_reserved": "10.5281/zenodo.25058093",
+      "zenodo_registration_claimed": false,
+      "unchanged_inherited_mathematical_sources": 11,
+      "manifested_reproducible_sources": 27,
+      "formal_archive_entries": 37,
+      "audited_declarations": 259,
+      "theorem_declarations": 195,
+      "axiom_union": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "recorded_fresh_lean_build": "PASS",
+      "recorded_verified_certo_certificates": 9,
+      "certo_exports_identical_to_compiled_sources": 3,
+      "paper-iv-preprint-1.0_identical_math_expressions": 1482,
+      "paper-iv-preprint-1.0_equation_tags": 84,
+      "companion_identical_math_expressions": 66,
+      "companion_equation_tags": 0,
+      "exact_house_checks": 21,
+      "distributed_checksums": 203
+    }
+  },
+  "verification_scope": "Package integrity and bilingual parity; Lean compilation is recorded in the separate formal build receipt",
+  "lean_recompiled_during_archive_check": false,
+  "recorded_fresh_lean_build": {
+    "status": "PASS",
+    "all_project_modules_compiled_from_source": true,
+    "declarations": 259,
+    "theorems": 195,
+    "axiom_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "receipt_sha256": "e745d259ef95776ee37c76e3bc8466a9de0da039b89c8c42d2b22df4cc868e31"
+  },
+  "certo_replay_on_extracted_copy": {
+    "status": "PASS",
+    "certificates": [
+      {
+        "name": "house_weighted_sos_identity",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "ideal",
+          "23ec8ef94fdf12d7"
+        ]
+      },
+      {
+        "name": "weighted_sos_core",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "sos",
+          "60957856c1342357"
+        ]
+      },
+      {
+        "name": "c5_four_edge_corner_margin",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "polynomial_nonneg",
+          "a9f988439de12364"
+        ]
+      },
+      {
+        "name": "c5_four_edge_identity",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "ideal",
+          "641831c4ab29888e"
+        ]
+      },
+      {
+        "name": "c5_four_edge_numerator",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "polynomial_nonneg",
+          "1f4cb1cbcfb81912"
+        ]
+      },
+      {
+        "name": "c5_full_support_identity",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "ideal",
+          "5ceaa437672120be"
+        ]
+      },
+      {
+        "name": "c5_full_support_half_box",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "polynomial_nonneg",
+          "802a14cf2c48bd17"
+        ]
+      },
+      {
+        "name": "c5_full_support_sos_core",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "sos",
+          "b958e557ce697f38"
+        ]
+      },
+      {
+        "name": "k2m_three_column_corner",
+        "status": "PASS",
+        "result": [
+          "valid",
+          "complete",
+          "polynomial_nonneg",
+          "194271490230ec93"
+        ]
+      }
+    ]
+  },
+  "independent_external_kernel_replay": false,
+  "documents": {
+    "01_manuscript/paper-iv-preprint-1.0-en.pdf": "9fd4840b30c3ce734865ba95a5b28643b500c2d18adc2988d54a51c5baa6dc60",
+    "01_manuscript/paper-iv-preprint-1.0-es.pdf": "e58043f2fdf4288c6b081909c560f97544d4ed056db521bd38182d4c47421763",
+    "05_formalization/companion-en.pdf": "a0d9b75c5a677d6ff726b56095bf174851545e82a39ffefbafc86938bea8be31",
+    "05_formalization/companion-es.pdf": "e9a3e7dbc17a135ec9700882f5a4d48c55dda57881a8cda0c4b4c2f285237e8c"
+  }
+}

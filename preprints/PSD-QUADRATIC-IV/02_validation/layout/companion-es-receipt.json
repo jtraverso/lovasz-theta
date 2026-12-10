@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "document": "05_formalization/companion-es.md",
+  "language": "es",
+  "source_sha256": "a7d18c3b63e06fecdabc0ce568b09629fc734ac3bf67e162c4a9443563aaf763",
+  "tex_sha256": "8ced96213a2df09739917b4cf7e6cd1f94f010e9f6556013303f248fbc54b00a",
+  "pdf_sha256": "e9a3e7dbc17a135ec9700882f5a4d48c55dda57881a8cda0c4b4c2f285237e8c",
+  "equation_tags": [],
+  "math_expressions_preserved": 66,
+  "pdf_pages": 5,
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "pandoc": "pandoc 3.1.11.1",
+  "tex_issues": [],
+  "visual_review": "PASS",
+  "companion_pdf_links": [],
+  "visual_review_date": "2026-12-10",
+  "visual_review_receipt": "02_validation/PDF-VISUAL-ES.json"
+}

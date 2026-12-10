@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-10",
+  "historical_freeze_commit": "e021d9a07d8877775e5d14f44e0266e578368bad",
+  "inherited_mathematical_sources": [
+    {
+      "source": "lean/UnifiedPSD/BookPoisson.lean",
+      "sha256": "5bdd7afb889281388fbc7df364fe215cc64be0acd74bb7bfe4d44c6f67b2564a",
+      "bytes": 7544,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/BlockComposition.lean",
+      "sha256": "53905975428c500a1378a2cc0ccfdbd68824188e509edf8bee38b4f8ebb0bc18",
+      "bytes": 14649,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "sha256": "33dbdedaf577b4f30d9735ec1e2e4f54a2dfaa102f317526648ccb956ea16e6d",
+      "bytes": 26688,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/C4Gram.lean",
+      "sha256": "20796b07af81e67f1c7a6ea9f41752179bc9962ddeebc89219e8e29df81e9c26",
+      "bytes": 12909,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/DeterministicSelection.lean",
+      "sha256": "ea9428e35a28ef5305f75f0083ec0973c8a893d790f0c5bfc20dfae10f9e8745",
+      "bytes": 2229,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "sha256": "40ccc0444fe75f787a5ecac0795317325e2a1924f2a73647ba77b1d0c72f8a54",
+      "bytes": 15517,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/GemAlgebra.lean",
+      "sha256": "7b235463bd7b518fc5d7baf4918006f2f8498a7187d96301371d8000478e288e",
+      "bytes": 3819,
+      "identical": true
+    },
+    {
+      "source": "lean/UnifiedPSD/GramSplit.lean",
+      "sha256": "887f2443ac83aad9095ceac8596d7b0b162fa13003abfef75b9f0298aa2d1cbc",
+      "bytes": 7006,
+      "identical": true
+    },
+    {
+      "source": "lean/GemPolynomial.lean",
+      "sha256": "f2036300f80c1ae419b843b538203d8968c6e6e1df5035eb609cf8d3cac90c56",
+      "bytes": 5005,
+      "identical": true
+    },
+    {
+      "source": "lean/GemPositiveRoot.lean",
+      "sha256": "54b06eff6ac6eecedf183fe7a4663a10f7616680fdf0a7beab18afb8be89607f",
+      "bytes": 5399,
+      "identical": true
+    },
+    {
+      "source": "lean/HouseScalar.lean",
+      "sha256": "4a3eae25c06deb31f6bd4887299604ee36c8c61baf8366765fd26f598005bbbb",
+      "bytes": 13160,
+      "identical": true
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4868,
+      "sha256": "ea0553d5ff348e1b2df75c4deba5a76163a91a70818f438dde3f1e18bd4ee68b"
+    },
+    {
+      "path": "cache-modules.json",
+      "bytes": 1211,
+      "sha256": "ea387f9e14d718c1a05a83e4db3c763a2b2ee037a7e71c9a1a62e60b8be665f2"
+    },
+    {
+      "path": "declaration-manifest.json",
+      "bytes": 73154,
+      "sha256": "717c6ed47ceddf221659eaaba1f3ec816b5b40e142145c135456193612db8332"
+    },
+    {
+      "path": "lean/AllocationPrinciple.lean",
+      "bytes": 6776,
+      "sha256": "2d9cf16b1674724acdbea7d51bccded7c83e09d633b6fea834a64438a590eb29"
+    },
+    {
+      "path": "lean/C5FourEdge.lean",
+      "bytes": 1526,
+      "sha256": "481fc849a397db0e3a8c11311378aca33d9421344a258406339dca34bf750211"
+    },
+    {
+      "path": "lean/C5FullSupport.lean",
+      "bytes": 1572,
+      "sha256": "ab5eb467668816285a62478f465796392ffe50d6864e5bb6329b4dae14563211"
+    },
+    {
+      "path": "lean/GemPolynomial.lean",
+      "bytes": 5005,
+      "sha256": "f2036300f80c1ae419b843b538203d8968c6e6e1df5035eb609cf8d3cac90c56"
+    },
+    {
+      "path": "lean/GemPositiveRoot.lean",
+      "bytes": 5399,
+      "sha256": "54b06eff6ac6eecedf183fe7a4663a10f7616680fdf0a7beab18afb8be89607f"
+    },
+    {
+      "path": "lean/GraphAllocation.lean",
+      "bytes": 7091,
+      "sha256": "cf18771360645a39c7025a1b6f4b5f9f8382140c9834bd02204fe37e8e553be8"
+    },
+    {
+      "path": "lean/HouseCertificate.lean",
+      "bytes": 5545,
+      "sha256": "a421d56119c889973c71b559e9c0048b32194d5b4a2b6d01fe5735a149dbe952"
+    },
+    {
+      "path": "lean/HouseScalar.lean",
+      "bytes": 13160,
+      "sha256": "4a3eae25c06deb31f6bd4887299604ee36c8c61baf8366765fd26f598005bbbb"
+    },
+    {
+      "path": "lean/HouseWeightedSos.lean",
+      "bytes": 1333,
+      "sha256": "bd44ab57c0b82fdaceb2102aca3102c5ed5da4f3bd76e1316683fa4b7a86c579"
+    },
+    {
+      "path": "lean/ReleaseAudit.lean",
+      "bytes": 16004,
+      "sha256": "04a57229c57b12baed99165eb1eafc84d5d2b22b80a163ff5ad3d0d58fc81e63"
+    },
+    {
+      "path": "lean/RetentionCertificates.lean",
+      "bytes": 7606,
+      "sha256": "fc763ea1c8cd487ea99f508f8199f5661c5d3c4cfc283327e6267eae13caafff"
+    },
+    {
+      "path": "lean/UnifiedPSD/BlockComposition.lean",
+      "bytes": 14649,
+      "sha256": "53905975428c500a1378a2cc0ccfdbd68824188e509edf8bee38b4f8ebb0bc18"
+    },
+    {
+      "path": "lean/UnifiedPSD/BookPoisson.lean",
+      "bytes": 7544,
+      "sha256": "5bdd7afb889281388fbc7df364fe215cc64be0acd74bb7bfe4d44c6f67b2564a"
+    },
+    {
+      "path": "lean/UnifiedPSD/C4Gram.lean",
+      "bytes": 12909,
+      "sha256": "20796b07af81e67f1c7a6ea9f41752179bc9962ddeebc89219e8e29df81e9c26"
+    },
+    {
+      "path": "lean/UnifiedPSD/DeterministicSelection.lean",
+      "bytes": 2229,
+      "sha256": "ea9428e35a28ef5305f75f0083ec0973c8a893d790f0c5bfc20dfae10f9e8745"
+    },
+    {
+      "path": "lean/UnifiedPSD/GemAlgebra.lean",
+      "bytes": 3819,
+      "sha256": "7b235463bd7b518fc5d7baf4918006f2f8498a7187d96301371d8000478e288e"
+    },
+    {
+      "path": "lean/UnifiedPSD/GramSplit.lean",
+      "bytes": 7006,
+      "sha256": "887f2443ac83aad9095ceac8596d7b0b162fa13003abfef75b9f0298aa2d1cbc"
+    },
+    {
+      "path": "lean/UnifiedPSD/MatchingGenerating.lean",
+      "bytes": 26688,
+      "sha256": "33dbdedaf577b4f30d9735ec1e2e4f54a2dfaa102f317526648ccb956ea16e6d"
+    },
+    {
+      "path": "lean/UnifiedPSD/PoissonRankTwo.lean",
+      "bytes": 15517,
+      "sha256": "40ccc0444fe75f787a5ecac0795317325e2a1924f2a73647ba77b1d0c72f8a54"
+    },
+    {
+      "path": "lean/UnifiedPSD.lean",
+      "bytes": 485,
+      "sha256": "426a7c6cb47d52e3b83aeecd12f8c32efd412e70381dab122db5e1627a38d5c8"
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "bytes": 3166,
+      "sha256": "a5387c0963a5a522ac515fd1963b72123f8afbe8f8e218605f5db6f52bf82f69"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "bytes": 556,
+      "sha256": "612ed34e0f16633e04cfddbda908d7653651f2360beff8f1b3252564d8d8042d"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 29,
+      "sha256": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47"
+    },
+    {
+      "path": "rebuild_formal.py",
+      "bytes": 6401,
+      "sha256": "54554d74f0129a3ea8f9bb7f72b28f02cb8bc14f73523bd513e4b067149fda06"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "review_kind": "written mathematical proof review plus exact rational arithmetic replay",
+  "baseline_commit": "f0902fa31f29138f1a987f6a084b5801ded8ec7d",
+  "audited_sections": [
+    {
+      "name": "Theorem4.7",
+      "identical_to_baseline": true,
+      "sha256": "a15722d30f3b7ffff115e5d42724cd58d08f9c0d24d5a5cfd5fde9e844795088"
+    },
+    {
+      "name": "Proposition5.2",
+      "identical_to_baseline": true,
+      "sha256": "69428d10e26de1638f4f3ae7f777e11ce9f52b25402f72d4eaf4dbb038bc67e7"
+    },
+    {
+      "name": "Corollaries5.4-5.5",
+      "identical_to_baseline": true,
+      "sha256": "8bcedd21980e33a4a4d8c92287d805eb6ad0bc18c4da70c297b3c9cb9c10ad69"
+    },
+    {
+      "name": "AppendixB",
+      "identical_to_baseline": true,
+      "sha256": "0e0b2c5183ed4aef09671f8a0829aca3b0f9327165c54a5bff4d1b1a8e7b4660"
+    }
+  ],
+  "primary_dependency": {
+    "repository": "jtraverso/poisson-matchings",
+    "ref": "v1.0",
+    "path": "preprints/POISSON/01_manuscript/poisson-matchings-en.md",
+    "blob_sha1": "cc6cb1490a62203372b944968b887d75dd522d00",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/v1.0/preprints/POISSON/01_manuscript/poisson-matchings-en.md",
+    "checked_results": [
+      "Theorem 2.2",
+      "Corollary 2.3 and its proof",
+      "Theorem 3.1",
+      "Theorem 3.2"
+    ],
+    "private_repository_required": false
+  },
+  "all_reviewed_results_fully_formalized_in_lean": false,
+  "random_or_numeric_search_used_as_proof": false
+}

@@ -1,0 +1,512 @@
+{
+  "baseline_commit": "f0902fa31f29138f1a987f6a084b5801ded8ec7d",
+  "baseline_project_tree": "50ba9d92b8aacce1fbbcda051c109447854795ff",
+  "remote_tree_truncated": false,
+  "files": [
+    {
+      "path": "03_reproducibility/certo/ALGEBRA-BOUNDARY-CHECKS.json",
+      "bytes": 634,
+      "git_blob_sha1": "a7c8cebbb307af08c26bf25d0f48d753e480caaf"
+    },
+    {
+      "path": "03_reproducibility/certo/BILINGUAL-DELTA.json",
+      "bytes": 282,
+      "git_blob_sha1": "f593c369261f6d9ac33722705e863c7bd4f9b592"
+    },
+    {
+      "path": "03_reproducibility/certo/CERTO-RECEIPT.json",
+      "bytes": 16346,
+      "git_blob_sha1": "0b157bf9956bab6b40abaf26cd6b102111a50315"
+    },
+    {
+      "path": "03_reproducibility/certo/MATHEMATICAL-REVIEW.md",
+      "bytes": 4372,
+      "git_blob_sha1": "390cba5a21db795ee53a61cf8f2dbc66aa1adc76"
+    },
+    {
+      "path": "03_reproducibility/certo/README.md",
+      "bytes": 5155,
+      "git_blob_sha1": "c09a9b5472f2f429ca4a22f60d70f76e40066ddb"
+    },
+    {
+      "path": "03_reproducibility/certo/SHA256SUMS.txt",
+      "bytes": 6161,
+      "git_blob_sha1": "5b8e603bcf7f1b9cdf56279b20b687a9ca125643"
+    },
+    {
+      "path": "03_reproducibility/certo/attempts/c5_corner_margin_direct_region.log",
+      "bytes": 160,
+      "git_blob_sha1": "c125c5602b406fda51e6daaba51225e237f992cc"
+    },
+    {
+      "path": "03_reproducibility/certo/attempts/c5_corner_margin_direct_region.py",
+      "bytes": 334,
+      "git_blob_sha1": "53806798d15c22b07c66182b69cee7f0290c78a9"
+    },
+    {
+      "path": "03_reproducibility/certo/attempts/initial-certo-receipt.json",
+      "bytes": 12055,
+      "git_blob_sha1": "46a0ffbc98abaf35f06a1df1e2ff755dbb7b1144"
+    },
+    {
+      "path": "03_reproducibility/certo/certo-version.txt",
+      "bytes": 83,
+      "git_blob_sha1": "020326b66f0c9341a252fe92306286a3039715f6"
+    },
+    {
+      "path": "03_reproducibility/certo/check_algebra_and_boundaries.py",
+      "bytes": 1963,
+      "git_blob_sha1": "c7996236ef6771fd5374e84d3ab1095d47c74365"
+    },
+    {
+      "path": "03_reproducibility/certo/house-c3-sos-en.md",
+      "bytes": 1959,
+      "git_blob_sha1": "92d4e563c371614293b81484d90a0d7254d4fba7"
+    },
+    {
+      "path": "03_reproducibility/certo/house-c3-sos-es.md",
+      "bytes": 2067,
+      "git_blob_sha1": "daef2cd89536da6e4add55849774bc7ba5f8aaeb"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/C5FourEdge.export.log",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/C5FourEdge.lean",
+      "bytes": 1526,
+      "git_blob_sha1": "af1add39238087f50816f992eee1287466c2f8b2"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/C5FourEdge.manifest.json",
+      "bytes": 923,
+      "git_blob_sha1": "a1bbead79b1d557b97c26df1c1d889c37b659ddb"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/C5FullSupport.export.log",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/C5FullSupport.lean",
+      "bytes": 1572,
+      "git_blob_sha1": "e200b77420aee532aa89d41598e44b736cc80163"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/C5FullSupport.manifest.json",
+      "bytes": 932,
+      "git_blob_sha1": "306fa5aec7e6faef098b4ae1e18815a0c7ed07db"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/EXPORT-RECEIPT.json",
+      "bytes": 2415,
+      "git_blob_sha1": "8c116329bee08441bb57c8f5f4f3811a84f40fd8"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/HouseWeightedSos.export.log",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/HouseWeightedSos.lean",
+      "bytes": 1333,
+      "git_blob_sha1": "0b6a8ac9fa321a98a4b0279dcdebdc71482f3e67"
+    },
+    {
+      "path": "03_reproducibility/certo/lean-export/HouseWeightedSos.manifest.json",
+      "bytes": 941,
+      "git_blob_sha1": "d084931803a22a0a9a244e358419b31550992d2c"
+    },
+    {
+      "path": "03_reproducibility/certo/pentagon-d2-en.md",
+      "bytes": 2799,
+      "git_blob_sha1": "d7b6308c06456f9336fbf2a9bb5e7d46d6612f18"
+    },
+    {
+      "path": "03_reproducibility/certo/pentagon-d2-es.md",
+      "bytes": 3060,
+      "git_blob_sha1": "7e9c1cd67cea9eb9eb23c0fff7820a6d0b93dd12"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_corner_margin.generation.log",
+      "bytes": 224,
+      "git_blob_sha1": "a259da9fcf701c00086d2f023abfa7ed75ff5550"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_corner_margin.json",
+      "bytes": 1082,
+      "git_blob_sha1": "132a83eaeacea01dd0f26657c00271eb24e42121"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_corner_margin.verify.log",
+      "bytes": 226,
+      "git_blob_sha1": "8768548c93ac6e06a32408becd50ec484cd8eaa2"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_identity.generation.log",
+      "bytes": 328,
+      "git_blob_sha1": "dba50d98c5e16a9a19180ce714e671210660a286"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_identity.json",
+      "bytes": 3294,
+      "git_blob_sha1": "0418bea58b6cf58a456b2bfa74e3f97cfa681cb6"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_identity.verify.log",
+      "bytes": 194,
+      "git_blob_sha1": "e4b2edcf7fb339079b593a2db0e4949159f8eeac"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_numerator.generation.log",
+      "bytes": 513,
+      "git_blob_sha1": "77feb7b0b1ee0a8e1116e8369f25d0fcc01f84ef"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_numerator.json",
+      "bytes": 2248,
+      "git_blob_sha1": "b1cce91f9c9f782f96d3289d3baff503d39fdad7"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_four_edge_numerator.verify.log",
+      "bytes": 454,
+      "git_blob_sha1": "39cad2c664687f0bedee20b2137afcc6216486a2"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_half_box.generation.log",
+      "bytes": 299,
+      "git_blob_sha1": "f758bc6a57c5af4dff4272e2095336abd1197cb2"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_half_box.json",
+      "bytes": 1429,
+      "git_blob_sha1": "25d1f2072ef9b2e7cb0df3ea1b6cbf06e3d111e0"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_half_box.verify.log",
+      "bytes": 301,
+      "git_blob_sha1": "48afa2c276ce3d5ec8d6c25ce6658c70d252752a"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_identity.generation.log",
+      "bytes": 262,
+      "git_blob_sha1": "ee0936e84037663aea22e54a6cfe59237eff398b"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_identity.json",
+      "bytes": 2412,
+      "git_blob_sha1": "ff68abd9187caca0f3ec9d714ea3dfd3fe4f7aed"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_identity.verify.log",
+      "bytes": 197,
+      "git_blob_sha1": "85dd5a420c1a4d53cc3752eaa0e498ceec5eb91d"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_sos_core.generation.log",
+      "bytes": 186,
+      "git_blob_sha1": "8599fecf254a8c8aee5dc0df32fe3f3cc83ff830"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_sos_core.json",
+      "bytes": 2132,
+      "git_blob_sha1": "ece4578944e09257863874a090480aae6ce0b6ea"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/c5_full_support_sos_core.verify.log",
+      "bytes": 181,
+      "git_blob_sha1": "b25768e3f3f5dc5a2ee59e2517da266ecd559fda"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/house_weighted_sos_identity.generation.log",
+      "bytes": 265,
+      "git_blob_sha1": "5b928dc6889995c13df39f66c18ade466bcc0ee3"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/house_weighted_sos_identity.json",
+      "bytes": 1547,
+      "git_blob_sha1": "4a22152ce9bdfc683c82ba430a2a1a2e097ce841"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/house_weighted_sos_identity.verify.log",
+      "bytes": 200,
+      "git_blob_sha1": "9072600e43c839c29dfb79e15fa4146ed7cad70c"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/k2m_three_column_corner.generation.log",
+      "bytes": 391,
+      "git_blob_sha1": "b8df55aa8e5ac69b7ce37a987811e7b00027c848"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/k2m_three_column_corner.json",
+      "bytes": 1867,
+      "git_blob_sha1": "d6189198c8788880d0a659ceda49150952826baa"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/k2m_three_column_corner.verify.log",
+      "bytes": 332,
+      "git_blob_sha1": "f75902775f0a43887ae7ce12816165cedcd426f3"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/weighted_sos_core.generation.log",
+      "bytes": 179,
+      "git_blob_sha1": "1f11423f23e42a3095ed04ec091a39422ec71b29"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/weighted_sos_core.json",
+      "bytes": 1264,
+      "git_blob_sha1": "3b0779005c1ccec95e8171e01f6765e6b91baae6"
+    },
+    {
+      "path": "03_reproducibility/certo/proofs/weighted_sos_core.verify.log",
+      "bytes": 174,
+      "git_blob_sha1": "4aaa22d34c3b3fe644aca51cd66a6d181898c3e3"
+    },
+    {
+      "path": "03_reproducibility/certo/run_certo.py",
+      "bytes": 3048,
+      "git_blob_sha1": "6fedbebafe56601be02eafdf3238c7f293f69ea6"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/c5_four_edge_corner_margin.py",
+      "bytes": 511,
+      "git_blob_sha1": "52f7b08a101444a0949fa9e7e5e6f86515d3fc60"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/c5_four_edge_identity.py",
+      "bytes": 490,
+      "git_blob_sha1": "100cf9265acb785263fd02d7797ac8d072d964c8"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/c5_four_edge_numerator.py",
+      "bytes": 558,
+      "git_blob_sha1": "ea3821fe982781c0ecc6b0b32508c27c40a0b480"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/c5_full_support_half_box.py",
+      "bytes": 427,
+      "git_blob_sha1": "04e980c613f80f9d5156cef3dcb28ff09f458184"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/c5_full_support_identity.py",
+      "bytes": 606,
+      "git_blob_sha1": "e1180c24c15d9a70a659465b2d927a949282279b"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/c5_full_support_sos_core.py",
+      "bytes": 321,
+      "git_blob_sha1": "028c7cfa85024474423a9fc362da17a1f37f9520"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/house_weighted_sos_identity.py",
+      "bytes": 513,
+      "git_blob_sha1": "0cd616888642d1989aee7f63f5a8e95ba3edfc40"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/k2m_three_column_corner.py",
+      "bytes": 498,
+      "git_blob_sha1": "d2fca7c09a425900976abb9275833d1b10b4ca53"
+    },
+    {
+      "path": "03_reproducibility/certo/specs/weighted_sos_core.py",
+      "bytes": 327,
+      "git_blob_sha1": "f23a683cdf6db459dd35efcf924da85631b331a1"
+    },
+    {
+      "path": "03_reproducibility/verify_certo.py",
+      "bytes": 1513,
+      "git_blob_sha1": "9bb6f8f752a532886c1659a83586cfd9167a34d6"
+    },
+    {
+      "path": "05_formalization/psd-iv-formal-preprint-1.0.zip",
+      "bytes": 73958,
+      "git_blob_sha1": "36253fae8fc90a94cd4c05dc6ea8e5efda95c175"
+    },
+    {
+      "path": "05_formalization/source/README.md",
+      "bytes": 4868,
+      "git_blob_sha1": "84dd3f999611115d57c209fb9dad5ee50c2a7560"
+    },
+    {
+      "path": "05_formalization/source/SOURCE-MANIFEST.json",
+      "bytes": 6654,
+      "git_blob_sha1": "a0e3f6db5777c9aa8b4b808e66791cf61f193c4d"
+    },
+    {
+      "path": "05_formalization/source/build-receipt.json",
+      "bytes": 5934,
+      "git_blob_sha1": "4349a39ee2d0574501a676a27132968101331d3d"
+    },
+    {
+      "path": "05_formalization/source/cache-modules.json",
+      "bytes": 1211,
+      "git_blob_sha1": "c1a3855baabd2df9c13e470a1e1b26f368132bc0"
+    },
+    {
+      "path": "05_formalization/source/declaration-manifest.json",
+      "bytes": 73154,
+      "git_blob_sha1": "ac33048601352560e519ef0bb0a039cb3d51e55f"
+    },
+    {
+      "path": "05_formalization/source/lean/AllocationPrinciple.lean",
+      "bytes": 6776,
+      "git_blob_sha1": "29e7628653eda9cb63f836d3b2fdbd9f83529318"
+    },
+    {
+      "path": "05_formalization/source/lean/C5FourEdge.lean",
+      "bytes": 1526,
+      "git_blob_sha1": "af1add39238087f50816f992eee1287466c2f8b2"
+    },
+    {
+      "path": "05_formalization/source/lean/C5FullSupport.lean",
+      "bytes": 1572,
+      "git_blob_sha1": "e200b77420aee532aa89d41598e44b736cc80163"
+    },
+    {
+      "path": "05_formalization/source/lean/GemPolynomial.lean",
+      "bytes": 5005,
+      "git_blob_sha1": "a57fdd63f1fe259540f20c3557c6b30e04241785"
+    },
+    {
+      "path": "05_formalization/source/lean/GemPositiveRoot.lean",
+      "bytes": 5399,
+      "git_blob_sha1": "e0afd3d8f851cc4be251216a964bdb6682294f8d"
+    },
+    {
+      "path": "05_formalization/source/lean/GraphAllocation.lean",
+      "bytes": 7091,
+      "git_blob_sha1": "c72294e791f0d21e18969006e73446ba8d78b030"
+    },
+    {
+      "path": "05_formalization/source/lean/HouseCertificate.lean",
+      "bytes": 5545,
+      "git_blob_sha1": "9c7ea662e74cfc67edee5e4c255b77b3fd13815f"
+    },
+    {
+      "path": "05_formalization/source/lean/HouseScalar.lean",
+      "bytes": 13160,
+      "git_blob_sha1": "dbb8f22a04f0e797dac0affb7f181ba055f403a6"
+    },
+    {
+      "path": "05_formalization/source/lean/HouseWeightedSos.lean",
+      "bytes": 1333,
+      "git_blob_sha1": "0b6a8ac9fa321a98a4b0279dcdebdc71482f3e67"
+    },
+    {
+      "path": "05_formalization/source/lean/ReleaseAudit.lean",
+      "bytes": 16004,
+      "git_blob_sha1": "b5d812227eaf52641bd1383bbbf4dc6d8cb84d90"
+    },
+    {
+      "path": "05_formalization/source/lean/RetentionCertificates.lean",
+      "bytes": 7606,
+      "git_blob_sha1": "7ee7392f6954b41ee982ddc854c86d87702cd13a"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD.lean",
+      "bytes": 485,
+      "git_blob_sha1": "ac5dddd9bbd68d5b82dff86dd071632b9c6bdd31"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/BlockComposition.lean",
+      "bytes": 14649,
+      "git_blob_sha1": "d869f8ec20c2e2ec4a8df4d7fe5b2c4b404e4953"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/BookPoisson.lean",
+      "bytes": 7544,
+      "git_blob_sha1": "ab6343182e5d13364fc8e7d6d972841aff513b57"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/C4Gram.lean",
+      "bytes": 12909,
+      "git_blob_sha1": "ffc59baa066c237f3de1e67fce7dbb77a0e45404"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/DeterministicSelection.lean",
+      "bytes": 2229,
+      "git_blob_sha1": "575a182d256439dce7ff7480b179cac8a4ba170b"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/GemAlgebra.lean",
+      "bytes": 3819,
+      "git_blob_sha1": "0ce0bcf5f50a1457357a5aa3c3ff64edb08131be"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/GramSplit.lean",
+      "bytes": 7006,
+      "git_blob_sha1": "5e529ed06423472eb3dfbd406f340ce35a96e49e"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/MatchingGenerating.lean",
+      "bytes": 26688,
+      "git_blob_sha1": "426b449950e2697200ace2fe32a21d3c78f545be"
+    },
+    {
+      "path": "05_formalization/source/lean/UnifiedPSD/PoissonRankTwo.lean",
+      "bytes": 15517,
+      "git_blob_sha1": "f1e10eb694e5e1faa76befb57c1a82ab91848cd0"
+    },
+    {
+      "path": "05_formalization/source/lean/lake-manifest.json",
+      "bytes": 3166,
+      "git_blob_sha1": "1e554f27d7b7082dac447cc7df86839303b318cb"
+    },
+    {
+      "path": "05_formalization/source/lean/lakefile.toml",
+      "bytes": 556,
+      "git_blob_sha1": "97d7c571a8ef5cb022fd16477af0cf248dbc7b80"
+    },
+    {
+      "path": "05_formalization/source/lean/lean-toolchain",
+      "bytes": 29,
+      "git_blob_sha1": "f0e00b3338bac0d6f050d9a64e277314a9f7830f"
+    },
+    {
+      "path": "05_formalization/source/logs/axiom-audit.log",
+      "bytes": 27583,
+      "git_blob_sha1": "275d33eef341c444dc6c5481e928497c47edffca"
+    },
+    {
+      "path": "05_formalization/source/logs/axioms-by-declaration.json",
+      "bytes": 29131,
+      "git_blob_sha1": "c084683f6c31a9757585512755fae0da4f17321f"
+    },
+    {
+      "path": "05_formalization/source/logs/build.log",
+      "bytes": 45580,
+      "git_blob_sha1": "05da51128daa47e8003dd4216e477cff28e107f8"
+    },
+    {
+      "path": "05_formalization/source/logs/certo-C5FourEdge-build.log",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "05_formalization/source/logs/certo-C5FullSupport-build.log",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "05_formalization/source/logs/certo-HouseWeightedSos-build.log",
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "05_formalization/source/logs/lean-version.log",
+      "bytes": 110,
+      "git_blob_sha1": "3732c99fc3e45f1e8a5a3bf801e1e7089e4a2da7"
+    },
+    {
+      "path": "05_formalization/source/logs/portable-verification-receipt.json",
+      "bytes": 2633,
+      "git_blob_sha1": "bbf00caf23d399501d3a5008adfbfa5395c3f2b0"
+    },
+    {
+      "path": "05_formalization/source/rebuild_formal.py",
+      "bytes": 6401,
+      "git_blob_sha1": "a81d70dc86015d37bf3617eea51125dee73beb81"
+    }
+  ]
+}

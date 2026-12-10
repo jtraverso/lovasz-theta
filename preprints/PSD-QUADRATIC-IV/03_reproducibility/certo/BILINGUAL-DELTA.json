@@ -1,0 +1,16 @@
+{
+  "house-c3-sos": {
+    "en_math": 37,
+    "es_math": 37,
+    "identical_math": true,
+    "en_paragraphs": 16,
+    "es_paragraphs": 16
+  },
+  "pentagon-d2": {
+    "en_math": 41,
+    "es_math": 41,
+    "identical_math": true,
+    "en_paragraphs": 16,
+    "es_paragraphs": 16
+  }
+}

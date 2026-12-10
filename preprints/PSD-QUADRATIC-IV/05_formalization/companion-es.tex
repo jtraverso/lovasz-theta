@@ -1,0 +1,303 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+\documentclass[spanish,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[spanish,provide=*]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\AtBeginDocument{\let\setminus\smallsetminus}
+\usepackage{enumitem}
+\usepackage{needspace}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=0.23em,parsep=0pt}
+\newcommand{\passthrough}[1]{#1}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpost}{0.3\baselineskip}
+\renewcommand{\arraystretch}{1.08}
+\raggedbottom
+\widowpenalty=7000 \clubpenalty=7000
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini}}
+
+\setlength{\parskip}{4pt plus 1pt}
+
+\AddToHook{shipout/firstpage}{\special{pdf:trailerid [ <c2fa43ec379d93b50180c439bf11b409> <c2fa43ec379d93b50180c439bf11b409> ]}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Companion formal del Paper IV\par}
+\vspace{2mm}
+
+\end{center}
+
+\subsection{Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson}\label{asignaciuxf3n-por-bloques-para-imuxe1genes-semidefinidas-dispersas-optimizaciuxf3n-racional-y-leyes-de-matchings-de-poisson}
+
+\textbf{Juan Pablo Traverso Gianini}\\
+Investigador independiente, Santiago, Chile\\
+\href{mailto:jtraverso@gmail.com}{\nolinkurl{jtraverso@gmail.com}} · \href{https://orcid.org/0009-0003-6068-4096}{ORCID: 0009-0003-6068-4096}\\
+Preprint 1.0 · 10 de diciembre de 2026\\
+\href{https://doi.org/10.5281/zenodo.25058093}{DOI: 10.5281/zenodo.25058093} · \href{https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV}{Repositorio}
+
+\textbf{Clasificación MSC 2020.} Primarias 05C50, 90C22; secundarias 05C70, 60C05, 68V20.
+
+\textbf{Palabras clave.} Matrices semidefinidas positivas dispersas; descomposición por bloques; optimización racional; leyes de matchings; cotas de Poisson; verificación formal.
+
+\subsection{1. Un principio común de asignación}\label{un-principio-comuxfan-de-asignaciuxf3n}
+
+El desarrollo formal construye una asignación finita y demuestra sus dos usos: seleccionar una matriz de correlación soportada para un objetivo cuadrático con signo y componer leyes de matching con marginales exactas y una cota de producto de Poisson. Sus datos son una familia finita de matrices o leyes locales y un presupuesto en cada vértice. La descomposición recursiva que proporciona estos datos a partir de un grafo arbitrario conserva su prueba en el manuscrito.
+
+Sea \(G\) un grafo simple finito sobre \(V\), y sean \(R^b\in\mathcal R(G)\) matrices de correlación soportadas dadas sobre el conjunto común de vértices, indexadas por un conjunto finito \(\mathcal I\): son semidefinidas positivas, tienen diagonal uno y se anulan en las no aristas. Para números no negativos \(\alpha_{vb}\) que satisfacen \(\sum_b\alpha_{vb}\le1\), se eligen las etiquetas \(C_v\) independientemente, con
+
+\[
+\Pr(C_v=b)=\alpha_{vb},\qquad
+\Pr(C_v=\varnothing)=1-\sum_b\alpha_{vb}.
+\]
+
+\Needspace{6\baselineskip}
+Escribamos \(D_b(C)=\operatorname{diag}(\mathbf1_{C_v=b})\) y \(D_\varnothing(C)=\operatorname{diag}(\mathbf1_{C_v=\varnothing})\). Cada asignación produce una matriz de correlación soportada concreta
+
+\[
+\widehat R^{\,C}=D_\varnothing(C)+\sum_b D_b(C)R^bD_b(C)\in\mathcal R(G).
+\]
+
+\Needspace{6\baselineskip}
+La semidefinitud positiva se obtiene al aplicar las máscaras diagonales; las etiquetas disjuntas dan diagonal uno y preservan los ceros prescritos. Para \(u,v\) distintos, la fuente deduce la esperanza exacta
+
+\[
+\mathbb E\bigl(\widehat R^{\,C}_{uv}\bigr)^2
+=\sum_b\alpha_{ub}\alpha_{vb}(R^b_{uv})^2.
+\]
+
+Por consiguiente, para cualquier vector real de pesos sobre las aristas, alguna asignación tiene objetivo al menos igual al objetivo de este baricentro. Los pesos pueden tener cualquier signo.
+
+Las mismas etiquetas componen leyes finitas de matching de Poisson dadas, con marginales locales \(m^b_e\). Se muestrean las leyes locales de forma independiente y se conserva una arista de la pieza \(b\) precisamente cuando ambos extremos eligieron \(b\). Cada resultado es un matching, su marginal es
+
+\[
+\mu_{uv}=\sum_b\alpha_{ub}\alpha_{vb}m^b_{uv},
+\]
+
+\Needspace{6\baselineskip}
+y su ley satisface
+
+\[
+\mathbb E\prod_e(1+a_e\mathbf1_{e\in M})
+\le\exp\left(\sum_e a_e\mu_e\right)\qquad(a_e\ge0).
+\]
+
+Los pesos de probabilidad finitos, la normalización, las marginales, el soporte y la desigualdad de producto se construyen en Lean. Para leyes locales con \(m^b_e=\rho_b(R^b_e)^2\), el resultado conjunto para matrices y leyes es \texttt{Graph\allowbreak{}Allocation.\allowbreak{}supported\_\allowbreak{}common\_\allowbreak{}budget\_\allowbreak{}principle}; las declaraciones separadas son \texttt{Graph\allowbreak{}Allocation.\allowbreak{}allocated\allowbreak{}Matrix\_\allowbreak{}supported}, \texttt{Graph\allowbreak{}Allocation.\allowbreak{}allocated\allowbreak{}Matrix\_\allowbreak{}barycenter}, \texttt{Graph\allowbreak{}Allocation.\allowbreak{}exists\_\allowbreak{}supported\_\allowbreak{}signed\_\allowbreak{}selection} y \texttt{Allocation\allowbreak{}Principle.\allowbreak{}allocated\allowbreak{}Poisson\allowbreak{}Law}. Los nombres de declaraciones de este companion llevan el prefijo \texttt{Unified\allowbreak{}PSD.\allowbreak{}}, salvo las exportaciones generadas por Certo.
+
+\Needspace{6\baselineskip}
+La aritmética de presupuestos también permite exponentes distintos en piezas distintas. Si \(d_{vb}\ge0\), \(\sum_b d_{vb}\le1\) y \(r_b\ge2\), entonces
+
+\[
+\alpha_{vb}=d_{vb}^{\,r_b/2}\ge0,
+\qquad \sum_b\alpha_{vb}\le1.
+\]
+
+Esto es \texttt{Allocation\allowbreak{}Principle.\allowbreak{}heterogeneous\_\allowbreak{}rpow\_\allowbreak{}budget}. El teorema escalar de presupuestos y la construcción con matrices dadas no suponen las identidades de localidad sobre grafos que ayudan a demostrar.
+
+\subsection{2. Construcciones locales de Gram y matching}\label{construcciones-locales-de-gram-y-matching}
+
+Los módulos originales proporcionan las siguientes componentes, todas recompiladas con esta edición. Sus fuentes matemáticas permanecen intactas.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Componente
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Declaración representativa
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Descomposición de Gram unitaria en un vértice de corte & \texttt{Gram\allowbreak{}Split.\allowbreak{}exists\_\allowbreak{}unit\_\allowbreak{}gram\_\allowbreak{}cut\_\allowbreak{}split} \\
+Selección a partir de un baricentro finito & \texttt{Deterministic\allowbreak{}Selection.\allowbreak{}exists\_\allowbreak{}linear\_\allowbreak{}objective\_\allowbreak{}ge\_\allowbreak{}barycenter} \\
+Composición finita de Poisson y soporte de matching & \texttt{Matching\allowbreak{}Generating.\allowbreak{}glue\allowbreak{}Finite\allowbreak{}Poisson\allowbreak{}Law}; \texttt{Matching\allowbreak{}Generating.\allowbreak{}glued\allowbreak{}State\_\allowbreak{}matching} \\
+Equivalencia de capacidades de pares en el cuadrado & \texttt{Poisson\allowbreak{}Rank\allowbreak{}Two.\allowbreak{}c4\_\allowbreak{}poisson\_\allowbreak{}iff\_\allowbreak{}capacity} \\
+Ley del cuadrado con factor \(7/8\) y testigo de Gram óptimo & \texttt{C4Gram.\allowbreak{}c4\_\allowbreak{}gram\_\allowbreak{}seven\_\allowbreak{}eighths\_\allowbreak{}poisson}; \texttt{C4Gram.\allowbreak{}c4\_\allowbreak{}sharp\_\allowbreak{}gram\_\allowbreak{}witness} \\
+Ley del libro con factor \(1/3\) para \(r\ge2\) real & \texttt{Book\allowbreak{}Poisson.\allowbreak{}book\_\allowbreak{}power\_\allowbreak{}one\_\allowbreak{}third\_\allowbreak{}poisson} \\
+\end{longtable}
+
+Los nuevos módulos de asignación conectan estas construcciones mediante indicadores explícitos de los extremos y la realización matricial de la Sección 1.
+
+\subsection{3. Dos valores escalares irracionales}\label{dos-valores-escalares-irracionales}
+
+\subsubsection{El gem}\label{el-gem}
+
+\Needspace{6\baselineskip}
+Definamos
+
+\[
+P(\lambda)=2\lambda^4+9\lambda^3+6\lambda^2+4\lambda-8,
+\qquad
+H(\lambda)=2+\lambda-\lambda^2+\frac{2\lambda^3}{(\lambda+2)^2}.
+\]
+
+\Needspace{6\baselineskip}
+Existe exactamente una raíz no negativa de \(P\), y toda raíz así satisface
+
+\[
+\frac{13}{20}<\lambda<\frac23,
+\qquad \frac94<H(\lambda)<\frac52,
+\qquad H(\lambda)\notin\mathbb Q.
+\]
+
+\Needspace{6\baselineskip}
+La identidad de eliminación da \(Q(H(\lambda))=0\) para
+
+\[
+Q(v)=4v^4+171v^3-1367v^2+3684v-3436.
+\]
+
+Si una raíz de \(Q\) fuera racional, cuatro veces su valor sería entero, lo que excluye el intervalo indicado. La cota inferior se deduce directamente de la ecuación de \(P\) y del intervalo de la raíz. Las declaraciones principales son \texttt{Gem\allowbreak{}Polynomial.\allowbreak{}gem\_\allowbreak{}polynomial\_\allowbreak{}identity}, \texttt{Gem\allowbreak{}Polynomial.\allowbreak{}gem\allowbreak{}Q\_\allowbreak{}root\_\allowbreak{}irrational}, \texttt{Gem\allowbreak{}Positive\allowbreak{}Root.\allowbreak{}gem\allowbreak{}P\_\allowbreak{}exists\allowbreak{}Unique\_\allowbreak{}nonneg\_\allowbreak{}root}, \texttt{Gem\allowbreak{}Positive\allowbreak{}Root.\allowbreak{}gem\allowbreak{}P\_\allowbreak{}nonneg\_\allowbreak{}root\_\allowbreak{}value\_\allowbreak{}bracket} y \texttt{Gem\allowbreak{}Positive\allowbreak{}Root.\allowbreak{}gem\allowbreak{}H\_\allowbreak{}irrational\_\allowbreak{}of\_\allowbreak{}nonneg\_\allowbreak{}root}.
+
+\subsubsection{La casa}\label{la-casa}
+
+\Needspace{6\baselineskip}
+Pongamos
+
+\[
+h=\sqrt2,\qquad y=\frac{3h-4}{2},\qquad
+t_*=h-1,\qquad V=20-12h.
+\]
+
+\Needspace{6\baselineskip}
+Para \(0\le p,q\le1\) y \(t\in\mathbb R\), escribamos
+
+\[
+D=p+q+pq,\qquad B=\sqrt{pq(1-p)(1-q)},
+\qquad S(t,p,q)=3-pq-Dt^2+2Bt.
+\]
+
+\Needspace{6\baselineskip}
+La nueva prueba usa una sola identidad
+
+\[
+D\bigl(V-S(t,p,q)\bigr)
+=(Dt-B)^2+2q(p-y)^2+2p(q-y)^2.
+\]
+
+Cuando \(D>0\), su lado derecho prueba la cota superior. Cuando \(D=0\), el dominio obliga a \(p=q=0\) y \(S=3<V\). El desarrollo formal demuestra que el máximo se alcanza, su irracionalidad y el caso completo de igualdad escalar:
+
+\[
+S(t,p,q)\le V,\qquad
+S(t,p,q)=V\iff(p,q,t)=(y,y,t_*),
+\qquad V\notin\mathbb Q.
+\]
+
+Estos enunciados son \texttt{House\allowbreak{}Certificate.\allowbreak{}house\_\allowbreak{}global\_\allowbreak{}sos}, \texttt{House\allowbreak{}Certificate.\allowbreak{}house\_\allowbreak{}scalar\_\allowbreak{}maximum\_\allowbreak{}from\_\allowbreak{}sos} y \texttt{House\allowbreak{}Certificate.\allowbreak{}house\_\allowbreak{}scalar\_\allowbreak{}equality\_\allowbreak{}iff}, junto con \texttt{House\allowbreak{}Scalar.\allowbreak{}house\allowbreak{}V\_\allowbreak{}irrational}. El teorema de igualdad se refiere a los tres parámetros escalares.
+
+El módulo intacto \texttt{House\allowbreak{}Scalar} también comprueba el testigo explícito de cinco vectores del manuscrito: las cinco normas unitarias, las cuatro ortogonalidades de no aristas y el valor del objetivo para \(w_{14}=w_{23}=1\), \(w_{34}=0\), \(w_{12}=-1\), \(w_{15}=w_{25}=2\). Las declaraciones son \texttt{house\_\allowbreak{}coordinate\_\allowbreak{}unit\_\allowbreak{}norms}, \texttt{house\_\allowbreak{}coordinate\_\allowbreak{}nonedges} y \texttt{house\_\allowbreak{}coordinate\_\allowbreak{}objective} en ese módulo.
+
+\subsection{4. Certificados del pentágono y de anchura dos}\label{certificados-del-pentuxe1gono-y-de-anchura-dos}
+
+El nuevo módulo \texttt{Retention\allowbreak{}Certificates} demuestra las desigualdades polinómicas finitas usadas en los argumentos del pentágono y de \(K_{2,m}\). Para cuatro coordenadas consecutivas del pentágono \(a,b,c,d\ge0\), pongamos
+
+\[
+\begin{aligned}
+x&=1-b-c,&u&=x-a(1-c),&v&=x-d(1-b),\\
+F_4&=x-a(1-2c)-d(1-2b)+2ad.
+\end{aligned}
+\]
+
+\Needspace{6\baselineskip}
+Bajo \(x,u,v\ge0\), la fuente demuestra \(F_4\ge0\) a partir de
+
+\[
+xF_4=uv+acv+bdu+ad(1-3bc),\qquad
+1-3bc\ge\frac14.
+\]
+
+El caso \(x=0\) se demuestra por separado y está incluido en \texttt{c5\_\allowbreak{}four\_\allowbreak{}edge\_\allowbreak{}nonneg}; ese teorema no supone un denominador positivo.
+
+\Needspace{6\baselineskip}
+Para índices cíclicos módulo cinco y \(m=\sum_i z_i\), la holgura de soporte completo satisface la identidad
+
+\[
+\begin{aligned}
+F_5&=1-m+2\sum_i z_i z_{i+2}\\
+&=(m-1)^2+\sum_i z_i^2
++\sum_i(z_i+z_{i+1})\left(\frac12-z_i-z_{i+1}\right).
+\end{aligned}
+\]
+
+Es no negativa cuando \(z_i\ge0\) y cada suma de coordenadas adyacentes es a lo sumo \(1/2\). Las declaraciones son \texttt{c5\_\allowbreak{}full\_\allowbreak{}support\_\allowbreak{}sos} y \texttt{c5\_\allowbreak{}full\_\allowbreak{}support\_\allowbreak{}nonneg}. Una expansión exacta de Bernstein separada demuestra el enunciado más fuerte sobre la caja, \(F_5\ge0\) siempre que \(0\le z_i\le1/2\), en \texttt{c5\_\allowbreak{}half\_\allowbreak{}cube\_\allowbreak{}nonneg}.
+
+\Needspace{6\baselineskip}
+Para la esquina de tres columnas del argumento de anchura dos, pongamos \(A=a+U\) y \(B=b+V\). La identidad
+
+\[
+1-A-B+2AB-2ab
+=(1-A)(1-B)+(U-a)b+AV
+\]
+
+da una expresión no negativa bajo las condiciones de coordenadas no negativas y presupuestos de fila \(A,B\le1\) y \(U\ge a\). El caso simétrico intercambia las dos filas. Estos enunciados son \texttt{k2m\_\allowbreak{}three\_\allowbreak{}column\_\allowbreak{}identity} y \texttt{k2m\_\allowbreak{}three\_\allowbreak{}column\_\allowbreak{}nonneg}.
+
+\subsection{5. Conexión con los teoremas sobre grafos}\label{conexiuxf3n-con-los-teoremas-sobre-grafos}
+
+El manuscrito proporciona la descomposición PSD recursiva por bloques y la normalización que producen las matrices y los presupuestos locales. A continuación demuestra la localidad de la racionalidad universal y la localidad exacta de la retención de Poisson. Esos enunciados recursivos sobre grafos quedan fuera del desarrollo Lean completado. El algoritmo de optimización racional, el criterio dual general de capacidades de pares, la curva de potencias del cuadrado, la clasificación de casos del pentágono y la esparsificación continua para \(K_{2,m}\) también conservan sus pruebas en el manuscrito. La reducción espectral del gem y el acoplamiento diagonal y la reducción a ramas finitas de la casa identifican los óptimos de los grafos a partir de los certificados escalares anteriores.
+
+Así, el nuevo teorema matricial formaliza la realización de una asignación dada, mientras que los argumentos sobre grafos establecen cuándo esos datos representan el problema original. El resultado de igualdad escalar para la casa no afirma la unicidad de su realización de Gram.
+
+\subsection{Apéndice. Fuentes y reproducción}\label{apuxe9ndice.-fuentes-y-reproducciuxf3n}
+
+El directorio portable \texttt{source/\allowbreak{}} contiene el proyecto Lean completo, incluidos los once módulos matemáticos intactos del snapshot anterior y los nuevos módulos de asignación y certificados. El snapshot se describe en \texttt{source/\allowbreak{}SOURCE-MANIFEST.\allowbreak{}json}; las declaraciones inspeccionadas y la evidencia de compilación se registran en \texttt{source/\allowbreak{}declaration-manifest.\allowbreak{}json} y \texttt{source/\allowbreak{}build-receipt.\allowbreak{}json}. Estos archivos proporcionan los hashes de las fuentes y el alcance exacto de la auditoría sin requerir acceso al repositorio.
+
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Capa de fuentes & Declaraciones con nombre & Teoremas \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Módulos matemáticos anteriores & 220 & 163 \\
+Nuevos módulos de asignación y escalares & 36 & 29 \\
+Identidades generadas por Certo & 3 & 3 \\
+Total & \textbf{259} & \textbf{195} \\
+\end{longtable}
+
+El entorno es Lean \textbf{4.35.0-rc3} con la revisión de Mathlib \texttt{c55e6e78\allowbreak{}6f49471c\allowbreak{}72fbddbe\allowbreak{}c5415808\allowbreak{}896aec1e}. Desde el directorio de este companion, se ejecuta
+
+\begin{verbatim}
+cd source
+python3 rebuild_formal.py --lake /path/to/lake --get-cache
+\end{verbatim}
+
+El script recompila todos los módulos del proyecto y repite la inspección de declaraciones y axiomas transitivos. El proyecto también puede inspeccionarse directamente en \texttt{source/\allowbreak{}lean/\allowbreak{}}. La compilación agregada y la auditoría de declaraciones pasaron. La unión de los cierres transitivos de axiomas contiene exactamente los tres axiomas lógicos estándar \texttt{propext}, \texttt{Classical.\allowbreak{}choice} y \texttt{Quot.\allowbreak{}sound}; las fuentes incluidas no contienen pruebas admitidas ni axiomas matemáticos propios.
+
+Los nueve certificados exactos de Certo y sus nueve repeticiones de verificación exitosas están en \texttt{.\allowbreak{}.\allowbreak{}/\allowbreak{}03\_\allowbreak{}reproducibility/\allowbreak{}certo/\allowbreak{}}. La ejecución usó \textbf{Certo 0.40.0}, commit \textbf{df0ec25}, esquema de certificado \textbf{5}. \texttt{CERTO-RECEIPT.\allowbreak{}json} registra las especificaciones, los comandos, los hashes y los resultados. Con un ejecutable compatible, se reproducen desde ese directorio mediante
+
+\begin{verbatim}
+python3 run_certo.py --certo /path/to/certo
+\end{verbatim}
+
+Las tres identidades de ideales generadas también se incluyen como módulos Lean \texttt{House\allowbreak{}Weighted\allowbreak{}Sos}, \texttt{C5Four\allowbreak{}Edge} y \texttt{C5Full\allowbreak{}Support}. Sus desigualdades legibles y condiciones de dominio se demuestran en \texttt{House\allowbreak{}Certificate} y \texttt{Retention\allowbreak{}Certificates}. Los controles simbólicos complementarios tienen registros separados. Ninguno de estos certificados polinómicos sustituye una reducción sobre grafos.
+
+El snapshot histórico de fuentes del commit \texttt{e021d9a0\allowbreak{}7d887777\allowbreak{}5e5d14f4\allowbreak{}4e0266e5\allowbreak{}78368bad} se conserva como referencia de procedencia. Esta edición proporciona un nuevo snapshot portable y evidencia de compilación nueva. El manuscrito y el companion forman el paquete de Preprint 1.0.
+
+\end{document}

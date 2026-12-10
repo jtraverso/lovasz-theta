@@ -1,0 +1,91 @@
+{
+  "schema": 5,
+  "kind": "polynomial_nonneg",
+  "solver_free": true,
+  "note_key": "cert.note.polynomial_nonneg",
+  "note_args": {},
+  "note": "A polynomial >= 0 on a box, cut by a region: Bernstein coefficients on every leaf of a subdivision, with constant multipliers of the region's conditions -- or the point where it is negative.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-10T09:49:48+00:00",
+    "spec_path": "/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/specs/k2m_three_column_corner.py",
+    "spec_sha256": "bc83b67d5885ddb9471eaed5b9ff3c62a8d93126e918823bf579b20b71512824"
+  },
+  "payload": {
+    "parameters": [
+      "a",
+      "b",
+      "U",
+      "V"
+    ],
+    "poly": {
+      "0 0 0 0": "1",
+      "1 0 0 0": "-1",
+      "0 0 1 0": "-1",
+      "0 1 0 0": "-1",
+      "0 0 0 1": "-1",
+      "1 0 0 1": "2",
+      "0 1 1 0": "2",
+      "0 0 1 1": "2"
+    },
+    "box": {
+      "a": [
+        "0",
+        "1"
+      ],
+      "b": [
+        "0",
+        "1"
+      ],
+      "U": [
+        "0",
+        "1"
+      ],
+      "V": [
+        "0",
+        "1"
+      ]
+    },
+    "region": {
+      "rA": {
+        "0 0 0 0": "1",
+        "1 0 0 0": "-1",
+        "0 0 1 0": "-1"
+      },
+      "rB": {
+        "0 0 0 0": "1",
+        "0 1 0 0": "-1",
+        "0 0 0 1": "-1"
+      },
+      "extra": {
+        "0 0 1 0": "1",
+        "1 0 0 0": "-1"
+      },
+      "b": {
+        "0 1 0 0": "1"
+      },
+      "A": {
+        "1 0 0 0": "1",
+        "0 0 1 0": "1"
+      },
+      "V": {
+        "0 0 0 1": "1"
+      }
+    },
+    "title": "K2m private-column corner: exact nonnegative-product certificate",
+    "holds": true,
+    "tree": {
+      "deg": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "region": {
+        "A*V": "1",
+        "extra*b": "1",
+        "rA*rB": "1"
+      }
+    }
+  }
+}

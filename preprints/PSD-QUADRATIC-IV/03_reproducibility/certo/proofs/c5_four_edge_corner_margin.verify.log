@@ -1,0 +1,1 @@
+valid	complete	polynomial_nonneg	a9f988439de12364	/workspace/scratch/39dee16d8649/round-locality-20261210/certificates/proofs/c5_four_edge_corner_margin.json	-3/4*s^2 + 3/4*delta^2 + 3/4 >= 0 for s in [0, 1], delta in [-1, 1]

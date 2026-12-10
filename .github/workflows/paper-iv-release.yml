@@ -1,0 +1,135 @@
+name: Release Paper IV Preprint 1.0
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'preprints/PSD-QUADRATIC-IV/**'
+      - 'distributions/PSD-QUADRATIC-IV/**'
+      - '.github/workflows/paper-iv-release.yml'
+      - '.github/scripts/prepare-paper-iv-assets.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-iv-v1.0
+  cancel-in-progress: false
+
+env:
+  PAPER: preprints/PSD-QUADRATIC-IV
+  TAG: paper-iv-v1.0
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Check out the release candidate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install the document verifier dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y pandoc
+      - name: Verify the manifest and the exact distribution archive
+        run: |
+          python3 "$PAPER/03_reproducibility/verify_package.py"
+          python3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"
+      - name: Set up the pinned Lean toolchain
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: preprints/PSD-QUADRATIC-IV/05_formalization/source/lean
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+      - name: Recompile the frozen sources and audit all 259 declarations
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/paper-iv-lean"
+          rm -rf "$PAPER/05_formalization/source/lean/.lake/build"
+          python3 "$PAPER/05_formalization/source/rebuild_formal.py" --get-cache --output-dir "$output"
+          python3 -c 'import json, sys; r = json.load(open(sys.argv[1])); assert r["status"] == "PASS"; assert r["audited_declarations"] == 259; assert r["kind_counts"]["theorem"] == 195; assert r["axiom_union"] == ["Classical.choice", "Quot.sound", "propext"]; assert r["standard_axioms_only"]; assert r["native_or_external_kernel_replay"] is False' "$output/verification-receipt.json"
+          git diff --exit-code -- "$PAPER"
+          {
+            echo "Verified Paper IV at $(git rev-parse HEAD)"
+            echo 'Fresh project build: 259 declarations, including 195 theorems.'
+            echo 'Certo certificate receipts and the three Lean exports were checked before this build.'
+            echo 'The graph reductions retain the proof scope stated in the manuscript and companion.'
+            echo '~~~json'
+            cat "$output/verification-receipt.json"
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - name: Check out the verified commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Stage the verified PDFs and ZIP
+        run: python3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"
+      - name: Verify the tag and publish the exact assets
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          assets="$RUNNER_TEMP/assets"
+          download="$RUNNER_TEMP/download"
+          mkdir "$download"
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          release=$(jq -cer --arg tag "$TAG" '[.[][] | select(.tag_name == $tag)] | 
+            if length == 1 then .[0] elif length == 0 then {} else error("duplicate release tag") end' "$RUNNER_TEMP/releases.json")
+          draft=$(jq -r '.draft // false' <<< "$release")
+          id=$(jq -r '.id // empty' <<< "$release")
+          tags=$(git ls-remote --tags origin "refs/tags/$TAG" "refs/tags/$TAG^{}")
+          if [[ -n "$tags" ]]; then
+            git fetch --quiet --no-tags --depth=1 origin "refs/tags/$TAG"
+            tagged=$(git rev-parse 'FETCH_HEAD^{commit}')
+            if [[ "$tagged" != "$GITHUB_SHA" ]]; then
+              if [[ -z "$id" || "$draft" == true ]]; then
+                echo "Tag already targets a different commit: $tagged" >&2
+                exit 1
+              fi
+              git diff --exit-code "$tagged" "$GITHUB_SHA" -- "$PAPER" distributions/PSD-QUADRATIC-IV
+            fi
+          elif [[ -n "$id" && "$draft" == false ]]; then
+            echo "Published release is missing its tag" >&2
+            exit 1
+          fi
+          if [[ -z "$id" ]]; then
+            gh release create "$TAG" --draft --target "$GITHUB_SHA" \
+              --title "Block allocation for sparse semidefinite images — Paper IV, Preprint 1.0" \
+              --notes-file "$PAPER/RELEASE_NOTES.md"
+            draft=true
+          elif [[ "$draft" == true && "$(jq -r '.target_commitish' <<< "$release")" != "$GITHUB_SHA" && -z "$tags" ]]; then
+            echo "Draft belongs to a different release candidate" >&2
+            exit 1
+          fi
+          if [[ "$draft" == true ]]; then
+            gh release upload "$TAG" "$assets/"* --clobber
+          fi
+          gh release download "$TAG" --dir "$download"
+          diff -qr "$assets" "$download"
+          (cd "$download" && sha256sum --check SHA256SUMS)
+          if [[ "$draft" == true ]]; then
+            gh release edit "$TAG" --draft=false
+          fi
+          test "$(gh release view "$TAG" --json isDraft --jq '.isDraft')" = false
+          git fetch --quiet --no-tags --depth=1 origin "refs/tags/$TAG"
+          git diff --exit-code FETCH_HEAD "$GITHUB_SHA" -- "$PAPER" distributions/PSD-QUADRATIC-IV
+          gh release view "$TAG" --json tagName,url,isDraft,assets

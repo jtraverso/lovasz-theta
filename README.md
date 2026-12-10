@@ -31,6 +31,15 @@ Author and maintainer: **Juan Pablo Traverso Gianini**. Licence: Apache-2.0 (see
 
 [Complete edition / Edición completa](preprints/PSD-QUADRATIC-III/) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0) · [Audit / Auditoría](preprints/PSD-QUADRATIC-III/02_validation/AUDIT.md) · [Lean sources / Fuentes Lean](preprints/PSD-QUADRATIC-III/05_formalization/lean/).
 
+**Paper IV. Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws** · Preprint 1.0 · Reserved DOI / DOI reservado: 10.5281/zenodo.25058093
+
+| Work / Obra | English | Español |
+|---|---|---|
+| Mathematical manuscript / Manuscrito | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf) | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf) |
+| Formal companion / Complemento formal | [PDF](preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.pdf) | [PDF](preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.pdf) |
+
+[Complete edition / Edición completa](preprints/PSD-QUADRATIC-IV/) · [Release and checksums](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0) · [Audit / Auditoría](preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md) · [Lean sources / Fuentes Lean](preprints/PSD-QUADRATIC-IV/05_formalization/source/lean/).
+
 ## The Lovász–Shannon formalization / Formalización de Lovász–Shannon
 
 The *strong power* `G^⊠k` (`ShannonCapacity.strongPow G k`) has vertex set `Fin k → V`, two

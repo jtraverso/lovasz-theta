@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "event": "DOI reserved in authenticated owner account",
+  "date": "2026-12-10",
+  "doi": "10.5281/zenodo.25058093",
+  "draft_url": "https://zenodo.org/uploads/25058093",
+  "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
+  "version": "1.0",
+  "creator": "Traverso Gianini, Juan Pablo",
+  "orcid": "0009-0003-6068-4096",
+  "resource_type": "Publication / Preprint",
+  "evidence": "Zenodo UI displayed DOI after Get a DOI now and confirmed Record saved. Draft validation feedback requested files only.",
+  "published": false,
+  "registered": false,
+  "state": "reserved; registration occurs on publication",
+  "publication_condition": "Official DOI reservation required before public repository release; condition now satisfied."
+}
