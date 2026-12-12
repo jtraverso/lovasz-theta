@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "method": "Executed the shared reassembler against all five verified parts; byte comparison with the approved distribution ZIP passed.",
+  "reassembled_bytes": 37637437,
+  "reassembled_sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+  "upload_files": [
+    {
+      "name": "PARTS-MANIFEST.json",
+      "bytes": 1720,
+      "sha256": "7a22080b9d3e4d5a6b0a5752872b357f055ed3f5267856c526d81f1d1153196e",
+      "md5": "8fae6a70ab1f430fdbf3d2c549c01d8d"
+    },
+    {
+      "name": "README-DISTRIBUTION.md",
+      "bytes": 1806,
+      "sha256": "d9cf1d58b71bb39f0698b4edaba116e054cfe3b7267bd4882e25a105d198e160",
+      "md5": "20027b2cd0260acac76b338a38b3f329"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part001",
+      "bytes": 8388608,
+      "sha256": "aac3d2c695506c1d4e6b3395a310db7a265ae326a9ca5c8a5b988a59899576bb",
+      "md5": "a4d0b0feac745da65df21e184dbc3e01"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part002",
+      "bytes": 8388608,
+      "sha256": "4ce88e57f786e6fd7cd5316b656fd2a4f9a9495fc1a656b137b657239ff3d2ec",
+      "md5": "e19c37431d92786f374d3c1d0ae369fe"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part003",
+      "bytes": 8388608,
+      "sha256": "1f0a689e8c046d8973cbde9a04f58a7b3791511fccb8c94e4a4fca0cb41079ad",
+      "md5": "7c0abe5d95ee9c5c68f1e0d5a49917b1"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part004",
+      "bytes": 8388608,
+      "sha256": "a1d04b0df61bfd1cd9942145a9733d4082715639dd77d4b4725bfb52f44bb84e",
+      "md5": "af53f2fa501581a0a8d24cfb831c3e57"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part005",
+      "bytes": 4083005,
+      "sha256": "4398bb7d88767272343943d3a397cc2452969b41e09bb4cc8fe4e5aa303927bd",
+      "md5": "ba1f72940ac69b7e9134d4892b1c1e57"
+    },
+    {
+      "name": "reassemble-paper-iv.py",
+      "bytes": 2549,
+      "sha256": "80068e38ea25f4e8a9c19dc6f23c3d9c232bcbac7f3d2556982caba806883621",
+      "md5": "88370e8dd084a90e57f9a4489831cd91"
+    }
+  ]
+}

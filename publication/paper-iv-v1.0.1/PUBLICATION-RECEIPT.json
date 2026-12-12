@@ -1,0 +1,71 @@
+{
+  "schema": "paper-iv-publication-v1",
+  "status": "PUBLISHED_AND_VERIFIED",
+  "edition": "Paper IV · Preprint 1.0.1",
+  "publication_date": "2026-12-12",
+  "repository": "jtraverso/lovasz-theta",
+  "release_tag": "paper-iv-v1.0.1",
+  "release_commit": "ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c",
+  "approved_freeze_commit": "6edcd6d12e2a64b4319f8dc68b4fea468606cd49",
+  "formal_source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "immutable_git_trees": {
+    "preprints/PSD-QUADRATIC-IV": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa",
+    "distributions/PSD-QUADRATIC-IV": "55fa2a2c193383163205a5bb0f510002b616851a",
+    "preprints/PSD-QUADRATIC-IV/05_formalization/source": "7f73ebdb93e81d66d23c8e290e2d3734784d10e6"
+  },
+  "publication": {
+    "github_release_url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
+    "github_published_at": "2026-12-12T13:31:09Z",
+    "doi": "10.5281/zenodo.25058093",
+    "doi_url": "https://doi.org/10.5281/zenodo.25058093",
+    "concept_doi": "10.5281/zenodo.25058092",
+    "zenodo_record_url": "https://zenodo.org/records/25058093",
+    "datacite_state": "findable",
+    "doi_resolver_http_status": 200
+  },
+  "formal_gates": {
+    "status": "PASS",
+    "strict_local_modules": 1136,
+    "selected_interfaces": 625,
+    "selected_theorems": 541,
+    "selected_definitions": 84,
+    "previous_interfaces_preserved": 606,
+    "added_interfaces": 19,
+    "added_theorems": 16,
+    "added_definitions": 3,
+    "selected_dependency_modules": 1017,
+    "kernel_declarations": 35526,
+    "public_proof_client_declarations": 18513,
+    "public_theorem_client_declarations": 18335,
+    "public_import": "PaperIV",
+    "selected_public_client_interfaces": 625,
+    "transitive_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "count_scope": "Interfaces and kernel declarations include support libraries and generated helpers; these are not counts of distinct manuscript theorems.",
+    "frozen_audit_url": "https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/FREEZE-LEAN-REPORT-20261212.md"
+  },
+  "clean_ci": {
+    "status": "success",
+    "run_id": 48976449869,
+    "run_url": "https://github.com/jtraverso/lovasz-theta/actions/runs/48976449869",
+    "fresh_verification_job_id": 150638909483,
+    "published_attempt": 2,
+    "publication_job_id": 150650585752,
+    "verification_log": "MAIN-48976449869-verify.log",
+    "publication_log": "MAIN-48976449869-publish-attempt-2.log",
+    "retry_scope": "Only failed publication job; successful clean-source verification retained."
+  },
+  "integrity": {
+    "github_assets": 8,
+    "github_assets_match_approved_freeze": true,
+    "zenodo_files": 15,
+    "zenodo_files_match_prepared_bytes": true,
+    "full_distribution_sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+    "zenodo_transport": "Five byte-preserving parts for the full distribution; the formal ZIP and PDFs are uploaded whole. Reassembly is verified byte-for-byte.",
+    "transport_receipt": "zenodo-transport/TRANSPORT-RECEIPT.json"
+  },
+  "scope": "This operational publication record is outside the immutable edition package. Its addition does not change the frozen manuscripts, proofs, archives, or release tag."
+}

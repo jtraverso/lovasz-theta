@@ -1,0 +1,42 @@
+{
+  "schema": "paper-iv-zenodo-transport-v1",
+  "filename": "psd-quadratic-paper-iv-v1.0.1.zip",
+  "bytes": 37637437,
+  "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+  "parts": [
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part001",
+      "bytes": 8388608,
+      "sha256": "aac3d2c695506c1d4e6b3395a310db7a265ae326a9ca5c8a5b988a59899576bb",
+      "md5": "a4d0b0feac745da65df21e184dbc3e01"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part002",
+      "bytes": 8388608,
+      "sha256": "4ce88e57f786e6fd7cd5316b656fd2a4f9a9495fc1a656b137b657239ff3d2ec",
+      "md5": "e19c37431d92786f374d3c1d0ae369fe"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part003",
+      "bytes": 8388608,
+      "sha256": "1f0a689e8c046d8973cbde9a04f58a7b3791511fccb8c94e4a4fca0cb41079ad",
+      "md5": "7c0abe5d95ee9c5c68f1e0d5a49917b1"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part004",
+      "bytes": 8388608,
+      "sha256": "a1d04b0df61bfd1cd9942145a9733d4082715639dd77d4b4725bfb52f44bb84e",
+      "md5": "af53f2fa501581a0a8d24cfb831c3e57"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.1.zip.part005",
+      "bytes": 4083005,
+      "sha256": "4398bb7d88767272343943d3a397cc2452969b41e09bb4cc8fe4e5aa303927bd",
+      "md5": "ba1f72940ac69b7e9134d4892b1c1e57"
+    }
+  ],
+  "edition": "Paper IV Preprint 1.0.1",
+  "source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "official_release": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
+  "note": "Transport representation only. Reassembly reproduces the exact frozen distribution ZIP, without changing any manuscript, proof, audit, or archive byte."
+}

@@ -1,0 +1,99 @@
+{
+  "status": "PASS_FROZEN_EVIDENCE_AUDIT",
+  "scope": "Read-only differential inventory, transitive axiom evidence, exhaustive export and public-client evidence for the 19 optimized interfaces.",
+  "official_commits": {
+    "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1": "7f73ebdb93e81d66d23c8e290e2d3734784d10e6",
+    "6edcd6d12e2a64b4319f8dc68b4fea468606cd49": "7f73ebdb93e81d66d23c8e290e2d3734784d10e6"
+  },
+  "source_files_checked_against_git_blobs": 3520,
+  "text_files_scanned": 3519,
+  "source_files_in_manifest": 3519,
+  "baseline_endpoints": 606,
+  "preserved_endpoints": 606,
+  "removed_endpoints": 0,
+  "current_endpoints": 625,
+  "new_endpoints": 19,
+  "new_kinds": {
+    "theorem": 16,
+    "definition": 3
+  },
+  "new_public_endpoints": 19,
+  "new_proofs_in_exhaustive_public_client": 16,
+  "new_definitions_in_selected_public_client": 3,
+  "all_selected_client_records_identical_to_aggregate": true,
+  "catalog_counts": {
+    "declarations": 35526,
+    "theorems": 24464,
+    "proofs": 24774,
+    "public_proofs": 18513,
+    "public_theorems": 18335,
+    "private_proofs": 6261
+  },
+  "catalog_sha256": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053",
+  "allowed_and_observed_new_axiom_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": [],
+  "historical_wip": {
+    "quoted_commit": "7d16951",
+    "commit_resolves_in_local_official_repository": false,
+    "quotation_origin": "User-supplied quotation; the historical checkpoint itself was not loaded by this audit.",
+    "quotation": "Full aggregate audit, exhaustive export, public-import client, and final review packaging are still pending. This WIP does not replace the complete 606-endpoint baseline.",
+    "exact_or_normalized_quote_hits": [],
+    "checkpoint_files_in_committed_source": [],
+    "other_WIP_word_references": [
+      {
+        "path": "audit/finalize_optimized_freeze.py",
+        "line": 79,
+        "text": "WIP checkpoints and earlier failure logs are historical. This private freeze does"
+      },
+      {
+        "path": "audit/prepare_private_snapshot.py",
+        "line": 1,
+        "text": "\"\"\"Prepare a private WIP checkpoint; never a release/freeze manifest.\"\"\""
+      },
+      {
+        "path": "audit/prepare_private_snapshot.py",
+        "line": 34,
+        "text": "    'status': 'WIP; individual endpoint receipts only; full coverage remains OPEN',"
+      },
+      {
+        "path": "audit/prepare_verified_snapshot.py",
+        "line": 55,
+        "text": "    \"status_priority\": \"The final receipt and CHECKPOINT.md supersede preserved historical WIP snapshots\","
+      }
+    ]
+  },
+  "lean_compilation_performed": false,
+  "public_client_reexecuted": false,
+  "frozen_sources_modified": false,
+  "independent_read_only_review": "No inventory, public exposure, type or axiom discrepancy found by a second reviewer.",
+  "evidence_sha256": {
+    "SOURCE-MANIFEST.json": "ae64c51bbcba3ad057f67ee58f4a76a62380a33999ecd49095f858280dcc8dc0",
+    "audit/OPTIMIZATION-COMPATIBILITY.json": "c336de368df434fdd7410ed11fbcd7dfe042a6038ad6bbd54893f263540dbdd1",
+    "audit/FINAL-FREEZE-RECEIPT.json": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e",
+    "audit/FINAL-ENDPOINTS.json": "ab0a49646f46634c4a2dd06e69204bbd53c89ba0221124f63d619f54258153d7",
+    "audit/baseline/FINAL-ENDPOINTS-606.json": "9328fa5c6a2bc44cb0cb33fdaf84f10c02a76b919682fb8910b7abc2314fc462",
+    "audit/MANUSCRIPT-EXPORT-RECEIPT.json": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961",
+    "audit/EXPORT-CLOSURE-RECEIPT.json": "75c752c21d4cab064083f06173ccd70fe8eaf8ae65a627bee1cbf182073569d5",
+    "audit/ALL-SOURCE-COMPILE-RECEIPT.json": "246321181102cf64138e21412bb8790a4039dfa39c55834ac24eb792ff5214cf",
+    "audit/export/kernel-export-receipt.json": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b",
+    "audit/export/EXPORT-VERIFICATION.json": "fef28cad35dd2aec69782221cd9bbdb2d2ce5e36084ac2076ca51b64b0d0310d",
+    "audit/export/public-client-receipt.json": "7edb6f30c78b79e6d6ce968baa0799f0babf78c0bdb0d0761dd09d38bbe06c3d",
+    "audit/export/public-client.log": "6e85228b402846cbb721162adadeaf50c8e345d7e7185a6dbc5f475ddfb9d82e",
+    "audit/export/MANUSCRIPT-EXPORTED-API.json": "63abb85a4e2066ec3606e8b5d6e413565ac363c202cf92f1b393471e0626bfe3",
+    "audit/export/ManuscriptPublicClient.lean": "6559b7cc6820ba358074b5392b65bf25856675a4716e6652981f7e65de0300c4",
+    "audit/export/manuscript-public-client.log": "bddcb1f6140a88f422436540970bd43459b9a39bed8c3079de6ce2d6f93e50b4",
+    "logs/PaperIVFinalAudit-strict-direct.log": "bddcb1f6140a88f422436540970bd43459b9a39bed8c3079de6ce2d6f93e50b4",
+    "logs/ScaleOptimizationAudit-strict-direct.log": "ed118d478dc96ed5c18b314c01b1c6ff18ed3191f739144cd9729c9c6ffd29f4",
+    "lean/PaperIVFinalAudit.lean": "11593451160cad36a3b830c13744d1b8df70de0725f7dd4b3bef6da76751f16f",
+    "lean/ScaleOptimizationAudit.lean": "5e9f89760205b63915a94b6355ff5ce0a3de60825bb8bd3eff30273e7be8977c"
+  },
+  "audit_artifacts_sha256": {
+    "audit_approval.py": "4ff3ff6aa857001eb043b0118786bc5dfed15aa59c4f0ca7a639caa896183aff",
+    "OFFICIAL-SOURCE-BLOB-IDENTITY.json": "0cde5d32cd2d53a9cd06b1e7fca9596c8b60833593a0314cedda755a07ae0546",
+    "OPTIMIZATION-19-ENDPOINTS.json": "4ea0f82c3c7d1dbbb9eb7fd173cac4f7ea1cb7bcf4265a8d2fad7f202ef7cc14"
+  }
+}

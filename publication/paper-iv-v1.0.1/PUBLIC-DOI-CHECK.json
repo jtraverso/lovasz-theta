@@ -1,0 +1,43 @@
+{
+  "checked_at_utc": "2026-12-12T13:35:23.981050+00:00",
+  "results": [
+    {
+      "name": "zenodo",
+      "requested_url": "https://zenodo.org/api/records/25058093",
+      "status": 200,
+      "final_url": "https://zenodo.org/api/records/25058093",
+      "bytes": 10218,
+      "sha256": "d8a21a1373141333402715a2ec1632121f6da94d3c4ceef0b563988b8bb019ae",
+      "record": {
+        "id": 25058093,
+        "doi": "10.5281/zenodo.25058093",
+        "doi_url": "https://doi.org/10.5281/zenodo.25058093",
+        "conceptdoi": "10.5281/zenodo.25058092",
+        "conceptrecid": "25058092",
+        "created": "2026-12-12T13:34:08.058512+00:00",
+        "modified": "2026-12-12T13:34:09.142892+00:00",
+        "submitted": true,
+        "is_published": null
+      },
+      "version": "1.0.1",
+      "files": 15
+    },
+    {
+      "name": "datacite",
+      "requested_url": "https://api.datacite.org/dois/10.5281/zenodo.25058093",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois/10.5281/zenodo.25058093",
+      "bytes": 9907,
+      "sha256": "dacc59af6f06b1223931513f848121ce768943275f58e64cf47802e6c907a84d",
+      "doi_state": "findable"
+    },
+    {
+      "name": "doi",
+      "requested_url": "https://doi.org/10.5281/zenodo.25058093",
+      "status": 200,
+      "final_url": "https://zenodo.org/records/25058093",
+      "bytes": 123231,
+      "sha256": "4b15ce17a0b8af96248034cc593891765f08abc93208abd228e3ffc2e26544c3"
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # Paper IV: formal closure and edition history
 
-**Preprint 1.0.1: formal closure verified on December 12, 2026.**
+**Preprint 1.0.1: formally verified and published on December 12, 2026.**
+
+[Official release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1) · [DOI](https://doi.org/10.5281/zenodo.25058093) · [Publication receipt](../publication/paper-iv-v1.0.1/README.md). The release tag points to `ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c`; the full clean CI reproduction passed before publication.
 
 The 1.0.1 edition supplies the complete graph-level proofs and public manuscript interface. All 1,136 local Lean modules have strict compilation receipts. The selected interface has 625 public endpoints (541 theorems and 84 definitions); the full kernel census and its public-proof client are separate exhaustive checks. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
@@ -18,7 +20,7 @@ The old tag, release assets, and distribution hashes remain unchanged. The new e
 
 La edición 1.0.1 cierra la formalización sobre grafos y expone las 625 interfaces seleccionadas del manuscrito. La compilación comprende las 1.136 fuentes locales. El censo del kernel, los clientes públicos y la revisión semántica tienen evidencia separada y verificable.
 
-El flujo de release comprueba nuevamente las fuentes y las interfaces públicas antes de liberar la edición. Se conserva íntegro el registro histórico de 1.0, cuyo companion era parcial. La corrección del 10 de diciembre no se borra ni se atribuye retroactivamente a esa versión el cierre de 1.0.1.
+La edición se publicó el 12 de diciembre de 2026 después de la reproducción limpia de todas las verificaciones en CI. El DOI `10.5281/zenodo.25058093` está activo. El [recibo de publicación](../publication/paper-iv-v1.0.1/README.md) identifica el commit oficial, los resultados y los hashes públicos. Se conserva íntegro el registro histórico de 1.0, cuyo companion era parcial. La corrección del 10 de diciembre no se borra ni se atribuye retroactivamente a esa versión el cierre de 1.0.1.
 
 ## Historical records
 

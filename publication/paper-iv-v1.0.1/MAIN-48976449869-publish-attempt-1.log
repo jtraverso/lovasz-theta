@@ -1,0 +1,180 @@
+﻿2026-12-12T13:28:30.9088910Z Current runner version: '2.338.2'
+2026-12-12T13:28:30.9114647Z ##[group]Runner Image Provisioner
+2026-12-12T13:28:30.9115493Z Hosted Compute Agent
+2026-12-12T13:28:30.9116174Z Version: 20261111.635
+2026-12-12T13:28:30.9116836Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T13:28:30.9117633Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T13:28:30.9118494Z Worker ID: {31255ef9-d757-482a-9336-e5acd2afa9bf}
+2026-12-12T13:28:30.9119239Z Region: eastus
+2026-12-12T13:28:30.9119892Z Cloud: Azure
+2026-12-12T13:28:30.9120432Z ##[endgroup]
+2026-12-12T13:28:30.9123316Z ##[group]Operating System
+2026-12-12T13:28:30.9124030Z Ubuntu
+2026-12-12T13:28:30.9124559Z 24.04.5
+2026-12-12T13:28:30.9125581Z LTS
+2026-12-12T13:28:30.9126123Z ##[endgroup]
+2026-12-12T13:28:30.9126669Z ##[group]Runner Image
+2026-12-12T13:28:30.9127355Z Image: ubuntu-24.04
+2026-12-12T13:28:30.9127965Z Version: 20261129.29.1
+2026-12-12T13:28:30.9129672Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-12T13:28:30.9131328Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-12T13:28:30.9132373Z ##[endgroup]
+2026-12-12T13:28:30.9133496Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T13:28:30.9135724Z Contents: write
+2026-12-12T13:28:30.9136427Z Metadata: read
+2026-12-12T13:28:30.9137090Z ##[endgroup]
+2026-12-12T13:28:30.9139460Z Secret source: Actions
+2026-12-12T13:28:30.9140586Z Cache mode: write
+2026-12-12T13:28:30.9141286Z Prepare workflow directory
+2026-12-12T13:28:30.9526039Z Prepare all required actions
+2026-12-12T13:28:30.9573958Z Getting action download info
+2026-12-12T13:28:31.2677002Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-12T13:28:31.5313953Z Complete job name: publish
+2026-12-12T13:28:31.6202500Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-12T13:28:31.6203586Z with:
+2026-12-12T13:28:31.6204064Z   persist-credentials: false
+2026-12-12T13:28:31.6204611Z   repository: jtraverso/lovasz-theta
+2026-12-12T13:28:31.6208491Z   token: ***
+2026-12-12T13:28:31.6208942Z   ssh-strict: true
+2026-12-12T13:28:31.6209386Z   ssh-user: git
+2026-12-12T13:28:31.6209810Z   clean: true
+2026-12-12T13:28:31.6210255Z   sparse-checkout-cone-mode: true
+2026-12-12T13:28:31.6210783Z   fetch-depth: 1
+2026-12-12T13:28:31.6211211Z   fetch-tags: false
+2026-12-12T13:28:31.6211669Z   show-progress: true
+2026-12-12T13:28:31.6212118Z   lfs: false
+2026-12-12T13:28:31.6212546Z   submodules: false
+2026-12-12T13:28:31.6213391Z   set-safe-directory: true
+2026-12-12T13:28:31.6214255Z   allow-unsafe-pr-checkout: false
+2026-12-12T13:28:31.6215179Z env:
+2026-12-12T13:28:31.6215656Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T13:28:31.6216245Z   TAG: paper-iv-v1.0.1
+2026-12-12T13:28:31.6216773Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T13:28:31.6217295Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T13:28:31.6217833Z ##[endgroup]
+2026-12-12T13:28:31.9272956Z Syncing repository: jtraverso/lovasz-theta
+2026-12-12T13:28:31.9276142Z ##[group]Getting Git version info
+2026-12-12T13:28:31.9277690Z Working directory is '/home/runner/work/lovasz-theta/lovasz-theta'
+2026-12-12T13:28:31.9280215Z [command]/usr/bin/git version
+2026-12-12T13:28:31.9387606Z git version 2.56.1
+2026-12-12T13:28:31.9427117Z ##[endgroup]
+2026-12-12T13:28:31.9436357Z Temporarily overriding HOME='/home/runner/work/_temp/37cd36ab-3aed-40c4-860a-830e20ed9fae' before making global git config changes
+2026-12-12T13:28:31.9439456Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T13:28:31.9443644Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lovasz-theta/lovasz-theta
+2026-12-12T13:28:31.9504862Z Deleting the contents of '/home/runner/work/lovasz-theta/lovasz-theta'
+2026-12-12T13:28:31.9510155Z ##[group]Initializing the repository
+2026-12-12T13:28:31.9515512Z [command]/usr/bin/git init /home/runner/work/lovasz-theta/lovasz-theta
+2026-12-12T13:28:31.9667310Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T13:28:31.9669703Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T13:28:31.9672743Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T13:28:31.9674516Z hint: call:
+2026-12-12T13:28:31.9675571Z hint:
+2026-12-12T13:28:31.9676845Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T13:28:31.9678476Z hint:
+2026-12-12T13:28:31.9681229Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T13:28:31.9684439Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T13:28:31.9686870Z hint:
+2026-12-12T13:28:31.9689187Z hint: 	git branch -m <name>
+2026-12-12T13:28:31.9690990Z hint:
+2026-12-12T13:28:31.9693253Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T13:28:31.9696209Z Initialized empty Git repository in /home/runner/work/lovasz-theta/lovasz-theta/.git/
+2026-12-12T13:28:31.9702741Z [command]/usr/bin/git remote add origin https://github.com/jtraverso/lovasz-theta
+2026-12-12T13:28:31.9785361Z ##[endgroup]
+2026-12-12T13:28:31.9786906Z ##[group]Disabling automatic garbage collection
+2026-12-12T13:28:31.9788364Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T13:28:31.9826928Z ##[endgroup]
+2026-12-12T13:28:31.9829137Z ##[group]Setting up auth
+2026-12-12T13:28:31.9835561Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T13:28:31.9881585Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T13:28:32.0544894Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T13:28:32.0592162Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T13:28:32.0884495Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T13:28:32.0940363Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T13:28:32.1182185Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T13:28:32.1377928Z ##[endgroup]
+2026-12-12T13:28:32.1390874Z ##[group]Fetching the repository
+2026-12-12T13:28:32.1392865Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c:refs/remotes/origin/main
+2026-12-12T13:28:37.5408755Z From https://github.com/jtraverso/lovasz-theta
+2026-12-12T13:28:37.5410779Z  * [new ref]         ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c -> origin/main
+2026-12-12T13:28:37.5414395Z ##[endgroup]
+2026-12-12T13:28:37.5415529Z ##[group]Determining the checkout info
+2026-12-12T13:28:37.5418436Z ##[endgroup]
+2026-12-12T13:28:37.5424870Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T13:28:37.5499224Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T13:28:37.5540607Z ##[group]Checking out the ref
+2026-12-12T13:28:37.5544597Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-12T13:28:37.9716634Z Switched to a new branch 'main'
+2026-12-12T13:28:37.9739092Z branch 'main' set up to track 'origin/main'.
+2026-12-12T13:28:37.9756102Z ##[endgroup]
+2026-12-12T13:28:37.9817718Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T13:28:37.9854598Z ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c
+2026-12-12T13:28:37.9866431Z ##[group]Removing auth
+2026-12-12T13:28:37.9871044Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T13:28:37.9912877Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T13:28:38.0160960Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T13:28:38.0196059Z http.https://github.com/.extraheader
+2026-12-12T13:28:38.0204686Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T13:28:38.0270931Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T13:28:38.0509801Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T13:28:38.0549433Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T13:28:38.0789398Z ##[endgroup]
+2026-12-12T13:28:38.1003149Z ##[group]Run python3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"
+2026-12-12T13:28:38.1003868Z [36;1mpython3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"[0m
+2026-12-12T13:28:38.1051212Z shell: /usr/bin/bash -e {0}
+2026-12-12T13:28:38.1051490Z env:
+2026-12-12T13:28:38.1051720Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T13:28:38.1052032Z   TAG: paper-iv-v1.0.1
+2026-12-12T13:28:38.1052311Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T13:28:38.1052568Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T13:28:38.1052803Z ##[endgroup]
+2026-12-12T13:28:38.4922216Z {
+2026-12-12T13:28:38.4922530Z   "status": "PASS",
+2026-12-12T13:28:38.4922819Z   "artifacts": [
+2026-12-12T13:28:38.4923086Z     {
+2026-12-12T13:28:38.4923585Z       "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+2026-12-12T13:28:38.4924245Z       "bytes": 37637437,
+2026-12-12T13:28:38.4924815Z       "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+2026-12-12T13:28:38.4925410Z       "status": "MATERIALIZED"
+2026-12-12T13:28:38.4925721Z     },
+2026-12-12T13:28:38.4925957Z     {
+2026-12-12T13:28:38.4926515Z       "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+2026-12-12T13:28:38.4927188Z       "bytes": 13402112,
+2026-12-12T13:28:38.4927696Z       "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362",
+2026-12-12T13:28:38.4928603Z       "status": "MATERIALIZED"
+2026-12-12T13:28:38.4928923Z     }
+2026-12-12T13:28:38.4929174Z   ]
+2026-12-12T13:28:38.4929398Z }
+2026-12-12T13:28:39.3569389Z Verified all 3755 ZIP members and staged 8 release files.
+2026-12-12T13:28:39.3688031Z ##[group]Run python3 .github/scripts/publish-paper-iv-release.py \
+2026-12-12T13:28:39.3688883Z [36;1mpython3 .github/scripts/publish-paper-iv-release.py \[0m
+2026-12-12T13:28:39.3689391Z [36;1m  --assets "$RUNNER_TEMP/assets" --notes "$PAPER/RELEASE_NOTES.md"[0m
+2026-12-12T13:28:39.3732571Z shell: /usr/bin/bash -e {0}
+2026-12-12T13:28:39.3732828Z env:
+2026-12-12T13:28:39.3733051Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T13:28:39.3733331Z   TAG: paper-iv-v1.0.1
+2026-12-12T13:28:39.3733576Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T13:28:39.3733830Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T13:28:39.3736598Z   GH_TOKEN: ***
+2026-12-12T13:28:39.3736814Z ##[endgroup]
+2026-12-12T13:28:41.0051611Z Traceback (most recent call last):
+2026-12-12T13:28:41.0052728Z   File "/home/runner/work/lovasz-theta/lovasz-theta/.github/scripts/publish-paper-iv-release.py", line 158, in <module>
+2026-12-12T13:28:41.0053705Z     main()
+2026-12-12T13:28:41.0054543Z   File "/home/runner/work/lovasz-theta/lovasz-theta/.github/scripts/publish-paper-iv-release.py", line 134, in main
+2026-12-12T13:28:41.0055524Z     raise RuntimeError("Draft creation was not confirmed")
+2026-12-12T13:28:41.0056125Z RuntimeError: Draft creation was not confirmed
+2026-12-12T13:28:41.0197407Z ##[error]Process completed with exit code 1.
+2026-12-12T13:28:41.0405156Z Post job cleanup.
+2026-12-12T13:28:41.1313701Z [command]/usr/bin/git version
+2026-12-12T13:28:41.1390056Z git version 2.56.1
+2026-12-12T13:28:41.1433425Z Temporarily overriding HOME='/home/runner/work/_temp/e3f95004-ab9e-452b-b595-4dbba10c1099' before making global git config changes
+2026-12-12T13:28:41.1434879Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T13:28:41.1439865Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lovasz-theta/lovasz-theta
+2026-12-12T13:28:41.1486195Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T13:28:41.1527327Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T13:28:41.1847336Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T13:28:41.1889129Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T13:28:41.2161014Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T13:28:41.2219452Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T13:28:41.2714377Z Cleaning up orphan processes
+2026-12-12T13:28:41.3113374Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

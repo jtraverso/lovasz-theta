@@ -1,0 +1,2418 @@
+﻿2026-12-12T12:52:09.5919768Z Current runner version: '2.338.2'
+2026-12-12T12:52:09.5945137Z ##[group]Runner Image Provisioner
+2026-12-12T12:52:09.5946058Z Hosted Compute Agent
+2026-12-12T12:52:09.5947176Z Version: 20261111.635
+2026-12-12T12:52:09.5947906Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T12:52:09.5948723Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T12:52:09.5949807Z Worker ID: {316be0e7-e7d9-47c4-b020-f1d8d4cbbbea}
+2026-12-12T12:52:09.5950668Z Region: westcentralus
+2026-12-12T12:52:09.5951324Z Cloud: Azure
+2026-12-12T12:52:09.5951945Z ##[endgroup]
+2026-12-12T12:52:09.5953480Z ##[group]Operating System
+2026-12-12T12:52:09.5954233Z Ubuntu
+2026-12-12T12:52:09.5954817Z 24.04.5
+2026-12-12T12:52:09.5955358Z LTS
+2026-12-12T12:52:09.5956001Z ##[endgroup]
+2026-12-12T12:52:09.5956645Z ##[group]Runner Image
+2026-12-12T12:52:09.5957329Z Image: ubuntu-24.04
+2026-12-12T12:52:09.5958025Z Version: 20261129.29.1
+2026-12-12T12:52:09.5959345Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-12T12:52:09.5961213Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-12T12:52:09.5962277Z ##[endgroup]
+2026-12-12T12:52:09.5963489Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T12:52:09.5965524Z Contents: read
+2026-12-12T12:52:09.5966225Z Metadata: read
+2026-12-12T12:52:09.5966819Z ##[endgroup]
+2026-12-12T12:52:09.5969366Z Secret source: Actions
+2026-12-12T12:52:09.5970677Z Cache mode: write
+2026-12-12T12:52:09.5971554Z Prepare workflow directory
+2026-12-12T12:52:09.6371982Z Prepare all required actions
+2026-12-12T12:52:09.6419939Z Getting action download info
+2026-12-12T12:52:10.0266784Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-12T12:52:10.1484802Z Download action repository 'leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+2026-12-12T12:52:10.5255133Z Getting action download info
+2026-12-12T12:52:10.7161047Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-12T12:52:10.9851179Z Complete job name: verify
+2026-12-12T12:52:11.0881835Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-12T12:52:11.0883626Z with:
+2026-12-12T12:52:11.0884546Z   persist-credentials: false
+2026-12-12T12:52:11.0885660Z   repository: jtraverso/lovasz-theta
+2026-12-12T12:52:11.0894221Z   token: ***
+2026-12-12T12:52:11.0895133Z   ssh-strict: true
+2026-12-12T12:52:11.0896054Z   ssh-user: git
+2026-12-12T12:52:11.0896948Z   clean: true
+2026-12-12T12:52:11.0897897Z   sparse-checkout-cone-mode: true
+2026-12-12T12:52:11.0899002Z   fetch-depth: 1
+2026-12-12T12:52:11.0900019Z   fetch-tags: false
+2026-12-12T12:52:11.0900948Z   show-progress: true
+2026-12-12T12:52:11.0901888Z   lfs: false
+2026-12-12T12:52:11.0902780Z   submodules: false
+2026-12-12T12:52:11.0903730Z   set-safe-directory: true
+2026-12-12T12:52:11.0904839Z   allow-unsafe-pr-checkout: false
+2026-12-12T12:52:11.0906134Z env:
+2026-12-12T12:52:11.0907042Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:11.0908168Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:11.0909225Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:11.0910476Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:11.0911531Z ##[endgroup]
+2026-12-12T12:52:11.3280910Z Syncing repository: jtraverso/lovasz-theta
+2026-12-12T12:52:11.3284649Z ##[group]Getting Git version info
+2026-12-12T12:52:11.3286392Z Working directory is '/home/runner/work/lovasz-theta/lovasz-theta'
+2026-12-12T12:52:11.3288853Z [command]/usr/bin/git version
+2026-12-12T12:52:11.3341752Z git version 2.56.1
+2026-12-12T12:52:11.3363174Z ##[endgroup]
+2026-12-12T12:52:11.3377577Z Temporarily overriding HOME='/home/runner/work/_temp/40a8f4fb-3f0c-4a5d-9965-bb00c496298b' before making global git config changes
+2026-12-12T12:52:11.3382180Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T12:52:11.3386227Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lovasz-theta/lovasz-theta
+2026-12-12T12:52:11.3437949Z Deleting the contents of '/home/runner/work/lovasz-theta/lovasz-theta'
+2026-12-12T12:52:11.3445200Z ##[group]Initializing the repository
+2026-12-12T12:52:11.3449162Z [command]/usr/bin/git init /home/runner/work/lovasz-theta/lovasz-theta
+2026-12-12T12:52:11.3545146Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T12:52:11.3548379Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T12:52:11.3551837Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T12:52:11.3554307Z hint: call:
+2026-12-12T12:52:11.3555770Z hint:
+2026-12-12T12:52:11.3559853Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T12:52:11.3562028Z hint:
+2026-12-12T12:52:11.3564134Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T12:52:11.3567230Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T12:52:11.3570063Z hint:
+2026-12-12T12:52:11.3571649Z hint: 	git branch -m <name>
+2026-12-12T12:52:11.3573889Z hint:
+2026-12-12T12:52:11.3575972Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T12:52:11.3709858Z Initialized empty Git repository in /home/runner/work/lovasz-theta/lovasz-theta/.git/
+2026-12-12T12:52:11.3715129Z [command]/usr/bin/git remote add origin https://github.com/jtraverso/lovasz-theta
+2026-12-12T12:52:11.3722256Z ##[endgroup]
+2026-12-12T12:52:11.3724024Z ##[group]Disabling automatic garbage collection
+2026-12-12T12:52:11.3725581Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T12:52:11.3730156Z ##[endgroup]
+2026-12-12T12:52:11.3733083Z ##[group]Setting up auth
+2026-12-12T12:52:11.3735559Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T12:52:11.3788794Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T12:52:11.4213696Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T12:52:11.4256777Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T12:52:11.4533947Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T12:52:11.4584120Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T12:52:11.4845340Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T12:52:11.4898784Z ##[endgroup]
+2026-12-12T12:52:11.4900951Z ##[group]Fetching the repository
+2026-12-12T12:52:11.4913377Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c:refs/remotes/origin/main
+2026-12-12T12:52:16.9633598Z From https://github.com/jtraverso/lovasz-theta
+2026-12-12T12:52:16.9635149Z  * [new ref]         ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c -> origin/main
+2026-12-12T12:52:16.9638027Z ##[endgroup]
+2026-12-12T12:52:16.9638524Z ##[group]Determining the checkout info
+2026-12-12T12:52:16.9641578Z ##[endgroup]
+2026-12-12T12:52:16.9647552Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T12:52:16.9714988Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T12:52:16.9759348Z ##[group]Checking out the ref
+2026-12-12T12:52:16.9763198Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-12T12:52:17.4152811Z Switched to a new branch 'main'
+2026-12-12T12:52:17.4155871Z branch 'main' set up to track 'origin/main'.
+2026-12-12T12:52:17.4193343Z ##[endgroup]
+2026-12-12T12:52:17.4256481Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T12:52:17.4294716Z ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c
+2026-12-12T12:52:17.4305231Z ##[group]Removing auth
+2026-12-12T12:52:17.4308697Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T12:52:17.4353482Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T12:52:17.4638755Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T12:52:17.4680353Z http.https://github.com/.extraheader
+2026-12-12T12:52:17.4691792Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T12:52:17.4738801Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T12:52:17.5021365Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T12:52:17.5065317Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T12:52:17.5340842Z ##[endgroup]
+2026-12-12T12:52:17.5567526Z ##[group]Run python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .
+2026-12-12T12:52:17.5568251Z [36;1mpython3 .github/scripts/materialize-paper-iv-archives.py --repo-root .[0m
+2026-12-12T12:52:17.5619379Z shell: /usr/bin/bash -e {0}
+2026-12-12T12:52:17.5619947Z env:
+2026-12-12T12:52:17.5620184Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:17.5620518Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:17.5620822Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:17.5621100Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:17.5621349Z ##[endgroup]
+2026-12-12T12:52:17.9447902Z {
+2026-12-12T12:52:17.9448340Z   "status": "PASS",
+2026-12-12T12:52:17.9448647Z   "artifacts": [
+2026-12-12T12:52:17.9448937Z     {
+2026-12-12T12:52:17.9449692Z       "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+2026-12-12T12:52:17.9450364Z       "bytes": 37637437,
+2026-12-12T12:52:17.9450982Z       "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+2026-12-12T12:52:17.9451591Z       "status": "MATERIALIZED"
+2026-12-12T12:52:17.9451958Z     },
+2026-12-12T12:52:17.9452208Z     {
+2026-12-12T12:52:17.9452775Z       "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+2026-12-12T12:52:17.9453441Z       "bytes": 13402112,
+2026-12-12T12:52:17.9453959Z       "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362",
+2026-12-12T12:52:17.9454547Z       "status": "MATERIALIZED"
+2026-12-12T12:52:17.9454869Z     }
+2026-12-12T12:52:17.9455093Z   ]
+2026-12-12T12:52:17.9455340Z }
+2026-12-12T12:52:17.9556851Z ##[group]Run sudo apt-get update
+2026-12-12T12:52:17.9557215Z [36;1msudo apt-get update[0m
+2026-12-12T12:52:17.9557556Z [36;1msudo apt-get install --no-install-recommends -y pandoc[0m
+2026-12-12T12:52:17.9604068Z shell: /usr/bin/bash -e {0}
+2026-12-12T12:52:17.9604326Z env:
+2026-12-12T12:52:17.9604554Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:17.9604833Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:17.9605084Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:17.9605351Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:17.9605594Z ##[endgroup]
+2026-12-12T12:52:18.0354572Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-12T12:52:18.0762883Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-12T12:52:18.0764176Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-12T12:52:18.0795452Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-12T12:52:18.0908855Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-12T12:52:18.0932055Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-12T12:52:18.2067457Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [12.7 kB]
+2026-12-12T12:52:18.2166212Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [865 kB]
+2026-12-12T12:52:18.2243291Z Get:9 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [942 kB]
+2026-12-12T12:52:18.2650842Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1549 kB]
+2026-12-12T12:52:18.2753027Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+2026-12-12T12:52:18.2782044Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+2026-12-12T12:52:18.2892484Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+2026-12-12T12:52:18.2910534Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+2026-12-12T12:52:18.3016821Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+2026-12-12T12:52:18.3052195Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+2026-12-12T12:52:18.3082662Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+2026-12-12T12:52:18.3309299Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+2026-12-12T12:52:18.3930960Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1312 kB]
+2026-12-12T12:52:18.4454804Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [259 kB]
+2026-12-12T12:52:18.4480329Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1297 kB]
+2026-12-12T12:52:18.4555179Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [273 kB]
+2026-12-12T12:52:18.4579333Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+2026-12-12T12:52:18.4679941Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+2026-12-12T12:52:18.4708291Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+2026-12-12T12:52:18.4720289Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+2026-12-12T12:52:23.6496435Z Fetched 14.5 MB in 2s (9494 kB/s)
+2026-12-12T12:52:25.1661761Z Reading package lists...
+2026-12-12T12:52:25.2077689Z Reading package lists...
+2026-12-12T12:52:25.5423977Z Building dependency tree...
+2026-12-12T12:52:25.5431500Z Reading state information...
+2026-12-12T12:52:25.7012461Z The following additional packages will be installed:
+2026-12-12T12:52:25.7012892Z   pandoc-data
+2026-12-12T12:52:25.7020209Z Suggested packages:
+2026-12-12T12:52:25.7020629Z   texlive-latex-recommended texlive-xetex texlive-luatex pandoc-citeproc
+2026-12-12T12:52:25.7021199Z   texlive-latex-extra context wkhtmltopdf librsvg2-bin groff ghc nodejs python
+2026-12-12T12:52:25.7021713Z   r-base-core libjs-mathjax libjs-katex citation-style-language-styles
+2026-12-12T12:52:25.7202068Z The following NEW packages will be installed:
+2026-12-12T12:52:25.7202636Z   pandoc pandoc-data
+2026-12-12T12:52:25.7418766Z 0 upgraded, 2 newly installed, 0 to remove and 162 not upgraded.
+2026-12-12T12:52:25.7419364Z Need to get 26.9 MB of archives.
+2026-12-12T12:52:25.7420170Z After this operation, 200 MB of additional disk space will be used.
+2026-12-12T12:52:25.7420591Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-12T12:52:25.7681881Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 pandoc-data all 3.1.3-1 [92.4 kB]
+2026-12-12T12:52:25.7722280Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 pandoc amd64 3.1.3+ds-2 [26.9 MB]
+2026-12-12T12:52:26.8511109Z Fetched 26.9 MB in 1s (32.1 MB/s)
+2026-12-12T12:52:26.8737012Z Selecting previously unselected package pandoc-data.
+2026-12-12T12:52:26.8985391Z (Reading database ... 
+2026-12-12T12:52:26.8985978Z (Reading database ... 5%
+2026-12-12T12:52:26.8986723Z (Reading database ... 10%
+2026-12-12T12:52:26.8987236Z (Reading database ... 15%
+2026-12-12T12:52:26.8987583Z (Reading database ... 20%
+2026-12-12T12:52:26.8988091Z (Reading database ... 25%
+2026-12-12T12:52:26.8988421Z (Reading database ... 30%
+2026-12-12T12:52:26.8988757Z (Reading database ... 35%
+2026-12-12T12:52:26.8989177Z (Reading database ... 40%
+2026-12-12T12:52:26.8989650Z (Reading database ... 45%
+2026-12-12T12:52:26.8990088Z (Reading database ... 50%
+2026-12-12T12:52:26.9026062Z (Reading database ... 55%
+2026-12-12T12:52:27.0458770Z (Reading database ... 60%
+2026-12-12T12:52:27.2019656Z (Reading database ... 65%
+2026-12-12T12:52:27.3453707Z (Reading database ... 70%
+2026-12-12T12:52:27.5924091Z (Reading database ... 75%
+2026-12-12T12:52:27.7524240Z (Reading database ... 80%
+2026-12-12T12:52:27.8990538Z (Reading database ... 85%
+2026-12-12T12:52:28.1008333Z (Reading database ... 90%
+2026-12-12T12:52:28.2804146Z (Reading database ... 95%
+2026-12-12T12:52:28.2804480Z (Reading database ... 100%
+2026-12-12T12:52:28.2804841Z (Reading database ... 217194 files and directories currently installed.)
+2026-12-12T12:52:28.2853624Z Preparing to unpack .../pandoc-data_3.1.3-1_all.deb ...
+2026-12-12T12:52:28.2879381Z Unpacking pandoc-data (3.1.3-1) ...
+2026-12-12T12:52:28.3352826Z Selecting previously unselected package pandoc.
+2026-12-12T12:52:28.3502806Z Preparing to unpack .../pandoc_3.1.3+ds-2_amd64.deb ...
+2026-12-12T12:52:28.3509805Z Unpacking pandoc (3.1.3+ds-2) ...
+2026-12-12T12:52:29.1359916Z Setting up pandoc-data (3.1.3-1) ...
+2026-12-12T12:52:29.1385256Z Setting up pandoc (3.1.3+ds-2) ...
+2026-12-12T12:52:29.1404110Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-12T12:52:29.1426254Z Not building database; man-db/auto-update is not 'true'.
+2026-12-12T12:52:29.8204066Z 
+2026-12-12T12:52:29.8204627Z Running kernel seems to be up-to-date.
+2026-12-12T12:52:29.8205015Z 
+2026-12-12T12:52:29.8205175Z No services need to be restarted.
+2026-12-12T12:52:29.8205443Z 
+2026-12-12T12:52:29.8205598Z No containers need to be restarted.
+2026-12-12T12:52:29.8205868Z 
+2026-12-12T12:52:29.8206057Z No user sessions are running outdated binaries.
+2026-12-12T12:52:29.8206388Z 
+2026-12-12T12:52:29.8206685Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-12T12:52:31.1843851Z ##[group]Run python3 "$PAPER/03_reproducibility/verify_package.py"
+2026-12-12T12:52:31.1844356Z [36;1mpython3 "$PAPER/03_reproducibility/verify_package.py"[0m
+2026-12-12T12:52:31.1844850Z [36;1mpython3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"[0m
+2026-12-12T12:52:31.1890939Z shell: /usr/bin/bash -e {0}
+2026-12-12T12:52:31.1891206Z env:
+2026-12-12T12:52:31.1891434Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:31.1891737Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:31.1891984Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:31.1892241Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:31.1892492Z ##[endgroup]
+2026-12-12T12:52:33.8423824Z {
+2026-12-12T12:52:33.8424205Z   "status": "PASS",
+2026-12-12T12:52:33.8424534Z   "version": "1.0.1",
+2026-12-12T12:52:33.8424831Z   "checks": {
+2026-12-12T12:52:33.8425116Z     "frozen_source_files": 3519,
+2026-12-12T12:52:33.8425474Z     "local_lean_files": 1136,
+2026-12-12T12:52:33.8425912Z     "selected_endpoints": 625,
+2026-12-12T12:52:33.8426251Z     "selected_kinds": {
+2026-12-12T12:52:33.8426563Z       "theorem": 541,
+2026-12-12T12:52:33.8426863Z       "definition": 84
+2026-12-12T12:52:33.8427150Z     },
+2026-12-12T12:52:33.8427424Z     "declarations": 35526,
+2026-12-12T12:52:33.8427757Z     "theorems": 24464,
+2026-12-12T12:52:33.8428066Z     "proofs": 24774,
+2026-12-12T12:52:33.8428368Z     "public_proofs": 18513,
+2026-12-12T12:52:33.8428724Z     "proved_statement_entries": 38,
+2026-12-12T12:52:33.8429714Z     "open_statement_entries": 1,
+2026-12-12T12:52:33.8430095Z     "bilingual_math_expressions": 1517,
+2026-12-12T12:52:33.8430463Z     "equation_tags": 84,
+2026-12-12T12:52:33.8430769Z     "exact_replays": 3,
+2026-12-12T12:52:33.8431088Z     "certo_certificates": 9,
+2026-12-12T12:52:33.8431438Z     "recorded_compilation": "PASS",
+2026-12-12T12:52:33.8431828Z     "recorded_public_import_clients": "PASS",
+2026-12-12T12:52:33.8432241Z     "recorded_semantic_review": "PASS",
+2026-12-12T12:52:33.8432663Z     "lean_recompiled_by_this_verifier": false,
+2026-12-12T12:52:33.8433083Z     "checksummed_files": 3754
+2026-12-12T12:52:33.8433403Z   }
+2026-12-12T12:52:33.8433628Z }
+2026-12-12T12:52:34.1595294Z {
+2026-12-12T12:52:34.1595646Z   "status": "PASS",
+2026-12-12T12:52:34.1595972Z   "artifacts": [
+2026-12-12T12:52:34.1596248Z     {
+2026-12-12T12:52:34.1596792Z       "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+2026-12-12T12:52:34.1597483Z       "bytes": 37637437,
+2026-12-12T12:52:34.1598000Z       "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+2026-12-12T12:52:34.1598603Z       "status": "ALREADY_VERIFIED"
+2026-12-12T12:52:34.1598949Z     },
+2026-12-12T12:52:34.1599186Z     {
+2026-12-12T12:52:34.1600006Z       "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+2026-12-12T12:52:34.1600676Z       "bytes": 13402112,
+2026-12-12T12:52:34.1601198Z       "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362",
+2026-12-12T12:52:34.1601759Z       "status": "ALREADY_VERIFIED"
+2026-12-12T12:52:34.1602082Z     }
+2026-12-12T12:52:34.1602320Z   ]
+2026-12-12T12:52:34.1602551Z }
+2026-12-12T12:52:34.9950601Z Verified all 3755 ZIP members and staged 8 release files.
+2026-12-12T12:52:35.0367945Z ##[group]Run leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+2026-12-12T12:52:35.0368383Z with:
+2026-12-12T12:52:35.0368767Z   lake-package-directory: preprints/PSD-QUADRATIC-IV/05_formalization/source/lean
+2026-12-12T12:52:35.0369196Z   auto-config: false
+2026-12-12T12:52:35.0369410Z   build: false
+2026-12-12T12:52:35.0369936Z   test: false
+2026-12-12T12:52:35.0370130Z   lint: false
+2026-12-12T12:52:35.0370329Z   use-github-cache: false
+2026-12-12T12:52:35.0370575Z   use-mathlib-cache: false
+2026-12-12T12:52:35.0370807Z   mk_all-check: false
+2026-12-12T12:52:35.0371047Z   check-reservoir-eligibility: false
+2026-12-12T12:52:35.0371315Z   leanchecker: false
+2026-12-12T12:52:35.0371525Z   lean4checker: false
+2026-12-12T12:52:35.0371732Z   nanoda: false
+2026-12-12T12:52:35.0371943Z   nanoda-allow-sorry: true
+2026-12-12T12:52:35.0372188Z   axiom-audit: false
+2026-12-12T12:52:35.0372470Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+2026-12-12T12:52:35.0372865Z   reinstall-transient-toolchain: false
+2026-12-12T12:52:35.0373135Z env:
+2026-12-12T12:52:35.0373345Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:35.0373613Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:35.0373874Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:35.0374135Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:35.0374376Z ##[endgroup]
+2026-12-12T12:52:35.0438244Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+2026-12-12T12:52:35.0466434Z ##[group]Run : Install Elan
+2026-12-12T12:52:35.0466716Z [36;1m: Install Elan[0m
+2026-12-12T12:52:35.0467008Z [36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh[0m
+2026-12-12T12:52:35.0514361Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T12:52:35.0514708Z env:
+2026-12-12T12:52:35.0514935Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:35.0515226Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:35.0515485Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:35.0515742Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:35.0515995Z ##[endgroup]
+2026-12-12T12:52:35.0609827Z ##[group]Elan Installation Output
+2026-12-12T12:52:35.1421727Z info: downloading installer
+2026-12-12T12:52:36.1567374Z info: downloading https://releases.lean-lang.org/lean4/v4.35.0-rc3/lean-4.35.0-rc3-linux.tar.zst
+2026-12-12T12:52:39.1398205Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0-rc3
+2026-12-12T12:52:46.6591290Z Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+2026-12-12T12:52:46.7039828Z Lake version 5.0.0-src+470d5ce (Lean version 4.35.0-rc3)
+2026-12-12T12:52:46.7081444Z ##[endgroup]
+2026-12-12T12:52:46.7081651Z 
+2026-12-12T12:52:46.7105016Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=11666]
+2026-12-12T12:52:46.7108179Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+2026-12-12T12:52:46.7130022Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7133345Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+2026-12-12T12:52:46.7151643Z ##[group]Run : Configure Lean Action
+2026-12-12T12:52:46.7151977Z [36;1m: Configure Lean Action[0m
+2026-12-12T12:52:46.7152269Z [36;1m${GITHUB_ACTION_PATH}/scripts/config.sh[0m
+2026-12-12T12:52:46.7201692Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T12:52:46.7202043Z env:
+2026-12-12T12:52:46.7202276Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:46.7202561Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:46.7202806Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:46.7203059Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:46.7203315Z   AUTO_CONFIG: false
+2026-12-12T12:52:46.7203526Z   BUILD: false
+2026-12-12T12:52:46.7203729Z   TEST: false
+2026-12-12T12:52:46.7203914Z   LINT: false
+2026-12-12T12:52:46.7204096Z ##[endgroup]
+2026-12-12T12:52:46.7293646Z ##[group]Configure lean-action
+2026-12-12T12:52:46.7348714Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=21]
+2026-12-12T12:52:46.7351226Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+2026-12-12T12:52:46.7355135Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7357418Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+2026-12-12T12:52:46.7361069Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7362920Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+2026-12-12T12:52:46.7366274Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7368051Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+2026-12-12T12:52:46.7390779Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7416433Z ##[start-action display=build jtraverso/lovasz-theta;id=__leanprover_lean-action.build]
+2026-12-12T12:52:46.7421267Z ##[end-action id=__leanprover_lean-action.build;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7424500Z ##[start-action display=test jtraverso/lovasz-theta;id=__leanprover_lean-action.test]
+2026-12-12T12:52:46.7428533Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7431416Z ##[start-action display=lint jtraverso/lovasz-theta;id=__leanprover_lean-action.lint]
+2026-12-12T12:52:46.7435481Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7437610Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+2026-12-12T12:52:46.7447646Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7449868Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+2026-12-12T12:52:46.7453528Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7456256Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+2026-12-12T12:52:46.7460894Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7462990Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+2026-12-12T12:52:46.7466050Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7468186Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+2026-12-12T12:52:46.7471527Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T12:52:46.7527511Z ##[group]Run set -euo pipefail
+2026-12-12T12:52:46.7527866Z [36;1mset -euo pipefail[0m
+2026-12-12T12:52:46.7528168Z [36;1moutput="$RUNNER_TEMP/paper-iv-lean"[0m
+2026-12-12T12:52:46.7528560Z [36;1mpython3 "$PAPER/03_reproducibility/rebuild_formal.py" \[0m
+2026-12-12T12:52:46.7528971Z [36;1m  --get-cache --jobs 2 --output-dir "$output"[0m
+2026-12-12T12:52:46.7529305Z [36;1mpython3 - "$PAPER" "$output" <<'PY'[0m
+2026-12-12T12:52:46.7529768Z [36;1mimport json[0m
+2026-12-12T12:52:46.7530014Z [36;1mfrom pathlib import Path[0m
+2026-12-12T12:52:46.7530278Z [36;1mimport sys[0m
+2026-12-12T12:52:46.7530533Z [36;1mpaper, output = map(Path, sys.argv[1:])[0m
+2026-12-12T12:52:46.7530900Z [36;1mfrozen = paper / "05_formalization/source/audit"[0m
+2026-12-12T12:52:46.7531371Z [36;1mresult = json.loads((output / "verification-receipt.json").read_text())[0m
+2026-12-12T12:52:46.7531946Z [36;1mall_sources = json.loads((frozen / "ALL-SOURCE-COMPILE-RECEIPT.json").read_text())[0m
+2026-12-12T12:52:46.7532570Z [36;1mselected = json.loads((frozen / "FINAL-FREEZE-RECEIPT.json").read_text())[0m
+2026-12-12T12:52:46.7533106Z [36;1mexported = json.loads((frozen / "EXPORT-CLOSURE-RECEIPT.json").read_text())[0m
+2026-12-12T12:52:46.7533656Z [36;1mmanuscript = json.loads((frozen / "MANUSCRIPT-EXPORT-RECEIPT.json").read_text())[0m
+2026-12-12T12:52:46.7534071Z [36;1mchecks = [[0m
+2026-12-12T12:52:46.7534314Z [36;1m    result["status"] == "PASS",[0m
+2026-12-12T12:52:46.7534699Z [36;1m    result["all_local_project_modules_compiled_from_source"] is True,[0m
+2026-12-12T12:52:46.7535237Z [36;1m    result["local_object_cache_present_before_build"] is False,[0m
+2026-12-12T12:52:46.7535709Z [36;1m    result["compiled_local_modules"] == exported["source_files"],[0m
+2026-12-12T12:52:46.7536191Z [36;1m    result["compiled_local_modules"] == all_sources["local_source_modules"],[0m
+2026-12-12T12:52:46.7536681Z [36;1m    result["all_source_strict_passes"] == all_sources["strict_passes"],[0m
+2026-12-12T12:52:46.7537145Z [36;1m    result["selected_endpoints"] == selected["unique_endpoints"],[0m
+2026-12-12T12:52:46.7537580Z [36;1m    result["selected_kinds"] == selected["endpoint_kinds"],[0m
+2026-12-12T12:52:46.7538053Z [36;1m    result["manuscript_public_endpoints"] == manuscript["public_endpoints"],[0m
+2026-12-12T12:52:46.7538563Z [36;1m    result["manuscript_public_endpoints"] == result["selected_endpoints"],[0m
+2026-12-12T12:52:46.7539051Z [36;1m    result["axiom_union"] == ["Classical.choice", "Quot.sound", "propext"],[0m
+2026-12-12T12:52:46.7539464Z [36;1m    result["standard_axioms_only"] is True,[0m
+2026-12-12T12:52:46.7539966Z [36;1m    result["native_or_external_kernel_replay"] is False,[0m
+2026-12-12T12:52:46.7540293Z [36;1m][0m
+2026-12-12T12:52:46.7540582Z [36;1mchecks.extend(result["full_export"][key] == exported[key][0m
+2026-12-12T12:52:46.7540965Z [36;1m              for key in result["full_export"])[0m
+2026-12-12T12:52:46.7541289Z [36;1mif not all(checks):[0m
+2026-12-12T12:52:46.7541692Z [36;1m    raise SystemExit("Fresh reproduction differs from the frozen gate results")[0m
+2026-12-12T12:52:46.7542350Z [36;1msummary = {key: result[key] for key in [[0m
+2026-12-12T12:52:46.7542784Z [36;1m    "status", "compiled_local_modules", "selected_endpoints", "selected_kinds",[0m
+2026-12-12T12:52:46.7543276Z [36;1m    "full_export", "manuscript_public_endpoints", "axiom_union"]}[0m
+2026-12-12T12:52:46.7543673Z [36;1mprint(json.dumps(summary, indent=2))[0m
+2026-12-12T12:52:46.7544154Z [36;1m(output / "verification-summary.json").write_text(json.dumps(summary, indent=2) + "\n")[0m
+2026-12-12T12:52:46.7544600Z [36;1mPY[0m
+2026-12-12T12:52:46.7544886Z [36;1mpython3 "$PAPER/03_reproducibility/verify_package.py"[0m
+2026-12-12T12:52:46.7545246Z [36;1mgit diff --exit-code -- "$PAPER"[0m
+2026-12-12T12:52:46.7545518Z [36;1m{[0m
+2026-12-12T12:52:46.7545797Z [36;1m  echo "Verified Paper IV 1.0.1 at $(git rev-parse HEAD)"[0m
+2026-12-12T12:52:46.7546429Z [36;1m  echo 'Every supplied local Lean module was compiled from source.'[0m
+2026-12-12T12:52:46.7547021Z [36;1m  echo 'The aggregate gate, complete public-proof client and manuscript endpoint client passed.'[0m
+2026-12-12T12:52:46.7547502Z [36;1m  echo '~~~json'[0m
+2026-12-12T12:52:46.7547793Z [36;1m  cat "$output/verification-summary.json"[0m
+2026-12-12T12:52:46.7548090Z [36;1m  echo '~~~'[0m
+2026-12-12T12:52:46.7548326Z [36;1m} >> "$GITHUB_STEP_SUMMARY"[0m
+2026-12-12T12:52:46.7594414Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T12:52:46.7594766Z env:
+2026-12-12T12:52:46.7594998Z   PAPER: preprints/PSD-QUADRATIC-IV
+2026-12-12T12:52:46.7595285Z   TAG: paper-iv-v1.0.1
+2026-12-12T12:52:46.7595550Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T12:52:46.7595814Z   PAPERIV_EXPORT_TIMEOUT: 7200
+2026-12-12T12:52:46.7596061Z ##[endgroup]
+2026-12-12T12:53:49.5215849Z [1/15] audit/build_selected.py
+2026-12-12T13:22:36.3759827Z [2/15] audit/export_run.py
+2026-12-12T13:22:36.4245047Z [3/15] audit/verify_all_sources.py
+2026-12-12T13:22:42.8132886Z [4/15] audit/verify_final_freeze.py
+2026-12-12T13:22:47.2856436Z [5/15] audit/verify_optimization_compatibility.py
+2026-12-12T13:22:48.1178230Z [6/15] audit/export_run.py
+2026-12-12T13:25:27.5177594Z [7/15] audit/export_verify.py
+2026-12-12T13:25:30.1535764Z [8/15] audit/export_run.py
+2026-12-12T13:27:10.3438456Z [9/15] audit/prepare_catalog_parts.py
+2026-12-12T13:27:10.4224501Z [10/15] audit/verify_export_closure.py
+2026-12-12T13:27:22.7303387Z [11/15] audit/verify_manuscript_exports.py
+2026-12-12T13:27:42.8313726Z [12/15] audit/verify_all_sources.py
+2026-12-12T13:27:49.1639392Z [13/15] audit/verify_optimization_compatibility.py
+2026-12-12T13:27:49.9958847Z [14/15] audit/verify_export_closure.py
+2026-12-12T13:28:02.2932042Z [15/15] audit/verify_manuscript_exports.py
+2026-12-12T13:28:18.0488815Z {
+2026-12-12T13:28:18.0489124Z   "status": "PASS",
+2026-12-12T13:28:18.0490144Z   "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+2026-12-12T13:28:18.0491102Z   "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+2026-12-12T13:28:18.0491899Z   "lake_binary_sha256": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+2026-12-12T13:28:18.0492513Z   "source_manifest_sha256": "ae64c51bbcba3ad057f67ee58f4a76a62380a33999ecd49095f858280dcc8dc0",
+2026-12-12T13:28:18.0493029Z   "local_object_cache_present_before_build": false,
+2026-12-12T13:28:18.0493360Z   "local_module_count": 1136,
+2026-12-12T13:28:18.0493813Z   "local_module_sequence_sha256": "629212fd1a2b7910ba17b7be4a87314443b07940256b4c2049ff2501e4e147f5",
+2026-12-12T13:28:18.0494284Z   "dependencies": {
+2026-12-12T13:28:18.0494565Z     "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+2026-12-12T13:28:18.0494968Z     "plausible": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+2026-12-12T13:28:18.0495370Z     "LeanSearchClient": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+2026-12-12T13:28:18.0495788Z     "importGraph": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+2026-12-12T13:28:18.0496186Z     "proofwidgets": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1",
+2026-12-12T13:28:18.0497002Z     "aesop": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+2026-12-12T13:28:18.0497530Z     "Qq": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+2026-12-12T13:28:18.0497873Z     "batteries": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+2026-12-12T13:28:18.0498212Z     "Cli": "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+2026-12-12T13:28:18.0498491Z   },
+2026-12-12T13:28:18.0498674Z   "commands": [
+2026-12-12T13:28:18.0498868Z     {
+2026-12-12T13:28:18.0499051Z       "command": [
+2026-12-12T13:28:18.0499252Z         "git",
+2026-12-12T13:28:18.0499443Z         "init",
+2026-12-12T13:28:18.0499884Z         "--quiet",
+2026-12-12T13:28:18.0500362Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/mathlib"
+2026-12-12T13:28:18.0500965Z       ],
+2026-12-12T13:28:18.0501232Z       "exit_code": 0,
+2026-12-12T13:28:18.0501820Z       "seconds": 0.035,
+2026-12-12T13:28:18.0502131Z       "log": "dependency-mathlib-1.log",
+2026-12-12T13:28:18.0502555Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0502947Z     },
+2026-12-12T13:28:18.0503120Z     {
+2026-12-12T13:28:18.0503303Z       "command": [
+2026-12-12T13:28:18.0503502Z         "git",
+2026-12-12T13:28:18.0503700Z         "-C",
+2026-12-12T13:28:18.0504035Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/mathlib",
+2026-12-12T13:28:18.0504417Z         "remote",
+2026-12-12T13:28:18.0504612Z         "add",
+2026-12-12T13:28:18.0504812Z         "origin",
+2026-12-12T13:28:18.0505108Z         "https://github.com/leanprover-community/mathlib4.git"
+2026-12-12T13:28:18.0505434Z       ],
+2026-12-12T13:28:18.0505628Z       "exit_code": 0,
+2026-12-12T13:28:18.0505845Z       "seconds": 0.061,
+2026-12-12T13:28:18.0506208Z       "log": "dependency-mathlib-2.log",
+2026-12-12T13:28:18.0506922Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0507473Z     },
+2026-12-12T13:28:18.0525175Z     {
+2026-12-12T13:28:18.0525395Z       "command": [
+2026-12-12T13:28:18.0525613Z         "git",
+2026-12-12T13:28:18.0525812Z         "-C",
+2026-12-12T13:28:18.0526150Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/mathlib",
+2026-12-12T13:28:18.0526550Z         "fetch",
+2026-12-12T13:28:18.0526752Z         "--quiet",
+2026-12-12T13:28:18.0526959Z         "--depth=1",
+2026-12-12T13:28:18.0527171Z         "origin",
+2026-12-12T13:28:18.0527402Z         "c55e6e786f49471c72fbddbec5415808896aec1e"
+2026-12-12T13:28:18.0527685Z       ],
+2026-12-12T13:28:18.0527873Z       "exit_code": 0,
+2026-12-12T13:28:18.0528085Z       "seconds": 7.63,
+2026-12-12T13:28:18.0528323Z       "log": "dependency-mathlib-3.log",
+2026-12-12T13:28:18.0528761Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0529176Z     },
+2026-12-12T13:28:18.0529367Z     {
+2026-12-12T13:28:18.0529780Z       "command": [
+2026-12-12T13:28:18.0529985Z         "git",
+2026-12-12T13:28:18.0530175Z         "-C",
+2026-12-12T13:28:18.0530509Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/mathlib",
+2026-12-12T13:28:18.0530898Z         "checkout",
+2026-12-12T13:28:18.0531103Z         "--quiet",
+2026-12-12T13:28:18.0531297Z         "--detach",
+2026-12-12T13:28:18.0531518Z         "c55e6e786f49471c72fbddbec5415808896aec1e"
+2026-12-12T13:28:18.0531788Z       ],
+2026-12-12T13:28:18.0531973Z       "exit_code": 0,
+2026-12-12T13:28:18.0532188Z       "seconds": 0.766,
+2026-12-12T13:28:18.0532425Z       "log": "dependency-mathlib-4.log",
+2026-12-12T13:28:18.0532829Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0533208Z     },
+2026-12-12T13:28:18.0533395Z     {
+2026-12-12T13:28:18.0533578Z       "command": [
+2026-12-12T13:28:18.0533770Z         "git",
+2026-12-12T13:28:18.0533967Z         "init",
+2026-12-12T13:28:18.0534167Z         "--quiet",
+2026-12-12T13:28:18.0534700Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/plausible"
+2026-12-12T13:28:18.0535071Z       ],
+2026-12-12T13:28:18.0535250Z       "exit_code": 0,
+2026-12-12T13:28:18.0535460Z       "seconds": 0.004,
+2026-12-12T13:28:18.0535695Z       "log": "dependency-plausible-1.log",
+2026-12-12T13:28:18.0536093Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0536477Z     },
+2026-12-12T13:28:18.0536658Z     {
+2026-12-12T13:28:18.0536847Z       "command": [
+2026-12-12T13:28:18.0537049Z         "git",
+2026-12-12T13:28:18.0537245Z         "-C",
+2026-12-12T13:28:18.0537573Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/plausible",
+2026-12-12T13:28:18.0537961Z         "remote",
+2026-12-12T13:28:18.0538155Z         "add",
+2026-12-12T13:28:18.0538339Z         "origin",
+2026-12-12T13:28:18.0538739Z         "https://github.com/leanprover-community/plausible"
+2026-12-12T13:28:18.0539067Z       ],
+2026-12-12T13:28:18.0539266Z       "exit_code": 0,
+2026-12-12T13:28:18.0539626Z       "seconds": 0.002,
+2026-12-12T13:28:18.0539872Z       "log": "dependency-plausible-2.log",
+2026-12-12T13:28:18.0540283Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0540672Z     },
+2026-12-12T13:28:18.0540850Z     {
+2026-12-12T13:28:18.0541035Z       "command": [
+2026-12-12T13:28:18.0541229Z         "git",
+2026-12-12T13:28:18.0541413Z         "-C",
+2026-12-12T13:28:18.0541939Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/plausible",
+2026-12-12T13:28:18.0542471Z         "fetch",
+2026-12-12T13:28:18.0542754Z         "--quiet",
+2026-12-12T13:28:18.0542957Z         "--depth=1",
+2026-12-12T13:28:18.0543169Z         "origin",
+2026-12-12T13:28:18.0543399Z         "fb13df72ecefd8ddbf9291021d7f33a8673eb57b"
+2026-12-12T13:28:18.0543684Z       ],
+2026-12-12T13:28:18.0543877Z       "exit_code": 0,
+2026-12-12T13:28:18.0544087Z       "seconds": 0.4,
+2026-12-12T13:28:18.0544318Z       "log": "dependency-plausible-3.log",
+2026-12-12T13:28:18.0544713Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0545089Z     },
+2026-12-12T13:28:18.0545272Z     {
+2026-12-12T13:28:18.0545463Z       "command": [
+2026-12-12T13:28:18.0545660Z         "git",
+2026-12-12T13:28:18.0545851Z         "-C",
+2026-12-12T13:28:18.0546154Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/plausible",
+2026-12-12T13:28:18.0546579Z         "checkout",
+2026-12-12T13:28:18.0546795Z         "--quiet",
+2026-12-12T13:28:18.0546994Z         "--detach",
+2026-12-12T13:28:18.0547307Z         "fb13df72ecefd8ddbf9291021d7f33a8673eb57b"
+2026-12-12T13:28:18.0547599Z       ],
+2026-12-12T13:28:18.0547782Z       "exit_code": 0,
+2026-12-12T13:28:18.0547993Z       "seconds": 0.006,
+2026-12-12T13:28:18.0548238Z       "log": "dependency-plausible-4.log",
+2026-12-12T13:28:18.0548649Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0549043Z     },
+2026-12-12T13:28:18.0549226Z     {
+2026-12-12T13:28:18.0549413Z       "command": [
+2026-12-12T13:28:18.0549803Z         "git",
+2026-12-12T13:28:18.0550000Z         "init",
+2026-12-12T13:28:18.0550197Z         "--quiet",
+2026-12-12T13:28:18.0550555Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/LeanSearchClient"
+2026-12-12T13:28:18.0550956Z       ],
+2026-12-12T13:28:18.0551145Z       "exit_code": 0,
+2026-12-12T13:28:18.0551364Z       "seconds": 0.004,
+2026-12-12T13:28:18.0551629Z       "log": "dependency-LeanSearchClient-1.log",
+2026-12-12T13:28:18.0552052Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0552443Z     },
+2026-12-12T13:28:18.0552626Z     {
+2026-12-12T13:28:18.0552813Z       "command": [
+2026-12-12T13:28:18.0553010Z         "git",
+2026-12-12T13:28:18.0553212Z         "-C",
+2026-12-12T13:28:18.0553578Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/LeanSearchClient",
+2026-12-12T13:28:18.0554151Z         "remote",
+2026-12-12T13:28:18.0554350Z         "add",
+2026-12-12T13:28:18.0554543Z         "origin",
+2026-12-12T13:28:18.0554838Z         "https://github.com/leanprover-community/LeanSearchClient"
+2026-12-12T13:28:18.0555181Z       ],
+2026-12-12T13:28:18.0555366Z       "exit_code": 0,
+2026-12-12T13:28:18.0555579Z       "seconds": 0.002,
+2026-12-12T13:28:18.0555834Z       "log": "dependency-LeanSearchClient-2.log",
+2026-12-12T13:28:18.0556252Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0556632Z     },
+2026-12-12T13:28:18.0556826Z     {
+2026-12-12T13:28:18.0557012Z       "command": [
+2026-12-12T13:28:18.0557207Z         "git",
+2026-12-12T13:28:18.0557390Z         "-C",
+2026-12-12T13:28:18.0557926Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/LeanSearchClient",
+2026-12-12T13:28:18.0558338Z         "fetch",
+2026-12-12T13:28:18.0558539Z         "--quiet",
+2026-12-12T13:28:18.0558752Z         "--depth=1",
+2026-12-12T13:28:18.0558957Z         "origin",
+2026-12-12T13:28:18.0559181Z         "29ff470276c725ae01505d55b17148c18fc7dfd3"
+2026-12-12T13:28:18.0559455Z       ],
+2026-12-12T13:28:18.0559781Z       "exit_code": 0,
+2026-12-12T13:28:18.0559992Z       "seconds": 0.343,
+2026-12-12T13:28:18.0560243Z       "log": "dependency-LeanSearchClient-3.log",
+2026-12-12T13:28:18.0560656Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0561038Z     },
+2026-12-12T13:28:18.0561212Z     {
+2026-12-12T13:28:18.0561382Z       "command": [
+2026-12-12T13:28:18.0561574Z         "git",
+2026-12-12T13:28:18.0561763Z         "-C",
+2026-12-12T13:28:18.0562097Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/LeanSearchClient",
+2026-12-12T13:28:18.0562500Z         "checkout",
+2026-12-12T13:28:18.0562707Z         "--quiet",
+2026-12-12T13:28:18.0562898Z         "--detach",
+2026-12-12T13:28:18.0563115Z         "29ff470276c725ae01505d55b17148c18fc7dfd3"
+2026-12-12T13:28:18.0563391Z       ],
+2026-12-12T13:28:18.0563569Z       "exit_code": 0,
+2026-12-12T13:28:18.0563779Z       "seconds": 0.004,
+2026-12-12T13:28:18.0564032Z       "log": "dependency-LeanSearchClient-4.log",
+2026-12-12T13:28:18.0564443Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0564829Z     },
+2026-12-12T13:28:18.0565005Z     {
+2026-12-12T13:28:18.0565184Z       "command": [
+2026-12-12T13:28:18.0565379Z         "git",
+2026-12-12T13:28:18.0565566Z         "init",
+2026-12-12T13:28:18.0565760Z         "--quiet",
+2026-12-12T13:28:18.0566086Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/importGraph"
+2026-12-12T13:28:18.0566457Z       ],
+2026-12-12T13:28:18.0566637Z       "exit_code": 0,
+2026-12-12T13:28:18.0566843Z       "seconds": 0.004,
+2026-12-12T13:28:18.0567090Z       "log": "dependency-importGraph-1.log",
+2026-12-12T13:28:18.0567500Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0567876Z     },
+2026-12-12T13:28:18.0568048Z     {
+2026-12-12T13:28:18.0568224Z       "command": [
+2026-12-12T13:28:18.0568414Z         "git",
+2026-12-12T13:28:18.0568609Z         "-C",
+2026-12-12T13:28:18.0568930Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/importGraph",
+2026-12-12T13:28:18.0569317Z         "remote",
+2026-12-12T13:28:18.0569642Z         "add",
+2026-12-12T13:28:18.0569831Z         "origin",
+2026-12-12T13:28:18.0570102Z         "https://github.com/leanprover-community/import-graph"
+2026-12-12T13:28:18.0570462Z       ],
+2026-12-12T13:28:18.0570647Z       "exit_code": 0,
+2026-12-12T13:28:18.0570861Z       "seconds": 0.002,
+2026-12-12T13:28:18.0571108Z       "log": "dependency-importGraph-2.log",
+2026-12-12T13:28:18.0571526Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0571917Z     },
+2026-12-12T13:28:18.0572091Z     {
+2026-12-12T13:28:18.0572410Z       "command": [
+2026-12-12T13:28:18.0572605Z         "git",
+2026-12-12T13:28:18.0572793Z         "-C",
+2026-12-12T13:28:18.0573117Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/importGraph",
+2026-12-12T13:28:18.0573511Z         "fetch",
+2026-12-12T13:28:18.0573711Z         "--quiet",
+2026-12-12T13:28:18.0573906Z         "--depth=1",
+2026-12-12T13:28:18.0574111Z         "origin",
+2026-12-12T13:28:18.0574333Z         "7e81a29bda33a6b257bd37557a6aa6aebe175d96"
+2026-12-12T13:28:18.0574612Z       ],
+2026-12-12T13:28:18.0574794Z       "exit_code": 0,
+2026-12-12T13:28:18.0575006Z       "seconds": 0.454,
+2026-12-12T13:28:18.0575238Z       "log": "dependency-importGraph-3.log",
+2026-12-12T13:28:18.0575633Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0576006Z     },
+2026-12-12T13:28:18.0576186Z     {
+2026-12-12T13:28:18.0576500Z       "command": [
+2026-12-12T13:28:18.0576722Z         "git",
+2026-12-12T13:28:18.0576917Z         "-C",
+2026-12-12T13:28:18.0577233Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/importGraph",
+2026-12-12T13:28:18.0577625Z         "checkout",
+2026-12-12T13:28:18.0577823Z         "--quiet",
+2026-12-12T13:28:18.0578015Z         "--detach",
+2026-12-12T13:28:18.0578242Z         "7e81a29bda33a6b257bd37557a6aa6aebe175d96"
+2026-12-12T13:28:18.0578521Z       ],
+2026-12-12T13:28:18.0578706Z       "exit_code": 0,
+2026-12-12T13:28:18.0578913Z       "seconds": 0.011,
+2026-12-12T13:28:18.0579148Z       "log": "dependency-importGraph-4.log",
+2026-12-12T13:28:18.0579638Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0580020Z     },
+2026-12-12T13:28:18.0580194Z     {
+2026-12-12T13:28:18.0580371Z       "command": [
+2026-12-12T13:28:18.0580569Z         "git",
+2026-12-12T13:28:18.0580756Z         "init",
+2026-12-12T13:28:18.0580955Z         "--quiet",
+2026-12-12T13:28:18.0581289Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/proofwidgets"
+2026-12-12T13:28:18.0581688Z       ],
+2026-12-12T13:28:18.0581876Z       "exit_code": 0,
+2026-12-12T13:28:18.0582089Z       "seconds": 0.004,
+2026-12-12T13:28:18.0582340Z       "log": "dependency-proofwidgets-1.log",
+2026-12-12T13:28:18.0582756Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0583138Z     },
+2026-12-12T13:28:18.0583314Z     {
+2026-12-12T13:28:18.0583502Z       "command": [
+2026-12-12T13:28:18.0583700Z         "git",
+2026-12-12T13:28:18.0583892Z         "-C",
+2026-12-12T13:28:18.0584218Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/proofwidgets",
+2026-12-12T13:28:18.0584609Z         "remote",
+2026-12-12T13:28:18.0584803Z         "add",
+2026-12-12T13:28:18.0584991Z         "origin",
+2026-12-12T13:28:18.0585273Z         "https://github.com/leanprover-community/ProofWidgets4"
+2026-12-12T13:28:18.0585601Z       ],
+2026-12-12T13:28:18.0585785Z       "exit_code": 0,
+2026-12-12T13:28:18.0585999Z       "seconds": 0.002,
+2026-12-12T13:28:18.0586244Z       "log": "dependency-proofwidgets-2.log",
+2026-12-12T13:28:18.0586641Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0587015Z     },
+2026-12-12T13:28:18.0587190Z     {
+2026-12-12T13:28:18.0587376Z       "command": [
+2026-12-12T13:28:18.0587570Z         "git",
+2026-12-12T13:28:18.0587752Z         "-C",
+2026-12-12T13:28:18.0588070Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/proofwidgets",
+2026-12-12T13:28:18.0588455Z         "fetch",
+2026-12-12T13:28:18.0588654Z         "--quiet",
+2026-12-12T13:28:18.0588849Z         "--depth=1",
+2026-12-12T13:28:18.0589065Z         "origin",
+2026-12-12T13:28:18.0589291Z         "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1"
+2026-12-12T13:28:18.0589695Z       ],
+2026-12-12T13:28:18.0589882Z       "exit_code": 0,
+2026-12-12T13:28:18.0590093Z       "seconds": 0.642,
+2026-12-12T13:28:18.0590329Z       "log": "dependency-proofwidgets-3.log",
+2026-12-12T13:28:18.0590879Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0591355Z     },
+2026-12-12T13:28:18.0591533Z     {
+2026-12-12T13:28:18.0591711Z       "command": [
+2026-12-12T13:28:18.0591902Z         "git",
+2026-12-12T13:28:18.0592092Z         "-C",
+2026-12-12T13:28:18.0592409Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/proofwidgets",
+2026-12-12T13:28:18.0592790Z         "checkout",
+2026-12-12T13:28:18.0592991Z         "--quiet",
+2026-12-12T13:28:18.0593182Z         "--detach",
+2026-12-12T13:28:18.0593405Z         "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1"
+2026-12-12T13:28:18.0593667Z       ],
+2026-12-12T13:28:18.0593846Z       "exit_code": 0,
+2026-12-12T13:28:18.0594050Z       "seconds": 0.045,
+2026-12-12T13:28:18.0594415Z       "log": "dependency-proofwidgets-4.log",
+2026-12-12T13:28:18.0594813Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0595194Z     },
+2026-12-12T13:28:18.0595368Z     {
+2026-12-12T13:28:18.0595541Z       "command": [
+2026-12-12T13:28:18.0595734Z         "git",
+2026-12-12T13:28:18.0595917Z         "init",
+2026-12-12T13:28:18.0596111Z         "--quiet",
+2026-12-12T13:28:18.0596419Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/aesop"
+2026-12-12T13:28:18.0596785Z       ],
+2026-12-12T13:28:18.0596960Z       "exit_code": 0,
+2026-12-12T13:28:18.0597160Z       "seconds": 0.004,
+2026-12-12T13:28:18.0597390Z       "log": "dependency-aesop-1.log",
+2026-12-12T13:28:18.0597777Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0598148Z     },
+2026-12-12T13:28:18.0598323Z     {
+2026-12-12T13:28:18.0598499Z       "command": [
+2026-12-12T13:28:18.0598688Z         "git",
+2026-12-12T13:28:18.0598869Z         "-C",
+2026-12-12T13:28:18.0599212Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/aesop",
+2026-12-12T13:28:18.0599692Z         "remote",
+2026-12-12T13:28:18.0599885Z         "add",
+2026-12-12T13:28:18.0600069Z         "origin",
+2026-12-12T13:28:18.0600319Z         "https://github.com/leanprover-community/aesop"
+2026-12-12T13:28:18.0600609Z       ],
+2026-12-12T13:28:18.0600790Z       "exit_code": 0,
+2026-12-12T13:28:18.0600993Z       "seconds": 0.002,
+2026-12-12T13:28:18.0601218Z       "log": "dependency-aesop-2.log",
+2026-12-12T13:28:18.0601598Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0601970Z     },
+2026-12-12T13:28:18.0602144Z     {
+2026-12-12T13:28:18.0602321Z       "command": [
+2026-12-12T13:28:18.0602514Z         "git",
+2026-12-12T13:28:18.0602695Z         "-C",
+2026-12-12T13:28:18.0602995Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/aesop",
+2026-12-12T13:28:18.0603361Z         "fetch",
+2026-12-12T13:28:18.0603558Z         "--quiet",
+2026-12-12T13:28:18.0603753Z         "--depth=1",
+2026-12-12T13:28:18.0603961Z         "origin",
+2026-12-12T13:28:18.0604199Z         "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea"
+2026-12-12T13:28:18.0604472Z       ],
+2026-12-12T13:28:18.0604655Z       "exit_code": 0,
+2026-12-12T13:28:18.0604863Z       "seconds": 0.489,
+2026-12-12T13:28:18.0605122Z       "log": "dependency-aesop-3.log",
+2026-12-12T13:28:18.0605552Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0605945Z     },
+2026-12-12T13:28:18.0606126Z     {
+2026-12-12T13:28:18.0606311Z       "command": [
+2026-12-12T13:28:18.0606515Z         "git",
+2026-12-12T13:28:18.0606711Z         "-C",
+2026-12-12T13:28:18.0607029Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/aesop",
+2026-12-12T13:28:18.0607409Z         "checkout",
+2026-12-12T13:28:18.0607613Z         "--quiet",
+2026-12-12T13:28:18.0607810Z         "--detach",
+2026-12-12T13:28:18.0608050Z         "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea"
+2026-12-12T13:28:18.0608333Z       ],
+2026-12-12T13:28:18.0608679Z       "exit_code": 0,
+2026-12-12T13:28:18.0608894Z       "seconds": 0.016,
+2026-12-12T13:28:18.0609126Z       "log": "dependency-aesop-4.log",
+2026-12-12T13:28:18.0609630Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0610020Z     },
+2026-12-12T13:28:18.0610197Z     {
+2026-12-12T13:28:18.0610377Z       "command": [
+2026-12-12T13:28:18.0610572Z         "git",
+2026-12-12T13:28:18.0610763Z         "init",
+2026-12-12T13:28:18.0610959Z         "--quiet",
+2026-12-12T13:28:18.0611266Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Qq"
+2026-12-12T13:28:18.0611633Z       ],
+2026-12-12T13:28:18.0611816Z       "exit_code": 0,
+2026-12-12T13:28:18.0612026Z       "seconds": 0.004,
+2026-12-12T13:28:18.0612272Z       "log": "dependency-Qq-1.log",
+2026-12-12T13:28:18.0612783Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0613163Z     },
+2026-12-12T13:28:18.0613346Z     {
+2026-12-12T13:28:18.0613523Z       "command": [
+2026-12-12T13:28:18.0613712Z         "git",
+2026-12-12T13:28:18.0613895Z         "-C",
+2026-12-12T13:28:18.0614194Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Qq",
+2026-12-12T13:28:18.0614562Z         "remote",
+2026-12-12T13:28:18.0614752Z         "add",
+2026-12-12T13:28:18.0614941Z         "origin",
+2026-12-12T13:28:18.0615206Z         "https://github.com/leanprover-community/quote4"
+2026-12-12T13:28:18.0615503Z       ],
+2026-12-12T13:28:18.0615689Z       "exit_code": 0,
+2026-12-12T13:28:18.0615898Z       "seconds": 0.002,
+2026-12-12T13:28:18.0616122Z       "log": "dependency-Qq-2.log",
+2026-12-12T13:28:18.0616492Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0616871Z     },
+2026-12-12T13:28:18.0617050Z     {
+2026-12-12T13:28:18.0617241Z       "command": [
+2026-12-12T13:28:18.0617432Z         "git",
+2026-12-12T13:28:18.0617619Z         "-C",
+2026-12-12T13:28:18.0617920Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Qq",
+2026-12-12T13:28:18.0618273Z         "fetch",
+2026-12-12T13:28:18.0618473Z         "--quiet",
+2026-12-12T13:28:18.0618666Z         "--depth=1",
+2026-12-12T13:28:18.0618871Z         "origin",
+2026-12-12T13:28:18.0619093Z         "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9"
+2026-12-12T13:28:18.0619364Z       ],
+2026-12-12T13:28:18.0619665Z       "exit_code": 0,
+2026-12-12T13:28:18.0619869Z       "seconds": 0.389,
+2026-12-12T13:28:18.0620107Z       "log": "dependency-Qq-3.log",
+2026-12-12T13:28:18.0620475Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0620853Z     },
+2026-12-12T13:28:18.0621028Z     {
+2026-12-12T13:28:18.0621209Z       "command": [
+2026-12-12T13:28:18.0621400Z         "git",
+2026-12-12T13:28:18.0621588Z         "-C",
+2026-12-12T13:28:18.0621887Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Qq",
+2026-12-12T13:28:18.0622242Z         "checkout",
+2026-12-12T13:28:18.0622445Z         "--quiet",
+2026-12-12T13:28:18.0622640Z         "--detach",
+2026-12-12T13:28:18.0622876Z         "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9"
+2026-12-12T13:28:18.0623143Z       ],
+2026-12-12T13:28:18.0623327Z       "exit_code": 0,
+2026-12-12T13:28:18.0623537Z       "seconds": 0.006,
+2026-12-12T13:28:18.0623758Z       "log": "dependency-Qq-4.log",
+2026-12-12T13:28:18.0624121Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0624485Z     },
+2026-12-12T13:28:18.0624662Z     {
+2026-12-12T13:28:18.0624839Z       "command": [
+2026-12-12T13:28:18.0625036Z         "git",
+2026-12-12T13:28:18.0625219Z         "init",
+2026-12-12T13:28:18.0625416Z         "--quiet",
+2026-12-12T13:28:18.0625733Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/batteries"
+2026-12-12T13:28:18.0626105Z       ],
+2026-12-12T13:28:18.0626287Z       "exit_code": 0,
+2026-12-12T13:28:18.0626490Z       "seconds": 0.004,
+2026-12-12T13:28:18.0626943Z       "log": "dependency-batteries-1.log",
+2026-12-12T13:28:18.0627351Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0627721Z     },
+2026-12-12T13:28:18.0627892Z     {
+2026-12-12T13:28:18.0628071Z       "command": [
+2026-12-12T13:28:18.0628257Z         "git",
+2026-12-12T13:28:18.0628455Z         "-C",
+2026-12-12T13:28:18.0628767Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/batteries",
+2026-12-12T13:28:18.0629135Z         "remote",
+2026-12-12T13:28:18.0629332Z         "add",
+2026-12-12T13:28:18.0629622Z         "origin",
+2026-12-12T13:28:18.0629890Z         "https://github.com/leanprover-community/batteries"
+2026-12-12T13:28:18.0630205Z       ],
+2026-12-12T13:28:18.0630386Z       "exit_code": 0,
+2026-12-12T13:28:18.0630593Z       "seconds": 0.002,
+2026-12-12T13:28:18.0630961Z       "log": "dependency-batteries-2.log",
+2026-12-12T13:28:18.0631362Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0631748Z     },
+2026-12-12T13:28:18.0631923Z     {
+2026-12-12T13:28:18.0632098Z       "command": [
+2026-12-12T13:28:18.0632286Z         "git",
+2026-12-12T13:28:18.0632475Z         "-C",
+2026-12-12T13:28:18.0632786Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/batteries",
+2026-12-12T13:28:18.0633154Z         "fetch",
+2026-12-12T13:28:18.0633344Z         "--quiet",
+2026-12-12T13:28:18.0633532Z         "--depth=1",
+2026-12-12T13:28:18.0633735Z         "origin",
+2026-12-12T13:28:18.0633954Z         "3b7c8101932390d60e92a3f3d917901d5b5a773b"
+2026-12-12T13:28:18.0634219Z       ],
+2026-12-12T13:28:18.0634396Z       "exit_code": 0,
+2026-12-12T13:28:18.0634596Z       "seconds": 0.488,
+2026-12-12T13:28:18.0634817Z       "log": "dependency-batteries-3.log",
+2026-12-12T13:28:18.0635198Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0635558Z     },
+2026-12-12T13:28:18.0635731Z     {
+2026-12-12T13:28:18.0635895Z       "command": [
+2026-12-12T13:28:18.0636077Z         "git",
+2026-12-12T13:28:18.0636253Z         "-C",
+2026-12-12T13:28:18.0636550Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/batteries",
+2026-12-12T13:28:18.0636914Z         "checkout",
+2026-12-12T13:28:18.0637104Z         "--quiet",
+2026-12-12T13:28:18.0637286Z         "--detach",
+2026-12-12T13:28:18.0637493Z         "3b7c8101932390d60e92a3f3d917901d5b5a773b"
+2026-12-12T13:28:18.0637747Z       ],
+2026-12-12T13:28:18.0637925Z       "exit_code": 0,
+2026-12-12T13:28:18.0638124Z       "seconds": 0.02,
+2026-12-12T13:28:18.0638346Z       "log": "dependency-batteries-4.log",
+2026-12-12T13:28:18.0638727Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0639098Z     },
+2026-12-12T13:28:18.0639272Z     {
+2026-12-12T13:28:18.0639463Z       "command": [
+2026-12-12T13:28:18.0639763Z         "git",
+2026-12-12T13:28:18.0639953Z         "init",
+2026-12-12T13:28:18.0640142Z         "--quiet",
+2026-12-12T13:28:18.0640446Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Cli"
+2026-12-12T13:28:18.0640817Z       ],
+2026-12-12T13:28:18.0640997Z       "exit_code": 0,
+2026-12-12T13:28:18.0641202Z       "seconds": 0.004,
+2026-12-12T13:28:18.0641443Z       "log": "dependency-Cli-1.log",
+2026-12-12T13:28:18.0641831Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0642251Z     },
+2026-12-12T13:28:18.0642432Z     {
+2026-12-12T13:28:18.0642609Z       "command": [
+2026-12-12T13:28:18.0642803Z         "git",
+2026-12-12T13:28:18.0642990Z         "-C",
+2026-12-12T13:28:18.0643298Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Cli",
+2026-12-12T13:28:18.0643667Z         "remote",
+2026-12-12T13:28:18.0643855Z         "add",
+2026-12-12T13:28:18.0644044Z         "origin",
+2026-12-12T13:28:18.0644275Z         "https://github.com/leanprover/lean4-cli"
+2026-12-12T13:28:18.0644738Z       ],
+2026-12-12T13:28:18.0644916Z       "exit_code": 0,
+2026-12-12T13:28:18.0645120Z       "seconds": 0.002,
+2026-12-12T13:28:18.0645347Z       "log": "dependency-Cli-2.log",
+2026-12-12T13:28:18.0645719Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0646106Z     },
+2026-12-12T13:28:18.0646287Z     {
+2026-12-12T13:28:18.0646470Z       "command": [
+2026-12-12T13:28:18.0646663Z         "git",
+2026-12-12T13:28:18.0646855Z         "-C",
+2026-12-12T13:28:18.0647156Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Cli",
+2026-12-12T13:28:18.0647519Z         "fetch",
+2026-12-12T13:28:18.0647714Z         "--quiet",
+2026-12-12T13:28:18.0647912Z         "--depth=1",
+2026-12-12T13:28:18.0648127Z         "origin",
+2026-12-12T13:28:18.0648350Z         "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+2026-12-12T13:28:18.0648750Z       ],
+2026-12-12T13:28:18.0648942Z       "exit_code": 0,
+2026-12-12T13:28:18.0649159Z       "seconds": 0.334,
+2026-12-12T13:28:18.0649386Z       "log": "dependency-Cli-3.log",
+2026-12-12T13:28:18.0649865Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0650238Z     },
+2026-12-12T13:28:18.0650413Z     {
+2026-12-12T13:28:18.0650596Z       "command": [
+2026-12-12T13:28:18.0650792Z         "git",
+2026-12-12T13:28:18.0650987Z         "-C",
+2026-12-12T13:28:18.0651281Z         "/home/runner/work/_temp/paper-iv-lean/source/lean/.lake/packages/Cli",
+2026-12-12T13:28:18.0651638Z         "checkout",
+2026-12-12T13:28:18.0651839Z         "--quiet",
+2026-12-12T13:28:18.0652029Z         "--detach",
+2026-12-12T13:28:18.0652248Z         "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+2026-12-12T13:28:18.0652508Z       ],
+2026-12-12T13:28:18.0652694Z       "exit_code": 0,
+2026-12-12T13:28:18.0652900Z       "seconds": 0.005,
+2026-12-12T13:28:18.0653127Z       "log": "dependency-Cli-4.log",
+2026-12-12T13:28:18.0653498Z       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-12T13:28:18.0653881Z     },
+2026-12-12T13:28:18.0654055Z     {
+2026-12-12T13:28:18.0654229Z       "command": [
+2026-12-12T13:28:18.0654550Z         "/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0-rc3/bin/lake",
+2026-12-12T13:28:18.0654921Z         "exe",
+2026-12-12T13:28:18.0655113Z         "cache",
+2026-12-12T13:28:18.0655302Z         "get"
+2026-12-12T13:28:18.0655490Z       ],
+2026-12-12T13:28:18.0655673Z       "exit_code": 0,
+2026-12-12T13:28:18.0655883Z       "seconds": 47.544,
+2026-12-12T13:28:18.0656113Z       "log": "02-mathlib-cache.log",
+2026-12-12T13:28:18.0656501Z       "log_sha256": "775efcb6f5b6a77ee2f9f78d333125e19833ee9708c3d0eb3d8f91c721f6a46e"
+2026-12-12T13:28:18.0656880Z     },
+2026-12-12T13:28:18.0657055Z     {
+2026-12-12T13:28:18.0657234Z       "command": [
+2026-12-12T13:28:18.0657447Z         "/usr/bin/python3",
+2026-12-12T13:28:18.0657705Z         "audit/build_selected.py",
+2026-12-12T13:28:18.0657959Z         "--jobs",
+2026-12-12T13:28:18.0658164Z         "2",
+2026-12-12T13:28:18.0658372Z         "ActivityCompression",
+2026-12-12T13:28:18.0658643Z         "AlgorithmContinuationAudit",
+2026-12-12T13:28:18.0658933Z         "AllocationExecutionArithmetic",
+2026-12-12T13:28:18.0659232Z         "AllocationExecutionBounds",
+2026-12-12T13:28:18.0659608Z         "AllocationMatchingMoments",
+2026-12-12T13:28:18.0659881Z         "AllocationMessageArithmetic",
+2026-12-12T13:28:18.0660154Z         "AllocationMessages",
+2026-12-12T13:28:18.0660406Z         "AllocationPrinciple",
+2026-12-12T13:28:18.0660656Z         "ApiProbe",
+2026-12-12T13:28:18.0660884Z         "BaranyaiLib.IntegralFlow",
+2026-12-12T13:28:18.0661159Z         "BinaryAllocationAudit",
+2026-12-12T13:28:18.0661419Z         "BinaryAllocationDriver",
+2026-12-12T13:28:18.0661685Z         "BinaryAllocationForward",
+2026-12-12T13:28:18.0661951Z         "BinaryAllocationReplay",
+2026-12-12T13:28:18.0662219Z         "BinaryAllocationSquares",
+2026-12-12T13:28:18.0662624Z         "BinaryAllocationStep",
+2026-12-12T13:28:18.0662880Z         "BinaryBlockEnumeration",
+2026-12-12T13:28:18.0663139Z         "BinaryBlockInseparability",
+2026-12-12T13:28:18.0663409Z         "BinaryBookCandidates",
+2026-12-12T13:28:18.0663668Z         "BinaryBookConnectivityAudit",
+2026-12-12T13:28:18.0663938Z         "BinaryBookGraphInput",
+2026-12-12T13:28:18.0664191Z         "BinaryBookHubs",
+2026-12-12T13:28:18.0664431Z         "BinaryBookLocalAudit",
+2026-12-12T13:28:18.0664676Z         "BinaryBookMatrix",
+2026-12-12T13:28:18.0664918Z         "BinaryBookOutput",
+2026-12-12T13:28:18.0665156Z         "BinaryBookPadded",
+2026-12-12T13:28:18.0665383Z         "BinaryBookPair",
+2026-12-12T13:28:18.0665607Z         "BinaryBookRecord",
+2026-12-12T13:28:18.0665832Z         "BinaryBookScores",
+2026-12-12T13:28:18.0666066Z         "BinaryBookSelection",
+2026-12-12T13:28:18.0666435Z         "BinaryBookValue",
+2026-12-12T13:28:18.0666683Z         "BinaryCapacityScaling",
+2026-12-12T13:28:18.0666942Z         "BinaryConcreteMatching",
+2026-12-12T13:28:18.0667217Z         "BinaryConcreteMatchingAudit",
+2026-12-12T13:28:18.0667510Z         "BinaryConcreteMatchingDecision",
+2026-12-12T13:28:18.0667821Z         "BinaryConcreteMatchingDecisionAudit",
+2026-12-12T13:28:18.0668127Z         "BinaryContextMaximum",
+2026-12-12T13:28:18.0668375Z         "BinaryCutCapacity",
+2026-12-12T13:28:18.0668626Z         "BinaryCutContraction",
+2026-12-12T13:28:18.0668865Z         "BinaryFiniteBool",
+2026-12-12T13:28:18.0669092Z         "BinaryFiniteMasks",
+2026-12-12T13:28:18.0669323Z         "BinaryFlowAugment",
+2026-12-12T13:28:18.0669656Z         "BinaryFlowWarm",
+2026-12-12T13:28:18.0669888Z         "BinaryGlobalAllocation",
+2026-12-12T13:28:18.0670148Z         "BinaryGlobalAllocationAudit",
+2026-12-12T13:28:18.0670423Z         "BinaryGraphClassRecognition",
+2026-12-12T13:28:18.0670695Z         "BinaryGraphConnectivity",
+2026-12-12T13:28:18.0670965Z         "BinaryGraphMask",
+2026-12-12T13:28:18.0671201Z         "BinaryGraphMaskOps",
+2026-12-12T13:28:18.0671458Z         "BinaryGraphMaskOpsAudit",
+2026-12-12T13:28:18.0671719Z         "BinaryGraphOptimizer",
+2026-12-12T13:28:18.0671979Z         "BinaryGraphOptimizerAudit",
+2026-12-12T13:28:18.0672245Z         "BinaryGraphQuery",
+2026-12-12T13:28:18.0672476Z         "BinaryGraphRecognition",
+2026-12-12T13:28:18.0672734Z         "BinaryGraphRecognitionAudit",
+2026-12-12T13:28:18.0673011Z         "BinaryImplicitEllipsoidAudit",
+2026-12-12T13:28:18.0673286Z         "BinaryListSchedule",
+2026-12-12T13:28:18.0673534Z         "BinaryLocalDispatch",
+2026-12-12T13:28:18.0673778Z         "BinaryLocalSemantics",
+2026-12-12T13:28:18.0674025Z         "BinaryMatchingBasicRows",
+2026-12-12T13:28:18.0674283Z         "BinaryMatchingContext",
+2026-12-12T13:28:18.0674530Z         "BinaryMatchingMask",
+2026-12-12T13:28:18.0674768Z         "BinaryMatchingRows",
+2026-12-12T13:28:18.0675015Z         "BinaryMatchingSeparator",
+2026-12-12T13:28:18.0675265Z         "BinaryMatrixIncidence",
+2026-12-12T13:28:18.0675514Z         "BinaryMatrixTransform",
+2026-12-12T13:28:18.0675755Z         "BinaryMinCut",
+2026-12-12T13:28:18.0675984Z         "BinaryOddCallbacks",
+2026-12-12T13:28:18.0676225Z         "BinaryOddMachine",
+2026-12-12T13:28:18.0676452Z         "BinaryOddMincut",
+2026-12-12T13:28:18.0676682Z         "BinaryOddRecursion",
+2026-12-12T13:28:18.0676919Z         "BinaryOddSeparatorAudit",
+2026-12-12T13:28:18.0677171Z         "BinaryOptionalEncoding",
+2026-12-12T13:28:18.0677419Z         "BinaryOptionalLift",
+2026-12-12T13:28:18.0677659Z         "BinaryOptionalRecovery",
+2026-12-12T13:28:18.0677921Z         "BinaryOptionalRecoveryStep",
+2026-12-12T13:28:18.0678188Z         "BinaryOptionalValue",
+2026-12-12T13:28:18.0678449Z         "BinaryOracleEllipsoidIteration",
+2026-12-12T13:28:18.0678739Z         "BinaryOracleEllipsoidStep",
+2026-12-12T13:28:18.0679007Z         "BinaryOracleWeakSolve",
+2026-12-12T13:28:18.0679255Z         "BinaryPairCoordinates",
+2026-12-12T13:28:18.0679603Z         "BinaryPairCuts",
+2026-12-12T13:28:18.0679967Z         "BinaryPairMatrix",
+2026-12-12T13:28:18.0680197Z         "BinaryPathFlow",
+2026-12-12T13:28:18.0680422Z         "BinaryPathFlowAudit",
+2026-12-12T13:28:18.0680662Z         "BinaryPayloadDecode",
+2026-12-12T13:28:18.0680905Z         "BinaryPerfectParameters",
+2026-12-12T13:28:18.0681168Z         "BinaryPreprocessingAudit",
+2026-12-12T13:28:18.0681430Z         "BinaryRationalArgmax",
+2026-12-12T13:28:18.0681676Z         "BinaryRationalCapacity",
+2026-12-12T13:28:18.0681951Z         "BinaryRationalDenominator",
+2026-12-12T13:28:18.0682215Z         "BinaryRationalExpressions",
+2026-12-12T13:28:18.0682470Z         "BinaryRationalMatching",
+2026-12-12T13:28:18.0682729Z         "BinaryRationalOddSeparator",
+2026-12-12T13:28:18.0682992Z         "BinaryRecursiveEval",
+2026-12-12T13:28:18.0683235Z         "BinaryRecursiveInvariant",
+2026-12-12T13:28:18.0683613Z         "BinaryRecursiveMachine",
+2026-12-12T13:28:18.0683872Z         "BinaryResidualIteration",
+2026-12-12T13:28:18.0684133Z         "BinaryResidualMachineAudit",
+2026-12-12T13:28:18.0684403Z         "BinaryResidualTable",
+2026-12-12T13:28:18.0684651Z         "BinaryScalingArithmetic",
+2026-12-12T13:28:18.0684907Z         "BinaryScalingLevels",
+2026-12-12T13:28:18.0685148Z         "BinaryScalingMachine",
+2026-12-12T13:28:18.0685405Z         "BinaryScalingMachineAudit",
+2026-12-12T13:28:18.0685671Z         "BinaryScalingStep",
+2026-12-12T13:28:18.0685915Z         "BinaryTerminalCutMachine",
+2026-12-12T13:28:18.0686174Z         "BinaryTerminalMincut",
+2026-12-12T13:28:18.0686418Z         "BinaryThresholdSearch",
+2026-12-12T13:28:18.0686662Z         "BinaryTriangleInput",
+2026-12-12T13:28:18.0686905Z         "BinaryTriangleOracle",
+2026-12-12T13:28:18.0687144Z         "BinaryTriangleOracleAudit",
+2026-12-12T13:28:18.0687403Z         "BinaryTriangleState",
+2026-12-12T13:28:18.0687644Z         "BinaryWordDedup",
+2026-12-12T13:28:18.0687877Z         "BinaryWordFilter",
+2026-12-12T13:28:18.0688102Z         "BinaryWordLists",
+2026-12-12T13:28:18.0688343Z         "BinaryWordProduct",
+2026-12-12T13:28:18.0688579Z         "BipartiteCapacity",
+2026-12-12T13:28:18.0688811Z         "BlockAlgorithmAudit",
+2026-12-12T13:28:18.0689046Z         "BlockAllocationDP",
+2026-12-12T13:28:18.0689283Z         "BlockAllocationStates",
+2026-12-12T13:28:18.0689643Z         "BlockConnectivityFormula",
+2026-12-12T13:28:18.0689899Z         "BlockFastDP",
+2026-12-12T13:28:18.0690124Z         "BlockLeafElimination",
+2026-12-12T13:28:18.0690371Z         "BlockLeafMessages",
+2026-12-12T13:28:18.0690608Z         "BookCandidateEnumeration",
+2026-12-12T13:28:18.0690857Z         "BookDirect",
+2026-12-12T13:28:18.0691074Z         "BookDirectMatrix",
+2026-12-12T13:28:18.0691298Z         "BookEdges",
+2026-12-12T13:28:18.0691515Z         "BookElliptopeHull",
+2026-12-12T13:28:18.0691747Z         "BookExactExamples",
+2026-12-12T13:28:18.0691978Z         "BookFastMessages",
+2026-12-12T13:28:18.0692218Z         "BookGraphCoordinates",
+2026-12-12T13:28:18.0692463Z         "BookGraphIsomorphism",
+2026-12-12T13:28:18.0692872Z         "BookGraphReduction",
+2026-12-12T13:28:18.0693407Z         "BookMaximumRealization",
+2026-12-12T13:28:18.0693848Z         "BookOracleEvaluation",
+2026-12-12T13:28:18.0694344Z         "BookOutputTransport",
+2026-12-12T13:28:18.0694735Z         "BookPaddedOptimizer",
+2026-12-12T13:28:18.0695096Z         "BookPaddedWeights",
+2026-12-12T13:28:18.0695549Z         "BookPairBinaryMachine",
+2026-12-12T13:28:18.0695985Z         "BookPairGlobalMachine",
+2026-12-12T13:28:18.0696400Z         "BookPairGraphMachine",
+2026-12-12T13:28:18.0696799Z         "BookPairGraphMachineAudit",
+2026-12-12T13:28:18.0709155Z         "BookPairImages",
+2026-12-12T13:28:18.0709452Z         "BookPairInputMachine",
+2026-12-12T13:28:18.0710091Z         "BookPairInputMachineAudit",
+2026-12-12T13:28:18.0710382Z         "BookPairMachineAudit",
+2026-12-12T13:28:18.0710660Z         "BookPairMachineCorrectness",
+2026-12-12T13:28:18.0710941Z         "BookPairPositions",
+2026-12-12T13:28:18.0711202Z         "BookPairSelectionCorrectness",
+2026-12-12T13:28:18.0711711Z         "BookRationalOracle",
+2026-12-12T13:28:18.0711961Z         "BookRealOracle",
+2026-12-12T13:28:18.0712200Z         "BookSelectedPruning",
+2026-12-12T13:28:18.0712452Z         "BookSemidefiniteLift",
+2026-12-12T13:28:18.0712700Z         "BookSparseOptimizer",
+2026-12-12T13:28:18.0712944Z         "BookStarPruning",
+2026-12-12T13:28:18.0713173Z         "BookStateCandidates",
+2026-12-12T13:28:18.0713414Z         "BookStateOptimality",
+2026-12-12T13:28:18.0713648Z         "BookStructure",
+2026-12-12T13:28:18.0713880Z         "BookValueScale",
+2026-12-12T13:28:18.0714115Z         "C4Arithmetic",
+2026-12-12T13:28:18.0714335Z         "C4Critical",
+2026-12-12T13:28:18.0714557Z         "C4CriticalBracket",
+2026-12-12T13:28:18.0714787Z         "C4Curve",
+2026-12-12T13:28:18.0714995Z         "C4CurveTheorem",
+2026-12-12T13:28:18.0715348Z         "C4EtaCurve",
+2026-12-12T13:28:18.0715567Z         "C4LogCertificate",
+2026-12-12T13:28:18.0715800Z         "C4Maximizer",
+2026-12-12T13:28:18.0716039Z         "C4PositiveCorrelation",
+2026-12-12T13:28:18.0716301Z         "C4PowerCertificate",
+2026-12-12T13:28:18.0716543Z         "C4PoweredCurve",
+2026-12-12T13:28:18.0716763Z         "C4StrictCurve",
+2026-12-12T13:28:18.0716985Z         "C4ThresholdContact",
+2026-12-12T13:28:18.0717221Z         "C4ThresholdEnclosure",
+2026-12-12T13:28:18.0717453Z         "C5FourEdge",
+2026-12-12T13:28:18.0717657Z         "C5FullSupport",
+2026-12-12T13:28:18.0717879Z         "CappedPowerSupport",
+2026-12-12T13:28:18.0718115Z         "CappedTwoSupport",
+2026-12-12T13:28:18.0718349Z         "CheckLocalClock",
+2026-12-12T13:28:18.0718605Z         "CheckRationalComplexity",
+2026-12-12T13:28:18.0718871Z         "ChordalBookStructure",
+2026-12-12T13:28:18.0719104Z         "ChordalDirac",
+2026-12-12T13:28:18.0719320Z         "ChordalForbidden",
+2026-12-12T13:28:18.0719746Z         "ChordalSeparators",
+2026-12-12T13:28:18.0720003Z         "CommonDenominatorBounds",
+2026-12-12T13:28:18.0720272Z         "ComputableBlockEnumeration",
+2026-12-12T13:28:18.0720548Z         "ComputableBlockSchedule",
+2026-12-12T13:28:18.0720796Z         "ComputableBookHubs",
+2026-12-12T13:28:18.0721029Z         "ComputableLocalModel",
+2026-12-12T13:28:18.0721284Z         "ComputableSharpBlockFactor",
+2026-12-12T13:28:18.0721556Z         "ComputedFastDPAudit",
+2026-12-12T13:28:18.0721798Z         "ComputedGraphRecovery",
+2026-12-12T13:28:18.0722069Z         "ConcreteAllocationUniformHeight",
+2026-12-12T13:28:18.0722364Z         "ConcreteBookState",
+2026-12-12T13:28:18.0722624Z         "ConcreteGraphExecutionScale",
+2026-12-12T13:28:18.0722908Z         "ConcreteGraphMessageHeight",
+2026-12-12T13:28:18.0723192Z         "ConcreteGraphMessageHeightAudit",
+2026-12-12T13:28:18.0723475Z         "ConcreteGraphOptimizer",
+2026-12-12T13:28:18.0723738Z         "ConcreteGraphOptimizerAudit",
+2026-12-12T13:28:18.0724029Z         "ConcreteGraphOptimizerExamples",
+2026-12-12T13:28:18.0724322Z         "ConcreteGraphOutputHeight",
+2026-12-12T13:28:18.0724616Z         "ConcreteGraphOutputHeightAudit",
+2026-12-12T13:28:18.0724896Z         "ConcreteGraphScale",
+2026-12-12T13:28:18.0725150Z         "ConcreteGraphScaleAudit",
+2026-12-12T13:28:18.0725415Z         "ConcreteGraphStateHeight",
+2026-12-12T13:28:18.0725678Z         "ConcreteOptimizerAudit",
+2026-12-12T13:28:18.0725936Z         "ConstructiveAllocationDP",
+2026-12-12T13:28:18.0726197Z         "ConstructiveAllocationTrace",
+2026-12-12T13:28:18.0726462Z         "ContextScanMachine",
+2026-12-12T13:28:18.0726698Z         "DiagonalCouplingMaximum",
+2026-12-12T13:28:18.0726951Z         "DiagonalCouplingSupport",
+2026-12-12T13:28:18.0727220Z         "EdgeLawTransport",
+2026-12-12T13:28:18.0727467Z         "EdgeOwnerConnectivity",
+2026-12-12T13:28:18.0727726Z         "EllipsoidGeometryAudit",
+2026-12-12T13:28:18.0728126Z         "ExpPolynomialTangency",
+2026-12-12T13:28:18.0728394Z         "ExponentialMinimum",
+2026-12-12T13:28:18.0728643Z         "ExponentialMoments",
+2026-12-12T13:28:18.0729045Z         "FiniteBlockConnectivity",
+2026-12-12T13:28:18.0729314Z         "FiniteBlockDecomposition",
+2026-12-12T13:28:18.0729800Z         "FiniteBlockStructuralTools",
+2026-12-12T13:28:18.0730071Z         "FiniteBoolTests",
+2026-12-12T13:28:18.0730325Z         "FiniteConnectivityAlgorithm",
+2026-12-12T13:28:18.0730601Z         "FiniteConvexUnion",
+2026-12-12T13:28:18.0730847Z         "FiniteCoordinatePairs",
+2026-12-12T13:28:18.0731081Z         "FiniteHomogeneous",
+2026-12-12T13:28:18.0731315Z         "FinitePowerPolynomial",
+2026-12-12T13:28:18.0731569Z         "FiniteProbabilityPushforward",
+2026-12-12T13:28:18.0731841Z         "FiniteScanMachine",
+2026-12-12T13:28:18.0732080Z         "GaleHoffmanLib.Circulation",
+2026-12-12T13:28:18.0732341Z         "GaleHoffmanLib.Feasibility",
+2026-12-12T13:28:18.0732596Z         "GemApexMaximum",
+2026-12-12T13:28:18.0732823Z         "GemEigenScalars",
+2026-12-12T13:28:18.0733187Z         "GemGramScalars",
+2026-12-12T13:28:18.0733545Z         "GemGramUpper",
+2026-12-12T13:28:18.0733776Z         "GemPolynomial",
+2026-12-12T13:28:18.0734005Z         "GemPositiveRoot",
+2026-12-12T13:28:18.0734231Z         "GemRealization",
+2026-12-12T13:28:18.0734454Z         "GemRootMaximum",
+2026-12-12T13:28:18.0734679Z         "GeneralMassContact",
+2026-12-12T13:28:18.0734924Z         "GeneralMassTranscendence",
+2026-12-12T13:28:18.0735189Z         "GeneralPairCapacity",
+2026-12-12T13:28:18.0735427Z         "GraphAllocation",
+2026-12-12T13:28:18.0735655Z         "GraphAllocationBudgets",
+2026-12-12T13:28:18.0735907Z         "GraphAllocationDP",
+2026-12-12T13:28:18.0736165Z         "GraphAllocationStateIdentity",
+2026-12-12T13:28:18.0736442Z         "GraphBlockEdgeBudget",
+2026-12-12T13:28:18.0736697Z         "GraphBlockEdgePartition",
+2026-12-12T13:28:18.0736954Z         "GraphBlockExtraction",
+2026-12-12T13:28:18.0737192Z         "GraphBlockGraphs",
+2026-12-12T13:28:18.0737431Z         "GraphBlockInduced",
+2026-12-12T13:28:18.0737668Z         "GraphBlockLocality",
+2026-12-12T13:28:18.0737906Z         "GraphBookRetention",
+2026-12-12T13:28:18.0738141Z         "GraphBookTriangleDP",
+2026-12-12T13:28:18.0738378Z         "GraphC4",
+2026-12-12T13:28:18.0738586Z         "GraphC4Nonconvex",
+2026-12-12T13:28:18.0738825Z         "GraphC4Polytope",
+2026-12-12T13:28:18.0739048Z         "GraphC4Power",
+2026-12-12T13:28:18.0739275Z         "GraphChordalRationality",
+2026-12-12T13:28:18.0739683Z         "GraphClassAlgorithm",
+2026-12-12T13:28:18.0739932Z         "GraphClassThresholds",
+2026-12-12T13:28:18.0740180Z         "GraphCliqueArithmetic",
+2026-12-12T13:28:18.0740419Z         "GraphCliqueBlocks",
+2026-12-12T13:28:18.0740654Z         "GraphCliqueRetention",
+2026-12-12T13:28:18.0740893Z         "GraphCommonBlockModels",
+2026-12-12T13:28:18.0741145Z         "GraphCommonBlockTheorem",
+2026-12-12T13:28:18.0741393Z         "GraphComputedFastDP",
+2026-12-12T13:28:18.0741633Z         "GraphCutAdapter",
+2026-12-12T13:28:18.0741860Z         "GraphCutTree",
+2026-12-12T13:28:18.0742080Z         "GraphEmbeddingRetention",
+2026-12-12T13:28:18.0742340Z         "GraphEmbeddingTransport",
+2026-12-12T13:28:18.0742581Z         "GraphEvenClique",
+2026-12-12T13:28:18.0742816Z         "GraphExactFamilyThresholds",
+2026-12-12T13:28:18.0743078Z         "GraphFastAllocationDP",
+2026-12-12T13:28:18.0743321Z         "GraphFullThreshold",
+2026-12-12T13:28:18.0743558Z         "GraphGemRationality",
+2026-12-12T13:28:18.0743791Z         "GraphGramCut",
+2026-12-12T13:28:18.0744018Z         "GraphHomogeneousAllocation",
+2026-12-12T13:28:18.0744286Z         "GraphHomogeneousBlocks",
+2026-12-12T13:28:18.0744525Z         "GraphHouse",
+2026-12-12T13:28:18.0744743Z         "GraphHouseBranches",
+2026-12-12T13:28:18.0744968Z         "GraphK2m",
+2026-12-12T13:28:18.0745184Z         "GraphK4Rationality",
+2026-12-12T13:28:18.0745418Z         "GraphLocalClockState",
+2026-12-12T13:28:18.0745657Z         "GraphLocalRecognition",
+2026-12-12T13:28:18.0745906Z         "GraphLocalityTheorems",
+2026-12-12T13:28:18.0746151Z         "GraphMaskedConnectivity",
+2026-12-12T13:28:18.0746566Z         "GraphMatchingMatrices",
+2026-12-12T13:28:18.0746827Z         "GraphMatchingPolytopeBridge",
+2026-12-12T13:28:18.0747089Z         "GraphMatchingRank",
+2026-12-12T13:28:18.0747334Z         "GraphMatchingStateBridge",
+2026-12-12T13:28:18.0747588Z         "GraphMatrixCut",
+2026-12-12T13:28:18.0747818Z         "GraphNormalization",
+2026-12-12T13:28:18.0748062Z         "GraphOddClique",
+2026-12-12T13:28:18.0748295Z         "GraphPSDDecomposition",
+2026-12-12T13:28:18.0748545Z         "GraphPairCapacity",
+2026-12-12T13:28:18.0748781Z         "GraphPentagon",
+2026-12-12T13:28:18.0749026Z         "GraphPentagonConvexified",
+2026-12-12T13:28:18.0749293Z         "GraphPoissonAllocation",
+2026-12-12T13:28:18.0749677Z         "GraphPoissonThinning",
+2026-12-12T13:28:18.0750003Z         "GraphPoissonTopology",
+2026-12-12T13:28:18.0750258Z         "GraphPoweredLawTransport",
+2026-12-12T13:28:18.0750657Z         "GraphPoweredRetention",
+2026-12-12T13:28:18.0750918Z         "GraphQuadraticInfima",
+2026-12-12T13:28:18.0751172Z         "GraphRationalOptimizer",
+2026-12-12T13:28:18.0751427Z         "GraphRationalPayload",
+2026-12-12T13:28:18.0751669Z         "GraphRationalSelected",
+2026-12-12T13:28:18.0751912Z         "GraphRationalWitness",
+2026-12-12T13:28:18.0752150Z         "GraphRationality",
+2026-12-12T13:28:18.0752398Z         "GraphRationalityAllocation",
+2026-12-12T13:28:18.0752672Z         "GraphRationalityEmbedding",
+2026-12-12T13:28:18.0752943Z         "GraphRationalityExtension",
+2026-12-12T13:28:18.0753216Z         "GraphRationalityInduced",
+2026-12-12T13:28:18.0753474Z         "GraphRationalityLocality",
+2026-12-12T13:28:18.0753738Z         "GraphRationalityRestriction",
+2026-12-12T13:28:18.0754003Z         "GraphReciprocal",
+2026-12-12T13:28:18.0754247Z         "GraphReciprocalHomogeneous",
+2026-12-12T13:28:18.0754523Z         "GraphResidualConnectivity",
+2026-12-12T13:28:18.0754792Z         "GraphRetention",
+2026-12-12T13:28:18.0755026Z         "GraphSelectedBounds",
+2026-12-12T13:28:18.0755282Z         "GraphSelectedPayload",
+2026-12-12T13:28:18.0755532Z         "GraphSelectedValue",
+2026-12-12T13:28:18.0755771Z         "GraphSmallCliques",
+2026-12-12T13:28:18.0756031Z         "GraphSubquadraticObstruction",
+2026-12-12T13:28:18.0756312Z         "GraphThresholdLocality",
+2026-12-12T13:28:18.0756563Z         "GraphTriangle",
+2026-12-12T13:28:18.0756803Z         "GraphTriangleFreeOracle",
+2026-12-12T13:28:18.0757061Z         "HomogeneousSeries",
+2026-12-12T13:28:18.0757296Z         "HouseCertificate",
+2026-12-12T13:28:18.0757533Z         "HouseCoordinateMaximum",
+2026-12-12T13:28:18.0757880Z         "HouseCycleBranch",
+2026-12-12T13:28:18.0758131Z         "HouseForbiddenObstructions",
+2026-12-12T13:28:18.0758400Z         "HouseGramCoordinates",
+2026-12-12T13:28:18.0758643Z         "HouseScalar",
+2026-12-12T13:28:18.0758862Z         "HouseSideBranch",
+2026-12-12T13:28:18.0759099Z         "HouseTriangleBranch",
+2026-12-12T13:28:18.0759353Z         "HouseWeightedCoordinates",
+2026-12-12T13:28:18.0759727Z         "HouseWeightedObjectives",
+2026-12-12T13:28:18.0759975Z         "HouseWeightedSos",
+2026-12-12T13:28:18.0760193Z         "K4GramBound",
+2026-12-12T13:28:18.0760406Z         "K4Realization",
+2026-12-12T13:28:18.0760739Z         "LeanPool.BeyondBethe.BeyondBethe.AdaptiveRoundedEllipsoid",
+2026-12-12T13:28:18.0761188Z         "LeanPool.BeyondBethe.BeyondBethe.AlgorithmicSpec",
+2026-12-12T13:28:18.0761560Z         "LeanPool.BeyondBethe.BeyondBethe.Bethe",
+2026-12-12T13:28:18.0761944Z         "LeanPool.BeyondBethe.BeyondBethe.BinaryLongDivision",
+2026-12-12T13:28:18.0762328Z         "LeanPool.BeyondBethe.BeyondBethe.Birkhoff",
+2026-12-12T13:28:18.0762684Z         "LeanPool.BeyondBethe.BeyondBethe.Completion",
+2026-12-12T13:28:18.0763124Z         "LeanPool.BeyondBethe.BeyondBethe.DyadicMagnitudePrecision",
+2026-12-12T13:28:18.0763561Z         "LeanPool.BeyondBethe.BeyondBethe.DyadicRounding",
+2026-12-12T13:28:18.0763927Z         "LeanPool.BeyondBethe.BeyondBethe.Entropy",
+2026-12-12T13:28:18.0764418Z         "LeanPool.BeyondBethe.BeyondBethe.Gibbs",
+2026-12-12T13:28:18.0764781Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryAdd",
+2026-12-12T13:28:18.0765216Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryAddSemantics",
+2026-12-12T13:28:18.0765680Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryCompare",
+2026-12-12T13:28:18.0766115Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryDivision",
+2026-12-12T13:28:18.0766526Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryGCD",
+2026-12-12T13:28:18.0766906Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryMul",
+2026-12-12T13:28:18.0767280Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBinarySub",
+2026-12-12T13:28:18.0767677Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBitAssembly",
+2026-12-12T13:28:18.0768058Z         "LeanPool.BeyondBethe.BeyondBethe.MachineBool",
+2026-12-12T13:28:18.0768548Z         "LeanPool.BeyondBethe.BeyondBethe.MachineEncoding",
+2026-12-12T13:28:18.0768954Z         "LeanPool.BeyondBethe.BeyondBethe.MachineFPBasics",
+2026-12-12T13:28:18.0769389Z         "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerArithmetic",
+2026-12-12T13:28:18.0769952Z         "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerCompare",
+2026-12-12T13:28:18.0770421Z         "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerSignedMagnitude",
+2026-12-12T13:28:18.0770887Z         "LeanPool.BeyondBethe.BeyondBethe.MachineOutputEncoding",
+2026-12-12T13:28:18.0771290Z         "LeanPool.BeyondBethe.BeyondBethe.MachineRAMBridge",
+2026-12-12T13:28:18.0771713Z         "LeanPool.BeyondBethe.BeyondBethe.MachineRationalArithmetic",
+2026-12-12T13:28:18.0772168Z         "LeanPool.BeyondBethe.BeyondBethe.MachineRationalCompare",
+2026-12-12T13:28:18.0772593Z         "LeanPool.BeyondBethe.BeyondBethe.MachineRationalMin",
+2026-12-12T13:28:18.0773049Z         "LeanPool.BeyondBethe.BeyondBethe.MachineRationalNormalization",
+2026-12-12T13:28:18.0773514Z         "LeanPool.BeyondBethe.BeyondBethe.MachineRationalUnary",
+2026-12-12T13:28:18.0773935Z         "LeanPool.BeyondBethe.BeyondBethe.MachineTrimHighZeros",
+2026-12-12T13:28:18.0774340Z         "LeanPool.BeyondBethe.BeyondBethe.MatrixPerturbation",
+2026-12-12T13:28:18.0774720Z         "LeanPool.BeyondBethe.BeyondBethe.Permanent",
+2026-12-12T13:28:18.0775098Z         "LeanPool.BeyondBethe.BeyondBethe.RationalEllipsoid",
+2026-12-12T13:28:18.0775515Z         "LeanPool.BeyondBethe.BeyondBethe.RationalEncodingBounds",
+2026-12-12T13:28:18.0775913Z         "LeanPool.BeyondBethe.BeyondBethe.RawRational",
+2026-12-12T13:28:18.0776297Z         "LeanPool.BeyondBethe.BeyondBethe.RawRationalBitBounds",
+2026-12-12T13:28:18.0776699Z         "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoid",
+2026-12-12T13:28:18.0777114Z         "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoidBitBounds",
+2026-12-12T13:28:18.0777608Z         "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoidIterationBounds",
+2026-12-12T13:28:18.0778092Z         "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoidScales",
+2026-12-12T13:28:18.0778488Z         "LeanPool.BeyondBethe.BeyondBethe.Sequential",
+2026-12-12T13:28:18.0778890Z         "LeanPool.BeyondBethe.BeyondBethe.SequentialNormalization",
+2026-12-12T13:28:18.0779287Z         "LeanPool.BeyondBethe.BeyondBethe.Slack",
+2026-12-12T13:28:18.0779730Z         "LeanPool.BeyondBethe.BeyondBethe.Transfer",
+2026-12-12T13:28:18.0780096Z         "LeanPool.BeyondBethe.Complexitylib.Asymptotics",
+2026-12-12T13:28:18.0780517Z         "LeanPool.BeyondBethe.Complexitylib.Asymptotics.PolyBound",
+2026-12-12T13:28:18.0781021Z         "LeanPool.BeyondBethe.Complexitylib.Asymptotics.PolynomialComposition",
+2026-12-12T13:28:18.0781503Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P",
+2026-12-12T13:28:18.0781894Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham",
+2026-12-12T13:28:18.0782315Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Defs",
+2026-12-12T13:28:18.0782789Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal",
+2026-12-12T13:28:18.0783519Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Algebra",
+2026-12-12T13:28:18.0784091Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.BlockScan",
+2026-12-12T13:28:18.0784657Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Blocks",
+2026-12-12T13:28:18.0785189Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Cat",
+2026-12-12T13:28:18.0785722Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.ConsBit",
+2026-12-12T13:28:18.0786272Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Encoding",
+2026-12-12T13:28:18.0786815Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Extract",
+2026-12-12T13:28:18.0787348Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.FstBlock",
+2026-12-12T13:28:18.0788008Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.HeadFlag",
+2026-12-12T13:28:18.0788546Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Iterate",
+2026-12-12T13:28:18.0789130Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.IterateLayout",
+2026-12-12T13:28:18.0789887Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.MulLen",
+2026-12-12T13:28:18.0790425Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Reorder",
+2026-12-12T13:28:18.0790954Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Reverse",
+2026-12-12T13:28:18.0791489Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Simulate",
+2026-12-12T13:28:18.0792024Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.SndBlock",
+2026-12-12T13:28:18.0792589Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.StepAlgebra",
+2026-12-12T13:28:18.0793155Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.TakeLen",
+2026-12-12T13:28:18.0793686Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Vec",
+2026-12-12T13:28:18.0794170Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Vec",
+2026-12-12T13:28:18.0794618Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Composition",
+2026-12-12T13:28:18.0795045Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Defs",
+2026-12-12T13:28:18.0795473Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.FinsetDomain",
+2026-12-12T13:28:18.0795968Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.FinsetDomain.Internal",
+2026-12-12T13:28:18.0796449Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal",
+2026-12-12T13:28:18.0796924Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.Composition",
+2026-12-12T13:28:18.0797447Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.NormalForm",
+2026-12-12T13:28:18.0797951Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.Preimage",
+2026-12-12T13:28:18.0798423Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.NormalForm",
+2026-12-12T13:28:18.0798893Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.PairWithInput",
+2026-12-12T13:28:18.0799457Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.PairWithInput.Internal",
+2026-12-12T13:28:18.0800085Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.Preimage",
+2026-12-12T13:28:18.0800535Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.UnaryLength",
+2026-12-12T13:28:18.0801033Z         "LeanPool.BeyondBethe.Complexitylib.Classes.P.UnaryLength.Internal",
+2026-12-12T13:28:18.0801510Z         "LeanPool.BeyondBethe.Complexitylib.Classes.Space",
+2026-12-12T13:28:18.0801905Z         "LeanPool.BeyondBethe.Complexitylib.Classes.Time",
+2026-12-12T13:28:18.0802285Z         "LeanPool.BeyondBethe.Complexitylib.Encoding.Data",
+2026-12-12T13:28:18.0802685Z         "LeanPool.BeyondBethe.Complexitylib.Encoding.DataEncode",
+2026-12-12T13:28:18.0803112Z         "LeanPool.BeyondBethe.Complexitylib.Encoding.Delimit",
+2026-12-12T13:28:18.0803519Z         "LeanPool.BeyondBethe.Complexitylib.Encoding.Pairing",
+2026-12-12T13:28:18.0804095Z         "LeanPool.BeyondBethe.Complexitylib.Mathlib.FinsetPrefixes",
+2026-12-12T13:28:18.0804527Z         "LeanPool.BeyondBethe.Complexitylib.Mathlib.NatBits",
+2026-12-12T13:28:18.0805013Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Classes",
+2026-12-12T13:28:18.0805603Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Classes.Defs",
+2026-12-12T13:28:18.0806184Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Defs",
+2026-12-12T13:28:18.0806743Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Internal",
+2026-12-12T13:28:18.0807390Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore",
+2026-12-12T13:28:18.0808175Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Containment",
+2026-12-12T13:28:18.0809182Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Containment.Defs",
+2026-12-12T13:28:18.0810245Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Containment.Internal",
+2026-12-12T13:28:18.0811123Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Defs",
+2026-12-12T13:28:18.0811953Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.DenseOverlay",
+2026-12-12T13:28:18.0812832Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.DenseOverlay.Defs",
+2026-12-12T13:28:18.0813765Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.DenseOverlay.Internal",
+2026-12-12T13:28:18.0814722Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Internal",
+2026-12-12T13:28:18.0815583Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.AddressEq",
+2026-12-12T13:28:18.0816516Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.AddressEq.Defs",
+2026-12-12T13:28:18.0817507Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.AddressEq.Internal",
+2026-12-12T13:28:18.0818515Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.DenseInputLookup",
+2026-12-12T13:28:18.0819617Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.DenseInputLookup.Defs",
+2026-12-12T13:28:18.0820704Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.DenseInputLookup.Internal",
+2026-12-12T13:28:18.0821719Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryAppend",
+2026-12-12T13:28:18.0822678Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryAppend.Defs",
+2026-12-12T13:28:18.0823688Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryAppend.Internal",
+2026-12-12T13:28:18.0824663Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryCleanup",
+2026-12-12T13:28:18.0825635Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryCleanup.Defs",
+2026-12-12T13:28:18.0826642Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryCleanup.Internal",
+2026-12-12T13:28:18.0827610Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryDecode",
+2026-12-12T13:28:18.0828606Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryDecode.Defs",
+2026-12-12T13:28:18.0829961Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryDecode.Internal",
+2026-12-12T13:28:18.0831216Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryDecode.LinearInternal",
+2026-12-12T13:28:18.0832233Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryEncode",
+2026-12-12T13:28:18.0833197Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryEncode.Defs",
+2026-12-12T13:28:18.0834201Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryEncode.Internal",
+2026-12-12T13:28:18.0835164Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryLookup",
+2026-12-12T13:28:18.0836237Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryLookup.Defs",
+2026-12-12T13:28:18.0837253Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryLookup.Internal",
+2026-12-12T13:28:18.0838266Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryLookupRestore",
+2026-12-12T13:28:18.0839224Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMatch",
+2026-12-12T13:28:18.0840286Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMatch.Defs",
+2026-12-12T13:28:18.0841289Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMatch.Internal",
+2026-12-12T13:28:18.0842277Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy",
+2026-12-12T13:28:18.0843263Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy.Defs",
+2026-12-12T13:28:18.0844297Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy.Internal",
+2026-12-12T13:28:18.0845306Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryReplace",
+2026-12-12T13:28:18.0846291Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryReplace.Defs",
+2026-12-12T13:28:18.0847305Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryReplace.Internal",
+2026-12-12T13:28:18.0848923Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan",
+2026-12-12T13:28:18.0850084Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Defs",
+2026-12-12T13:28:18.0851139Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Internal.Bounds",
+2026-12-12T13:28:18.0852229Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Internal.Ctrl",
+2026-12-12T13:28:18.0853291Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Internal.Inv",
+2026-12-12T13:28:18.0854320Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Internal.Sem",
+2026-12-12T13:28:18.0855314Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScanStep",
+2026-12-12T13:28:18.0856295Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScanStep.Defs",
+2026-12-12T13:28:18.0857327Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScanStep.Internal",
+2026-12-12T13:28:18.0858509Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate",
+2026-12-12T13:28:18.0859646Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.BoundsInternal",
+2026-12-12T13:28:18.0860839Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Defs",
+2026-12-12T13:28:18.0861896Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Ctrl",
+2026-12-12T13:28:18.0862982Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.End",
+2026-12-12T13:28:18.0864047Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Hit",
+2026-12-12T13:28:18.0865221Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Inv",
+2026-12-12T13:28:18.0866302Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Loop",
+2026-12-12T13:28:18.0867359Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Miss",
+2026-12-12T13:28:18.0868409Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Out",
+2026-12-12T13:28:18.0869449Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Sem",
+2026-12-12T13:28:18.0870713Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Step",
+2026-12-12T13:28:18.0871777Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Time",
+2026-12-12T13:28:18.0872833Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Progress",
+2026-12-12T13:28:18.0873850Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Source",
+2026-12-12T13:28:18.0874855Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Tagged",
+2026-12-12T13:28:18.0875880Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.TaggedDefs",
+2026-12-12T13:28:18.0876937Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.TaggedProof",
+2026-12-12T13:28:18.0877965Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Types",
+2026-12-12T13:28:18.0878931Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction",
+2026-12-12T13:28:18.0880063Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Control",
+2026-12-12T13:28:18.0881077Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Defs",
+2026-12-12T13:28:18.0882105Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseControl",
+2026-12-12T13:28:18.0883186Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseCtrlSim",
+2026-12-12T13:28:18.0884231Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseDefs",
+2026-12-12T13:28:18.0885276Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseDirect",
+2026-12-12T13:28:18.0886509Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseDispatch",
+2026-12-12T13:28:18.0887572Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseImm",
+2026-12-12T13:28:18.0888598Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseLoad",
+2026-12-12T13:28:18.0889850Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseSim",
+2026-12-12T13:28:18.0890924Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseSimData",
+2026-12-12T13:28:18.0891988Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseSimDefs",
+2026-12-12T13:28:18.0893202Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseStore",
+2026-12-12T13:28:18.0894249Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Direct",
+2026-12-12T13:28:18.0895266Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Dispatch",
+2026-12-12T13:28:18.0896298Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Immediate",
+2026-12-12T13:28:18.0897322Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Internal",
+2026-12-12T13:28:18.0898320Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Load",
+2026-12-12T13:28:18.0899373Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Control",
+2026-12-12T13:28:18.0900611Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Data",
+2026-12-12T13:28:18.0901632Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Defs",
+2026-12-12T13:28:18.0902657Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Internal",
+2026-12-12T13:28:18.0903695Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Store",
+2026-12-12T13:28:18.0904693Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Tapes",
+2026-12-12T13:28:18.0905652Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Defs",
+2026-12-12T13:28:18.0906632Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.DenseInternal",
+2026-12-12T13:28:18.0907676Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Assemble",
+2026-12-12T13:28:18.0908740Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Bounds",
+2026-12-12T13:28:18.0910052Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Prepare",
+2026-12-12T13:28:18.0911116Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Reset",
+2026-12-12T13:28:18.0912151Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Restore",
+2026-12-12T13:28:18.0913179Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Scan",
+2026-12-12T13:28:18.0914200Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Static",
+2026-12-12T13:28:18.0915397Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.Internal.Value",
+2026-12-12T13:28:18.0916409Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.ResetLayout",
+2026-12-12T13:28:18.0917351Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program",
+2026-12-12T13:28:18.0918282Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Bounds",
+2026-12-12T13:28:18.0919263Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Bounds.Defs",
+2026-12-12T13:28:18.0920622Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Bounds.Internal",
+2026-12-12T13:28:18.0921660Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Decision",
+2026-12-12T13:28:18.0922667Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Decision.Defs",
+2026-12-12T13:28:18.0923711Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DecisionInternal",
+2026-12-12T13:28:18.0924817Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Defs",
+2026-12-12T13:28:18.0925812Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseBounds",
+2026-12-12T13:28:18.0926860Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseBoundsDefs",
+2026-12-12T13:28:18.0927918Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseBoundsProof",
+2026-12-12T13:28:18.0928969Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseDecision",
+2026-12-12T13:28:18.0930252Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseDecisionDefs",
+2026-12-12T13:28:18.0931358Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseDecisionProof",
+2026-12-12T13:28:18.0932407Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseDefs",
+2026-12-12T13:28:18.0933419Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseInitDefs",
+2026-12-12T13:28:18.0934456Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseInitProof",
+2026-12-12T13:28:18.0935488Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseInternal",
+2026-12-12T13:28:18.0936515Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Init.Defs",
+2026-12-12T13:28:18.0937541Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Init.Internal",
+2026-12-12T13:28:18.0938559Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.Internal",
+2026-12-12T13:28:18.0939661Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode",
+2026-12-12T13:28:18.0940622Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode.Defs",
+2026-12-12T13:28:18.0941628Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode.Internal",
+2026-12-12T13:28:18.0942839Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode.LinearInternal",
+2026-12-12T13:28:18.0943843Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordEncode",
+2026-12-12T13:28:18.0944791Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordEncode.Defs",
+2026-12-12T13:28:18.0945784Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordEncode.Internal",
+2026-12-12T13:28:18.0946652Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Defs",
+2026-12-12T13:28:18.0947398Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Internal",
+2026-12-12T13:28:18.0948296Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI",
+2026-12-12T13:28:18.0948692Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Defs",
+2026-12-12T13:28:18.0949141Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Capture",
+2026-12-12T13:28:18.0949828Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Decision",
+2026-12-12T13:28:18.0950269Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Loop",
+2026-12-12T13:28:18.0950698Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Marshal",
+2026-12-12T13:28:18.0951152Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Resources",
+2026-12-12T13:28:18.0951554Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Containment",
+2026-12-12T13:28:18.0951983Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Containment.Internal",
+2026-12-12T13:28:18.0952342Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Defs",
+2026-12-12T13:28:18.0952708Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Internal",
+2026-12-12T13:28:18.0953088Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Defs",
+2026-12-12T13:28:18.0953519Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Internal.Action",
+2026-12-12T13:28:18.0953955Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Internal.Dispatch",
+2026-12-12T13:28:18.0954414Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Internal.Iteration",
+2026-12-12T13:28:18.0954838Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Internal.Layout",
+2026-12-12T13:28:18.0955265Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Internal.Load",
+2026-12-12T13:28:18.0955712Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Step.Internal.Resources",
+2026-12-12T13:28:18.0955967Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured",
+2026-12-12T13:28:18.0956250Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured.Defs",
+2026-12-12T13:28:18.0956546Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured.Internal",
+2026-12-12T13:28:18.0956897Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured.Internal.Resources",
+2026-12-12T13:28:18.0957197Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured.Switch",
+2026-12-12T13:28:18.0957650Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured.Switch.Defs",
+2026-12-12T13:28:18.0957983Z         "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Structured.Switch.Internal",
+2026-12-12T13:28:18.0958165Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine",
+2026-12-12T13:28:18.0958408Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators",
+2026-12-12T13:28:18.0958676Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Apply",
+2026-12-12T13:28:18.0958926Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Defs",
+2026-12-12T13:28:18.0959225Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork",
+2026-12-12T13:28:18.0959862Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork.Defs",
+2026-12-12T13:28:18.0960215Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork.Internal",
+2026-12-12T13:28:18.0960512Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForInput.Defs",
+2026-12-12T13:28:18.0960821Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForInput.Internal",
+2026-12-12T13:28:18.0961128Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForWorkOnes.Defs",
+2026-12-12T13:28:18.0961454Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForWorkOnes.Internal",
+2026-12-12T13:28:18.0961723Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Helpers",
+2026-12-12T13:28:18.0961991Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal",
+2026-12-12T13:28:18.0962321Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Complement",
+2026-12-12T13:28:18.0962631Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Generic",
+2026-12-12T13:28:18.0962913Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.If",
+2026-12-12T13:28:18.0963211Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Loop",
+2026-12-12T13:28:18.0963523Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Retarget",
+2026-12-12T13:28:18.0963834Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Scanner",
+2026-12-12T13:28:18.0964127Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Seq",
+2026-12-12T13:28:18.0964423Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Union",
+2026-12-12T13:28:18.0964727Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.RetargetCompute",
+2026-12-12T13:28:18.0965055Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.RetargetCompute.Defs",
+2026-12-12T13:28:18.0965413Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.RetargetCompute.Internal",
+2026-12-12T13:28:18.0965695Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkBranch",
+2026-12-12T13:28:18.0965987Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkBranch.Defs",
+2026-12-12T13:28:18.0966312Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkBranch.Internal",
+2026-12-12T13:28:18.0966610Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkSymbolBranch",
+2026-12-12T13:28:18.0966948Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkSymbolBranch.Defs",
+2026-12-12T13:28:18.0967305Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkSymbolBranch.Internal",
+2026-12-12T13:28:18.0967544Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition",
+2026-12-12T13:28:18.0968009Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Defs",
+2026-12-12T13:28:18.0968286Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Internal",
+2026-12-12T13:28:18.0968610Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Internal.FirstPhase",
+2026-12-12T13:28:18.0968908Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Internal.Tail",
+2026-12-12T13:28:18.0969204Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.PairWithInput",
+2026-12-12T13:28:18.0969741Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.PairWithInput.Defs",
+2026-12-12T13:28:18.0970092Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.PairWithInput.Internal",
+2026-12-12T13:28:18.0970433Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Frame",
+2026-12-12T13:28:18.0970640Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare",
+2026-12-12T13:28:18.0970881Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Defs",
+2026-12-12T13:28:18.0971147Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.RetargetOutput",
+2026-12-12T13:28:18.0971372Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Space",
+2026-12-12T13:28:18.0971622Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Space.Defs",
+2026-12-12T13:28:18.0971877Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Space.Internal",
+2026-12-12T13:28:18.0972104Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Internal",
+2026-12-12T13:28:18.0972379Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Internal.OutputBounds",
+2026-12-12T13:28:18.0972581Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Lift",
+2026-12-12T13:28:18.0972826Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.OutputBounds",
+2026-12-12T13:28:18.0973047Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Placement",
+2026-12-12T13:28:18.0973297Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Placement.Defs",
+2026-12-12T13:28:18.0973556Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Placement.Internal",
+2026-12-12T13:28:18.0973773Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers",
+2026-12-12T13:28:18.0974178Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.Arith",
+2026-12-12T13:28:18.0974539Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.Emit",
+2026-12-12T13:28:18.0974933Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.EmitSeq",
+2026-12-12T13:28:18.0975180Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.ForReg",
+2026-12-12T13:28:18.0975431Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.Horner",
+2026-12-12T13:28:18.0975698Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.InputLen",
+2026-12-12T13:28:18.0975973Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.RegisterOps",
+2026-12-12T13:28:18.0976300Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.SpaceTime.Internal.Reachability",
+2026-12-12T13:28:18.0976529Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines",
+2026-12-12T13:28:18.0976834Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryAddConst",
+2026-12-12T13:28:18.0977156Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryAddConst.Defs",
+2026-12-12T13:28:18.0977509Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryAddConst.Internal",
+2026-12-12T13:28:18.0977795Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy",
+2026-12-12T13:28:18.0978098Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy.Defs",
+2026-12-12T13:28:18.0978575Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy.Internal",
+2026-12-12T13:28:18.0978841Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryEq",
+2026-12-12T13:28:18.0979141Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryEq.Defs",
+2026-12-12T13:28:18.0979457Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryEq.Internal",
+2026-12-12T13:28:18.0979951Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryFor.Defs",
+2026-12-12T13:28:18.0980336Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryFor.Internal.Comparison",
+2026-12-12T13:28:18.0980815Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryFor.Internal.Control",
+2026-12-12T13:28:18.0981183Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryFor.Internal.Loop",
+2026-12-12T13:28:18.0981478Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryPred",
+2026-12-12T13:28:18.0981781Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryPred.Defs",
+2026-12-12T13:28:18.0982107Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryPred.Internal",
+2026-12-12T13:28:18.0982400Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd",
+2026-12-12T13:28:18.0982728Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Defs",
+2026-12-12T13:28:18.0983085Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal",
+2026-12-12T13:28:18.0983472Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal.Bounds",
+2026-12-12T13:28:18.0983844Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal.Out",
+2026-12-12T13:28:18.0984215Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal.Pure",
+2026-12-12T13:28:18.0984599Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal.Rewind",
+2026-12-12T13:28:18.0984967Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal.Scan",
+2026-12-12T13:28:18.0985320Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Internal.Sem",
+2026-12-12T13:28:18.0985616Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub",
+2026-12-12T13:28:18.0985933Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Defs",
+2026-12-12T13:28:18.0986337Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Backward",
+2026-12-12T13:28:18.0986701Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Out",
+2026-12-12T13:28:18.0987068Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Pure",
+2026-12-12T13:28:18.0987443Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Rewind",
+2026-12-12T13:28:18.0987810Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Scan",
+2026-12-12T13:28:18.0988185Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Sem",
+2026-12-12T13:28:18.0988484Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul",
+2026-12-12T13:28:18.0988812Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Defs",
+2026-12-12T13:28:18.0989187Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Internal.Out",
+2026-12-12T13:28:18.0989784Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Internal.Pure",
+2026-12-12T13:28:18.0990155Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Internal.Sem",
+2026-12-12T13:28:18.0990432Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinarySucc",
+2026-12-12T13:28:18.0990731Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinarySucc.Defs",
+2026-12-12T13:28:18.0991052Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinarySucc.Internal",
+2026-12-12T13:28:18.0991326Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork",
+2026-12-12T13:28:18.0991623Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork.Defs",
+2026-12-12T13:28:18.0992058Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork.Internal",
+2026-12-12T13:28:18.0992343Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.CopyOutput",
+2026-12-12T13:28:18.0992659Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.CopyToVirtualInput",
+2026-12-12T13:28:18.0992947Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.CopyWorkOutput",
+2026-12-12T13:28:18.0993212Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.Counter",
+2026-12-12T13:28:18.0993474Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.Internal",
+2026-12-12T13:28:18.0993797Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.Internal.CopyOutput",
+2026-12-12T13:28:18.0994144Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.Internal.CopyWorkOutput",
+2026-12-12T13:28:18.0994437Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.MoveLeftStep",
+2026-12-12T13:28:18.0994708Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit",
+2026-12-12T13:28:18.0994995Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit.Defs",
+2026-12-12T13:28:18.0995312Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit.Internal",
+2026-12-12T13:28:18.0995571Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ParkAll",
+2026-12-12T13:28:18.0995852Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinary",
+2026-12-12T13:28:18.0996164Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinary.Defs",
+2026-12-12T13:28:18.0996481Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinary.Internal",
+2026-12-12T13:28:18.0996786Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany",
+2026-12-12T13:28:18.0997103Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany.Defs",
+2026-12-12T13:28:18.0997461Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany.Internal",
+2026-12-12T13:28:18.0997738Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetTapes",
+2026-12-12T13:28:18.0998003Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.RewindList",
+2026-12-12T13:28:18.0998284Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.UnaryLength",
+2026-12-12T13:28:18.0998582Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.UnaryLength.Defs",
+2026-12-12T13:28:18.0998904Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.UnaryLength.Internal",
+2026-12-12T13:28:18.0999169Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.WipeLoop",
+2026-12-12T13:28:18.0999464Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.WipeStep",
+2026-12-12T13:28:18.1000039Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Tape.Encoding",
+2026-12-12T13:28:18.1000277Z         "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.WorkReadOnly",
+2026-12-12T13:28:18.1000389Z         "LeanPool.MaxFlowMinCut",
+2026-12-12T13:28:18.1000484Z         "ListBlockSchedule",
+2026-12-12T13:28:18.1000585Z         "ListMatchingRecovery",
+2026-12-12T13:28:18.1000706Z         "LocalClockConditionalExpectation",
+2026-12-12T13:28:18.1000802Z         "LocalClockConditionalQ",
+2026-12-12T13:28:18.1000896Z         "LocalClockDegree",
+2026-12-12T13:28:18.1000989Z         "LocalClockProductBound",
+2026-12-12T13:28:18.1001086Z         "LocalClockRates",
+2026-12-12T13:28:18.1001175Z         "LocalMinimumAxiomAudit",
+2026-12-12T13:28:18.1001275Z         "LocalMinimumNonnegative",
+2026-12-12T13:28:18.1001368Z         "LocalMinimumPositive",
+2026-12-12T13:28:18.1001581Z         "LocalMinimumRetention",
+2026-12-12T13:28:18.1001681Z         "LocalMinimumTheorem",
+2026-12-12T13:28:18.1001771Z         "MachineResidualScan",
+2026-12-12T13:28:18.1001872Z         "MatchingEllipsoidHeight",
+2026-12-12T13:28:18.1001960Z         "MatchingGeometryRows",
+2026-12-12T13:28:18.1002055Z         "MatchingHomogeneous",
+2026-12-12T13:28:18.1002145Z         "MatchingOracleEllipsoid",
+2026-12-12T13:28:18.1002247Z         "MatchingPolytope.Defs",
+2026-12-12T13:28:18.1002344Z         "MatchingPolytope.Glue",
+2026-12-12T13:28:18.1002448Z         "MatchingPolytope.Induction",
+2026-12-12T13:28:18.1002554Z         "MatchingPolytope.Matching",
+2026-12-12T13:28:18.1002655Z         "MatchingPolytope.Multigraph",
+2026-12-12T13:28:18.1002771Z         "MatchingPolytope.PSDConsequences",
+2026-12-12T13:28:18.1002869Z         "MatchingPolytope.PSDEdmonds",
+2026-12-12T13:28:18.1002975Z         "MatchingPolytope.PSDMatrix",
+2026-12-12T13:28:18.1003080Z         "MatchingPolytope.PSDMoments",
+2026-12-12T13:28:18.1003180Z         "MatchingPolytope.PSDPowers",
+2026-12-12T13:28:18.1003324Z         "MatchingPolytope.PerfectMatchingPolytope",
+2026-12-12T13:28:18.1003417Z         "MatchingPolytope.Shrink",
+2026-12-12T13:28:18.1003521Z         "MatchingSelectedTransport",
+2026-12-12T13:28:18.1003611Z         "MatchingSeparationAudit",
+2026-12-12T13:28:18.1003710Z         "MatchingSeparationRows",
+2026-12-12T13:28:18.1003815Z         "MatchingSeparatorComparisonBound",
+2026-12-12T13:28:18.1003913Z         "MatchingStateReduction",
+2026-12-12T13:28:18.1004022Z         "MaterializedAllocationDriver",
+2026-12-12T13:28:18.1004126Z         "MaterializedAllocationPayload",
+2026-12-12T13:28:18.1004229Z         "MaterializedAllocationTable",
+2026-12-12T13:28:18.1004319Z         "MaterializedFlowStorage",
+2026-12-12T13:28:18.1004418Z         "MaterializedOddMincut",
+2026-12-12T13:28:18.1004518Z         "MaterializedRationalSeparator",
+2026-12-12T13:28:18.1004620Z         "MaterializedResidualSearch",
+2026-12-12T13:28:18.1004720Z         "MaterializedScalingFlow",
+2026-12-12T13:28:18.1004814Z         "MaterializedSeparatorAudit",
+2026-12-12T13:28:18.1004915Z         "MixedBookSquareAudit",
+2026-12-12T13:28:18.1005005Z         "MixedBookSquareExample",
+2026-12-12T13:28:18.1005108Z         "MixedBookSquareStructure",
+2026-12-12T13:28:18.1005195Z         "NatThresholdBisection",
+2026-12-12T13:28:18.1005393Z         "OAI.Combinatorics.KMedianRecovery.Branching.CopyComputes",
+2026-12-12T13:28:18.1005558Z         "OAI.Combinatorics.KMedianRecovery.Encoding.CutMatrix",
+2026-12-12T13:28:18.1005738Z         "OAI.Combinatorics.KMedianRecovery.Encoding.DivNatWords",
+2026-12-12T13:28:18.1005897Z         "OAI.Combinatorics.KMedianRecovery.Encoding.Encode",
+2026-12-12T13:28:18.1006052Z         "OAI.Combinatorics.KMedianRecovery.Encoding.Encode2",
+2026-12-12T13:28:18.1006204Z         "OAI.Combinatorics.KMedianRecovery.Encoding.Encode3",
+2026-12-12T13:28:18.1006383Z         "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode",
+2026-12-12T13:28:18.1006550Z         "OAI.Combinatorics.KMedianRecovery.Encoding.PushWord",
+2026-12-12T13:28:18.1006894Z         "OAI.Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape",
+2026-12-12T13:28:18.1007050Z         "OAI.Combinatorics.KMedianRecovery.Encoding.Reencode",
+2026-12-12T13:28:18.1007213Z         "OAI.Combinatorics.KMedianRecovery.Encoding.RowEncode",
+2026-12-12T13:28:18.1007364Z         "OAI.Combinatorics.KMedianRecovery.Encoding.Words",
+2026-12-12T13:28:18.1007517Z         "OAI.Combinatorics.KMedianRecovery.Geometry.Nearest",
+2026-12-12T13:28:18.1007705Z         "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance",
+2026-12-12T13:28:18.1007868Z         "OAI.Combinatorics.KMedianRecovery.Machines.LoopInput",
+2026-12-12T13:28:18.1008041Z         "OAI.Combinatorics.KMedianRecovery.Machines.LoopInput2",
+2026-12-12T13:28:18.1008195Z         "OAI.Combinatorics.KMedianRecovery.Machines.Program",
+2026-12-12T13:28:18.1008447Z         "OAI.Combinatorics.KMedianRecovery.Machines.Program2",
+2026-12-12T13:28:18.1008605Z         "OAI.Combinatorics.KMedianRecovery.Machines.SubProgram",
+2026-12-12T13:28:18.1008745Z         "OAI.Combinatorics.KMedianRecovery.Model",
+2026-12-12T13:28:18.1008901Z         "OAI.Combinatorics.KMedianRecovery.Recovery.BorrowBit",
+2026-12-12T13:28:18.1009054Z         "OAI.Combinatorics.KMedianRecovery.Recovery.BoundOp",
+2026-12-12T13:28:18.1009206Z         "OAI.Combinatorics.KMedianRecovery.Recovery.BoundRow",
+2026-12-12T13:28:18.1009435Z         "OAI.Combinatorics.KMedianRecovery.Recovery.BoundedMinimizingExtreme",
+2026-12-12T13:28:18.1009734Z         "OAI.Combinatorics.KMedianRecovery.Recovery.CenterUpdate",
+2026-12-12T13:28:18.1009895Z         "OAI.Combinatorics.KMedianRecovery.Recovery.CommonDen",
+2026-12-12T13:28:18.1010056Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Computes",
+2026-12-12T13:28:18.1010207Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Copies",
+2026-12-12T13:28:18.1010373Z         "OAI.Combinatorics.KMedianRecovery.Recovery.DigitBit",
+2026-12-12T13:28:18.1010560Z         "OAI.Combinatorics.KMedianRecovery.Recovery.EnumeratedRow",
+2026-12-12T13:28:18.1010717Z         "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans",
+2026-12-12T13:28:18.1010906Z         "OAI.Combinatorics.KMedianRecovery.Recovery.ExecutionState",
+2026-12-12T13:28:18.1011054Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Form",
+2026-12-12T13:28:18.1011214Z         "OAI.Combinatorics.KMedianRecovery.Recovery.FormTrans",
+2026-12-12T13:28:18.1011383Z         "OAI.Combinatorics.KMedianRecovery.Recovery.FrameStacks",
+2026-12-12T13:28:18.1011535Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Freeze",
+2026-12-12T13:28:18.1011681Z         "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow",
+2026-12-12T13:28:18.1011832Z         "OAI.Combinatorics.KMedianRecovery.Recovery.GetRow2",
+2026-12-12T13:28:18.1011979Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Grid",
+2026-12-12T13:28:18.1012132Z         "OAI.Combinatorics.KMedianRecovery.Recovery.GridFloor",
+2026-12-12T13:28:18.1012286Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Height",
+2026-12-12T13:28:18.1012466Z         "OAI.Combinatorics.KMedianRecovery.Recovery.InflationPos",
+2026-12-12T13:28:18.1012634Z         "OAI.Combinatorics.KMedianRecovery.Recovery.InitialState",
+2026-12-12T13:28:18.1012792Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Iterate",
+2026-12-12T13:28:18.1012978Z         "OAI.Combinatorics.KMedianRecovery.Recovery.IterationBlocks",
+2026-12-12T13:28:18.1013139Z         "OAI.Combinatorics.KMedianRecovery.Recovery.KindRows",
+2026-12-12T13:28:18.1013284Z         "OAI.Combinatorics.KMedianRecovery.Recovery.LeftNum",
+2026-12-12T13:28:18.1013477Z         "OAI.Combinatorics.KMedianRecovery.Recovery.LengthPolynomial",
+2026-12-12T13:28:18.1013626Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Mul",
+2026-12-12T13:28:18.1013793Z         "OAI.Combinatorics.KMedianRecovery.Recovery.MulComputes",
+2026-12-12T13:28:18.1013938Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Next",
+2026-12-12T13:28:18.1014088Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Normalize",
+2026-12-12T13:28:18.1014369Z         "OAI.Combinatorics.KMedianRecovery.Recovery.NumAbs",
+2026-12-12T13:28:18.1014511Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Op",
+2026-12-12T13:28:18.1014658Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack",
+2026-12-12T13:28:18.1014808Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack2",
+2026-12-12T13:28:18.1014946Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack3",
+2026-12-12T13:28:18.1015090Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack5",
+2026-12-12T13:28:18.1015228Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack6",
+2026-12-12T13:28:18.1015374Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack7",
+2026-12-12T13:28:18.1015513Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack8",
+2026-12-12T13:28:18.1015656Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Pack9",
+2026-12-12T13:28:18.1015957Z         "OAI.Combinatorics.KMedianRecovery.Recovery.ProcessOutputs",
+2026-12-12T13:28:18.1016124Z         "OAI.Combinatorics.KMedianRecovery.Recovery.QuadSmulVec",
+2026-12-12T13:28:18.1016298Z         "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector",
+2026-12-12T13:28:18.1016455Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Region",
+2026-12-12T13:28:18.1016607Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Row",
+2026-12-12T13:28:18.1016749Z         "OAI.Combinatorics.KMedianRecovery.Recovery.SqNorm",
+2026-12-12T13:28:18.1016901Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Stack",
+2026-12-12T13:28:18.1017050Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Stack2",
+2026-12-12T13:28:18.1017220Z         "OAI.Combinatorics.KMedianRecovery.Recovery.StackLength",
+2026-12-12T13:28:18.1017368Z         "OAI.Combinatorics.KMedianRecovery.Recovery.State",
+2026-12-12T13:28:18.1017511Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Step",
+2026-12-12T13:28:18.1017663Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Step2",
+2026-12-12T13:28:18.1017822Z         "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen",
+2026-12-12T13:28:18.1017975Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Store",
+2026-12-12T13:28:18.1018125Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Store2",
+2026-12-12T13:28:18.1018265Z         "OAI.Combinatorics.KMedianRecovery.Recovery.Value",
+2026-12-12T13:28:18.1018446Z         "OAI.Combinatorics.KMedianRecovery.Recovery.VectorHeight",
+2026-12-12T13:28:18.1018625Z         "OAI.Combinatorics.KMedianRecovery.Sampling.ExtractPrefix",
+2026-12-12T13:28:18.1018823Z         "OAI.Combinatorics.KMedianRecovery.Strictness.LinearPayment",
+2026-12-12T13:28:18.1019020Z         "OAI.Combinatorics.KMedianRecovery.Strictness.NormalizedDual",
+2026-12-12T13:28:18.1019188Z         "OAI.Combinatorics.PerfectMatching.AlgorithmPartition",
+2026-12-12T13:28:18.1019321Z         "OAI.Combinatorics.PerfectMatching.Ascent",
+2026-12-12T13:28:18.1019449Z         "OAI.Combinatorics.PerfectMatching.Basic",
+2026-12-12T13:28:18.1019697Z         "OAI.Combinatorics.PerfectMatching.Calculus",
+2026-12-12T13:28:18.1019851Z         "OAI.Combinatorics.PerfectMatching.CompletePairs",
+2026-12-12T13:28:18.1019997Z         "OAI.Combinatorics.PerfectMatching.Completion",
+2026-12-12T13:28:18.1020134Z         "OAI.Combinatorics.PerfectMatching.Continuity",
+2026-12-12T13:28:18.1020274Z         "OAI.Combinatorics.PerfectMatching.Contraction",
+2026-12-12T13:28:18.1020423Z         "OAI.Combinatorics.PerfectMatching.CountCorrect",
+2026-12-12T13:28:18.1020551Z         "OAI.Combinatorics.PerfectMatching.Coupling",
+2026-12-12T13:28:18.1020683Z         "OAI.Combinatorics.PerfectMatching.Covariance",
+2026-12-12T13:28:18.1020812Z         "OAI.Combinatorics.PerfectMatching.Duality",
+2026-12-12T13:28:18.1020961Z         "OAI.Combinatorics.PerfectMatching.DyadicEntropy",
+2026-12-12T13:28:18.1021118Z         "OAI.Combinatorics.PerfectMatching.DyadicEnvelope",
+2026-12-12T13:28:18.1021271Z         "OAI.Combinatorics.PerfectMatching.ElementaryCount",
+2026-12-12T13:28:18.1021403Z         "OAI.Combinatorics.PerfectMatching.Entropy",
+2026-12-12T13:28:18.1021683Z         "OAI.Combinatorics.PerfectMatching.EntropyUpper",
+2026-12-12T13:28:18.1021814Z         "OAI.Combinatorics.PerfectMatching.Face",
+2026-12-12T13:28:18.1021977Z         "OAI.Combinatorics.PerfectMatching.FeasibilityRepair",
+2026-12-12T13:28:18.1022129Z         "OAI.Combinatorics.PerfectMatching.ForcedReduction",
+2026-12-12T13:28:18.1022248Z         "OAI.Combinatorics.PerfectMatching.Main",
+2026-12-12T13:28:18.1022406Z         "OAI.Combinatorics.PerfectMatching.MatchingCovariance",
+2026-12-12T13:28:18.1022534Z         "OAI.Combinatorics.PerfectMatching.Model",
+2026-12-12T13:28:18.1022688Z         "OAI.Combinatorics.PerfectMatching.ObjectivePenalty",
+2026-12-12T13:28:18.1022816Z         "OAI.Combinatorics.PerfectMatching.OddCuts",
+2026-12-12T13:28:18.1022948Z         "OAI.Combinatorics.PerfectMatching.Optimizer",
+2026-12-12T13:28:18.1023225Z         "OAI.Combinatorics.PerfectMatching.ParameterBounds",
+2026-12-12T13:28:18.1023363Z         "OAI.Combinatorics.PerfectMatching.Partition",
+2026-12-12T13:28:18.1023500Z         "OAI.Combinatorics.PerfectMatching.Polyhedron",
+2026-12-12T13:28:18.1023634Z         "OAI.Combinatorics.PerfectMatching.Polytope",
+2026-12-12T13:28:18.1023776Z         "OAI.Combinatorics.PerfectMatching.SecondVariation",
+2026-12-12T13:28:18.1023908Z         "OAI.Combinatorics.PerfectMatching.Separable",
+2026-12-12T13:28:18.1024076Z         "OAI.Combinatorics.PerfectMatching.SeparableCovariance",
+2026-12-12T13:28:18.1024227Z         "OAI.Combinatorics.PerfectMatching.SeparableLower",
+2026-12-12T13:28:18.1024363Z         "OAI.Combinatorics.PerfectMatching.Simplex",
+2026-12-12T13:28:18.1024499Z         "OAI.Combinatorics.PerfectMatching.SizeBounds",
+2026-12-12T13:28:18.1024640Z         "OAI.Combinatorics.PerfectMatching.Violation",
+2026-12-12T13:28:18.1024799Z         "OAI.Combinatorics.PerfectMatching.WeightedSpectrum",
+2026-12-12T13:28:18.1024942Z         "OAI.Computability.MatchingCount.ArgRoutine",
+2026-12-12T13:28:18.1025088Z         "OAI.Computability.MatchingCount.BinaryAlgorithm",
+2026-12-12T13:28:18.1025232Z         "OAI.Computability.MatchingCount.BinaryParser",
+2026-12-12T13:28:18.1025372Z         "OAI.Computability.MatchingCount.CappedPower",
+2026-12-12T13:28:18.1025499Z         "OAI.Computability.MatchingCount.CutAlgebra",
+2026-12-12T13:28:18.1025631Z         "OAI.Computability.MatchingCount.DenseOracle",
+2026-12-12T13:28:18.1025770Z         "OAI.Computability.MatchingCount.DivisionRoutine",
+2026-12-12T13:28:18.1025902Z         "OAI.Computability.MatchingCount.FiniteStack",
+2026-12-12T13:28:18.1026031Z         "OAI.Computability.MatchingCount.FoldRoutine",
+2026-12-12T13:28:18.1026168Z         "OAI.Computability.MatchingCount.GuardRoutine",
+2026-12-12T13:28:18.1026316Z         "OAI.Computability.MatchingCount.IntegerRoutine",
+2026-12-12T13:28:18.1026451Z         "OAI.Computability.MatchingCount.IterateRoutine",
+2026-12-12T13:28:18.1026597Z         "OAI.Computability.MatchingCount.LengthRoutine",
+2026-12-12T13:28:18.1026724Z         "OAI.Computability.MatchingCount.ListNumeric",
+2026-12-12T13:28:18.1026864Z         "OAI.Computability.MatchingCount.ListRoutine",
+2026-12-12T13:28:18.1026992Z         "OAI.Computability.MatchingCount.MapRoutine",
+2026-12-12T13:28:18.1027129Z         "OAI.Computability.MatchingCount.OddCutParity",
+2026-12-12T13:28:18.1027272Z         "OAI.Computability.MatchingCount.OddCutUncross",
+2026-12-12T13:28:18.1027398Z         "OAI.Computability.MatchingCount.OddMincut",
+2026-12-12T13:28:18.1027532Z         "OAI.Computability.MatchingCount.OptionCases",
+2026-12-12T13:28:18.1027662Z         "OAI.Computability.MatchingCount.OracleBounds",
+2026-12-12T13:28:18.1027801Z         "OAI.Computability.MatchingCount.OrbitRoutine",
+2026-12-12T13:28:18.1027929Z         "OAI.Computability.MatchingCount.PairRoutine",
+2026-12-12T13:28:18.1028064Z         "OAI.Computability.MatchingCount.ParamRoutine",
+2026-12-12T13:28:18.1028204Z         "OAI.Computability.MatchingCount.ParserSupport",
+2026-12-12T13:28:18.1028330Z         "OAI.Computability.MatchingCount.PolyCoding",
+2026-12-12T13:28:18.1028593Z         "OAI.Computability.MatchingCount.ProjectionRoutine",
+2026-12-12T13:28:18.1028728Z         "OAI.Computability.MatchingCount.RawBitsBridge",
+2026-12-12T13:28:18.1028875Z         "OAI.Computability.MatchingCount.RawContraction",
+2026-12-12T13:28:18.1029051Z         "OAI.Computability.MatchingCount.RawContractionCompiler",
+2026-12-12T13:28:18.1029185Z         "OAI.Computability.MatchingCount.RawData",
+2026-12-12T13:28:18.1029310Z         "OAI.Computability.MatchingCount.RawFlow",
+2026-12-12T13:28:18.1029452Z         "OAI.Computability.MatchingCount.RawFlowCompiler",
+2026-12-12T13:28:18.1029693Z         "OAI.Computability.MatchingCount.RawFlowSize",
+2026-12-12T13:28:18.1029827Z         "OAI.Computability.MatchingCount.RawOddBounds",
+2026-12-12T13:28:18.1029969Z         "OAI.Computability.MatchingCount.RawOddCompiler",
+2026-12-12T13:28:18.1030252Z         "OAI.Computability.MatchingCount.RawOddCut",
+2026-12-12T13:28:18.1030415Z         "OAI.Computability.MatchingCount.RawOptimizerData",
+2026-12-12T13:28:18.1030559Z         "OAI.Computability.MatchingCount.RawPrimitives",
+2026-12-12T13:28:18.1030685Z         "OAI.Computability.MatchingCount.RawRoutine",
+2026-12-12T13:28:18.1030813Z         "OAI.Computability.MatchingCount.RawSearch",
+2026-12-12T13:28:18.1030963Z         "OAI.Computability.MatchingCount.RawSearchCompiler",
+2026-12-12T13:28:18.1031100Z         "OAI.Computability.MatchingCount.RawSearchSize",
+2026-12-12T13:28:18.1031216Z         "OAI.Computability.MatchingCount.RawSize",
+2026-12-12T13:28:18.1031365Z         "OAI.Computability.MatchingCount.RecursiveBounds",
+2026-12-12T13:28:18.1031506Z         "OAI.Computability.MatchingCount.RecursiveCoding",
+2026-12-12T13:28:18.1031650Z         "OAI.Computability.MatchingCount.RecursiveCompiler",
+2026-12-12T13:28:18.1031790Z         "OAI.Computability.MatchingCount.RecursiveEval",
+2026-12-12T13:28:18.1031929Z         "OAI.Computability.MatchingCount.ResidualSearch",
+2026-12-12T13:28:18.1032078Z         "OAI.Computability.MatchingCount.ScaledAlgorithm",
+2026-12-12T13:28:18.1032210Z         "OAI.Computability.MatchingCount.ScaledState",
+2026-12-12T13:28:18.1032348Z         "OAI.Computability.MatchingCount.SelectRoutine",
+2026-12-12T13:28:18.1032494Z         "OAI.Computability.MatchingCount.SequenceRoutine",
+2026-12-12T13:28:18.1032614Z         "OAI.Computability.MatchingCount.StackCopy",
+2026-12-12T13:28:18.1032754Z         "OAI.Computability.MatchingCount.StackEmbed",
+2026-12-12T13:28:18.1032881Z         "OAI.Computability.MatchingCount.StackFrame",
+2026-12-12T13:28:18.1033013Z         "OAI.Computability.MatchingCount.StackMacros",
+2026-12-12T13:28:18.1033135Z         "OAI.Computability.MatchingCount.StackPair",
+2026-12-12T13:28:18.1033272Z         "OAI.Computability.MatchingCount.StackRoutine",
+2026-12-12T13:28:18.1033403Z         "OAI.Computability.MatchingCount.SumRoutine",
+2026-12-12T13:28:18.1033542Z         "OAI.Computability.MatchingCount.TerminalMincut",
+2026-12-12T13:28:18.1033689Z         "OAI.Computability.MatchingCount.UnaryArithmetic",
+2026-12-12T13:28:18.1033826Z         "OAI.Computability.MatchingCount.UnaryDivision",
+2026-12-12T13:28:18.1033960Z         "OAI.Computability.MatchingCount.UnitFlow",
+2026-12-12T13:28:18.1034083Z         "OAI.Computability.MatchingCount.UnitMincut",
+2026-12-12T13:28:18.1034198Z         "OAI.MatchingDependencies",
+2026-12-12T13:28:18.1034300Z         "OneBoundaryReachability",
+2026-12-12T13:28:18.1034397Z         "OptimizerPayloadAudit",
+2026-12-12T13:28:18.1034504Z         "OptionalMatchingAlgorithm",
+2026-12-12T13:28:18.1034595Z         "OptionalMatchingAudit",
+2026-12-12T13:28:18.1034695Z         "OptionalMatchingValue",
+2026-12-12T13:28:18.1034788Z         "OracleEllipsoid",
+2026-12-12T13:28:18.1034886Z         "OracleEllipsoidHeight",
+2026-12-12T13:28:18.1034996Z         "OracleEllipsoidHeightAudit",
+2026-12-12T13:28:18.1035088Z         "PairCapacityCuts",
+2026-12-12T13:28:18.1035193Z         "PairCapacityTransport",
+2026-12-12T13:28:18.1035279Z         "PairDualBinary",
+2026-12-12T13:28:18.1035501Z         "PairMatrixBridge",
+2026-12-12T13:28:18.1035590Z         "PairPackingDual",
+2026-12-12T13:28:18.1035690Z         "PairRationalOracle",
+2026-12-12T13:28:18.1035772Z         "PaperIV",
+2026-12-12T13:28:18.1035868Z         "PaperIVAuditTools",
+2026-12-12T13:28:18.1035972Z         "PaperIVEndpointAuditTools",
+2026-12-12T13:28:18.1036067Z         "PaperIVExportImports",
+2026-12-12T13:28:18.1036160Z         "PaperIVExportTools",
+2026-12-12T13:28:18.1036247Z         "PaperIVFinalAudit",
+2026-12-12T13:28:18.1036348Z         "PaperIVMathematicalAudit",
+2026-12-12T13:28:18.1036433Z         "PentagonLaw",
+2026-12-12T13:28:18.1036523Z         "PentagonPSD",
+2026-12-12T13:28:18.1036610Z         "PentagonScalar",
+2026-12-12T13:28:18.1036702Z         "PlaneUnit",
+2026-12-12T13:28:18.1036792Z         "Poisson.Analytic",
+2026-12-12T13:28:18.1036875Z         "Poisson.BlockLaw",
+2026-12-12T13:28:18.1037062Z         "Poisson.Envelope",
+2026-12-12T13:28:18.1037156Z         "Poisson.Equipartition",
+2026-12-12T13:28:18.1037260Z         "Poisson.FinalConstruction",
+2026-12-12T13:28:18.1037350Z         "Poisson.FinalMinimax",
+2026-12-12T13:28:18.1037442Z         "Poisson.FourMass",
+2026-12-12T13:28:18.1037552Z         "Poisson.GeneralContactAlgebra",
+2026-12-12T13:28:18.1037662Z         "Poisson.GeneralMassCriterion",
+2026-12-12T13:28:18.1037772Z         "Poisson.GeneralMassEquivalence",
+2026-12-12T13:28:18.1037869Z         "Poisson.GeneralMassLaw",
+2026-12-12T13:28:18.1037972Z         "Poisson.GeneralMassOptimum",
+2026-12-12T13:28:18.1038072Z         "Poisson.GeneralMassProfile",
+2026-12-12T13:28:18.1038171Z         "Poisson.GeneralMassRay",
+2026-12-12T13:28:18.1038268Z         "Poisson.GeneralMassThreshold",
+2026-12-12T13:28:18.1038378Z         "Poisson.HypothesisOptimization",
+2026-12-12T13:28:18.1038470Z         "Poisson.LawCriterion",
+2026-12-12T13:28:18.1038646Z         "Poisson.LindemannAlgebraic",
+2026-12-12T13:28:18.1038848Z         "Poisson.LindemannBasic",
+2026-12-12T13:28:18.1038996Z         "Poisson.LindemannCompat",
+2026-12-12T13:28:18.1050842Z         "Poisson.MassConstruction",
+2026-12-12T13:28:18.1051004Z         "Poisson.MassOptimization",
+2026-12-12T13:28:18.1051113Z         "Poisson.MassThreshold",
+2026-12-12T13:28:18.1051209Z         "Poisson.Odd",
+2026-12-12T13:28:18.1051311Z         "Poisson.PerfectMeans",
+2026-12-12T13:28:18.1051416Z         "Poisson.Polynomial",
+2026-12-12T13:28:18.1051504Z         "Poisson.Rank",
+2026-12-12T13:28:18.1051614Z         "Poisson.SharpObstruction",
+2026-12-12T13:28:18.1051709Z         "Poisson.Threshold",
+2026-12-12T13:28:18.1051813Z         "Poisson.Transport",
+2026-12-12T13:28:18.1051916Z         "Poisson.Transversal",
+2026-12-12T13:28:18.1052014Z         "Poisson.UniformPartition",
+2026-12-12T13:28:18.1052110Z         "PoissonChernoff",
+2026-12-12T13:28:18.1052202Z         "PoissonGraphBridge",
+2026-12-12T13:28:18.1052305Z         "PositiveContactCompact",
+2026-12-12T13:28:18.1052404Z         "QuadraticMaximum",
+2026-12-12T13:28:18.1052520Z         "RankTwoBlockClassification",
+2026-12-12T13:28:18.1052620Z         "RankTwoBlockRetention",
+2026-12-12T13:28:18.1052725Z         "RankTwoCycleClassification",
+2026-12-12T13:28:18.1052828Z         "RankTwoGraphStructure",
+2026-12-12T13:28:18.1052918Z         "RankTwoHomogeneous",
+2026-12-12T13:28:18.1053019Z         "RankTwoMatchingOracle",
+2026-12-12T13:28:18.1053122Z         "RankTwoSquareClassification",
+2026-12-12T13:28:18.1053224Z         "RationalBlockAdapter",
+2026-12-12T13:28:18.1053321Z         "RationalCompactAssembly",
+2026-12-12T13:28:18.1053416Z         "RationalCompactAudit",
+2026-12-12T13:28:18.1053521Z         "RationalCompactDescription",
+2026-12-12T13:28:18.1053616Z         "RationalCompactSamples",
+2026-12-12T13:28:18.1053725Z         "RationalComplexityAxiomAudit",
+2026-12-12T13:28:18.1053827Z         "RationalComputedBlockData",
+2026-12-12T13:28:18.1053933Z         "RationalComputedCompactLaw",
+2026-12-12T13:28:18.1054042Z         "RationalComputedCompactTables",
+2026-12-12T13:28:18.1054139Z         "RationalComputedFlow",
+2026-12-12T13:28:18.1054454Z         "RationalComputedLawAudit",
+2026-12-12T13:28:18.1054566Z         "RationalComputedLawExamples",
+2026-12-12T13:28:18.1054668Z         "RationalComputedPairLaws",
+2026-12-12T13:28:18.1054845Z         "RationalComputedSharpExamples",
+2026-12-12T13:28:18.1054952Z         "RationalComputedSharpLaw",
+2026-12-12T13:28:18.1055047Z         "RationalDiagonalMaximum",
+2026-12-12T13:28:18.1055145Z         "RationalEffectiveCut",
+2026-12-12T13:28:18.1055243Z         "RationalEffectiveDescentAudit",
+2026-12-12T13:28:18.1055365Z         "RationalEffectiveDescentExamples",
+2026-12-12T13:28:18.1055468Z         "RationalExpressionMachine",
+2026-12-12T13:28:18.1055555Z         "RationalFlow",
+2026-12-12T13:28:18.1055657Z         "RationalGramProjection",
+2026-12-12T13:28:18.1055763Z         "RationalGraphClosureAxiomAudit",
+2026-12-12T13:28:18.1055984Z         "RationalGraphPairProgram",
+2026-12-12T13:28:18.1056079Z         "RationalHeightBounds",
+2026-12-12T13:28:18.1056184Z         "RationalLinearDescent",
+2026-12-12T13:28:18.1056294Z         "RationalMatchingCoordinates",
+2026-12-12T13:28:18.1056393Z         "RationalMatchingSeparation",
+2026-12-12T13:28:18.1056494Z         "RationalMatchingValues",
+2026-12-12T13:28:18.1056582Z         "RationalMatrixCut",
+2026-12-12T13:28:18.1056682Z         "RationalMatrixEntries",
+2026-12-12T13:28:18.1056773Z         "RationalMaximizingPair",
+2026-12-12T13:28:18.1056868Z         "RationalNormalization",
+2026-12-12T13:28:18.1056959Z         "RationalOddSeparation",
+2026-12-12T13:28:18.1057060Z         "RationalOddSeparationAudit",
+2026-12-12T13:28:18.1057161Z         "RationalOptionalMatching",
+2026-12-12T13:28:18.1057248Z         "RationalOracleBounds",
+2026-12-12T13:28:18.1057343Z         "RationalOracleMachine",
+2026-12-12T13:28:18.1057438Z         "RationalOracleRealization",
+2026-12-12T13:28:18.1057535Z         "RationalOrderedFlow",
+2026-12-12T13:28:18.1057632Z         "RationalPSDDecomposition",
+2026-12-12T13:28:18.1057733Z         "RationalPairEnumeration",
+2026-12-12T13:28:18.1057831Z         "RationalPairLaws",
+2026-12-12T13:28:18.1057922Z         "RationalPairSelection",
+2026-12-12T13:28:18.1058017Z         "RationalPivotDescent",
+2026-12-12T13:28:18.1058105Z         "RationalPivotTabulated",
+2026-12-12T13:28:18.1058201Z         "RationalPowerBounds",
+2026-12-12T13:28:18.1058290Z         "RationalRankTwoRecipe",
+2026-12-12T13:28:18.1058400Z         "RationalScheduledDecomposition",
+2026-12-12T13:28:18.1058492Z         "RationalScheduledExamples",
+2026-12-12T13:28:18.1058582Z         "ReadTwoHolder",
+2026-12-12T13:28:18.1058671Z         "ReadTwoReal",
+2026-12-12T13:28:18.1058761Z         "ReciprocalProposals",
+2026-12-12T13:28:18.1058850Z         "ReleaseAudit",
+2026-12-12T13:28:18.1058941Z         "RetentionCertificates",
+2026-12-12T13:28:18.1059039Z         "ScaleOptimizationAudit",
+2026-12-12T13:28:18.1059132Z         "SelectedValueScale",
+2026-12-12T13:28:18.1059223Z         "SeriesProbe",
+2026-12-12T13:28:18.1059310Z         "SeriesTailBounds",
+2026-12-12T13:28:18.1059410Z         "SortedGraphMatching",
+2026-12-12T13:28:18.1059648Z         "SortedMatchingDoubling",
+2026-12-12T13:28:18.1059749Z         "SquareBudgetFromKappa",
+2026-12-12T13:28:18.1059863Z         "SupplementalManuscriptAudit",
+2026-12-12T13:28:18.1059953Z         "TableOneConsequences",
+2026-12-12T13:28:18.1060059Z         "TriangleCycleConnectivity",
+2026-12-12T13:28:18.1060150Z         "TriangleCycleFamily",
+2026-12-12T13:28:18.1060256Z         "TriangleCycleFamilyAudit",
+2026-12-12T13:28:18.1060358Z         "TriangleCycleObstructions",
+2026-12-12T13:28:18.1060451Z         "TriangleCycleProperBlocks",
+2026-12-12T13:28:18.1060548Z         "TriangleElliptope",
+2026-12-12T13:28:18.1060650Z         "TriangleFreeConcreteOutput",
+2026-12-12T13:28:18.1060750Z         "TriangleFreeFastMessages",
+2026-12-12T13:28:18.1060853Z         "TriangleFreeSelectedReduction",
+2026-12-12T13:28:18.1060973Z         "TriangleMatchingStateSelection",
+2026-12-12T13:28:18.1061064Z         "TrianglePlanarHull",
+2026-12-12T13:28:18.1061310Z         "TriangleRationalOracle",
+2026-12-12T13:28:18.1061411Z         "TriangleRealSupport",
+2026-12-12T13:28:18.1061501Z         "TriangleScalar",
+2026-12-12T13:28:18.1061601Z         "TriangleSupportScalar",
+2026-12-12T13:28:18.1061691Z         "TwoCoordinateRational",
+2026-12-12T13:28:18.1061787Z         "TwoMomentReduction",
+2026-12-12T13:28:18.1061870Z         "UnifiedPSD",
+2026-12-12T13:28:18.1061980Z         "UnifiedPSD.BlockComposition",
+2026-12-12T13:28:18.1062074Z         "UnifiedPSD.BookPoisson",
+2026-12-12T13:28:18.1062171Z         "UnifiedPSD.C4Gram",
+2026-12-12T13:28:18.1062295Z         "UnifiedPSD.DeterministicSelection",
+2026-12-12T13:28:18.1062386Z         "UnifiedPSD.GemAlgebra",
+2026-12-12T13:28:18.1062484Z         "UnifiedPSD.GramSplit",
+2026-12-12T13:28:18.1062587Z         "UnifiedPSD.MatchingGenerating",
+2026-12-12T13:28:18.1062815Z         "UnifiedPSD.PoissonRankTwo",
+2026-12-12T13:28:18.1062908Z         "UniformMessageScale",
+2026-12-12T13:28:18.1063009Z         "VertexInseparability",
+2026-12-12T13:28:18.1063107Z         "WeightedMatchingRecovery",
+2026-12-12T13:28:18.1063201Z         "WeightedPerfectDecision",
+2026-12-12T13:28:18.1063311Z         "WeightedPerfectDecisionAudit",
+2026-12-12T13:28:18.1063402Z         "WeightedPerfectGeometry",
+2026-12-12T13:28:18.1063501Z         "WeightedPerfectNumerics",
+2026-12-12T13:28:18.1063597Z         "WeightedPerfectParameters",
+2026-12-12T13:28:18.1063715Z         "WeightedPerfectParametersAudit",
+2026-12-12T13:28:18.1063809Z         "WheelStructuralFacts",
+2026-12-12T13:28:18.1063900Z         "WidthTwoLaw",
+2026-12-12T13:28:18.1063995Z         "WidthTwoScalar"
+2026-12-12T13:28:18.1064075Z       ],
+2026-12-12T13:28:18.1064169Z       "exit_code": 0,
+2026-12-12T13:28:18.1064259Z       "seconds": 1725.967,
+2026-12-12T13:28:18.1064375Z       "log": "gate-01-build_selected.log",
+2026-12-12T13:28:18.1064613Z       "log_sha256": "818c188352636d3855968570cc7e5b83335db4857708016f47d45eafb97e29b4"
+2026-12-12T13:28:18.1064701Z     },
+2026-12-12T13:28:18.1064784Z     {
+2026-12-12T13:28:18.1064868Z       "command": [
+2026-12-12T13:28:18.1064965Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1065056Z         "audit/export_run.py",
+2026-12-12T13:28:18.1065138Z         "build"
+2026-12-12T13:28:18.1065213Z       ],
+2026-12-12T13:28:18.1065306Z       "exit_code": 0,
+2026-12-12T13:28:18.1065392Z       "seconds": 0.049,
+2026-12-12T13:28:18.1065501Z       "log": "gate-02-export_run.log",
+2026-12-12T13:28:18.1065732Z       "log_sha256": "c3c0a6152485f9d1bd443aab9a6f22063a33dd4bef4c2434cde066c689106efd"
+2026-12-12T13:28:18.1065808Z     },
+2026-12-12T13:28:18.1065888Z     {
+2026-12-12T13:28:18.1065970Z       "command": [
+2026-12-12T13:28:18.1066066Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1066166Z         "audit/verify_all_sources.py"
+2026-12-12T13:28:18.1066248Z       ],
+2026-12-12T13:28:18.1066332Z       "exit_code": 0,
+2026-12-12T13:28:18.1066426Z       "seconds": 6.389,
+2026-12-12T13:28:18.1066548Z       "log": "gate-03-verify_all_sources.log",
+2026-12-12T13:28:18.1066773Z       "log_sha256": "93aef56269a601b32bd5af2954e5da0346dac36826a2dabf465015e79cb977c4"
+2026-12-12T13:28:18.1066851Z     },
+2026-12-12T13:28:18.1066925Z     {
+2026-12-12T13:28:18.1067012Z       "command": [
+2026-12-12T13:28:18.1067099Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1067204Z         "audit/verify_final_freeze.py"
+2026-12-12T13:28:18.1067279Z       ],
+2026-12-12T13:28:18.1067364Z       "exit_code": 0,
+2026-12-12T13:28:18.1067449Z       "seconds": 4.472,
+2026-12-12T13:28:18.1067573Z       "log": "gate-04-verify_final_freeze.log",
+2026-12-12T13:28:18.1067795Z       "log_sha256": "9d5871866073c9d855d6c1fd91032b2111395eec8436d66a1df2a4c05740a7ee"
+2026-12-12T13:28:18.1067868Z     },
+2026-12-12T13:28:18.1067950Z     {
+2026-12-12T13:28:18.1068031Z       "command": [
+2026-12-12T13:28:18.1068127Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1068261Z         "audit/verify_optimization_compatibility.py"
+2026-12-12T13:28:18.1068349Z       ],
+2026-12-12T13:28:18.1068557Z       "exit_code": 0,
+2026-12-12T13:28:18.1068639Z       "seconds": 0.832,
+2026-12-12T13:28:18.1068796Z       "log": "gate-05-verify_optimization_compatibility.log",
+2026-12-12T13:28:18.1069033Z       "log_sha256": "c4edeb40ff0d227678e99d7a78efed187cd85734e5b6155a92b44fbf1eb2b07d"
+2026-12-12T13:28:18.1069118Z     },
+2026-12-12T13:28:18.1069195Z     {
+2026-12-12T13:28:18.1069286Z       "command": [
+2026-12-12T13:28:18.1069384Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1069578Z         "audit/export_run.py",
+2026-12-12T13:28:18.1069667Z         "export"
+2026-12-12T13:28:18.1069747Z       ],
+2026-12-12T13:28:18.1069838Z       "exit_code": 0,
+2026-12-12T13:28:18.1069919Z       "seconds": 159.4,
+2026-12-12T13:28:18.1070031Z       "log": "gate-06-export_run.log",
+2026-12-12T13:28:18.1070238Z       "log_sha256": "712e021c0f64d0f8a1521f565632da7eaad13871cf3e82355fb8a718faef2cf1"
+2026-12-12T13:28:18.1070450Z     },
+2026-12-12T13:28:18.1070533Z     {
+2026-12-12T13:28:18.1070614Z       "command": [
+2026-12-12T13:28:18.1070710Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1070805Z         "audit/export_verify.py"
+2026-12-12T13:28:18.1070889Z       ],
+2026-12-12T13:28:18.1070971Z       "exit_code": 0,
+2026-12-12T13:28:18.1071057Z       "seconds": 2.636,
+2026-12-12T13:28:18.1071156Z       "log": "gate-07-export_verify.log",
+2026-12-12T13:28:18.1071382Z       "log_sha256": "e141ccee5f53ca3149c7f1c02e21c0570ef796d9b41c681374f3dbead2513b26"
+2026-12-12T13:28:18.1071468Z     },
+2026-12-12T13:28:18.1071543Z     {
+2026-12-12T13:28:18.1071627Z       "command": [
+2026-12-12T13:28:18.1071710Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1071807Z         "audit/export_run.py",
+2026-12-12T13:28:18.1071882Z         "client"
+2026-12-12T13:28:18.1071961Z       ],
+2026-12-12T13:28:18.1072041Z       "exit_code": 0,
+2026-12-12T13:28:18.1072132Z       "seconds": 100.19,
+2026-12-12T13:28:18.1072233Z       "log": "gate-08-export_run.log",
+2026-12-12T13:28:18.1072435Z       "log_sha256": "b53873d59b2373c8639b4840e75fe29161a54be591f1fd33ea989a277ed640fd"
+2026-12-12T13:28:18.1072521Z     },
+2026-12-12T13:28:18.1072594Z     {
+2026-12-12T13:28:18.1072683Z       "command": [
+2026-12-12T13:28:18.1072770Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1072882Z         "audit/prepare_catalog_parts.py"
+2026-12-12T13:28:18.1072958Z       ],
+2026-12-12T13:28:18.1073048Z       "exit_code": 0,
+2026-12-12T13:28:18.1073138Z       "seconds": 0.078,
+2026-12-12T13:28:18.1073255Z       "log": "gate-09-prepare_catalog_parts.log",
+2026-12-12T13:28:18.1073482Z       "log_sha256": "8ecb5b41f18b1c0af6eb9b0ebbe318fd9a34e680558266fbc006cddc4eacd528"
+2026-12-12T13:28:18.1073554Z     },
+2026-12-12T13:28:18.1073633Z     {
+2026-12-12T13:28:18.1073710Z       "command": [
+2026-12-12T13:28:18.1073801Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1073907Z         "audit/verify_export_closure.py"
+2026-12-12T13:28:18.1073983Z       ],
+2026-12-12T13:28:18.1074070Z       "exit_code": 0,
+2026-12-12T13:28:18.1074157Z       "seconds": 12.308,
+2026-12-12T13:28:18.1074276Z       "log": "gate-10-verify_export_closure.log",
+2026-12-12T13:28:18.1074486Z       "log_sha256": "c8316ce8780bb87d3918fdfc29805d53bed40ec7eadaa0e5f66a1032af7fcc09"
+2026-12-12T13:28:18.1074570Z     },
+2026-12-12T13:28:18.1074642Z     {
+2026-12-12T13:28:18.1074726Z       "command": [
+2026-12-12T13:28:18.1074813Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1074925Z         "audit/verify_manuscript_exports.py"
+2026-12-12T13:28:18.1075007Z       ],
+2026-12-12T13:28:18.1075085Z       "exit_code": 0,
+2026-12-12T13:28:18.1075172Z       "seconds": 20.101,
+2026-12-12T13:28:18.1075298Z       "log": "gate-11-verify_manuscript_exports.log",
+2026-12-12T13:28:18.1075508Z       "log_sha256": "742d18023452540ae6ec3320c43ec2f548830b7882ecc545b5f19d4ce78aca99"
+2026-12-12T13:28:18.1075582Z     },
+2026-12-12T13:28:18.1075661Z     {
+2026-12-12T13:28:18.1075743Z       "command": [
+2026-12-12T13:28:18.1075828Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1075932Z         "audit/verify_all_sources.py",
+2026-12-12T13:28:18.1076157Z         "--check"
+2026-12-12T13:28:18.1076243Z       ],
+2026-12-12T13:28:18.1076326Z       "exit_code": 0,
+2026-12-12T13:28:18.1076415Z       "seconds": 6.332,
+2026-12-12T13:28:18.1076524Z       "log": "gate-12-verify_all_sources.log",
+2026-12-12T13:28:18.1076738Z       "log_sha256": "93aef56269a601b32bd5af2954e5da0346dac36826a2dabf465015e79cb977c4"
+2026-12-12T13:28:18.1076817Z     },
+2026-12-12T13:28:18.1076887Z     {
+2026-12-12T13:28:18.1076970Z       "command": [
+2026-12-12T13:28:18.1077052Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1077182Z         "audit/verify_optimization_compatibility.py",
+2026-12-12T13:28:18.1077261Z         "--check"
+2026-12-12T13:28:18.1077343Z       ],
+2026-12-12T13:28:18.1077430Z       "exit_code": 0,
+2026-12-12T13:28:18.1077510Z       "seconds": 0.832,
+2026-12-12T13:28:18.1077659Z       "log": "gate-13-verify_optimization_compatibility.log",
+2026-12-12T13:28:18.1077962Z       "log_sha256": "c4edeb40ff0d227678e99d7a78efed187cd85734e5b6155a92b44fbf1eb2b07d"
+2026-12-12T13:28:18.1078053Z     },
+2026-12-12T13:28:18.1078127Z     {
+2026-12-12T13:28:18.1078216Z       "command": [
+2026-12-12T13:28:18.1078301Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1078411Z         "audit/verify_export_closure.py",
+2026-12-12T13:28:18.1078496Z         "--check"
+2026-12-12T13:28:18.1078571Z       ],
+2026-12-12T13:28:18.1078658Z       "exit_code": 0,
+2026-12-12T13:28:18.1078740Z       "seconds": 12.297,
+2026-12-12T13:28:18.1078851Z       "log": "gate-14-verify_export_closure.log",
+2026-12-12T13:28:18.1079056Z       "log_sha256": "c8316ce8780bb87d3918fdfc29805d53bed40ec7eadaa0e5f66a1032af7fcc09"
+2026-12-12T13:28:18.1079137Z     },
+2026-12-12T13:28:18.1079209Z     {
+2026-12-12T13:28:18.1079295Z       "command": [
+2026-12-12T13:28:18.1079382Z         "/usr/bin/python3",
+2026-12-12T13:28:18.1079597Z         "audit/verify_manuscript_exports.py",
+2026-12-12T13:28:18.1079727Z         "--check"
+2026-12-12T13:28:18.1079838Z       ],
+2026-12-12T13:28:18.1079939Z       "exit_code": 0,
+2026-12-12T13:28:18.1080028Z       "seconds": 13.78,
+2026-12-12T13:28:18.1080164Z       "log": "gate-15-verify_manuscript_exports.log",
+2026-12-12T13:28:18.1080388Z       "log_sha256": "742d18023452540ae6ec3320c43ec2f548830b7882ecc545b5f19d4ce78aca99"
+2026-12-12T13:28:18.1080467Z     }
+2026-12-12T13:28:18.1080550Z   ],
+2026-12-12T13:28:18.1080699Z   "all_local_project_modules_compiled_from_source": true,
+2026-12-12T13:28:18.1080811Z   "compiled_local_modules": 1136,
+2026-12-12T13:28:18.1080911Z   "all_source_strict_passes": 1136,
+2026-12-12T13:28:18.1081019Z   "selected_endpoints": 625,
+2026-12-12T13:28:18.1081108Z   "selected_kinds": {
+2026-12-12T13:28:18.1081201Z     "theorem": 541,
+2026-12-12T13:28:18.1081293Z     "definition": 84
+2026-12-12T13:28:18.1081368Z   },
+2026-12-12T13:28:18.1081460Z   "full_export": {
+2026-12-12T13:28:18.1081547Z     "local_modules": 1131,
+2026-12-12T13:28:18.1081650Z     "source_files": 1136,
+2026-12-12T13:28:18.1081737Z     "declarations": 35526,
+2026-12-12T13:28:18.1081830Z     "theorems": 24464,
+2026-12-12T13:28:18.1081915Z     "proofs": 24774,
+2026-12-12T13:28:18.1082016Z     "public_proofs": 18513,
+2026-12-12T13:28:18.1082108Z     "public_theorems": 18335
+2026-12-12T13:28:18.1082192Z   },
+2026-12-12T13:28:18.1082305Z   "manuscript_public_endpoints": 625,
+2026-12-12T13:28:18.1082390Z   "axiom_union": [
+2026-12-12T13:28:18.1082492Z     "Classical.choice",
+2026-12-12T13:28:18.1082575Z     "Quot.sound",
+2026-12-12T13:28:18.1082663Z     "propext"
+2026-12-12T13:28:18.1082746Z   ],
+2026-12-12T13:28:18.1082845Z   "permitted_axioms": [
+2026-12-12T13:28:18.1082931Z     "Classical.choice",
+2026-12-12T13:28:18.1083017Z     "Quot.sound",
+2026-12-12T13:28:18.1083099Z     "propext"
+2026-12-12T13:28:18.1083175Z   ],
+2026-12-12T13:28:18.1083278Z   "standard_axioms_only": true,
+2026-12-12T13:28:18.1083396Z   "native_or_external_kernel_replay": false,
+2026-12-12T13:28:18.1083492Z   "receipt_hashes": {
+2026-12-12T13:28:18.1083826Z     "ALL-SOURCE-COMPILE-RECEIPT.json": "47ac17ccba94380b63d2d761c0887b96c442ce4fadfe01dcaa353f3293d1d497",
+2026-12-12T13:28:18.1084327Z     "FINAL-FREEZE-RECEIPT.json": "97df82ea7bcc504121f16b158ea32f058601ad41058ce8b281886857f0ebcf08",
+2026-12-12T13:28:18.1084634Z     "EXPORT-CLOSURE-RECEIPT.json": "b7ba9043ee5545ff2c5a764318ee4ae73b1829d2c98d5641d6ca6ce060a02418",
+2026-12-12T13:28:18.1084933Z     "MANUSCRIPT-EXPORT-RECEIPT.json": "3c705aa2b934b656cc222e24593fcc8b9762895ee8b24965e344eb2148761ddb"
+2026-12-12T13:28:18.1085023Z   }
+2026-12-12T13:28:18.1085108Z }
+2026-12-12T13:28:18.1085191Z {
+2026-12-12T13:28:18.1085278Z   "status": "PASS",
+2026-12-12T13:28:18.1085395Z   "compiled_local_modules": 1136,
+2026-12-12T13:28:18.1085492Z   "selected_endpoints": 625,
+2026-12-12T13:28:18.1085589Z   "selected_kinds": {
+2026-12-12T13:28:18.1085681Z     "theorem": 541,
+2026-12-12T13:28:18.1085767Z     "definition": 84
+2026-12-12T13:28:18.1085850Z   },
+2026-12-12T13:28:18.1086051Z   "full_export": {
+2026-12-12T13:28:18.1086151Z     "local_modules": 1131,
+2026-12-12T13:28:18.1086243Z     "source_files": 1136,
+2026-12-12T13:28:18.1086337Z     "declarations": 35526,
+2026-12-12T13:28:18.1086421Z     "theorems": 24464,
+2026-12-12T13:28:18.1086513Z     "proofs": 24774,
+2026-12-12T13:28:18.1086607Z     "public_proofs": 18513,
+2026-12-12T13:28:18.1086699Z     "public_theorems": 18335
+2026-12-12T13:28:18.1086782Z   },
+2026-12-12T13:28:18.1086887Z   "manuscript_public_endpoints": 625,
+2026-12-12T13:28:18.1086976Z   "axiom_union": [
+2026-12-12T13:28:18.1087064Z     "Classical.choice",
+2026-12-12T13:28:18.1087152Z     "Quot.sound",
+2026-12-12T13:28:18.1087232Z     "propext"
+2026-12-12T13:28:18.1087316Z   ]
+2026-12-12T13:28:18.1087399Z }
+2026-12-12T13:28:20.6168178Z {
+2026-12-12T13:28:20.6172499Z   "status": "PASS",
+2026-12-12T13:28:20.6172862Z   "version": "1.0.1",
+2026-12-12T13:28:20.6173201Z   "checks": {
+2026-12-12T13:28:20.6173516Z     "frozen_source_files": 3519,
+2026-12-12T13:28:20.6173936Z     "local_lean_files": 1136,
+2026-12-12T13:28:20.6174261Z     "selected_endpoints": 625,
+2026-12-12T13:28:20.6174521Z     "selected_kinds": {
+2026-12-12T13:28:20.6174750Z       "theorem": 541,
+2026-12-12T13:28:20.6174971Z       "definition": 84
+2026-12-12T13:28:20.6175176Z     },
+2026-12-12T13:28:20.6175374Z     "declarations": 35526,
+2026-12-12T13:28:20.6175608Z     "theorems": 24464,
+2026-12-12T13:28:20.6175817Z     "proofs": 24774,
+2026-12-12T13:28:20.6176039Z     "public_proofs": 18513,
+2026-12-12T13:28:20.6176293Z     "proved_statement_entries": 38,
+2026-12-12T13:28:20.6176562Z     "open_statement_entries": 1,
+2026-12-12T13:28:20.6176827Z     "bilingual_math_expressions": 1517,
+2026-12-12T13:28:20.6177095Z     "equation_tags": 84,
+2026-12-12T13:28:20.6177322Z     "exact_replays": 3,
+2026-12-12T13:28:20.6177551Z     "certo_certificates": 9,
+2026-12-12T13:28:20.6177808Z     "recorded_compilation": "PASS",
+2026-12-12T13:28:20.6178092Z     "recorded_public_import_clients": "PASS",
+2026-12-12T13:28:20.6178394Z     "recorded_semantic_review": "PASS",
+2026-12-12T13:28:20.6178687Z     "lean_recompiled_by_this_verifier": false,
+2026-12-12T13:28:20.6178988Z     "checksummed_files": 3754
+2026-12-12T13:28:20.6179219Z   }
+2026-12-12T13:28:20.6179388Z }
+2026-12-12T13:28:20.8493214Z Post job cleanup.
+2026-12-12T13:28:20.9380432Z [command]/usr/bin/git version
+2026-12-12T13:28:20.9456480Z git version 2.56.1
+2026-12-12T13:28:20.9498018Z Temporarily overriding HOME='/home/runner/work/_temp/f3c4e96a-df27-4af0-9d91-ab5280aa1b19' before making global git config changes
+2026-12-12T13:28:20.9499284Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T13:28:20.9504529Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lovasz-theta/lovasz-theta
+2026-12-12T13:28:20.9547464Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T13:28:20.9587466Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T13:28:20.9902396Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T13:28:20.9942945Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T13:28:21.0240744Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T13:28:21.0288658Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T13:28:21.0778993Z Cleaning up orphan processes
+2026-12-12T13:28:21.1213045Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

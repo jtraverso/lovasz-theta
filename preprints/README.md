@@ -46,7 +46,7 @@ Los identificadores publicados son `THETA-SDP` (I), `PSD-EDMONDS-II` (II), `PSD-
 | I | `10.5281/zenodo.24973117` | [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean) |
 | II | `10.5281/zenodo.24988172` | [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes) |
 | III | `10.5281/zenodo.24989840` | — |
-| IV | `10.5281/zenodo.25058093` | — |
+| IV | [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) | [Publication receipt / Recibo](../publication/paper-iv-v1.0.1/README.md) |
 
 ## Editions and maintenance / Ediciones y mantenimiento
 

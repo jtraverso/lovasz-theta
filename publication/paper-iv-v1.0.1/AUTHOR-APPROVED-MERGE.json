@@ -1,0 +1,12 @@
+{
+  "status": "AUTHOR_APPROVED_MERGE_VERIFIED",
+  "pr": 1,
+  "head_sha": "6edcd6d12e2a64b4319f8dc68b4fea468606cd49",
+  "merge_sha": "ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c",
+  "tree": "a7ca88e5630c06de6cee3d9ba441089ad40fe1fb",
+  "tree_identical_to_frozen_candidate": true,
+  "successful_pr_ci": 48972729197,
+  "updated_private_wip": "18a8e519774d9d0710543827b61b33c8fbce6098",
+  "main_release_workflow": "Pending independent main verification and guarded publication",
+  "doi_published": false
+}

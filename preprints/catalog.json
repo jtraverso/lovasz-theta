@@ -232,7 +232,15 @@
         }
       ],
       "public_manuscript_interfaces": 625,
-      "formal_api": "preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md"
+      "formal_api": "preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md",
+      "publication_status": "published",
+      "published_commit": "ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c",
+      "published_tree": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa",
+      "publication_date": "2026-12-12",
+      "doi_status": "published",
+      "doi_concept": "10.5281/zenodo.25058092",
+      "zenodo_record_url": "https://zenodo.org/records/25058093",
+      "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json"
     }
   ]
 }
