@@ -1,0 +1,15 @@
+{
+  "module": "GeneralMassTranscendence",
+  "status": "PASS",
+  "source_sha256": "c6813c26ed7771aab73d98e57dfa010543f471244450f30d2b4e17cbaa5ef14a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ExpPolynomialTangency": "ff311b8b2010494b1847fb0059779e1ed521024d5a6502b32d18f8ceb3706294",
+    "GraphEvenClique": "8c90b116fd40b2411a88a840cabb2731800565b9fb8e2b97ba661c4faa6d4223"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 70.886,
+  "log": "logs/GeneralMassTranscendence-strict-direct.log",
+  "olean_sha256": "ace3855ac9f6872e70c11c2419d8cc0c2b6ad0d1d4e6d8d1b1c0139a2aed6d63"
+}

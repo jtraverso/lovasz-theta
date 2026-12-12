@@ -1,0 +1,12 @@
+{
+  "module": "UnifiedPSD.PoissonRankTwo",
+  "status": "PASS",
+  "source_sha256": "40ccc0444fe75f787a5ecac0795317325e2a1924f2a73647ba77b1d0c72f8a54",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 7.413,
+  "log": "logs/UnifiedPSD-PoissonRankTwo-strict-direct.log",
+  "olean_sha256": "c0fe05c8af797593e5234159c1670bb8e20ce467109c9b4de3ceabc82ef528ef"
+}

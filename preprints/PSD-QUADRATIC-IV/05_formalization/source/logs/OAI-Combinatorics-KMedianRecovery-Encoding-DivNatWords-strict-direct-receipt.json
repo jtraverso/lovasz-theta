@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Encoding.DivNatWords",
+  "status": "PASS",
+  "source_sha256": "04e22cbedecbb066477cd652f5766d23d299e92a5cf057917925b37f3d2ef6b4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.LeftNum": "c8f3dc565ed80b2cc0248c4c55e8bbbddeff3a74791800ccebdaa4d34fb345f4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.929,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Encoding-DivNatWords-strict-direct.log",
+  "olean_sha256": "06d59d2072f1beeece65515a0f2f357964923d30fe02b19a1a70b07fe62dc3b7"
+}

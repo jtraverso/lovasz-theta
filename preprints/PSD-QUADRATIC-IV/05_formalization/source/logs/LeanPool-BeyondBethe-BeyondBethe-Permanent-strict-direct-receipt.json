@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.Permanent",
+  "status": "PASS",
+  "source_sha256": "4d3aac580d94c604422fe2de224d8d3b26df6025413357ac2baea375743b7634",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.505,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-Permanent-strict-direct.log",
+  "olean_sha256": "29cbba2d6aca235189b37d8fcbfb61d40f6e1b007349073fda42cc9ab53c5bab"
+}

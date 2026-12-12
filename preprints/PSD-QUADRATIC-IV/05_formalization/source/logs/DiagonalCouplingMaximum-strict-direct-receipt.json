@@ -1,0 +1,14 @@
+{
+  "module": "DiagonalCouplingMaximum",
+  "status": "PASS",
+  "source_sha256": "d762f802c818e19dc0ed2b40e68023719e4f7f6f1dd3e94df3f95a318e995f38",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "DiagonalCouplingSupport": "d12270debec30d6ccce0d71d320c9dbc2f8eae85f37e79b0c106b5c77c97aff9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.572,
+  "log": "logs/DiagonalCouplingMaximum-strict-direct.log",
+  "olean_sha256": "e3e1fe0c406bb32f3b8d309ff259897f09873f67b25fa737cb163d07dfb25a04"
+}

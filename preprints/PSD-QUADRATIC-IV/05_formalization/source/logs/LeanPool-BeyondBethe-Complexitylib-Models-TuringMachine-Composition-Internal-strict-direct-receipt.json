@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Internal",
+  "status": "PASS",
+  "source_sha256": "c05377b76fe940da30e3c134333c0171c2ff457d49c437218cd1fbd02cade728",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Internal.FirstPhase": "1fa6ce67af398916389018114734e6b679900ffb5f88482d07d29a8f5c3d66dc",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Internal.Tail": "30efb292d2e575988786a61c9d61003ff5a6c5cbebc337c7bc30446091df4799",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.OutputBounds": "a1cd493d840179b31ea14919435c8cd59a44c6f486f9aa19bbdc6b4c314215d2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.768,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Composition-Internal-strict-direct.log",
+  "olean_sha256": "9d769795c714e7badb65bf70c5b8d20177f39c189d07f739b072b25bdf5fa699"
+}

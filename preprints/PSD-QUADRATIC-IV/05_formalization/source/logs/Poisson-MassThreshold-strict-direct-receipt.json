@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.MassThreshold",
+  "status": "PASS",
+  "source_sha256": "0ec1c1063d5a083b596a17aabab7bc28f5b2a558c52ca6c9bcbc31d54add5ce7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.FinalConstruction": "d38270578cc63c67d11b6c5919eb17a1c639cc31496f9d9f792d0c62a0ed16b2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.67,
+  "log": "logs/Poisson-MassThreshold-strict-direct.log",
+  "olean_sha256": "cd46d30051cc7414de994412ef42f221d714fa144cca497a00bcef3802a35579"
+}

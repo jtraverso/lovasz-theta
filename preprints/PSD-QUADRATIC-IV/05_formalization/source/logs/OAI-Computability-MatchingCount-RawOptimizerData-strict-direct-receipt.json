@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.RawOptimizerData",
+  "status": "PASS",
+  "source_sha256": "2b36ca8efb10d8721d315e2e8453a1141899cac02a9b0c1c32cd59756e883f6f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.CappedPower": "316049f615cd9ed482ef44b55bd6effe50399e14df391f4a6d61c36d4b64f607"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.955,
+  "log": "logs/OAI-Computability-MatchingCount-RawOptimizerData-strict-direct.log",
+  "olean_sha256": "3b0dceb879ff1000756ca19f3afeb8438ac41bb43e47659fe916307310d0705b"
+}

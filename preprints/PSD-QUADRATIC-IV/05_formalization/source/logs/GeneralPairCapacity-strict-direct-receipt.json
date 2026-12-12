@@ -1,0 +1,14 @@
+{
+  "module": "GeneralPairCapacity",
+  "status": "PASS",
+  "source_sha256": "172246d7f63cd397b5b05cd9726a4d9f922193c25146996ae61cf0b2fe232a43",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.PoissonRankTwo": "c0fe05c8af797593e5234159c1670bb8e20ce467109c9b4de3ceabc82ef528ef"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.815,
+  "log": "logs/GeneralPairCapacity-strict-direct.log",
+  "olean_sha256": "f48a0d81921a4b2d3252204eb939f1210edd11dc4544532bbc80700e4d1124cd"
+}

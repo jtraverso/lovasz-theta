@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.RawFlowCompiler",
+  "status": "PASS",
+  "source_sha256": "13e86b10e50b06b4c367b6bd574aa84e4341af7a44fb425dc0c28dcd08346ea0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RawFlowSize": "ef26e95013676b3a91ddfe9217ef44cbc436b34f82037a417f6b6518cf868919"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.228,
+  "log": "logs/OAI-Computability-MatchingCount-RawFlowCompiler-strict-direct.log",
+  "olean_sha256": "8c86381760ee820743833f598f32efcd1a2387ed87ea463dcb1a3cc1cc7ccc11"
+}

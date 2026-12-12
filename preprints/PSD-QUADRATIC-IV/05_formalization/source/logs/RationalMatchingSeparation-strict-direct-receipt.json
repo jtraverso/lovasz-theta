@@ -1,0 +1,14 @@
+{
+  "module": "RationalMatchingSeparation",
+  "status": "PASS",
+  "source_sha256": "aa0951711c31a05bfc45c1f19369b9af29d90046677c9cadeb9b5b7ace04263f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairMatrixBridge": "37b33e954dba2b6d957e7856833f23bf5787d163b72bfe587b929d1c8db13eff"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.324,
+  "log": "logs/RationalMatchingSeparation-strict-direct.log",
+  "olean_sha256": "fbf7aa65487b66179330863f96336ab2e263c965a9e9dc43511fe1e8c8583c19"
+}

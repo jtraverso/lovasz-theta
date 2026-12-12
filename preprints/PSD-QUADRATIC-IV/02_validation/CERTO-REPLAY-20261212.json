@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "certificates": [
+    {
+      "name": "house_weighted_sos_identity",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "ideal",
+        "23ec8ef94fdf12d7"
+      ]
+    },
+    {
+      "name": "weighted_sos_core",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "sos",
+        "60957856c1342357"
+      ]
+    },
+    {
+      "name": "c5_four_edge_corner_margin",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "polynomial_nonneg",
+        "a9f988439de12364"
+      ]
+    },
+    {
+      "name": "c5_four_edge_identity",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "ideal",
+        "641831c4ab29888e"
+      ]
+    },
+    {
+      "name": "c5_four_edge_numerator",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "polynomial_nonneg",
+        "1f4cb1cbcfb81912"
+      ]
+    },
+    {
+      "name": "c5_full_support_identity",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "ideal",
+        "5ceaa437672120be"
+      ]
+    },
+    {
+      "name": "c5_full_support_half_box",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "polynomial_nonneg",
+        "802a14cf2c48bd17"
+      ]
+    },
+    {
+      "name": "c5_full_support_sos_core",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "sos",
+        "b958e557ce697f38"
+      ]
+    },
+    {
+      "name": "k2m_three_column_corner",
+      "status": "PASS",
+      "result": [
+        "valid",
+        "complete",
+        "polynomial_nonneg",
+        "194271490230ec93"
+      ]
+    }
+  ],
+  "command_version": "certo 0.40.0  (commit df0ec25, clean tree, built 2026-11-12, certificate schema 5)",
+  "log_sha256": "ff09734fa6df58a3596c121087a7ca3d90192311bd3470fdfc17d4c457d44a67",
+  "source": "03_reproducibility/certo",
+  "version": "1.0.1"
+}

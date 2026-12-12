@@ -1,0 +1,15 @@
+{
+  "module": "ChordalBookStructure",
+  "status": "PASS",
+  "source_sha256": "6d455ca770a2a85c3e9964697906b86a76869f241faee184ba6ff63d48189f06",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ChordalForbidden": "843382bd9893d58f470c44347dd0a400f813a01b0384510d0f0001df87679c11",
+    "BookStructure": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.881,
+  "log": "logs/ChordalBookStructure-strict-direct.log",
+  "olean_sha256": "75d6d72a78265546e5a4482175d4279892c0a24ad079d29b2705e4cefa321293"
+}

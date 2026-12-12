@@ -1,0 +1,14 @@
+{
+  "module": "RationalNormalization",
+  "status": "PASS",
+  "source_sha256": "f9e90d0c48006c391234be23c09330e2cb2fdeff2f0fecc26dbce74d72294c84",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalMatrixEntries": "48ee2cabc6adc3becb63440b81423132f8af173bce933bb3659b2268541941b2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.689,
+  "log": "logs/RationalNormalization-strict-direct.log",
+  "olean_sha256": "00434d85c58d484e1503ef7e211566b07a5e0e62ccbc6688ebf712fa6d5713b5"
+}

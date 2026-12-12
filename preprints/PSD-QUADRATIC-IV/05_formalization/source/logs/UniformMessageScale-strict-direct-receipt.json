@@ -1,0 +1,15 @@
+{
+  "module": "UniformMessageScale",
+  "status": "PASS",
+  "source_sha256": "b33bcf7035a1c630f5564138714cf564f085fdf278782395e8efc1e33242a870",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPairSelection": "02a345ec2fd1593b1876b5e53b2e4ee7a1f1b7eb0286f122bd6e57d1ae5e5dda",
+    "AllocationExecutionArithmetic": "4e047ff1ec881acbf49091efcee27469d59b42aadebae5ee9c3bbcc0ce60af46"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.13,
+  "log": "logs/UniformMessageScale-strict-direct.log",
+  "olean_sha256": "3f1f2a456eb8cea5df5adf6de83d6a6c547102cfd3e0418c3994ebc561683583"
+}

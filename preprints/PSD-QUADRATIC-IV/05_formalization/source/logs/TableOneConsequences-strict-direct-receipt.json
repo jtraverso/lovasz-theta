@@ -1,0 +1,16 @@
+{
+  "module": "TableOneConsequences",
+  "status": "PASS",
+  "source_sha256": "892af6b800ca711b959cabb42520bf87ccde06997111cee9d054fac05238b395",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphChordalRationality": "b4765760efaff0ec0f38cb2fcf45a34e7709ac293afc65f3b32fadbf075a90aa",
+    "GraphFullThreshold": "786cabc6ab50189b0d5ef363020f879bad903a10903514ea5ad49fdef9c1a6bf",
+    "GraphHouse": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.985,
+  "log": "logs/TableOneConsequences-strict-direct.log",
+  "olean_sha256": "54065b7ab816a83c1c53d534b69296fdfaa7020bad7d81e7d3d6cba73b710276"
+}

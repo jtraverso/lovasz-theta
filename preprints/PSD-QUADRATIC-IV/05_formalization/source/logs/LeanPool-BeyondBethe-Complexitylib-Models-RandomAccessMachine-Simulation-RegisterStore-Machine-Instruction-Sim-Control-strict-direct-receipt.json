@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Control",
+  "status": "PASS",
+  "source_sha256": "8ca581da73a00be4e0b7016edcb42c22b884f5c7d90f443cca7d17332dff199b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Defs": "b200cdb63b51abf2ba32bdc30f84093a6b15a07ae44156ec2c132a25ae69ef3f",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction": "908db6d2a18552d9aa5453983f7e30a7686ef9e29a0b00397ade6414b0ba9259",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.CopyWorkOutput": "7401612dbc303d81ad2779ccc105b16aa67d4e7f9d1c16776d604c6e450866da"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.278,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-Instruction-Sim-Control-strict-direct.log",
+  "olean_sha256": "bcec36f7008573277dc90f2dd0e4a759888ab076364df553c23510055b907f1e"
+}

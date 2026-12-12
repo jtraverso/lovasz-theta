@@ -1,0 +1,14 @@
+{
+  "module": "GaleHoffmanLib.Feasibility",
+  "status": "PASS",
+  "source_sha256": "5cfa00ddda6cf8a8652af138927fec0608c68aa1276fc4b0a917ddbf070e83d9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BaranyaiLib.IntegralFlow": "1491e9ce517d0877ffc8d7312a1e01685219bd76404428a99a87e1e2fe3c5cf3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.14,
+  "log": "logs/GaleHoffmanLib-Feasibility-strict-direct.log",
+  "olean_sha256": "0a0e4d19f81fa75ffead658222a732dc7c42d8f9d78b8aa19dfd6d1ae48176b8"
+}

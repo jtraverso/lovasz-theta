@@ -1,0 +1,15 @@
+{
+  "module": "BinaryGraphRecognitionAudit",
+  "status": "PASS",
+  "source_sha256": "4fcd899b53ace2ebe1cf056174837152041b77af99532de996bee659950a066e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphRecognition": "0fac362ecc0b0636f047a4ae54b1d652844fd1ff2bfe165130f674f2884bc42f",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.58,
+  "log": "logs/BinaryGraphRecognitionAudit-strict-direct.log",
+  "olean_sha256": "bc7e1c9168df7de6e869ff7faa68f9ad0f2af6e5e977ba2df43eb530666ed65e"
+}

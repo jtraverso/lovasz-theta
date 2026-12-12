@@ -1,0 +1,14 @@
+{
+  "module": "BlockLeafMessages",
+  "status": "PASS",
+  "source_sha256": "b5423ccfddb89867a6a2249e7a959c56f46c2dabf6910d3b8bf46eae2160e711",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BlockAllocationStates": "21c6672917ffe943f831e083af6068ee510dffaaab11ff4a91852a678d7b1388"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.072,
+  "log": "logs/BlockLeafMessages-strict-direct.log",
+  "olean_sha256": "0e6ebdd5e278952e30ba25ae8daca7e9c6480c47f065d9c22270443e02aa3c63"
+}

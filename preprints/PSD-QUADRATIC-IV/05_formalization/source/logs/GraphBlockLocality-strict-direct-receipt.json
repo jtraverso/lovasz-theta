@@ -1,0 +1,14 @@
+{
+  "module": "GraphBlockLocality",
+  "status": "PASS",
+  "source_sha256": "4a20a5a7103523de55dbb6357ffca342773ec9e687160f224d4120d0e89d632d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPoweredLawTransport": "db2fdebcee6a086bb71c204c0e2a61bf736946efb21782336d4d30a944fdbcf5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.527,
+  "log": "logs/GraphBlockLocality-strict-direct.log",
+  "olean_sha256": "f04f9a95db3c83ded5929c99ea68d3680f3e88f420a5a721954d19bfe72518b6"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "BinaryWordLists",
+  "status": "PASS",
+  "source_sha256": "4cc2bd225d88f2155b4c946e54081b1e8edd9ea0472775c907d9af967a492995",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.519,
+  "log": "logs/BinaryWordLists-strict-direct.log",
+  "olean_sha256": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91"
+}

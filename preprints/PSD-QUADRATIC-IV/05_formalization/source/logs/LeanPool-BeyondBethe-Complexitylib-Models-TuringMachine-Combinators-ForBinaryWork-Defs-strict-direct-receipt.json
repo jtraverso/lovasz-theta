@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork.Defs",
+  "status": "PASS",
+  "source_sha256": "a3406e9a1547fe07eeaed2e3e35a35885d510e11856fc2c9ccb910babb7590be",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators": "bc74923207acc9a15960fad6910fcd361f8206cb0a161f92877907b10d994935"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.635,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Combinators-ForBinaryWork-Defs-strict-direct.log",
+  "olean_sha256": "60be7665d70adc1dc8ecfcd5984468c4cf5ae031938249d38a40d95235b5ea11"
+}

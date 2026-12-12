@@ -1,0 +1,15 @@
+{
+  "module": "RationalGramProjection",
+  "status": "PASS",
+  "source_sha256": "c03588ec34bb87a18999ae75143042b28ec7dc4ad80cbc33543ca42ab668094b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalLinearDescent": "56359f17731cda93c7a8ae736641dba8884fe42febbadf6eb6940945907684a5",
+    "UnifiedPSD.GramSplit": "fe7aa3ba9e499329093b73ef4f57688c620b1043e80d2af140ff89ae89f31d36"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.834,
+  "log": "logs/RationalGramProjection-strict-direct.log",
+  "olean_sha256": "37211fa43f6c1ea2918f15dda8c2cfc5481d82a9745df6f10f19401bb486de84"
+}

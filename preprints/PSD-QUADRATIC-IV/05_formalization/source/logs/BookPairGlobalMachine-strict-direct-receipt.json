@@ -1,0 +1,16 @@
+{
+  "module": "BookPairGlobalMachine",
+  "status": "PASS",
+  "source_sha256": "bfa60cd0bd6b0090c9d3b60ff2974707ec6f85e0c952152cdef7fe121eef0487",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairMachineCorrectness": "36b6cb94540cadfc61021540769920454997a557aec4e768d713ab37767a5560",
+    "BookPairPositions": "e7754929ee9fbcc6d5f44641a043f694451cd1a10dcc028a3eb97073d5338d58",
+    "RationalMaximizingPair": "c3912f85811bc910f2340d17076a40593e89f2c3bfd30456a7e27ad5b36dbd63"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.497,
+  "log": "logs/BookPairGlobalMachine-strict-direct.log",
+  "olean_sha256": "1e3d7dcaf4707e5e189376ac7ef5a7613ad687fdb574e2bdbe51c10bbdf9c13d"
+}

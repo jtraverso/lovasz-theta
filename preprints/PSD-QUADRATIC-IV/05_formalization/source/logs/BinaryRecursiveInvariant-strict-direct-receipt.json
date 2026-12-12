@@ -1,0 +1,14 @@
+{
+  "module": "BinaryRecursiveInvariant",
+  "status": "PASS",
+  "source_sha256": "386fc52d11c17e9a3e0bbbe62eff822708f1a078a8947f0259675c9bd88b05a5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryRecursiveEval": "8b8ac4df20bfb5f8667056198cc6cfe1020f670a53d1f23ea35508a6177d7ed2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.129,
+  "log": "logs/BinaryRecursiveInvariant-strict-direct.log",
+  "olean_sha256": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "GraphRetention",
+  "status": "PASS",
+  "source_sha256": "a858f428422f3cf6027f4281023dffaee2ce857988da092d8df56a03617bfcae",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPoissonTopology": "73fecaa54118931fdff8f9da50a8e144f471690fea282f1e654e1e121c877ce1",
+    "GraphPoissonThinning": "58030654dc64a9ba5370e0ada2db052356d49ab424057ba5bf4eff02519eb016"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.376,
+  "log": "logs/GraphRetention-strict-direct.log",
+  "olean_sha256": "ba37dfdc18d75697bc3d9ae3b4269e262e0ad5ed5e2bb232df42fdbd03cddef9"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "SortedMatchingDoubling",
+  "status": "PASS",
+  "source_sha256": "673e4c0ae3e7093184e84f490524ba009582109c2ae313a7dd27b02cf7592bd7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.Model": "436848b5c33d1366be4e5c3f5fada1312997d63287e171247d895e7869725bd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.95,
+  "log": "logs/SortedMatchingDoubling-strict-direct.log",
+  "olean_sha256": "e61df425fabaaf2917fb61a3f0aec3fd980aea28d09725a2d964ab6f3c86e7d3"
+}

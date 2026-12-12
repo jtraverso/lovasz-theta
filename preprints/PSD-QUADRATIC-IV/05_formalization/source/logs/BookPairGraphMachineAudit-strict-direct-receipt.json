@@ -1,0 +1,15 @@
+{
+  "module": "BookPairGraphMachineAudit",
+  "status": "PASS",
+  "source_sha256": "ee46d3204099999ce16343f6235679eb3edae943c67e6e6b58c09461ab9f9f72",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairGraphMachine": "6532130f26550b2b583901278cacf0b7953aeaf94499b0b0ace8bf9f3a42c7fc",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 26.948,
+  "log": "logs/BookPairGraphMachineAudit-strict-direct.log",
+  "olean_sha256": "f9689342a83d8c9604ebfe4a95ab51248f5bec76462c5b3b32caa508544e75cf"
+}

@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy.Internal",
+  "status": "PASS",
+  "source_sha256": "9276954b50eb06d6105f792bcedcb121e3dac1265bf69a0f91bc59a5c76864ed",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy.Defs": "cafaa0e2d28160b6897fbb244dc6245a9bc03746e28c8cf5d8656a2d4c9c8256",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryCleanup": "95ffb45b4d37cd95a897b0956d82e2f1a7d55e6ba3c2f6c35b7c9d2eb6cf695e",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryEncode": "cca1621073bf3a90ce2653e8ecc383658b1a485f810c115645fcbc6c5b09f8be"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.74,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryMissCopy-Internal-strict-direct.log",
+  "olean_sha256": "be019c98c5260caf1b6000bd9758309cd8602b6aebeb212c5366d81f9c2f2d41"
+}

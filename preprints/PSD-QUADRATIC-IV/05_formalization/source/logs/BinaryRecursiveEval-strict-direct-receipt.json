@@ -1,0 +1,14 @@
+{
+  "module": "BinaryRecursiveEval",
+  "status": "PASS",
+  "source_sha256": "c3548097a543c7d660169d94e1125f9aafc3714dcb6c1c8b8526c3d45679ff30",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 19.193,
+  "log": "logs/BinaryRecursiveEval-strict-direct.log",
+  "olean_sha256": "8b8ac4df20bfb5f8667056198cc6cfe1020f670a53d1f23ea35508a6177d7ed2"
+}

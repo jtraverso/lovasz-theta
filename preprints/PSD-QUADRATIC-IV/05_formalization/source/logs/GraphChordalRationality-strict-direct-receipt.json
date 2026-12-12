@@ -1,0 +1,17 @@
+{
+  "module": "GraphChordalRationality",
+  "status": "PASS",
+  "source_sha256": "0cc3fbb6b978e7f07a708ff0afb995013db83e348b7238d8d8af196b9fec90ec",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookGraphIsomorphism": "e70b004b00cc76db6d7b314bfc7dc4374b7ec98714da9e4e85526dbe410133fe",
+    "ChordalBookStructure": "75d6d72a78265546e5a4482175d4279892c0a24ad079d29b2705e4cefa321293",
+    "GraphRationalOptimizer": "a962cc72b4487cdea9cb147aa63e783765eedb950c21d1058d9e059ba9f5a08a",
+    "GraphRationalWitness": "91a07917fe0f8ca14890cd304da01cede88d2f318e77fd6be4792ba1a48c36a1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.715,
+  "log": "logs/GraphChordalRationality-strict-direct.log",
+  "olean_sha256": "b4765760efaff0ec0f38cb2fcf45a34e7709ac293afc65f3b32fadbf075a90aa"
+}

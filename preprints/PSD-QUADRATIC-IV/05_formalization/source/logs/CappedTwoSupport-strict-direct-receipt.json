@@ -1,0 +1,12 @@
+{
+  "module": "CappedTwoSupport",
+  "status": "PASS",
+  "source_sha256": "35d591b875c7cfbe30e52b99202296a0d018c3a50d336b8d108a76a520878d99",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.741,
+  "log": "logs/CappedTwoSupport-strict-direct.log",
+  "olean_sha256": "bb8923dd49db8a73630baf09c9a432e1945855f22ba26d03eea05c552b4f3540"
+}

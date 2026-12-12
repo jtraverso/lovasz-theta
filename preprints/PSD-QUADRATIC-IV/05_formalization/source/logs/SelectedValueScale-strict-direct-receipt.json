@@ -1,0 +1,15 @@
+{
+  "module": "SelectedValueScale",
+  "status": "PASS",
+  "source_sha256": "1dfd4f80d9aa786a3ad5b3d696edb0e9d4e576dcc345b8a1b685dd9cd7d4d3fc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookFastMessages": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9",
+    "RationalMatchingValues": "8b0bb891312caaa9140ea826323f10746de96007cf49ff0f0b9a859dca4df083"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.817,
+  "log": "logs/SelectedValueScale-strict-direct.log",
+  "olean_sha256": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e"
+}

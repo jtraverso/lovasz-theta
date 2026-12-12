@@ -1,0 +1,14 @@
+{
+  "module": "GemPositiveRoot",
+  "status": "PASS",
+  "source_sha256": "54b06eff6ac6eecedf183fe7a4663a10f7616680fdf0a7beab18afb8be89607f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GemPolynomial": "7606157d1f2caea925d7f90d3ca22ade9251e2a65ade8bf0633ca5ec85661b8f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.882,
+  "log": "logs/GemPositiveRoot-strict-direct.log",
+  "olean_sha256": "68ee648dae2b1e9d059111331116adc14ae347ff5871adb27fff811480109b2a"
+}

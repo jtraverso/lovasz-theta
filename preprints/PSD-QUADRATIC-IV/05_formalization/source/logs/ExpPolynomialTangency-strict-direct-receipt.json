@@ -1,0 +1,14 @@
+{
+  "module": "ExpPolynomialTangency",
+  "status": "PASS",
+  "source_sha256": "39ba0dc024c2e0f226454d0db4205c6a601fe180dc9f8452a749c3919e430205",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.LindemannBasic": "a77a6d0e157ca6092f6e48711e22d31662ee4c95cead9749f018d62ce91c67ef"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.845,
+  "log": "logs/ExpPolynomialTangency-strict-direct.log",
+  "olean_sha256": "ff311b8b2010494b1847fb0059779e1ed521024d5a6502b32d18f8ceb3706294"
+}

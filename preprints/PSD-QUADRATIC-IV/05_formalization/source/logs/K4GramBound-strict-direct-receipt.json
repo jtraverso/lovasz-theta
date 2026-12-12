@@ -1,0 +1,14 @@
+{
+  "module": "K4GramBound",
+  "status": "PASS",
+  "source_sha256": "5a23bea7799f5df3d3f44598bf0b7854775338a1111ba4a23b8171d9577721ff",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleElliptope": "34c2d007ccaa65811e33bae4b7d954188fb0f58becab4a572710e464aee416df"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.015,
+  "log": "logs/K4GramBound-strict-direct.log",
+  "olean_sha256": "d265c8ee945d40a35feb9537ae4c192201f1823b1c8cec74631db74dd09f597c"
+}

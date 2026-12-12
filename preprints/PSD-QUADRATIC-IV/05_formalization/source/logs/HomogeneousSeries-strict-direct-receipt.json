@@ -1,0 +1,14 @@
+{
+  "module": "HomogeneousSeries",
+  "status": "PASS",
+  "source_sha256": "da78a2fe058de7367e2798ea1660477b968df3d3091e9720bc6dc97c5dccf6e9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteHomogeneous": "8522cc651ca18d9c998092a641453b32f16caa23a30d44038aad01e06f6fb8ab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.489,
+  "log": "logs/HomogeneousSeries-strict-direct.log",
+  "olean_sha256": "359a588b9c429d956933db25b0c498e8d95ed2619d56b36d74ff05ac1fc54811"
+}

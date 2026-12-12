@@ -1,0 +1,14 @@
+{
+  "module": "MaterializedAllocationTable",
+  "status": "PASS",
+  "source_sha256": "0b716c887d2957d3d8e5b8a4ac1712b806823b1c3eec947581cf5930bf7936ac",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedAllocationDriver": "2d1f267ef4c0b801937fc4886196c5270877f8a241cfcf679da9b9e4ea9c287b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.711,
+  "log": "logs/MaterializedAllocationTable-strict-direct.log",
+  "olean_sha256": "99530677254f4a8aa350fd076452ab5cd3bba48745aea329572f4073aa648928"
+}

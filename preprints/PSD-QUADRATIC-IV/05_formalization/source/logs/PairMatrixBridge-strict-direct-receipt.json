@@ -1,0 +1,15 @@
+{
+  "module": "PairMatrixBridge",
+  "status": "PASS",
+  "source_sha256": "065a7135edc4e907490696f7d3f6827dc7b1abdd24ca47c75272c66065d524c3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOddSeparation": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe",
+    "OAI.Combinatorics.PerfectMatching.Model": "436848b5c33d1366be4e5c3f5fada1312997d63287e171247d895e7869725bd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.069,
+  "log": "logs/PairMatrixBridge-strict-direct.log",
+  "olean_sha256": "37b33e954dba2b6d957e7856833f23bf5787d163b72bfe587b929d1c8db13eff"
+}

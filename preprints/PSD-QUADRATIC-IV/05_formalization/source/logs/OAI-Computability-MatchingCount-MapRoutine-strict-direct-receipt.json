@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.MapRoutine",
+  "status": "PASS",
+  "source_sha256": "72cc62c35273731b08844f882c0ee9beccea670518192ec1caed6ab605a28d44",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.FoldRoutine": "bd326a353f15d7f8ba1b21e804a6ecfe4b5d0a0bda8b4a25d1b0c0bde3664184"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.955,
+  "log": "logs/OAI-Computability-MatchingCount-MapRoutine-strict-direct.log",
+  "olean_sha256": "2d5f9b0523607d37a55f8383790670c8885a1ce9d317469f068d6d5f00ebb51f"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape",
+  "status": "PASS",
+  "source_sha256": "366a4ddc7596e3c8221d2702fc5d8da0e5b9cfabdb44eb64ccbc45b5fb566388",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.CenterUpdate": "42358f45585febd1c7184199f1dad540d8ab755f7f1e44d95bd7a685a94aa9e1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.855,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Encoding-RationalInflatedShape-strict-direct.log",
+  "olean_sha256": "33d375b430d8fc4275fdaa5c062d4175a1356f3fa7b89cd028990654ce6895c6"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.CappedPower",
+  "status": "PASS",
+  "source_sha256": "141dd128b3dedc36789be91b89e0982082d5ca48c229b779302368864f3afce3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.GuardRoutine": "76c2874cd9a9a39afcb5d4868d165ff3517f354e1308b30c7d883ec4a12c9d13"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.785,
+  "log": "logs/OAI-Computability-MatchingCount-CappedPower-strict-direct.log",
+  "olean_sha256": "316049f615cd9ed482ef44b55bd6effe50399e14df391f4a6d61c36d4b64f607"
+}

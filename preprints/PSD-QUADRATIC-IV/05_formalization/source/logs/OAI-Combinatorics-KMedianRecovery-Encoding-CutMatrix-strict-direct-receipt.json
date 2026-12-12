@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Encoding.CutMatrix",
+  "status": "PASS",
+  "source_sha256": "0b28390f68e4f00b275f6b872b62e53a7d33da73797a86930d288ebf423fc990",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.KindRows": "5031ae6a0aac99daa373b1bd3cf9f28a5e35056a64756a4566a7d875e1db599d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.936,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Encoding-CutMatrix-strict-direct.log",
+  "olean_sha256": "d0de910735408c16a158f048ef885ea13dc6cebd8ba38db712d983e3ec70ea11"
+}

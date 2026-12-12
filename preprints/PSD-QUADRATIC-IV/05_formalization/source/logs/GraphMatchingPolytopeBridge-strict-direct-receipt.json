@@ -1,0 +1,16 @@
+{
+  "module": "GraphMatchingPolytopeBridge",
+  "status": "PASS",
+  "source_sha256": "190ded3e53819b39c7bb34f7e0c09aed9931bc6bb75f1a805b8b2b03128df91b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphMatchingStateBridge": "9b92dac79eadbc6804853e6bec274c232689a20cf0bb7457920620e440e79dac",
+    "GraphC4Polytope": "0ee7232f8c7b839a732c6b0af378c90f65eb6d9da930effead43a36a9bc5a7e9",
+    "C4StrictCurve": "593670eb26308afc87733f24f9671758a8615f7a08ebb13f7cd10ed0ee3ce55d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.837,
+  "log": "logs/GraphMatchingPolytopeBridge-strict-direct.log",
+  "olean_sha256": "20f7031b26430a0e978d96e3d796d0e4da4c111d18fa09ebbd3d32055f13e25c"
+}

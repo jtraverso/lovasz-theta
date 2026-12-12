@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "scope": "Actual final archive reconstruction and eight-asset staging; no Lean recompilation and no publication",
+  "manifest_sha256": "500ba6c82b5019464562d76a7bbdc207cffa01f7ca7628392ac051b3857500a0",
+  "part_count": 7,
+  "materialization": {
+    "status": "PASS",
+    "artifacts": [
+      {
+        "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+        "bytes": 37637437,
+        "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+        "status": "MATERIALIZED"
+      },
+      {
+        "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+        "bytes": 13402112,
+        "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362",
+        "status": "MATERIALIZED"
+      }
+    ]
+  },
+  "reconstructed_bytes_match_final_archives": true,
+  "asset_count": 8,
+  "assets": [
+    {
+      "filename": "SHA256SUMS",
+      "bytes": 666,
+      "sha256": "5708142d1232dc67b8ff74085c42ff77a9c327b2a82522f3e9d520a29b199d96"
+    },
+    {
+      "filename": "companion-en.pdf",
+      "bytes": 42828,
+      "sha256": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402"
+    },
+    {
+      "filename": "companion-es.pdf",
+      "bytes": 44055,
+      "sha256": "2f056883158c3b804ba1976eb13527794abffb31e5fb30f420dc9ff126300937"
+    },
+    {
+      "filename": "paper-iv-preprint-1.0.1-en.pdf",
+      "bytes": 288201,
+      "sha256": "f46b8dfc5e0c40bcf2f1d34ebadd1fe9e3eaa4fc372c062f7b260cc166fcfb25"
+    },
+    {
+      "filename": "paper-iv-preprint-1.0.1-es.pdf",
+      "bytes": 298037,
+      "sha256": "67edb78db3da1ead0c72f04a1de9528c3aa0090bcad21e4dd67986b9a2b1d38f"
+    },
+    {
+      "filename": "psd-iv-formal-preprint-1.0.1.zip",
+      "bytes": 13402112,
+      "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362"
+    },
+    {
+      "filename": "psd-quadratic-paper-iv-v1.0.1.zip",
+      "bytes": 37637437,
+      "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5"
+    },
+    {
+      "filename": "psd-quadratic-paper-iv-v1.0.1.zip.sha256",
+      "bytes": 100,
+      "sha256": "87ed18faa4889658620b3febcf2a4f1bad6d5a9a46638bf92f5368dec5cddbc7"
+    }
+  ],
+  "reviewed_ci_scripts_unchanged": true,
+  "bounded_transport_validation_sha256": "b932c1cb6996b35c2baec3251cb4d04ce8d751da0b62b6855bb185cf0a225f07",
+  "frozen_document_invariants": {
+    "status": "PASS",
+    "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+    "files_sha256": {
+      "01_manuscript/paper-iv-preprint-1.0.1-en.md": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+      "01_manuscript/paper-iv-preprint-1.0.1-en.pdf": "f46b8dfc5e0c40bcf2f1d34ebadd1fe9e3eaa4fc372c062f7b260cc166fcfb25",
+      "01_manuscript/paper-iv-preprint-1.0.1-es.md": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+      "01_manuscript/paper-iv-preprint-1.0.1-es.pdf": "67edb78db3da1ead0c72f04a1de9528c3aa0090bcad21e4dd67986b9a2b1d38f",
+      "05_formalization/companion-en.md": "515c585a9733d77218ca3c33f940098f688b91a82f3dff5ce6b0a2b5c3e3a2db",
+      "05_formalization/companion-es.md": "927e56a7a161899e803cee174ffbc4fa4ef1cd2e808cb2a9f2295bdae27bfeff",
+      "05_formalization/companion-en.pdf": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402",
+      "05_formalization/companion-es.pdf": "2f056883158c3b804ba1976eb13527794abffb31e5fb30f420dc9ff126300937",
+      "05_formalization/source/SOURCE-MANIFEST.json": "ae64c51bbcba3ad057f67ee58f4a76a62380a33999ecd49095f858280dcc8dc0",
+      "05_formalization/psd-iv-formal-preprint-1.0.1.zip": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362"
+    },
+    "source_tree_unchanged_from_anchor": true,
+    "scope": "Transport adaptations preserve the final manuscript/companion source and PDF bytes, the complete Lean source snapshot, and its standalone archive."
+  },
+  "generator_sha256": "c5d8ce1627b27b2e2422e008bbb4c8c755f58da2118091daae6505ec87460604",
+  "materializer_sha256": "c9d5266507e6fc733a154ab50076da3209af0ae031873ae9a637b4ba1c9c3a4c"
+}

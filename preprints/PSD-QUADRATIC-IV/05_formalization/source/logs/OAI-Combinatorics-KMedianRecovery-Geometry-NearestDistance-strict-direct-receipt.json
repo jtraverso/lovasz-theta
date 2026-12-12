@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance",
+  "status": "PASS",
+  "source_sha256": "a352ee995a6eed01996dbe5e86088e8ab90b36d48a2d599af4beb787cde31cc9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.166,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Geometry-NearestDistance-strict-direct.log",
+  "olean_sha256": "381cd05a5e1dbc4097e15e26327f68baa3131ce0c7f5e9bef9116a67ed3b66df"
+}

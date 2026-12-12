@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetTapes",
+  "status": "PASS",
+  "source_sha256": "d9a1e77358751945819ba122325b3a69e13173be6b44da9dbff9e9b868a4c7ae",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.RewindList": "4763389f31dc42100989e9dd9c214ad305e3f574a4da5daa9adc2837c9847a10",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.WipeLoop": "261281d82de78b1cadf1961e248e3ed2189f59f13cbe003847803e5d6a851ca3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.922,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-ResetTapes-strict-direct.log",
+  "olean_sha256": "b09036c32fee2aa44310ec981b97532ccdbd1720517fc1df6f498d38e1d1b6d5"
+}

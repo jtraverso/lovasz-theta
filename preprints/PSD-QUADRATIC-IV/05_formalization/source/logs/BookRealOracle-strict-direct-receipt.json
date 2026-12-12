@@ -1,0 +1,15 @@
+{
+  "module": "BookRealOracle",
+  "status": "PASS",
+  "source_sha256": "d56b45ee0970fa4db987be8e1ddccc0656a37390c2d9a75a5291e07162006fd3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookElliptopeHull": "a1c580823639cdbbf4af29b0ca8544f97059ee961dfeaf3323fc9f55763a5eae",
+    "TriangleRealSupport": "1a126eb9644d8d3cafcc1c0b98dc4e9a7d093c2b929355f5d8b0ee76b3904f60"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.055,
+  "log": "logs/BookRealOracle-strict-direct.log",
+  "olean_sha256": "d0e88419882127e8820e136d849da80af769c616bb5c6b9efbdbad6605b5d440"
+}

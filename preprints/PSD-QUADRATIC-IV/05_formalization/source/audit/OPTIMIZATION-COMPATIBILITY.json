@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "baseline_endpoints": 606,
+  "preserved_endpoints": 606,
+  "current_endpoints": 625,
+  "added_endpoints": 19,
+  "added_kinds": {
+    "theorem": 16,
+    "definition": 3
+  },
+  "added_names": [
+    "UnifiedPSD.BookValueScale.hub_candidate_union_card",
+    "UnifiedPSD.BookValueScale.candidateBudget",
+    "UnifiedPSD.BookValueScale.candidateBudget_double",
+    "UnifiedPSD.BookValueScale.constants_card_sharp",
+    "UnifiedPSD.GraphBlockEdgeBudget.book_edgeFinset",
+    "UnifiedPSD.GraphBlockEdgeBudget.book_edges_card",
+    "UnifiedPSD.ConcreteGraphScale.localCandidateBudget",
+    "UnifiedPSD.ConcreteGraphScale.candidateBudget",
+    "UnifiedPSD.ConcreteGraphScale.localConstants_card_sharp",
+    "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_double_le",
+    "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_le_four_square",
+    "UnifiedPSD.ConcreteGraphScale.constants_card_candidateBudget",
+    "UnifiedPSD.ConcreteGraphScale.candidateBudget_double_le",
+    "UnifiedPSD.ConcreteGraphScale.candidateBudget_bounded_books",
+    "UnifiedPSD.ConcreteGraphScale.denominator_candidate_budget",
+    "UnifiedPSD.ConcreteGraphScale.denominator_budget_sharp",
+    "UnifiedPSD.ConcreteGraphScale.trace_uniform_denominator_sharp",
+    "UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator_sharp",
+    "UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator_sharp"
+  ],
+  "compared_fields": [
+    "type",
+    "kind",
+    "axiom_set"
+  ],
+  "differences": [],
+  "baseline_sha256": "9328fa5c6a2bc44cb0cb33fdaf84f10c02a76b919682fb8910b7abc2314fc462",
+  "current_endpoints_sha256": "ab0a49646f46634c4a2dd06e69204bbd53c89ba0221124f63d619f54258153d7",
+  "final_gate_sha256": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e",
+  "verifier_sha256": "eb6162eff94630b3b19be24638fa9f2399513a51eea745708fe28b7cf09c2c8c"
+}

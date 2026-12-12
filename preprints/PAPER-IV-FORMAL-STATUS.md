@@ -1,35 +1,27 @@
-# Paper IV: formal coverage correction / Corrección de cobertura formal
+# Paper IV: formal closure and edition history
 
-**Status / Estado: formal completion in progress — publication gate not satisfied.**
-**Date / Fecha: 2026-12-10.**
+**Preprint 1.0.1: formal closure verified on December 12, 2026.**
 
-## English
+The 1.0.1 edition supplies the complete graph-level proofs and public manuscript interface. All 1,136 local Lean modules have strict compilation receipts. The selected interface has 625 public endpoints (541 theorems and 84 definitions); the full kernel census and its public-proof client are separate exhaustive checks. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
-Paper IV, Preprint 1.0 (`paper-iv-v1.0`), was released with a partial Lean companion. Its compilation, standard-axiom audit, certificates, and integrity checks passed for the included sources. Those checks did not establish complete formal coverage of the manuscript.
+The [statement correspondence](PSD-QUADRATIC-IV/02_validation/MANUSCRIPT-COVERAGE.md), [independent semantic review](PSD-QUADRATIC-IV/02_validation/SEMANTIC-DELTA-REVIEW.md), [public API](PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md), and [internal audit](PSD-QUADRATIC-IV/02_validation/AUDIT.md) identify the exact claims and verification scope. The conjecture and explicitly open research questions are listed separately.
 
-The author's publication requirement is complete Lean formalization of the paper's proved mathematical claims. The published edition does not yet meet that requirement. The earlier source freeze fixes the included files and their verification evidence; it is not a certificate that every theorem in the manuscript is formalized.
+The source anchor, verification receipts, and versioned release have separate immutable records. The publication workflow verifies every local source and public interface before releasing the edition.
 
-The completion work includes the recursive graph decomposition and locality arguments, the rational optimization and chordal classification results, the general pair-capacity criterion, the powered square curve, and the remaining graph-level retention and optimum reductions. Existing scalar certificates and conditional composition results must be connected to the exact graph statements. Reused results must have checked formal proofs rather than additional mathematical axioms.
+## Historical Preprint 1.0
 
-A theorem-by-theorem inventory is being prepared. A replacement verification decision requires exact correspondence of hypotheses and conclusions, a clean build from pinned sources, and transitive axiom checks. No complete-formalization claim or replacement release is authorized by a partial build passing.
+Preprint 1.0 (`paper-iv-v1.0`) was released with a partial Lean companion. Its compilation, axiom audit, certificates, and integrity checks passed for the included source, but did not establish complete coverage of the manuscript. The December 10 correction recorded that discrepancy with the author's complete-formalization requirement.
 
-The published tag, assets, and package hashes are retained as the historical record. This notice corrects the publication status while the formalization is completed. It does not identify a mathematical counterexample to a manuscript theorem.
+The old tag, release assets, and distribution hashes remain unchanged. The new edition supplies the recursive block extraction, locality, signed rational optimization, polynomial binary-machine implementation, full capacity criterion, powered curves, and graph-level reductions, together with the remaining auxiliary claims. The 1.0.1 denominator improvement is checked on the actual execution trace and optimizer output.
 
 ## Español
 
-Paper IV, Preprint 1.0 (`paper-iv-v1.0`), se publicó con un companion Lean parcial. La compilación, la auditoría de axiomas, los certificados y las verificaciones de integridad pasaron para las fuentes incluidas. Esos controles no establecieron cobertura formal completa del manuscrito.
+La edición 1.0.1 cierra la formalización sobre grafos y expone las 625 interfaces seleccionadas del manuscrito. La compilación comprende las 1.136 fuentes locales. El censo del kernel, los clientes públicos y la revisión semántica tienen evidencia separada y verificable.
 
-El requisito de publicación del autor es formalizar completamente en Lean las afirmaciones matemáticas demostradas del artículo. La edición publicada todavía no cumple ese requisito. El freeze anterior fija los archivos incluidos y su evidencia de verificación; no certifica que estén formalizados todos los teoremas del manuscrito.
+El flujo de release comprueba nuevamente las fuentes y las interfaces públicas antes de liberar la edición. Se conserva íntegro el registro histórico de 1.0, cuyo companion era parcial. La corrección del 10 de diciembre no se borra ni se atribuye retroactivamente a esa versión el cierre de 1.0.1.
 
-El cierre incluye la descomposición recursiva y la localidad sobre grafos, los resultados de optimización racional y clasificación cordal, el criterio general de capacidades de pares, la curva del cuadrado para exponentes variables y las reducciones restantes de retención y óptimos sobre grafos. Los certificados escalares y las composiciones condicionales existentes deben conectarse con los enunciados exactos del artículo. Los resultados reutilizados deben contar con pruebas formales comprobadas, sin añadir axiomas matemáticos.
+## Historical records
 
-Se está preparando un inventario por enunciado. El nuevo cierre exige correspondencia exacta de hipótesis y conclusiones, compilación limpia con dependencias fijadas y revisión de axiomas transitivos. Un build parcial exitoso no autoriza una declaración de formalización completa ni una release de reemplazo.
-
-El tag, los archivos y los hashes publicados se conservan como registro histórico. Este aviso corrige el estado de publicación mientras se completa Lean. No señala un contraejemplo matemático a un teorema del manuscrito.
-
-## References / Referencias
-
-- [Published manuscript, formal scope in Section 6](PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.md#6-formal-companion).
-- [Published formal-scope report](PSD-QUADRATIC-IV/02_validation/FORMAL-SCOPE-REPORT.md).
-- [Historical release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0).
+- [Preprint 1.0 release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0).
+- [Original coverage-correction notice](https://github.com/jtraverso/lovasz-theta/blob/7ae469a93a9990c6697fcb7516320654beb049ec/preprints/PAPER-IV-FORMAL-STATUS.md).
 - [Publication requirements](../PUBLICATION_POLICY.md).

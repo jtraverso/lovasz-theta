@@ -1,0 +1,14 @@
+{
+  "module": "GraphPoissonTopology",
+  "status": "PASS",
+  "source_sha256": "538e192cacfbf1129a52c207b4049e84c560847b85e3cf02fa40d8a56fe530c4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.102,
+  "log": "logs/GraphPoissonTopology-strict-direct.log",
+  "olean_sha256": "73fecaa54118931fdff8f9da50a8e144f471690fea282f1e654e1e121c877ce1"
+}

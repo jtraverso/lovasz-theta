@@ -1,0 +1,17 @@
+'UnifiedPSD.RationalOracleRealization.triangleOracle_realized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.RationalOracleBounds.triangleOracle_binary_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PairRationalOracle.pairOracle_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PairRationalOracle.pairOracle_binary_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.RationalPairEnumeration.coordinatePairs_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.RationalPairEnumeration.book_pairTable_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.RationalPairEnumeration.pairTable_binary_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.CommonDenominatorBounds.commonDenominator_binary_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.CommonDenominatorBounds.scaled_integer_binary_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

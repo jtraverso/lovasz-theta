@@ -1,0 +1,14 @@
+{
+  "module": "PentagonLaw",
+  "status": "PASS",
+  "source_sha256": "d8bfdf1d9ae5cdf483af757f94dff4aae4cbe5c194460aa3b861fe31486e5801",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PentagonScalar": "d08c5e4d8a917a01180105f317190c2673a6e2d88e25998d2b2bd43e297e6e50"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.098,
+  "log": "logs/PentagonLaw-strict-direct.log",
+  "olean_sha256": "e0e4c97516fa01eb8512ef9f9f5b0da06906e0b04fb5321822757e287813f133"
+}

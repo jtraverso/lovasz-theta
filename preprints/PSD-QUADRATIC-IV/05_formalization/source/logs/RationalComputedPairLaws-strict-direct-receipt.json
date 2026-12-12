@@ -1,0 +1,15 @@
+{
+  "module": "RationalComputedPairLaws",
+  "status": "PASS",
+  "source_sha256": "4d3c6d68336aebcb504f6bde8547b641d328e7003332b7155aa8f068d6715ce8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOrderedFlow": "b7d20998b0c2b8ddc494cb54187a35b637a686f6cdfbe2df530f8811fba38545",
+    "RationalPairLaws": "9178b2b4034dde4a1255932862e5de7467034e3cf97a53c0c1e4c65c3d1e3d2f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 12.227,
+  "log": "logs/RationalComputedPairLaws-strict-direct.log",
+  "olean_sha256": "c65f623e571d0bed0bbffbc8fd4be73d001014f9ac70afa3dbbeb8b2d18a306e"
+}

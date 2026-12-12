@@ -1,0 +1,15 @@
+{
+  "module": "BinaryOptionalLift",
+  "status": "PASS",
+  "source_sha256": "b62ac11ff8af21a8afd263f37c85e1302942a4f70300b434229b81bece92d365",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOptionalEncoding": "561a150b85520d4ee4c62490ed4a9a9b2e5776d1abc5966d52e068001bbf4b5e",
+    "BinaryPerfectParameters": "b060d92e4ba35082928491de311b001609df60ff64ceef6b69ae3fea34c00269"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 24.824,
+  "log": "logs/BinaryOptionalLift-strict-direct.log",
+  "olean_sha256": "4fbf20cda70c8642feb886c8bda136bbc481d3e5107a5bed843d80b087f6208a"
+}

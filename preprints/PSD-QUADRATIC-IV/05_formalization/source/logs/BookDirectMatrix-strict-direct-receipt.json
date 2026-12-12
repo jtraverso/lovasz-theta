@@ -1,0 +1,14 @@
+{
+  "module": "BookDirectMatrix",
+  "status": "PASS",
+  "source_sha256": "f67e8de37f70b3c7e55ee19d2ac4d06bcf69f77e5903a26badafe8fb8a6e2177",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookDirect": "6044396835f2085d27a77e6a36e39253de7bcc63515342b01774dfb838513c87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.566,
+  "log": "logs/BookDirectMatrix-strict-direct.log",
+  "olean_sha256": "be3e71b6e2ae5ad1127b97d2cfcf75239364d08e2f3bd9548f39d5c2e582d8a0"
+}

@@ -1,0 +1,12 @@
+{
+  "module": "Poisson.Threshold",
+  "status": "PASS",
+  "source_sha256": "00339984228fe49c72373c0ef802633d08140153f3eee90f0e5f29a741c9738a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.569,
+  "log": "logs/Poisson-Threshold-strict-direct.log",
+  "olean_sha256": "371684ef279237bdbe5591c95220194978aba514b9ccec40cc87c6ffebd53a62"
+}

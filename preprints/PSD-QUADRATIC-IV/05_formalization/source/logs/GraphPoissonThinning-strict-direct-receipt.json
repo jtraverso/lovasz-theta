@@ -1,0 +1,14 @@
+{
+  "module": "GraphPoissonThinning",
+  "status": "PASS",
+  "source_sha256": "3da000326012702c8d22ecba3c9be93537f20a3fc755d18aea43d2b0d3bf0e5b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.363,
+  "log": "logs/GraphPoissonThinning-strict-direct.log",
+  "olean_sha256": "58030654dc64a9ba5370e0ada2db052356d49ab424057ba5bf4eff02519eb016"
+}

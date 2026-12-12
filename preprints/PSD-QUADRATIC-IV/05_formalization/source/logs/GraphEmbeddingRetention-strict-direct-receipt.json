@@ -1,0 +1,14 @@
+{
+  "module": "GraphEmbeddingRetention",
+  "status": "PASS",
+  "source_sha256": "9825d9b0eeb1b74eae24f70635d2659bb0ec293f38509df5eaef33e4535adada",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphEmbeddingTransport": "062edb00cacbd74547607f446498ebaef1de52e4b391c38936009bcfc13a1eda"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.901,
+  "log": "logs/GraphEmbeddingRetention-strict-direct.log",
+  "olean_sha256": "bbe0ccdcafeb26700d23426eecf8ee6adff8e2bf01c09dd6a8ebfaf48e6ae1c6"
+}

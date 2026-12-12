@@ -1,0 +1,15 @@
+{
+  "module": "UnifiedPSD.MatchingGenerating",
+  "status": "PASS",
+  "source_sha256": "33dbdedaf577b4f30d9735ec1e2e4f54a2dfaa102f317526648ccb956ea16e6d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.BlockComposition": "ee0fab88d6fd29c1e1aec5bc4061f15b737417ee2d576548cbddbc1a2ff73e3a",
+    "UnifiedPSD.PoissonRankTwo": "c0fe05c8af797593e5234159c1670bb8e20ce467109c9b4de3ceabc82ef528ef"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.212,
+  "log": "logs/UnifiedPSD-MatchingGenerating-strict-direct.log",
+  "olean_sha256": "1d65137129803c347c485a6bdf9d2dfde0cf32014ee41562152fafe53b7561ce"
+}

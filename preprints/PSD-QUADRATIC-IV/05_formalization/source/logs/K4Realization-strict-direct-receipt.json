@@ -1,0 +1,14 @@
+{
+  "module": "K4Realization",
+  "status": "PASS",
+  "source_sha256": "169537fcbede6c0e5a2a369b905f08cc33de39e911754b5a80ad422033be7e93",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "K4GramBound": "d265c8ee945d40a35feb9537ae4c192201f1823b1c8cec74631db74dd09f597c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.05,
+  "log": "logs/K4Realization-strict-direct.log",
+  "olean_sha256": "833a15d1337c3c7b3bffa533a037b477b8a3a86c305a8f97c452d6cdee9ae1ea"
+}

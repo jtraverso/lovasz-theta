@@ -1,0 +1,15 @@
+{
+  "module": "WidthTwoLaw",
+  "status": "PASS",
+  "source_sha256": "8f8687ea8191d2a3fb7d271809ee025ac6a0f756ed35f8bb3966393982deed37",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "SquareBudgetFromKappa": "0eb46ae3fc03a810babb234c27707ac30a6105eec878ee08f069cc5fa9a620d8",
+    "BinaryPairCuts": "add9bbaf362e8432ed685b192386808e8832b9e9028c313733dfbd1c7f8bd6f5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.111,
+  "log": "logs/WidthTwoLaw-strict-direct.log",
+  "olean_sha256": "395cbda75485b2ac4d60d329af75e0a4203e386298a8fa514e3e71e104ee01e6"
+}

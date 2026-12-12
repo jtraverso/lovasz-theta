@@ -1,0 +1,16 @@
+{
+  "module": "TriangleCycleObstructions",
+  "status": "PASS",
+  "source_sha256": "da36c2e4b3cac02217b73e742732720fd5433168d829cdad6bc78c066b5f3436",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleCycleProperBlocks": "5068c98deee4e76da794a46db13784461420223b2338916537049bcbdf60c989",
+    "GraphHouse": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f",
+    "GraphRationalityEmbedding": "d4f925286a4a7fda3b4ec7628bf5c72210351ac5fdab25046603d1027f447d8b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 95.032,
+  "log": "logs/TriangleCycleObstructions-strict-direct.log",
+  "olean_sha256": "d166151fa7739a96a5faf4e418b72341cee3b2d0ce93c9ff2ea5b9607018ddaa"
+}

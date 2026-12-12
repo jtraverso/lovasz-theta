@@ -1,0 +1,15 @@
+{
+  "module": "RationalGraphClosureAxiomAudit",
+  "status": "PASS",
+  "source_sha256": "c134371aae8c8e915ab6506b657cb74febe70549dc4d96307cad7c0a15cf456a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalCompactAssembly": "c4f1e3bffedbb2a557d28e1d1a7f3d4dfffa42fa4d737499e0aa1686a94e8d04",
+    "RationalPairSelection": "02a345ec2fd1593b1876b5e53b2e4ee7a1f1b7eb0286f122bd6e57d1ae5e5dda"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.59,
+  "log": "logs/RationalGraphClosureAxiomAudit-strict-direct.log",
+  "olean_sha256": "1f33bb1d768277ca5db9c9a2d6ef23b10ccb1bc9e80b6c55e11cd7e497f14a7d"
+}

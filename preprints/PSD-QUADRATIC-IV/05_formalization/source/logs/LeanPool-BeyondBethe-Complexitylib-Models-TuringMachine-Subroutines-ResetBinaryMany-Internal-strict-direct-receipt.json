@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany.Internal",
+  "status": "PASS",
+  "source_sha256": "1754c3c6c31cc6fa48c2d352eb89d38ee82562c71f65ed7952a4d96e432c6128",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinary": "e74fac50bdbafb1db9498b838e992e1922a42df4a93f250b9c42b84bba63e612",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany.Defs": "aaee42d5d6138b82ff7004e8b0758a3e836dcaaf84240653e13974c8027f1b3b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.79,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-ResetBinaryMany-Internal-strict-direct.log",
+  "olean_sha256": "0b8a71ee2ad14a04fca5bcf372c308c436c2570b29c84830a55ae11d2835aaa0"
+}

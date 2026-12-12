@@ -1,0 +1,14 @@
+{
+  "module": "BinaryCapacityScaling",
+  "status": "PASS",
+  "source_sha256": "89a53546b633818856b8bee4d8d5b52d170b2995a2861b1b6da4900c9ea8a2c4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.UnitMincut": "3ed0083f1d746343f1ba67f2bfb95f8194e34a844835c8a0688ab553faf2c8fd"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.904,
+  "log": "logs/BinaryCapacityScaling-strict-direct.log",
+  "olean_sha256": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+}

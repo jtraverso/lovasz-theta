@@ -1,0 +1,14 @@
+import GraphCliqueRetention
+import Poisson.GeneralMassOptimum
+#check Sym2.ext
+#check Sym2.ext_iff
+#check SimpleGraph.not_isDiag_of_mem_edgeSet
+#check Finset.card_eq_two
+#check Finset.card_eq_two.mp
+#check SimpleGraph.Iso.toEmbedding
+#check PoissonRoute.general_layer_parameters
+#check PoissonMatching.pairCompatible
+#check PoissonRoute.blockDisjoint
+#check PoissonMatching.transform
+#check PoissonMatching.inclusionMass
+#check PoissonRoute.general_layer_poisson_iff

@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.Birkhoff",
+  "status": "PASS",
+  "source_sha256": "a0168e5c3a710d025e02d999a1e80890cd5c2a2a7c491bbec0d445c9c825b0dc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.Permanent": "29cbba2d6aca235189b37d8fcbfb61d40f6e1b007349073fda42cc9ab53c5bab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.009,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-Birkhoff-strict-direct.log",
+  "olean_sha256": "bfdb75d7421d2202b9d432a991bde8a9f406f310c9347904d28e082800367628"
+}

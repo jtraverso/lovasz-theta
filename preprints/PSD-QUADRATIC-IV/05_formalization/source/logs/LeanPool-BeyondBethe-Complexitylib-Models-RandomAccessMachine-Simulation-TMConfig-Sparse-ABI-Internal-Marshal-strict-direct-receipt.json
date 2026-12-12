@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Marshal",
+  "status": "PASS",
+  "source_sha256": "8defdc006dcff3854d56322e29a3df9ea78d6d7d9def74c244006a97d046d6e8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Loop": "150fcc778fa49c622387e3caa4dbcc5bcaac41c366bc5fecc2c682e10b6902fa",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Internal": "a53eeb9160975b961e1ab0a3299e789fc7fdffa89cf5b088de9d12c0ede6c6de",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.ABI.Internal.Capture": "58cb433caa6f8cc7e31dc19b01d276571d0e5ee0a56d5f57b4bc0a85d1e64a9a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.355,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-TMConfig-Sparse-ABI-Internal-Marshal-strict-direct.log",
+  "olean_sha256": "0e36ba4c8288c2a4d1ce9ba51fd932b37d4df0c057140b6f139cf045ca08ec1f"
+}

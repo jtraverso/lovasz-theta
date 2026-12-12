@@ -1,0 +1,21 @@
+import BinaryMatchingSeparator
+import PaperIVEndpointAuditTools
+
+/-! Full kernel-type and axiom audit of the concrete binary cut and matching
+separator. The endpoints include real machines, exact output equalities, and
+the derived resource bounds for the recursive stack. -/
+
+audit_endpoint UnifiedPSD.BinaryMinCut.run_computes
+audit_endpoint UnifiedPSD.BinaryMinCut.run_input
+audit_endpoint UnifiedPSD.BinaryTerminalCutMachine.run_computes
+audit_endpoint UnifiedPSD.BinaryTerminalCutMachine.run_input
+audit_endpoint UnifiedPSD.BinaryOddRecursion.cost_bound
+audit_endpoint UnifiedPSD.BinaryOddMachine.iterate_length_bound
+audit_endpoint UnifiedPSD.BinaryOddMachine.run_computes
+audit_endpoint UnifiedPSD.BinaryOddMachine.run_input
+audit_endpoint UnifiedPSD.BinaryRationalCapacity.run_computes
+audit_endpoint UnifiedPSD.BinaryRationalCapacity.run_input
+audit_endpoint UnifiedPSD.BinaryRationalOddSeparator.run_computes
+audit_endpoint UnifiedPSD.BinaryRationalOddSeparator.run_input
+audit_endpoint UnifiedPSD.BinaryMatchingSeparator.run_computes
+audit_endpoint UnifiedPSD.BinaryMatchingSeparator.run_input

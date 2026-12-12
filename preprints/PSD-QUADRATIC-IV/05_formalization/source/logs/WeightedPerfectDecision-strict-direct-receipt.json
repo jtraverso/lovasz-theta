@@ -1,0 +1,16 @@
+{
+  "module": "WeightedPerfectDecision",
+  "status": "PASS",
+  "source_sha256": "67f12e96262871f66b76f56a3442028f01e0365923fd211119c8a52d57c871fd",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingOracleEllipsoid": "55a8ce8e31560a7cef208452296c5154d2207c362189b418b547f51a967988c9",
+    "MatchingGeometryRows": "5243e049c4ff07a5defbdf4c1796580e24b1b797e8ec7d46748d9ddde364dda1",
+    "WeightedPerfectParameters": "aa5c19790cc8b0ea9da85ba246e65588f6fe6c70226d60c8ce7f5930f5b0d698"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.701,
+  "log": "logs/WeightedPerfectDecision-strict-direct.log",
+  "olean_sha256": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497"
+}

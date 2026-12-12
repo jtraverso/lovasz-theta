@@ -1,0 +1,12 @@
+{
+  "module": "UnifiedPSD.BlockComposition",
+  "status": "PASS",
+  "source_sha256": "53905975428c500a1378a2cc0ccfdbd68824188e509edf8bee38b4f8ebb0bc18",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.579,
+  "log": "logs/UnifiedPSD-BlockComposition-strict-direct.log",
+  "olean_sha256": "ee0fab88d6fd29c1e1aec5bc4061f15b737417ee2d576548cbddbc1a2ff73e3a"
+}

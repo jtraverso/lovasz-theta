@@ -1,0 +1,12 @@
+{
+  "module": "MatchingPolytope.Defs",
+  "status": "PASS",
+  "source_sha256": "b0592adc601a2204dfcf8154adc4f9c4096021bdc49d6e30ec044a246c479e88",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.922,
+  "log": "logs/MatchingPolytope-Defs-strict-direct.log",
+  "olean_sha256": "2a7304cab0470738c7ad21d5d6bffe359eef492c1fe2009083582ec3d76cfd74"
+}

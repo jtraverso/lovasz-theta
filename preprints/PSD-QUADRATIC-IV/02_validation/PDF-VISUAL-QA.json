@@ -1,0 +1,490 @@
+{
+  "status": "PASS",
+  "edition": "1.0.1",
+  "render_receipt_sha256": "c879ad31caf005a93b6de374bacd655f92bd1a0e981e51e82ba7daf257402427",
+  "outputs": [
+    {
+      "pdf": "01_manuscript/paper-iv-preprint-1.0.1-en.pdf",
+      "pdf_sha256": "f46b8dfc5e0c40bcf2f1d34ebadd1fe9e3eaa4fc372c062f7b260cc166fcfb25",
+      "source": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
+      "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+      "pages": 49,
+      "contact_sheets": [
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-en-pages-1-16.png",
+          "sha256": "9e3d1461ff5f3e45643e3847031d87b1960784f922e4a226bab4d890468d5fb9"
+        },
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-en-pages-17-32.png",
+          "sha256": "f1861eed76ce2c335f6c4c78659f3ce29ca38725f10ae6ab9c7519c3ff670dcc"
+        },
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-en-pages-33-48.png",
+          "sha256": "2d8c7f2b660b1a8a708a81caed6616a36b774df6b0cc11aebd86eb3153e41082"
+        },
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-en-pages-49-49.png",
+          "sha256": "02a972883cde2839457ae2c44b5cba13f691f9a25ee1ed9d1fa8f4cbbfce6527"
+        }
+      ],
+      "critical_pages": [
+        {
+          "page": 1,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-1.png",
+          "sha256": "fce3f57ad73f8de0e21a68df8b07175b5aaa7a56ea0a7d41fe33b467a8830f9d",
+          "full_size_observed": true
+        },
+        {
+          "page": 17,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-17.png",
+          "sha256": "31b663dec34ae6886b161989c12e53c85a5e03df73a3902a3919b24833128911",
+          "full_size_observed": true
+        },
+        {
+          "page": 18,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-18.png",
+          "sha256": "bf95f6f9147738a695e5a793aa00969dfc3237df673b69c2f3a21791c59dabbe",
+          "full_size_observed": true
+        },
+        {
+          "page": 20,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-20.png",
+          "sha256": "2eb6c86cccbbd8f3413fc83b8429710d75eee521a45fd966b88975d537b16d92",
+          "full_size_observed": false
+        },
+        {
+          "page": 21,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-21.png",
+          "sha256": "faf3d623ac3d9fe3a9c33345969da5b0fe5b8b17e342a83363ada7caac4fecd7",
+          "full_size_observed": false
+        },
+        {
+          "page": 34,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-34.png",
+          "sha256": "918bd0f6d6a1a2da440544c7f3ff5ba38b4a95e0ade26736daf58bb7d0cb2c84",
+          "full_size_observed": true
+        },
+        {
+          "page": 35,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-35.png",
+          "sha256": "ba89045dfae6b92fc334c599eef9a4e5d7593d6d00958ffb00158f9536598996",
+          "full_size_observed": true
+        },
+        {
+          "page": 42,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-42.png",
+          "sha256": "28833a3091a3143db5da1453e1ed7b90cdf110499745e31cd6b9bbc7589cd29f",
+          "full_size_observed": true
+        },
+        {
+          "page": 43,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-43.png",
+          "sha256": "ad7c0906c2ae803dcc34bc3476a833339a998a396c645056a19c440e134f7f64",
+          "full_size_observed": false
+        },
+        {
+          "page": 44,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-44.png",
+          "sha256": "852a61412fef636cdb858e878124b9043e0727828a07b79fb4a13773b14c1f2e",
+          "full_size_observed": true
+        },
+        {
+          "page": 45,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-45.png",
+          "sha256": "ca6e04301b25d779301435e215ee5df714db64adf3788907813457c392b43746",
+          "full_size_observed": true
+        },
+        {
+          "page": 49,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-en-page-49.png",
+          "sha256": "6855a521b88cecf7095231b06806a4ee0836b3f2e3ca62826b939d4475bdad25",
+          "full_size_observed": true
+        }
+      ],
+      "external_link_check": "PASS",
+      "visual_review": "PASS",
+      "observed": true,
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "full_size_pages_observed": [
+        1,
+        17,
+        18,
+        34,
+        35,
+        42,
+        44,
+        45,
+        49
+      ],
+      "method": "All-page contact-sheet inspection, with full-page inspection of the listed pages; final DOI metadata checked on both cover and reference pages.",
+      "findings": []
+    },
+    {
+      "pdf": "05_formalization/companion-en.pdf",
+      "pdf_sha256": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402",
+      "source": "05_formalization/companion-en.md",
+      "source_sha256": "515c585a9733d77218ca3c33f940098f688b91a82f3dff5ce6b0a2b5c3e3a2db",
+      "pages": 4,
+      "contact_sheets": [
+        {
+          "path": "02_validation/visual/companion-en-pages-1-4.png",
+          "sha256": "f01108f4bff3b6547013be1398d7f6d4ded50aad0e2d6d453dc7516cfbfd9e6f"
+        }
+      ],
+      "critical_pages": [
+        {
+          "page": 1,
+          "path": "02_validation/visual/pages/companion-en-page-1.png",
+          "sha256": "becc14aa7f07d8ca4ab23f072b7a8a8dbf8d1785c4485ddd54606a4e43735619",
+          "full_size_observed": true
+        },
+        {
+          "page": 2,
+          "path": "02_validation/visual/pages/companion-en-page-2.png",
+          "sha256": "2761500b50e28b54d84ecd3f9da985350c69357c5ec6c9e4cc94bb91b16dcb60",
+          "full_size_observed": true
+        },
+        {
+          "page": 3,
+          "path": "02_validation/visual/pages/companion-en-page-3.png",
+          "sha256": "f1718d0a7fe7cecda26f4dbf50521b5bf2215ec97971e8d54518ac117413d1d0",
+          "full_size_observed": true
+        },
+        {
+          "page": 4,
+          "path": "02_validation/visual/pages/companion-en-page-4.png",
+          "sha256": "06e88df014d1aed8cef5984c337d8e1986779fa647a5df1d676831835e414530",
+          "full_size_observed": true
+        }
+      ],
+      "external_link_check": "PASS",
+      "visual_review": "PASS",
+      "observed": true,
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "full_size_pages_observed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "method": "Full-page inspection of every page.",
+      "findings": []
+    },
+    {
+      "pdf": "01_manuscript/paper-iv-preprint-1.0.1-es.pdf",
+      "pdf_sha256": "67edb78db3da1ead0c72f04a1de9528c3aa0090bcad21e4dd67986b9a2b1d38f",
+      "source": "01_manuscript/paper-iv-preprint-1.0.1-es.md",
+      "source_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+      "pages": 51,
+      "contact_sheets": [
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-es-pages-1-16.png",
+          "sha256": "1af441cdc0be43cb1beb29352e8aa8d82b66288d4b5fd3676f6d7eda33f8269f"
+        },
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-es-pages-17-32.png",
+          "sha256": "f99cd66909fdc544ced20913c79244b9a823f90622836d5408b432a29a0ab160"
+        },
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-es-pages-33-48.png",
+          "sha256": "e5136ade51464c05640500773ebc0536124a3c28dc8e59dae79d0ab0dc2c65c8"
+        },
+        {
+          "path": "02_validation/visual/paper-iv-preprint-1.0.1-es-pages-49-51.png",
+          "sha256": "0d7ecc5c310057c811e6da2e2fafb5c461415982e4241b510798862cf315596e"
+        }
+      ],
+      "critical_pages": [
+        {
+          "page": 1,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-1.png",
+          "sha256": "188f50235a1b2519d3a5c30e0edb8003d37bd7c939f58048ccfb8a48850639ec",
+          "full_size_observed": true
+        },
+        {
+          "page": 18,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-18.png",
+          "sha256": "0df7313ebd47ad2df35b4291be58acee106e3fcde95dc139047b7b03e4b5dde6",
+          "full_size_observed": true
+        },
+        {
+          "page": 19,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-19.png",
+          "sha256": "ae17cc4e007026f9398ca3a8d0948d041bbfed9109ba5da9bd473947d02fda1b",
+          "full_size_observed": true
+        },
+        {
+          "page": 21,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-21.png",
+          "sha256": "c02a01c0a576f509ab256d9654f81cedeaed9026ca4471ae32a72d07ca7de648",
+          "full_size_observed": false
+        },
+        {
+          "page": 22,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-22.png",
+          "sha256": "efe260e0ae3d418a784e388e2ef46a87f701258ed53be88109d546b48f088b0c",
+          "full_size_observed": false
+        },
+        {
+          "page": 36,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-36.png",
+          "sha256": "503f9c23554cb87879b67d4a1c31ca41f74499470eacb39acdea582c6f9c49da",
+          "full_size_observed": true
+        },
+        {
+          "page": 37,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-37.png",
+          "sha256": "2cb1f3493182e79fae29d2d3345e2dc09632b654a70775e9007823b14eeaccb3",
+          "full_size_observed": true
+        },
+        {
+          "page": 44,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-44.png",
+          "sha256": "6c84ddbc53493c8629939b2056fea2f2c65add7c0b02d927b1caf1323b3a48c6",
+          "full_size_observed": true
+        },
+        {
+          "page": 45,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-45.png",
+          "sha256": "ad6d0f9f40b01f84bfabc50be8cf0a65b3b7eb20472169f42b476daaa80422f1",
+          "full_size_observed": false
+        },
+        {
+          "page": 46,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-46.png",
+          "sha256": "82fe4a8bf9b351f14a4465ff1951041f4dbffe3edbf59e88722770faa471cf9e",
+          "full_size_observed": true
+        },
+        {
+          "page": 47,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-47.png",
+          "sha256": "7afec18a274b2d6e557cec231dece4b651701d13b6f947cb941defb3a65ddbfd",
+          "full_size_observed": true
+        },
+        {
+          "page": 51,
+          "path": "02_validation/visual/pages/paper-iv-preprint-1.0.1-es-page-51.png",
+          "sha256": "88b544c80dd96e1143f2c7defe5e5aee00c3186da9611dcf848d0578a05946de",
+          "full_size_observed": true
+        }
+      ],
+      "external_link_check": "PASS",
+      "visual_review": "PASS",
+      "observed": true,
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "full_size_pages_observed": [
+        1,
+        18,
+        19,
+        36,
+        37,
+        44,
+        46,
+        47,
+        51
+      ],
+      "method": "All-page contact-sheet inspection, with full-page inspection of the listed pages; final DOI metadata checked on both cover and reference pages.",
+      "findings": []
+    },
+    {
+      "pdf": "05_formalization/companion-es.pdf",
+      "pdf_sha256": "2f056883158c3b804ba1976eb13527794abffb31e5fb30f420dc9ff126300937",
+      "source": "05_formalization/companion-es.md",
+      "source_sha256": "927e56a7a161899e803cee174ffbc4fa4ef1cd2e808cb2a9f2295bdae27bfeff",
+      "pages": 5,
+      "contact_sheets": [
+        {
+          "path": "02_validation/visual/companion-es-pages-1-5.png",
+          "sha256": "122f505e9180e38944fb8cf4fc675fe25a79c5a73ccbac13de0f931095f34950"
+        }
+      ],
+      "critical_pages": [
+        {
+          "page": 1,
+          "path": "02_validation/visual/pages/companion-es-page-1.png",
+          "sha256": "723d69c42acdc79464159762a7583f70584004be7fcb72b840c809968644d5ac",
+          "full_size_observed": true
+        },
+        {
+          "page": 2,
+          "path": "02_validation/visual/pages/companion-es-page-2.png",
+          "sha256": "3e565f701e7fd8b150da4da8a83289464f3558ef505474f1070564d8115cdcd6",
+          "full_size_observed": true
+        },
+        {
+          "page": 3,
+          "path": "02_validation/visual/pages/companion-es-page-3.png",
+          "sha256": "01569e3820b77bedc8369331271eddb0f8547719e47cc4550cb8f0ce4dc4f25b",
+          "full_size_observed": true
+        },
+        {
+          "page": 4,
+          "path": "02_validation/visual/pages/companion-es-page-4.png",
+          "sha256": "5edbac38e6268df7a357be9024560876faadd8732f5177f3c29f0508bd55fbcf",
+          "full_size_observed": true
+        },
+        {
+          "page": 5,
+          "path": "02_validation/visual/pages/companion-es-page-5.png",
+          "sha256": "09b9af38de4d40d9645ffbf11ca4dfa4ca50737688e58d96d119848fe0339e21",
+          "full_size_observed": true
+        }
+      ],
+      "external_link_check": "PASS",
+      "visual_review": "PASS",
+      "observed": true,
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "full_size_pages_observed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "method": "Full-page inspection of every page.",
+      "findings": []
+    }
+  ],
+  "render_script_sha256": "8e4e8dae2c993d1c2a28e68a382953bb3788387b4ff5af962147560d56278f08",
+  "observed": true,
+  "review_date": "2026-12-12",
+  "external_link_check_scope": "Absolute URI scheme and absence of relative-file PDF actions; not a DOI activation test.",
+  "resolved_findings": [
+    {
+      "document": "05_formalization/companion-en.pdf",
+      "page": 3,
+      "finding": "Trailing code break stranded sentence punctuation.",
+      "resolution": "Removed trailing discretionary breaks in the renderer; corrected page inspected."
+    },
+    {
+      "document": "05_formalization/companion-es.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "finding": "First line of the final paragraph was orphaned before the page break.",
+      "resolution": "Enforced companion widow and club penalties; corrected pages inspected."
+    }
+  ],
+  "final_metadata_review": "Paper IV DOI checked on both manuscript title pages and Poisson DOI checked in both reference lists. Neutral DOI labels retained; activation is tracked separately.",
+  "repository_uri_update": {
+    "status": "PASS",
+    "identical_raster_pages": 109,
+    "evidence": "02_validation/editorial/REPOSITORY-LINK-RASTER-COMPARISON.json",
+    "evidence_sha256": "0ef119de661ec3380d529338418f57991712aaf913b3ecca8b52832bd7ccadac",
+    "observation_preserved_by_pixel_identity": true
+  }
+}

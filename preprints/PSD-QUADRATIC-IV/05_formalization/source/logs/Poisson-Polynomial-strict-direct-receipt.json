@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.Polynomial",
+  "status": "PASS",
+  "source_sha256": "fdb8e37fabe609060f0c2be11ff7f6f6cafafa43251074263187388a77f122df",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Analytic": "421ff515ef9116123df907cc8061c78c37c7b7489ed4f626de15206c10b7a058",
+    "Poisson.Threshold": "371684ef279237bdbe5591c95220194978aba514b9ccec40cc87c6ffebd53a62"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.59,
+  "log": "logs/Poisson-Polynomial-strict-direct.log",
+  "olean_sha256": "946ec45e37620f818b5aa1ddaf696e739de49d6ba63d4c30e243c08f646f798d"
+}

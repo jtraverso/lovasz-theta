@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineRationalNormalization",
+  "status": "PASS",
+  "source_sha256": "70a498416635f2b6710a2bcfb91dc9960785dfe5fa3ccd72980264e3414927e5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerSignedMagnitude": "6af04ba181d3dab4d0716584599c8b299f132a9be3d5c9d15fac7d01aa1702dc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.129,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineRationalNormalization-strict-direct.log",
+  "olean_sha256": "3c7718c8287a5154ee19ae785dc9ade0381abcb83b650609ab947812cbc4fd5a"
+}

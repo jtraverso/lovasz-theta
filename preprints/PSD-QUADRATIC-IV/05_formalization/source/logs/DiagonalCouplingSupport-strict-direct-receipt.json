@@ -1,0 +1,14 @@
+{
+  "module": "DiagonalCouplingSupport",
+  "status": "PASS",
+  "source_sha256": "a02decc00a0e6600ffbf3f16d5e71a74c927477e730a2e70aab6b99e0e9cdf89",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TwoMomentReduction": "57d0a6a498d03e0db3bf447da4024b56b55a61df99a04f3a4f6528c0fbac31b4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.369,
+  "log": "logs/DiagonalCouplingSupport-strict-direct.log",
+  "olean_sha256": "d12270debec30d6ccce0d71d320c9dbc2f8eae85f37e79b0c106b5c77c97aff9"
+}

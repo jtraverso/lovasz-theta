@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Extract",
+  "status": "PASS",
+  "source_sha256": "3a3e0d89f878593d124db51b927bf966eb3ceb539881e088bde05f67c300400e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Blocks": "8d299321e18f51f91dc8001b397086f069cfe3791dcea74db4d72bfe392fcccf",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Algebra": "79bb20bbf2d7ecd0d4fe7dcadc4cf2b7d5a2ad8900f1902584df6c85e6919148"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.909,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Cobham-Internal-Extract-strict-direct.log",
+  "olean_sha256": "b2e37754afe173c8a736b7f1176c1d816f43b10bf87b04a687fafa3a6af3e1af"
+}

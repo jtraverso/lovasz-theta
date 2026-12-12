@@ -1,0 +1,13 @@
+'UnifiedPSD.ReadTwoHolder.read_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.ReadTwoReal.read_two_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.ExponentialMinimum.minimum_hasLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.LocalClockConditionalExpectation.conditional_expectation_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.LocalMinimumPositive.positiveRateLocalMinLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.LocalMinimumNonnegative.localMinimumLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.LocalMinimumTheorem.localMinimumExactLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.LocalMinimumTheorem.local_minimum_law_and_instance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.LocalMinimumRetention.half_le_kappa_triangleFree' depends on axioms: [propext, Classical.choice, Quot.sound]

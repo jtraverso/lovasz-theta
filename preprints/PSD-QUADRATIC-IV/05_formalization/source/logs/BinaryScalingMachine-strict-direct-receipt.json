@@ -1,0 +1,14 @@
+{
+  "module": "BinaryScalingMachine",
+  "status": "PASS",
+  "source_sha256": "da7609f5a30b61c4bc19bfcaae1d6dad91d0fd751d654bad8ee2cc3cfc137b3b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryScalingStep": "5b890234ac3229b80d04a1c09b294754c688159efce1754fb329c56678771ace"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.527,
+  "log": "logs/BinaryScalingMachine-strict-direct.log",
+  "olean_sha256": "60e8dfdc2e2180f446fb812909238dea14d1e7570ad3e6027a75c7486a9e5120"
+}

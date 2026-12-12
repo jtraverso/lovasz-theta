@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.OutputBounds",
+  "status": "PASS",
+  "source_sha256": "0dcf7c3854be602efa43f9a3109ba9f342170db4c777b54012e14f94987eb14b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Internal.OutputBounds": "50ea3afde463c0d6880663b5e01c5ab9f328b2c3046ae82e8c9c70f7003852fd"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.578,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-OutputBounds-strict-direct.log",
+  "olean_sha256": "a1cd493d840179b31ea14919435c8cd59a44c6f486f9aa19bbdc6b4c314215d2"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "BinaryGraphMaskOpsAudit",
+  "status": "PASS",
+  "source_sha256": "0f4609f7c015c6a7e7d7a4e2af763fb63b4a74a0460bfa471fa82e3a85d207dc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphMaskOps": "40b63cb8905e5dfdb658ede0e29b4431f50f0abf87705d5f26619e28de302111"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.949,
+  "log": "logs/BinaryGraphMaskOpsAudit-strict-direct.log",
+  "olean_sha256": "fd8d7601a71bf6e8b7c833e8f7cbf9e7f2561d7e5ceb42b06100ffc8056712fa"
+}

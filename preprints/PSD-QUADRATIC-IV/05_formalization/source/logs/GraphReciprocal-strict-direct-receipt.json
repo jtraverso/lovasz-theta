@@ -1,0 +1,16 @@
+{
+  "module": "GraphReciprocal",
+  "status": "PASS",
+  "source_sha256": "1fef9805cd52a2acd91fa6c24de114d63075507ab4b7d1e542058bf6efa78602",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphGramCut": "66fe46af0e401c3749925e2d65d2fdb934d3696cddb647300740e3e57e21c223",
+    "ReciprocalProposals": "fc628939bfee5a7085a0c6269a617a75ed71c50ff9f43d50860e0491a526d4d0",
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.894,
+  "log": "logs/GraphReciprocal-strict-direct.log",
+  "olean_sha256": "2fbbf2bb41281c2d4b25f74c9f771eb9276c9c450de99404d929c7a91800a430"
+}

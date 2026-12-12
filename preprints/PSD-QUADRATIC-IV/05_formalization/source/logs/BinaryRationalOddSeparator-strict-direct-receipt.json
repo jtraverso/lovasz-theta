@@ -1,0 +1,15 @@
+{
+  "module": "BinaryRationalOddSeparator",
+  "status": "PASS",
+  "source_sha256": "00981d27481e8cb33a23764868be6b8d213f22f6a6fe50edc6a96cd05225b891",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOddMachine": "12d5d8d96a4945436b1e2d993c493fe79a06c66f4d11fa24ea1cb3f81f98f836",
+    "BinaryRationalCapacity": "b572678f035ae8d957330bbfb09566a2a545a86e24cd55609db9c587b3430736"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 34.422,
+  "log": "logs/BinaryRationalOddSeparator-strict-direct.log",
+  "olean_sha256": "4acde98ede5d3ad5e5f88518fcd78e0898f846217261e87be90e651421367e5e"
+}

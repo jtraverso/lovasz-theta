@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.LengthPolynomial",
+  "status": "PASS",
+  "source_sha256": "928d45c8393cb8277ea78dabe3fd98a997b70e2ba75fe42e5bf09ede023d1f9a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack3": "c46e1b141917232ef5e2a01e1133d9c2b202796a383043e812a0d8b5e4654231"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.092,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-LengthPolynomial-strict-direct.log",
+  "olean_sha256": "f9672fc97149ade785ced40125f4a82201a3e8ffa924371d938fcc960731bc10"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "LocalClockDegree",
+  "status": "PASS",
+  "source_sha256": "eea891db0581c465e87e59088cfb401c6295f5c45d67500e8989c2f335bc036a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalClockRates": "e8ff7fdba727511dba1aa65b39d0fce7bc97c535757ae822e954fac5358844f2",
+    "GraphReciprocal": "2fbbf2bb41281c2d4b25f74c9f771eb9276c9c450de99404d929c7a91800a430"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.886,
+  "log": "logs/LocalClockDegree-strict-direct.log",
+  "olean_sha256": "1c3eababf5f410dab568361bef57b1b344cafcfa953d11acfb03868e7365a1a0"
+}

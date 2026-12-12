@@ -1,0 +1,16 @@
+{
+  "module": "GraphSmallCliques",
+  "status": "PASS",
+  "source_sha256": "806cdcf5081863d01e287b609e9123263663408d4f1122a1e6f55aed345210cf",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphEvenClique": "8c90b116fd40b2411a88a840cabb2731800565b9fb8e2b97ba661c4faa6d4223",
+    "GraphOddClique": "37b01a11a4d26c185a334bc0a84c969659aa8d504e7cf8e19fdafeda41cec28e",
+    "Poisson.FourMass": "640da6ee49da6df8ae283c325cd8e944b2b9b3af8c5e6ec7289c907593e999a7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.65,
+  "log": "logs/GraphSmallCliques-strict-direct.log",
+  "olean_sha256": "454749f4fe1b8d37ef6f5a5a4a19c9f4aa80ed104fb51b8e3695ac163b762639"
+}

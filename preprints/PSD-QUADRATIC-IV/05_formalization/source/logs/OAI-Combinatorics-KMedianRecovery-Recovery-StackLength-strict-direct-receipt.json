@@ -1,0 +1,16 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.StackLength",
+  "status": "PASS",
+  "source_sha256": "5f81989ec61fd4b9903ac50a2083b882c159b262e59adcdde0c2b9deea1af6df",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Form": "476e2724fe0dee9e6b51cd8e27888fe96221575fa6ac9812727be8c4e9df608e",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Stack": "f42f9b9d1823af8e0ec9636aaac70b2e1481a4880023b38bb5fbdbf821e852a7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.992,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-StackLength-strict-direct.log",
+  "olean_sha256": "5f9c356181342f55dad203f503264b9c7d4f819a873621b4421726f44407aed4"
+}

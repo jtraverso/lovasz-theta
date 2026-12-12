@@ -1,0 +1,15 @@
+{
+  "module": "RankTwoMatchingOracle",
+  "status": "PASS",
+  "source_sha256": "371d84b2aa535c603f428d1a81583c1ea0ef60552e1d46d275dbb52b5c03a32c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalMatchingValues": "8b0bb891312caaa9140ea826323f10746de96007cf49ff0f0b9a859dca4df083",
+    "PairCapacityTransport": "d4d5837ef8334f43b6f67b3ecb1bdc7db9e2d1b19912c3a9eb07bafef428968c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.909,
+  "log": "logs/RankTwoMatchingOracle-strict-direct.log",
+  "olean_sha256": "31121722b5b7bfc4bf1c6bd4b9c2d247a6e2d65a5d178342cad821e64beb942c"
+}

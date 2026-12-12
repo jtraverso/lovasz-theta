@@ -1,0 +1,14 @@
+{
+  "module": "OneBoundaryReachability",
+  "status": "PASS",
+  "source_sha256": "090e5044e4405351af2756fc8750d8017b5e2862337a396bc0e078edc24922ad",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBlockConnectivity": "69bfa382bcb8ace19fcf9ac623271b9ba87dc778aff827f1dc6a7a620825a446"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.846,
+  "log": "logs/OneBoundaryReachability-strict-direct.log",
+  "olean_sha256": "ae816eef1ae0034f293584ecd5a7482a31f49bf6f9063d590bc8c82330fb13f7"
+}

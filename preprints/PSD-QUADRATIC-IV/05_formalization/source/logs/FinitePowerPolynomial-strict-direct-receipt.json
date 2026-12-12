@@ -1,0 +1,14 @@
+{
+  "module": "FinitePowerPolynomial",
+  "status": "PASS",
+  "source_sha256": "c78409b1f2d53adb94c1ce87f3318e5ede0d3cee94ba6d75ab047f112159b7d4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PositiveContactCompact": "d6c44cba4b51c47a67466d6c76fc6ad8eb28b80bc2435ca19b0753c1e8f628ed"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.204,
+  "log": "logs/FinitePowerPolynomial-strict-direct.log",
+  "olean_sha256": "074ca298db8e125285d92de0c2192a7ce9652cb84a3dbf6b77fb2509dd9464fb"
+}

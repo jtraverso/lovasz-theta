@@ -1,0 +1,16 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.BoundRow",
+  "status": "PASS",
+  "source_sha256": "330f09b74b54fdfe59d2df8508004946f4902edd851a3435cab07f74e801e17c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.InitialState": "3c9ba2bbc63b55bb9f323cd5407eddbbdb7c788a057bf44897c2b173f3102099",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.BoundedMinimizingExtreme": "9c2a0ffd173b2885bc2ee4eb4bf1657f2f2f836e68ef5ea1c1baf69f91fc7fa8"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.471,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-BoundRow-strict-direct.log",
+  "olean_sha256": "1f3063f9b2942ab465ef3c7daeaed75a39078f71251126de91c6049301cc9e7b"
+}

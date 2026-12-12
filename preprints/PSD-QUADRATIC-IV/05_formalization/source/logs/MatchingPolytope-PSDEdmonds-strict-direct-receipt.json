@@ -1,0 +1,15 @@
+{
+  "module": "MatchingPolytope.PSDEdmonds",
+  "status": "PASS",
+  "source_sha256": "d68a1544c8aa39f97768ec2d5b12eaf1ff86dbe10fe2eea3a357d8ce9bdea626",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.PSDMatrix": "12845d1da8a191fe76f34ea70ca9c610534a3c88419c24d189fdb68de580389e",
+    "MatchingPolytope.Matching": "063ffe1dc149f0a5246e759d7ae08f7aeb2ada4761ddaa011f6d98056084c1d9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.716,
+  "log": "logs/MatchingPolytope-PSDEdmonds-strict-direct.log",
+  "olean_sha256": "85a247403e3f1335ef367eb46ca4a27f4572eb720ed82ffb73f119660808d0c4"
+}

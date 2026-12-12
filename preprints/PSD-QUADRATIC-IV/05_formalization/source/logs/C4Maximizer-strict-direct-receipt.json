@@ -1,0 +1,14 @@
+{
+  "module": "C4Maximizer",
+  "status": "PASS",
+  "source_sha256": "0fae7767e55f2f66262dd0f8ffa8a61385f5e56caa29b23d5be576883ad50eb7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4Critical": "17d5ec5a1ec3a2610b9095aa2da1212e313e58717d185d93cc47f6acb0f5cc00"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.812,
+  "log": "logs/C4Maximizer-strict-direct.log",
+  "olean_sha256": "69cf8018aa246d257fd523084267dfb1d4863ef1645460570175159343a6d36e"
+}

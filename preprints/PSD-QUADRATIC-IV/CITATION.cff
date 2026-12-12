@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "Paper IV, Preprint 1.0. The DOI is officially reserved; Zenodo registration and activation await deposit publication."
+message: "Please cite the manuscript as Preprint 1.0.1 and identify the frozen Git commit when citing the formal source."
 type: software
 title: "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws"
-version: "1.0"
+version: "1.0.1"
 doi: "10.5281/zenodo.25058093"
 repository-code: "https://github.com/jtraverso/lovasz-theta"
-url: "https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV"
+url: "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV"
 authors:
   - family-names: "Traverso Gianini"
     given-names: "Juan Pablo"
@@ -21,7 +21,7 @@ preferred-citation:
       given-names: "Juan Pablo"
       orcid: "https://orcid.org/0009-0003-6068-4096"
   year: 2026
-  version: "1.0"
+  version: "1.0.1"
   doi: "10.5281/zenodo.25058093"
-  url: "https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV"
-  notes: "Paper IV of Positive semidefinite completion and graph optimization; December 10, 2026. DOI officially reserved, pending Zenodo publication and registration."
+  url: "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV"
+  notes: "Paper IV of Positive semidefinite completion and graph optimization; Preprint 1.0.1, December 12, 2026."

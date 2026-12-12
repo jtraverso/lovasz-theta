@@ -1,0 +1,15 @@
+{
+  "module": "BinaryAllocationAudit",
+  "status": "PASS",
+  "source_sha256": "8b6444135aeb12b316e7ed3aa7c9112014571a08511333dc197136c594106499",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryAllocationDriver": "0d5a65f7c2d9d5818391e52a30e9e2aa474a62726cec6c779760684d64f8f1ed",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 161.577,
+  "log": "logs/BinaryAllocationAudit-strict-direct.log",
+  "olean_sha256": "cd2c659b15ec46c1f5f59ed6249a46bb7929b973d1a67dea09528309b6dea09e"
+}

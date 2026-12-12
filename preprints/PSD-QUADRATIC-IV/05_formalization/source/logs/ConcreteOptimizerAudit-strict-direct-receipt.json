@@ -1,0 +1,18 @@
+{
+  "module": "ConcreteOptimizerAudit",
+  "status": "PASS",
+  "source_sha256": "1ef40bc7bff50749eea200fa54fc7a671fc8fc191d52d0b7633dfefdcbde42e6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "SortedGraphMatching": "f6e2c50a90aba0be01095670ff1c9b602095c7f65c1f45cfe950cd78be5d5453",
+    "ConcreteBookState": "ff3266bf5dcb997c2a74dc15e8b8175ed6553859b6e5c035f60cc2f3c956de33",
+    "BookDirectMatrix": "be3e71b6e2ae5ad1127b97d2cfcf75239364d08e2f3bd9548f39d5c2e582d8a0",
+    "BookPaddedOptimizer": "48a2636b45d1d123f29e8edef368b9926022d9f1c9be8d3c392dcceba80844c7",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 172.295,
+  "log": "logs/ConcreteOptimizerAudit-strict-direct.log",
+  "olean_sha256": "af0ea38294eadf422d15f164ddfef8cd78ea532fe8daefddc91713b9f498db30"
+}

@@ -1,0 +1,18 @@
+{
+  "module": "GraphPentagon",
+  "status": "PASS",
+  "source_sha256": "119aadcd8936f0b613f6451cd36768cd4e37d69f751967d3cb89d10b8e176e6a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PentagonPSD": "116d83540dd36643039f907096bb0ec6e5b14f8b2f7be8dcc593c99d7a785786",
+    "PentagonLaw": "e0e4c97516fa01eb8512ef9f9f5b0da06906e0b04fb5321822757e287813f133",
+    "GraphPoweredRetention": "e1e723beb7f10454cc455a79da6bf7147547e25470986c958ce0675a3d9e556f",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d",
+    "EdgeLawTransport": "79ea91a06029939def21ef6013688755551d7e568b4ed9a0662727eaf69a328d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.129,
+  "log": "logs/GraphPentagon-strict-direct.log",
+  "olean_sha256": "b35903b9e6fe444b0fb806ac033bbf8f762129371ac19dede84afd41fcf0398d"
+}

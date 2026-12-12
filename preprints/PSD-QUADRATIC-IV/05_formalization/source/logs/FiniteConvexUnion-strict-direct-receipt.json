@@ -1,0 +1,12 @@
+{
+  "module": "FiniteConvexUnion",
+  "status": "PASS",
+  "source_sha256": "d0903c7a2239c08e3a5061e07c438db2675acc287458d1c6625d7b80d070dca7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.326,
+  "log": "logs/FiniteConvexUnion-strict-direct.log",
+  "olean_sha256": "0fd1b4940fb2575aa5913bd0fd965ffb626bdfdc44fab3f26aaa294ca7d68ce3"
+}

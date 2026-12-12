@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Encoding.DataEncode",
+  "status": "PASS",
+  "source_sha256": "2ffebf7115cf8849f52c74335f31db9acf5fee54282b956a1c902a910a8ff98d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Encoding.Data": "38f41f67ed71aeee2ed94c3b5ea5f68d74649339a45a44ea1086e98c0ff05d71"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.552,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Encoding-DataEncode-strict-direct.log",
+  "olean_sha256": "829708b34178483b269647a6b38f3e01b11cc8fe4cea1fcf6e14a8c5fabe4eae"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "ConcreteGraphOptimizerAudit",
+  "status": "PASS",
+  "source_sha256": "b55f98394218e124eb71fd9cf134f46d1f236221455a1c8153d3dcc029eb578f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "ConcreteGraphOptimizer": "17e59c27286c49c8e06ec9a4b3c08cfbcc9e5ed6d604389ffdd2e39617783bfa"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 87.153,
+  "log": "logs/ConcreteGraphOptimizerAudit-strict-direct.log",
+  "olean_sha256": "d77afd6172622ec32078516521347ac3983d0e689237be9af25dd0761dc0a37f"
+}

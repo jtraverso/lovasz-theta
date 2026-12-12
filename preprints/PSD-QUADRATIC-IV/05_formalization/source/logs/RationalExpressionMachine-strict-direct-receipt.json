@@ -1,0 +1,15 @@
+{
+  "module": "RationalExpressionMachine",
+  "status": "PASS",
+  "source_sha256": "b48b1c6ea9ed6d8f3413f72f1dd306705a27561531d794f6f1e612b759972157",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineRationalUnary": "a657fdd3dabd0820c22e26f46315ca9c012b4ce1ec408401adf590b06c3b6898",
+    "LeanPool.BeyondBethe.BeyondBethe.MachineRationalCompare": "baae967deed66f1517f10cea21808b7b4402c9aad38ae47071222362d19e569b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.84,
+  "log": "logs/RationalExpressionMachine-strict-direct.log",
+  "olean_sha256": "53bed986de63d019d2808a84a4ed9880c3b02dfc75eb28d9b669bae3a576e01e"
+}

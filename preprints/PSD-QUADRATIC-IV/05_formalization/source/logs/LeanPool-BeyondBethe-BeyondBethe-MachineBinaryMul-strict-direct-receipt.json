@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryMul",
+  "status": "PASS",
+  "source_sha256": "5aebd00267199c30974d2a5b374cdaaef69d884011d3e76a7ed4fa473323461f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryAddSemantics": "f015c73bc9ea34ed1dbee70c01a4950cfe38410eddb2cd150a92f7ddcefab591",
+    "LeanPool.BeyondBethe.Complexitylib.Mathlib.NatBits": "da0795d7245449ed17970b2772a25bc5fc093fc8d9de6f6f89ed8687fec25c66"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.39,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineBinaryMul-strict-direct.log",
+  "olean_sha256": "872cfef1f49f2203e73992ccfd0556209433b1bb44ed0b3abd9f29893638e917"
+}

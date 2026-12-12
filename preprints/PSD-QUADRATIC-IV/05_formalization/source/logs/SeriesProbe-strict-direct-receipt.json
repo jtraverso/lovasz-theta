@@ -1,0 +1,15 @@
+{
+  "module": "SeriesProbe",
+  "status": "PASS",
+  "source_sha256": "0cabf975b30839dbc4ade25311637fd259c18329eb7d736a06b5d8235030275d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphCliqueRetention": "6ccd3259a07df7c1b974a84be3224b28b97dae1dd4f8ec27eb9fc00a3688305a",
+    "Poisson.GeneralMassOptimum": "a3c18a969a589d5a27772fb17c8cb5a3badebda897fef9102b5a4a40401fa2da"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 187.081,
+  "log": "logs/SeriesProbe-strict-direct.log",
+  "olean_sha256": "73b0beaa01b1674aec4dfa402778814f5433a1735dc83826244826431b7cc64d"
+}

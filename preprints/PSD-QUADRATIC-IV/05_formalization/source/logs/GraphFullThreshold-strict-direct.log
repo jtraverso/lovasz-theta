@@ -1,0 +1,4 @@
+/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GraphFullThreshold.lean:3:0: warning: 
+'Mathlib.Data.ENNReal.Real' has been deprecated: please replace this import by
+
+import Mathlib.Basic.ENNReal.Real

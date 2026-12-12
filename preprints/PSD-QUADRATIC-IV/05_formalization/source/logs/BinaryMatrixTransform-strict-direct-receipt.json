@@ -1,0 +1,14 @@
+{
+  "module": "BinaryMatrixTransform",
+  "status": "PASS",
+  "source_sha256": "9888416ffdb324d3e95ea88da351129420fb30861cb7d9d35bebd73afa2f749b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.929,
+  "log": "logs/BinaryMatrixTransform-strict-direct.log",
+  "olean_sha256": "4a09bb2770dcc6d099a62006912e35db8fd68fdec7e0744d32cca03cc0039f96"
+}

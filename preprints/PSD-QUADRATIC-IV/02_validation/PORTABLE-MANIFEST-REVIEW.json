@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Portable manifest preparation; no Lean compilation",
+  "cases": [
+    {
+      "case": "catalog_absent",
+      "result": "PASS"
+    },
+    {
+      "case": "catalog_materialized_exact",
+      "result": "PASS"
+    },
+    {
+      "case": "changed_catalog_rejected",
+      "result": "PASS"
+    },
+    {
+      "case": "unlisted_file_rejected",
+      "result": "PASS"
+    }
+  ],
+  "real_source_manifest_sha256": "ae64c51bbcba3ad057f67ee58f4a76a62380a33999ecd49095f858280dcc8dc0",
+  "wrapper_sha256": "dfafb289680e12a902e085f5d22b120d8d6be6c9b876da043a7af3ec122e45cf"
+}

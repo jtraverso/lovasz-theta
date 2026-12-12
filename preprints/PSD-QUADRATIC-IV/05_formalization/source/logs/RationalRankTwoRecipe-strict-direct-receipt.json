@@ -1,0 +1,16 @@
+{
+  "module": "RationalRankTwoRecipe",
+  "status": "PASS",
+  "source_sha256": "830e3aad238c30d6b8cd94563dafc64478ab26f2967ec1e9eec410bcee76b712",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalBlockAdapter": "5283a7e7cb84f3c9fd06a9300e432cb121b16c0b33639612169d5c4f8003ff04",
+    "RationalCompactSamples": "83be4c8bec3be178eabc778d0f38a6b893f01cab513526bf2a55ba97b1ad4b2c",
+    "GraphCommonBlockTheorem": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 59.291,
+  "log": "logs/RationalRankTwoRecipe-strict-direct.log",
+  "olean_sha256": "c58a4b7641479a1c9e6920aa0661c518a0e5841fde96495f68f1cd23e09ba5d5"
+}

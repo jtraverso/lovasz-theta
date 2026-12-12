@@ -1,0 +1,22 @@
+{
+  "module": "BlockAlgorithmAudit",
+  "status": "PASS",
+  "source_sha256": "d3b5c4a09eb934a0fc8160112913e10b07a439342149f19f39075a634a172a7a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "FiniteBoolTests": "680b0c16b0db73271deecb7487444ba139eca1bc92f45bf8c1b193db42087c5e",
+    "ComputableBlockEnumeration": "10109014f09651f070308a14c62ad97c5f475daf4165d1782c700f72dd8ec19c",
+    "GraphLocalRecognition": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287",
+    "GraphBookTriangleDP": "c177eb45ac6cdadb0c01a3f9f1ff8808d49c2c369126f2afd914ba1433effef0",
+    "ComputableBlockSchedule": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1",
+    "ComputableBookHubs": "2957788196341f23803da0113caeac5a19ba50614ded773208b15d1cbfd27de1",
+    "GraphClassAlgorithm": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006",
+    "ComputableLocalModel": "a498a7e50dc1c822c34b6b635a488d0de5fca90c2fa82e8863801c1231303b49"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 46.434,
+  "log": "logs/BlockAlgorithmAudit-strict-direct.log",
+  "olean_sha256": "8c79f2a99f1555e08e82ef8d87b868bc94c76167b4e86809e1f03c0deb7fe476"
+}

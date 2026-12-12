@@ -1,0 +1,15 @@
+{
+  "module": "RationalPSDDecomposition",
+  "status": "PASS",
+  "source_sha256": "f3fa7576032300faf2e30869eca87e56ede982c3177e1b243c5fca0a776c6a41",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalMatrixCut": "f3aa3dbf49742eb6789b18a596b7589f9e92e55c374f57de13617820ba187c45",
+    "GraphPSDDecomposition": "d9a01499f289319c3b260c46a29c673e026f7ba1842ae7506c3ccd779397af23"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.244,
+  "log": "logs/RationalPSDDecomposition-strict-direct.log",
+  "olean_sha256": "e7a0a192438ea93c845b44cf4e93a02f58622a37804257aa0c7fef13d934ca5a"
+}

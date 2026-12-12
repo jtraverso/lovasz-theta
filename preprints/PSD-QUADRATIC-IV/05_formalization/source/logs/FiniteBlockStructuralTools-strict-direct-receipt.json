@@ -1,0 +1,15 @@
+{
+  "module": "FiniteBlockStructuralTools",
+  "status": "PASS",
+  "source_sha256": "70ffe78448c66ea1be00c8f7688556dd2cd3f982dccaa390aebf2946fd94cb30",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBlockConnectivity": "69bfa382bcb8ace19fcf9ac623271b9ba87dc778aff827f1dc6a7a620825a446",
+    "BookStructure": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.211,
+  "log": "logs/FiniteBlockStructuralTools-strict-direct.log",
+  "olean_sha256": "089071976d749284cfaeeaf4aa574d233ece0b67386a39410b49df6c1a553abf"
+}

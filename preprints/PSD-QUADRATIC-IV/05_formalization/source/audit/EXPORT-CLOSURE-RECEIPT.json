@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "scope": "Every classified local kernel declaration and every public proof import",
+  "selected_endpoints": 625,
+  "preserved_endpoints": 606,
+  "local_modules": 1131,
+  "source_files": 1136,
+  "scope_modules": 1129,
+  "excluded": [
+    {
+      "module": "ApiProbe",
+      "source_sha256": "b63d6df542cf60c4f3fb7ef3329ab0fd6ae1e946aed4f0db5b52859d83ca60ae",
+      "reason": "diagnostic #check probe"
+    },
+    {
+      "module": "CheckLocalClock",
+      "source_sha256": "266f8bc9c25ffb111348039e5f997447f4c97d206b89762e1873fb11978e6fd2",
+      "reason": "diagnostic #check probe"
+    },
+    {
+      "module": "CheckRationalComplexity",
+      "source_sha256": "5b76ca9c71eaee66aa568a2a6c087774a152ea31d6f9682bb23196e2b13e9220",
+      "reason": "diagnostic #check probe"
+    },
+    {
+      "module": "PaperIVAuditTools",
+      "source_sha256": "de5d8d3a08a55d33f56718a46048f682c9dbca0a2a40df31f2f5b349503e88af",
+      "reason": "audit/export implementation, not mathematical API"
+    },
+    {
+      "module": "PaperIVEndpointAuditTools",
+      "source_sha256": "09209fde10f66a902c229f23409539bdd447b431b890753b1adc0900004a807d",
+      "reason": "audit/export implementation, not mathematical API"
+    },
+    {
+      "module": "PaperIVExportTools",
+      "source_sha256": "e77c8fbf5d6d18adcb4c7d6d43452832b2e3d438b3e46f737a0e6d93e4138e44",
+      "reason": "audit/export implementation, not mathematical API"
+    },
+    {
+      "module": "SeriesProbe",
+      "source_sha256": "0cabf975b30839dbc4ade25311637fd259c18329eb7d736a06b5d8235030275d",
+      "reason": "diagnostic #check probe"
+    }
+  ],
+  "declarations": 35526,
+  "theorems": 24464,
+  "proofs": 24774,
+  "public_proofs": 18513,
+  "private_proofs": 6261,
+  "public_theorems": 18335,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "configuration": {
+    "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
+    "lean/lakefile.toml": "f8373c4f5f19ac7b5c9cfad9809273bbf34ecb4bfcfa30723f2740370165928b",
+    "lean/lake-manifest.json": "a5387c0963a5a522ac515fd1963b72123f8afbe8f8e218605f5db6f52bf82f69"
+  },
+  "anchors": {
+    "audit/FINAL-FREEZE-RECEIPT.json": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e",
+    "audit/OPTIMIZATION-COMPATIBILITY.json": "c336de368df434fdd7410ed11fbcd7dfe042a6038ad6bbd54893f263540dbdd1",
+    "audit/export/module-scope.json": "b396beaa69792aea6f81bf3e00836f9f68458b57c8a1f0d88a8925b761efa2ca",
+    "audit/export/kernel-export-receipt.json": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b",
+    "audit/export/EXPORT-VERIFICATION.json": "fef28cad35dd2aec69782221cd9bbdb2d2ce5e36084ac2076ca51b64b0d0310d",
+    "audit/export/public-client-receipt.json": "7edb6f30c78b79e6d6ce968baa0799f0babf78c0bdb0d0761dd09d38bbe06c3d",
+    "audit/EXPORT-SOURCE-PROVENANCE.json": "91332953b44dc2c4b758928c9aaad885d13e68642efc2d166e5a71dda5ef260c",
+    "audit/export/catalog-parts.json": "1706a1d227f8a5875af0be8731a6532a152673238035242c1109558f03189089",
+    "audit/export_run.py": "3d322e2f8a93f407fa66682954a93736bcdc1ec248b351b1a6e16f04252ccdd7",
+    "audit/export_verify.py": "b3f6abceca906bd70dd806cf36fa988ac09adc563861e21fb27498712b405917",
+    "audit/verify_export_closure.py": "98c9a5f108f9cd9ffca35081af97dfd1ac0cc3591d258af693fb9990a81e52cb",
+    "audit/assemble_export_catalog.py": "9cd190a55c3f04cbaf8d5dcfa67c52f0ea8cb6b26c9ef70ea63223b156b0feb8",
+    "audit/prepare_catalog_parts.py": "ed4690befed75fa985dc5f9a55a2b950ed2565da02f23b2a038c300f7e6ca5f0"
+  },
+  "catalog": {
+    "path": "audit/export/kernel-declarations.jsonl.gz",
+    "bytes": 5729256,
+    "sha256": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053"
+  },
+  "public_name_sequence_sha256": "56f1bb27a2f4eb6d1d95fb965c548f815e80f795241f6d05392c3f6700e28782"
+}

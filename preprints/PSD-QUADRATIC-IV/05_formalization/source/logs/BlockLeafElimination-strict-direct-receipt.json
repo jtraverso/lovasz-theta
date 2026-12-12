@@ -1,0 +1,14 @@
+{
+  "module": "BlockLeafElimination",
+  "status": "PASS",
+  "source_sha256": "7c0df2d0a1c4a741dcf4b375dfc9831cf1c1b1c1e78d6ebbf7c8df2cca1711d1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBlockDecomposition": "fb3a7d044bff0d1928947834d996a9ab9c427a547fd55b6474ada64ccd38591e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.94,
+  "log": "logs/BlockLeafElimination-strict-direct.log",
+  "olean_sha256": "32655783640b35b1b1f9fb075109f5002731b95c9be132c853e34c1a65fe9433"
+}

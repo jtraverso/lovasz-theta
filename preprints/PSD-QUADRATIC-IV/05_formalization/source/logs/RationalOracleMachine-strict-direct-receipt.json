@@ -1,0 +1,15 @@
+{
+  "module": "RationalOracleMachine",
+  "status": "PASS",
+  "source_sha256": "f2463ce2bee3e6300d59289ea7b85e0e0d12b04232c236583104855079106c27",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalExpressionMachine": "53bed986de63d019d2808a84a4ed9880c3b02dfc75eb28d9b669bae3a576e01e",
+    "PairRationalOracle": "e3ae1b438d8677b71e806ec62af4d6a626495c5ca18e766b08ebe44f53fecae4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.854,
+  "log": "logs/RationalOracleMachine-strict-direct.log",
+  "olean_sha256": "8b86ce8ad8ad5303fabca311f911c803f25f6680cac1fb525dbfd6b3fd123912"
+}

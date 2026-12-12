@@ -1,0 +1,15 @@
+{
+  "module": "GraphMaskedConnectivity",
+  "status": "PASS",
+  "source_sha256": "67c938097edb2b4a42e091971cfab419751c2861f51a6612a5f189cd9df6ac05",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d",
+    "FiniteConnectivityAlgorithm": "af595cac36338b990a71a63757de40db4124b8fd197752d6a459c78469534bc9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.713,
+  "log": "logs/GraphMaskedConnectivity-strict-direct.log",
+  "olean_sha256": "8cacedf04a1264436f61da119223a4f7a50e7094b6607d9094cad28ccd8a3d1a"
+}

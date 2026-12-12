@@ -1,0 +1,15 @@
+{
+  "module": "RationalOracleBounds",
+  "status": "PASS",
+  "source_sha256": "e7e7bd784a7489cf1ea43838f1dbdfda7fa0dda6b3252c4a9a906c61a42c4595",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalHeightBounds": "4e53b747cc0e61e72056965430aa66f0d5fcbbfd0e8b6d644c285e544ca491cc",
+    "TriangleRationalOracle": "8b6b65b1071b2d796b229a52fd35fba403b37122634910bd0a5710b3613d348a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.903,
+  "log": "logs/RationalOracleBounds-strict-direct.log",
+  "olean_sha256": "0618c9e7ab93e9edd3921dab1633fb126eac31c6199685ea9b4af3f10f116c3b"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "RationalMatchingCoordinates",
+  "status": "PASS",
+  "source_sha256": "17ec1dcb546575f378588f378ab6a345d006512f993b30a059114bd8e8bf6808",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalMatchingSeparation": "fbf7aa65487b66179330863f96336ab2e263c965a9e9dc43511fe1e8c8583c19"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.851,
+  "log": "logs/RationalMatchingCoordinates-strict-direct.log",
+  "olean_sha256": "aa4ff5aeb329fd373b99a3ee86d42f95948a1302d9fdb4379de5d984c528a02e"
+}

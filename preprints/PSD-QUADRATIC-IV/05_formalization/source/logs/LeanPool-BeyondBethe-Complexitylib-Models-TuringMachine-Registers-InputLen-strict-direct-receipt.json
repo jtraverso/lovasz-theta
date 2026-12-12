@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.InputLen",
+  "status": "PASS",
+  "source_sha256": "e1f62323e505b73a766597a2262ba69196acc72883d3da24305b2ab026fac649",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.RegisterOps": "19a823342913856ad65f8d6f872d72ac15ee410b23e5ee518fdb5d0351bbfae1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.202,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Registers-InputLen-strict-direct.log",
+  "olean_sha256": "4b6e15664b39d0f6d4a2d164919517fc469e10960a1be214c4977f56a9b3451b"
+}

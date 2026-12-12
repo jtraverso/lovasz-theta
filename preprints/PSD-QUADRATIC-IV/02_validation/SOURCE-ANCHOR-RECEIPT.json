@@ -1,0 +1,87 @@
+{
+  "status": "REMOTE_BRANCH_VERIFIED",
+  "repository": "jtraverso/lovasz-theta",
+  "branch": "release/paper-iv-v1.0.1-freeze-20261212",
+  "local_commit": "e3a2f0c092d9b6a6f56de4caf0876c85866b0054",
+  "remote_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "parent": "7ae469a93a9990c6697fcb7516320654beb049ec",
+  "expected_tree": "f102c208935744f20ed65ef38f10b056a19f5324",
+  "remote_tree": "f102c208935744f20ed65ef38f10b056a19f5324",
+  "exact_tree_match": true,
+  "main_unchanged": true,
+  "main_sha": "7ae469a93a9990c6697fcb7516320654beb049ec",
+  "remote_commit_author_date": "2026-12-12T11:20:46Z",
+  "remote_commit_committer_date": "2026-12-12T11:20:46Z",
+  "commit_url": "https://github.com/jtraverso/lovasz-theta/commit/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "branch_url": "https://github.com/jtraverso/lovasz-theta/tree/release/paper-iv-v1.0.1-freeze-20261212",
+  "remote_verification_urls": [
+    "https://api.github.com/repos/jtraverso/lovasz-theta/git/commits/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+    "https://api.github.com/repos/jtraverso/lovasz-theta/git/ref/heads/release/paper-iv-v1.0.1-freeze-20261212",
+    "https://api.github.com/repos/jtraverso/lovasz-theta/git/ref/heads/main"
+  ],
+  "objects_uploaded": {
+    "large_blobs": 14,
+    "tree_batches": 23,
+    "new_or_changed_entries": 3502,
+    "deletions": 12
+  },
+  "branch_mutation": "Created new branch at the verified remote commit; branch absence was verified immediately before creation.",
+  "main_or_tag_or_release_mutations": false,
+  "pr_created": false,
+  "note": "The connector supplies normal commit identity/timestamps, so the commit SHA differs from the local commit while the complete Git tree is identical.",
+  "remote_branch_ref": {
+    "ref": "refs/heads/release/paper-iv-v1.0.1-freeze-20261212",
+    "node_id": "REF_kwDOVRQOVdoAMnJlZnMvaGVhZHMvcmVsZWFzZS9wYXBlci1pdi12MS4wLjEtZnJlZXplLTIwMjYxMjEy",
+    "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/refs/heads/release/paper-iv-v1.0.1-freeze-20261212",
+    "object": {
+      "sha": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+      "type": "commit",
+      "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/commits/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1"
+    }
+  },
+  "remote_main_ref": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOVRQOVa9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/refs/heads/main",
+    "object": {
+      "sha": "7ae469a93a9990c6697fcb7516320654beb049ec",
+      "type": "commit",
+      "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/commits/7ae469a93a9990c6697fcb7516320654beb049ec"
+    }
+  },
+  "remote_commit_payload": {
+    "sha": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+    "node_id": "C_kwDOVRQOVdoAKDZiNjllNDgzOGU1ZTdkOGQ0NTY4MDQwNGQ5YTE3NGZjNGVlZmU2YTE",
+    "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/commits/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+    "html_url": "https://github.com/jtraverso/lovasz-theta/commit/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+    "author": {
+      "name": "Juan Pablo Traverso",
+      "email": "jtraverso@users.noreply.github.com",
+      "date": "2026-12-12T11:20:46Z"
+    },
+    "committer": {
+      "name": "Juan Pablo Traverso",
+      "email": "jtraverso@users.noreply.github.com",
+      "date": "2026-12-12T11:20:46Z"
+    },
+    "tree": {
+      "sha": "f102c208935744f20ed65ef38f10b056a19f5324",
+      "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/trees/f102c208935744f20ed65ef38f10b056a19f5324"
+    },
+    "message": "Freeze complete Paper IV Lean source and public interfaces for 1.0.1",
+    "parents": [
+      {
+        "sha": "7ae469a93a9990c6697fcb7516320654beb049ec",
+        "url": "https://api.github.com/repos/jtraverso/lovasz-theta/git/commits/7ae469a93a9990c6697fcb7516320654beb049ec",
+        "html_url": "https://github.com/jtraverso/lovasz-theta/commit/7ae469a93a9990c6697fcb7516320654beb049ec"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  }
+}

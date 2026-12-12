@@ -1,0 +1,14 @@
+{
+  "module": "GraphRationalityLocality",
+  "status": "PASS",
+  "source_sha256": "7c6d4572eb1a6a990594f74cc19b48be130635f5df28c37174bdbf70e91aff96",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphRationalityAllocation": "c61c613ba9d77e9d28b8221d03f8aa250cc4ea7ab1a4447b57a1f7a7f114b370"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.695,
+  "log": "logs/GraphRationalityLocality-strict-direct.log",
+  "olean_sha256": "2bd956dc40f48f0eb584ad46ece631b905b7f284643004567f4c43abd8464d9e"
+}

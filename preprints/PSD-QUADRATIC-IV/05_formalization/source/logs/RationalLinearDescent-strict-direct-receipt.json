@@ -1,0 +1,12 @@
+{
+  "module": "RationalLinearDescent",
+  "status": "PASS",
+  "source_sha256": "97ac50d65e3b159d9e0c7998bc8c0407321e4b8d1b941bfadaa2bca0f393cf60",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.744,
+  "log": "logs/RationalLinearDescent-strict-direct.log",
+  "olean_sha256": "56359f17731cda93c7a8ae736641dba8884fe42febbadf6eb6940945907684a5"
+}

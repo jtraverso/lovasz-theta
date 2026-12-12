@@ -1,0 +1,12 @@
+{
+  "module": "ExponentialMoments",
+  "status": "PASS",
+  "source_sha256": "bbf151da104d0c8820ff7b471319cd3d34f468e05248522b8756e094e4b333d1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.149,
+  "log": "logs/ExponentialMoments-strict-direct.log",
+  "olean_sha256": "7b2654b0da3968d9cd0af3327789bf5a1473a0c021f3c64548621deeaff5d82f"
+}

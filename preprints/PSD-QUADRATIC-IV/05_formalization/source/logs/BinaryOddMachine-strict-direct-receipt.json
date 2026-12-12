@@ -1,0 +1,14 @@
+{
+  "module": "BinaryOddMachine",
+  "status": "PASS",
+  "source_sha256": "291203b89c54fcc35dbac8da026606de6b3b92225a5f3372bbf80932008bc349",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOddCallbacks": "5c6d6115eb4f749c0aa9047460e87389ecd856400cc785492edd618a7e44c8ca"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 29.562,
+  "log": "logs/BinaryOddMachine-strict-direct.log",
+  "olean_sha256": "12d5d8d96a4945436b1e2d993c493fe79a06c66f4d11fa24ea1cb3f81f98f836"
+}

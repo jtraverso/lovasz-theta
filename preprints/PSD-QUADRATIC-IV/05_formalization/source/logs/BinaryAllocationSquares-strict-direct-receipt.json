@@ -1,0 +1,16 @@
+{
+  "module": "BinaryAllocationSquares",
+  "status": "PASS",
+  "source_sha256": "1b0b1ba4e201b03a12cdc1885a80972efa3da0dd0d2842b8e24becfe2b3777c7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryAllocationDriver": "0d5a65f7c2d9d5818391e52a30e9e2aa474a62726cec6c779760684d64f8f1ed",
+    "BinaryMatrixTransform": "4a09bb2770dcc6d099a62006912e35db8fd68fdec7e0744d32cca03cc0039f96",
+    "MaterializedAllocationPayload": "e4ba49c751aaad70fcbee1c7fd7520b870fe6fb115b456b66262f2f52c912d8c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 60.32,
+  "log": "logs/BinaryAllocationSquares-strict-direct.log",
+  "olean_sha256": "82ec92741c144d06361d95e4ff332525b54fb24bdf9396699827ff75b023e52c"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Next",
+  "status": "PASS",
+  "source_sha256": "16946c3046594b7de3f49d01f6a29ea336b2d85425b990012443635d681e8a61",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Copies": "b2c4481a76504388cd9d0ec7f32717dcef2c0ec00bd18219bd93f3864d69bbd1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.135,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-Next-strict-direct.log",
+  "olean_sha256": "ac543ccb957dd032d434a646da55e96ff243052259a6dc1c42c4068ad04666c0"
+}

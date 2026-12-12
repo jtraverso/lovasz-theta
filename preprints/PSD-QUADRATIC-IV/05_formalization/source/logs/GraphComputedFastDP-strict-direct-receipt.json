@@ -1,0 +1,19 @@
+{
+  "module": "GraphComputedFastDP",
+  "status": "PASS",
+  "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ComputableLocalModel": "a498a7e50dc1c822c34b6b635a488d0de5fca90c2fa82e8863801c1231303b49",
+    "GraphClassAlgorithm": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006",
+    "BookFastMessages": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9",
+    "TriangleFreeFastMessages": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027",
+    "BlockFastDP": "3c729685469cfdac048c8eccc9fc592bccf218428a5b199b6eb080c124901e66",
+    "GraphBlockEdgePartition": "d38cb99cc7462685360d064f43de2eaffefd8feed96a2303a7cd68a886c2a4bb"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.0,
+  "log": "logs/GraphComputedFastDP-strict-direct.log",
+  "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+}

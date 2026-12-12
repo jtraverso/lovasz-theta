@@ -1,0 +1,16 @@
+{
+  "module": "RationalMatrixCut",
+  "status": "PASS",
+  "source_sha256": "66918c24a71161371d1e0f65b9863ee303cc93af4e1edc05015f8100f0d4a558",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalGramProjection": "37211fa43f6c1ea2918f15dda8c2cfc5481d82a9745df6f10f19401bb486de84",
+    "RationalMatrixEntries": "48ee2cabc6adc3becb63440b81423132f8af173bce933bb3659b2268541941b2",
+    "GraphCutAdapter": "a6a11cc189c2c42fa16d61299651ff3f9797a968b19a4c6e0c6c3d39bd8c4f3a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.898,
+  "log": "logs/RationalMatrixCut-strict-direct.log",
+  "olean_sha256": "f3aa3dbf49742eb6789b18a596b7589f9e92e55c374f57de13617820ba187c45"
+}

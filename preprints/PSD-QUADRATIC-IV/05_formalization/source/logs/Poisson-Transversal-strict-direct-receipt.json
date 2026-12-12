@@ -1,0 +1,16 @@
+{
+  "module": "Poisson.Transversal",
+  "status": "PASS",
+  "source_sha256": "7b96580f303df2de44b0c8424338e8979de4d84eaaf9999dabe2293db2e1d235",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.BlockLaw": "ab6f7a9ce9f9d670de2c29e5ae9311c8b2b40e5a4a7bba1e4b9f479c0417959b",
+    "Poisson.Envelope": "99b91f38906ce19e607098ed44f065b558e7b662ae7ddf94e2a7adeddc00a147",
+    "Poisson.LawCriterion": "b3a64d53bc581992e16dd900b02550eab9679df9b9b34f879a2ee078e89baf95"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.286,
+  "log": "logs/Poisson-Transversal-strict-direct.log",
+  "olean_sha256": "f66db50449057d74f461cbb291ba12879d91a31e3de9f81a53be4e0e0b8919ae"
+}

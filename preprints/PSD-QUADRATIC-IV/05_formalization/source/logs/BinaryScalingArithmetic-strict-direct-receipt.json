@@ -1,0 +1,15 @@
+{
+  "module": "BinaryScalingArithmetic",
+  "status": "PASS",
+  "source_sha256": "9dd28e24490362c55758632c5124cd2f34bb717c0b6530dc5d53264a04ead55a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryMatrixTransform": "4a09bb2770dcc6d099a62006912e35db8fd68fdec7e0744d32cca03cc0039f96",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack8": "365a8df3a7bf9192f6a82ec60973cccc7375de6577c2518c44f44529964db7b0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.378,
+  "log": "logs/BinaryScalingArithmetic-strict-direct.log",
+  "olean_sha256": "494b671f05335412edecd5c54ed31eaba9717eb256f211fdc0f203ff0b53282c"
+}

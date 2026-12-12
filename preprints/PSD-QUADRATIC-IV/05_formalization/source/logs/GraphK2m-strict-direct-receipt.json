@@ -1,0 +1,16 @@
+{
+  "module": "GraphK2m",
+  "status": "PASS",
+  "source_sha256": "b579bd493d56b6892d69151e11dadca2c32cc867fcb32ccec207975123e1e8b0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "WidthTwoLaw": "395cbda75485b2ac4d60d329af75e0a4203e386298a8fa514e3e71e104ee01e6",
+    "GraphEmbeddingRetention": "bbe0ccdcafeb26700d23426eecf8ee6adff8e2bf01c09dd6a8ebfaf48e6ae1c6",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.315,
+  "log": "logs/GraphK2m-strict-direct.log",
+  "olean_sha256": "e8116ff245dd46458eb8c0b7248f1dbd0c562c1d254c1d9c11c3063787a89411"
+}

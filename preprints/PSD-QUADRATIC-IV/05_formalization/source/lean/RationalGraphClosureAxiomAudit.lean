@@ -1,0 +1,14 @@
+import RationalCompactAssembly
+import RationalPairSelection
+
+/-! Private receipt: the graph-rational and executable-selection endpoints. -/
+
+#print axioms UnifiedPSD.RationalLinearDescent.exists_rational_solution
+#print axioms UnifiedPSD.RationalGramProjection.exists_rational_projection
+#print axioms UnifiedPSD.RationalMatrixCut.exists_rational_psd_cut_split
+#print axioms UnifiedPSD.RationalPSDDecomposition.exists_irreducible_rational_psd_decomposition
+#print axioms UnifiedPSD.RationalBlockAdapter.exists_rational_block_data
+#print axioms UnifiedPSD.RationalCompactSamples.parameterIndex_card_le
+#print axioms UnifiedPSD.RationalCompactAssembly.exists_compact_rational_law
+#print axioms UnifiedPSD.RationalCompactAssembly.exists_rational_matching_law
+#print axioms UnifiedPSD.RationalPairSelection.selectPair_realized

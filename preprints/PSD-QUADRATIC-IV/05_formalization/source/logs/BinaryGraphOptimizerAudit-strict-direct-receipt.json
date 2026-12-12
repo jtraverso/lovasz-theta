@@ -1,0 +1,15 @@
+{
+  "module": "BinaryGraphOptimizerAudit",
+  "status": "PASS",
+  "source_sha256": "bdcf2daa27bf00ecb9c0be9041bc34cf1940a6027974fc80a86833aede3728f7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphOptimizer": "6a7be94648266a4b811f93a23e76542e31ee3db77dee9e6217df22958a4ff1f8",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 83.639,
+  "log": "logs/BinaryGraphOptimizerAudit-strict-direct.log",
+  "olean_sha256": "aabb1dd4ab6b9046974c68c33a31c1e4109b9cc84df238f6258a3d6e1a562979"
+}

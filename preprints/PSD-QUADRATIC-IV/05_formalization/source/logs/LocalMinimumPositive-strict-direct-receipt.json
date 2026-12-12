@@ -1,0 +1,17 @@
+{
+  "module": "LocalMinimumPositive",
+  "status": "PASS",
+  "source_sha256": "2a5e16ea4f6fc34dc731f93ef6f48163a9935f7b954b4ce4ee531fffe9b503dd",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalClockProductBound": "249ebe69b1334db12bc43976c3a12e9d036ceed7550be36e744140b5e92406ed",
+    "LocalClockRates": "e8ff7fdba727511dba1aa65b39d0fce7bc97c535757ae822e954fac5358844f2",
+    "ActivityCompression": "a69d503b674ebcf5f2fc46f47518b64e1ed7eec6a10a357f5b4a691e6b0298a8",
+    "FiniteProbabilityPushforward": "a4e84e125254080d530cdb86eeb0f4a8465e9ca4ef360f05d34b3f76e92bbd06"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.055,
+  "log": "logs/LocalMinimumPositive-strict-direct.log",
+  "olean_sha256": "166a296217627595a74a5e2c75d2d717833e6a2485f3b244e509586e3952c1be"
+}

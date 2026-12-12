@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-12T11:11:51.642288+00:00",
+  "scope": "Compiler, kernel census, preserved selected interface, and public import gates. Manuscript semantic review is separate.",
+  "local_source_modules": 1136,
+  "kernel_scope_modules": 1129,
+  "public_import_modules": 1079,
+  "public_import": "PaperIV",
+  "selected_endpoints": 625,
+  "selected_endpoint_kinds": {
+    "theorem": 541,
+    "definition": 84
+  },
+  "preserved_endpoints": 606,
+  "added_endpoints": 19,
+  "kernel_counts": {
+    "declarations": 35526,
+    "theorems": 24464,
+    "proofs": 24774,
+    "public_theorems": 18335,
+    "public_proofs": 18513,
+    "private_proofs": 6261
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "catalog_sha256": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053",
+  "anchors": {
+    "audit/ALL-SOURCE-COMPILE-RECEIPT.json": "246321181102cf64138e21412bb8790a4039dfa39c55834ac24eb792ff5214cf",
+    "audit/FINAL-FREEZE-RECEIPT.json": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e",
+    "audit/OPTIMIZATION-COMPATIBILITY.json": "c336de368df434fdd7410ed11fbcd7dfe042a6038ad6bbd54893f263540dbdd1",
+    "audit/export/kernel-export-receipt.json": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b",
+    "audit/export/EXPORT-VERIFICATION.json": "fef28cad35dd2aec69782221cd9bbdb2d2ce5e36084ac2076ca51b64b0d0310d",
+    "audit/export/public-client-receipt.json": "7edb6f30c78b79e6d6ce968baa0799f0babf78c0bdb0d0761dd09d38bbe06c3d",
+    "audit/EXPORT-CLOSURE-RECEIPT.json": "75c752c21d4cab064083f06173ccd70fe8eaf8ae65a627bee1cbf182073569d5",
+    "audit/MANUSCRIPT-EXPORT-RECEIPT.json": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961",
+    "audit/FREEZE-STRICT-BUILD-20261212.log": "ba8080a820db184e2fc96ac945bf3d58b7b367f36a8e26f62bb957b3616f18be",
+    "audit/FREEZE-LEAN-SOURCE-CHANGES-20261212.json": "2e5ffc3c0cf44f203dbb9c9c451b10fb0cf584ef9088117cf465507b9e811fa7",
+    "audit/ALL-SOURCE-IMPORT-REPAIR-VERIFICATION.json": "b94fe03d3b957c57547b43458d70de33fb28df4a905c74ab4d8fcda9cf3acd5d",
+    "audit/ALL-SOURCE-IMPORT-REPAIRS.json": "148a2194e4fa04a4a9e7269f8aa1c01c664cc8ad47ef6e6251d69d0a1ea82c1d",
+    "audit/DIAGNOSTIC-COMPATIBILITY-CHANGES.json": "2cb4e371e9436e186b8dd0e54803c597129be37cba35f8f9c9394a6614f66ec0",
+    "audit/RUNTIME-RECOVERY-RECEIPT.json": "86848f912f8810baa9da1d35cc52db2db375674b565ac2e091814c94d544bdec"
+  },
+  "counts_note": "The 625 selected interfaces are not a count of manuscript claims. The census includes vendored and support libraries, generated declarations, and private helpers."
+}

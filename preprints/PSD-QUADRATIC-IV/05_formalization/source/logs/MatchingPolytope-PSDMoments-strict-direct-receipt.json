@@ -1,0 +1,12 @@
+{
+  "module": "MatchingPolytope.PSDMoments",
+  "status": "PASS",
+  "source_sha256": "73d065dac253f144ae3fe4b143f19669736ef4080c68d38adeeb0523f9f691dd",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 10.141,
+  "log": "logs/MatchingPolytope-PSDMoments-strict-direct.log",
+  "olean_sha256": "9652c0d2d1b1cf06ebcc48f65d1efe3326d0e60c221bb9241a6511da80aeea48"
+}

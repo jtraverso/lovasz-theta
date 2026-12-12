@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.FourMass",
+  "status": "PASS",
+  "source_sha256": "2b42711286891133b14c252105e97a724f279c3eec2e1bb5704b79e0e97610b3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Analytic": "421ff515ef9116123df907cc8061c78c37c7b7489ed4f626de15206c10b7a058"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.15,
+  "log": "logs/Poisson-FourMass-strict-direct.log",
+  "olean_sha256": "640da6ee49da6df8ae283c325cd8e944b2b9b3af8c5e6ec7289c907593e999a7"
+}

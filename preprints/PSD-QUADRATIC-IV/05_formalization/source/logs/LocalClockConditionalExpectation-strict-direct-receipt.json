@@ -1,0 +1,14 @@
+{
+  "module": "LocalClockConditionalExpectation",
+  "status": "PASS",
+  "source_sha256": "0aa6fd5f09014187559881da98006c6c98e4e1f595cfa8cc624021c9cdcd1998",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalClockConditionalQ": "40d84f7b4dd11d5d2c6f0c7f47409820bee4b0cacee701d03a548083252a1a11"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.7,
+  "log": "logs/LocalClockConditionalExpectation-strict-direct.log",
+  "olean_sha256": "a4c82f30699303a855f4c804523e658f7c2c1307220b1fd18db46a571b4f8d54"
+}

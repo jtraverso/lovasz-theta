@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "edition": "1.0.1",
+  "freeze_date": "2026-12-12",
+  "publication_state": "AUTHOR_APPROVAL_REQUIRED_BEFORE_MERGE_AND_ACTIVATION",
+  "source_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "doi_activation_asserted": false,
+  "doi_metadata": {
+    "paper_iv": "10.5281/zenodo.25058093",
+    "poisson": "10.5281/zenodo.24954502"
+  },
+  "gates": {
+    "02_validation/editorial/EDITORIAL-VERIFICATION.json": {
+      "status": "PASS",
+      "sha256": "ba5e80058fba257f30979a4994302deb35fe7a83a9ca10421655810634356261"
+    },
+    "02_validation/editorial/COMPANION-VERIFICATION.json": {
+      "status": "PASS",
+      "sha256": "615b2ee564effbf0bf42484c5e24812eefe8c485146fa41604ca32eccc8cd563"
+    },
+    "02_validation/PDF-RENDER-RECEIPT.json": {
+      "status": "PASS",
+      "sha256": "c879ad31caf005a93b6de374bacd655f92bd1a0e981e51e82ba7daf257402427"
+    },
+    "02_validation/PDF-VISUAL-QA.json": {
+      "status": "PASS",
+      "sha256": "69ba2bcaa29a5495921e927d5724d6e1b23c1bbc897eac6a70718d049993166a"
+    },
+    "02_validation/editorial/REPOSITORY-LINK-RASTER-COMPARISON.json": {
+      "status": "PASS",
+      "sha256": "0ef119de661ec3380d529338418f57991712aaf913b3ecca8b52832bd7ccadac"
+    }
+  },
+  "documents": [
+    {
+      "source": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
+      "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+      "pdf": "01_manuscript/paper-iv-preprint-1.0.1-en.pdf",
+      "pdf_sha256": "f46b8dfc5e0c40bcf2f1d34ebadd1fe9e3eaa4fc372c062f7b260cc166fcfb25",
+      "tex_sha256": "45c70db200afd4aae0ca4229ee2aa02bf77c31850584336fcbf340c92233aeef",
+      "pages": 49,
+      "mathematical_expressions": 1517,
+      "visual_review": "PASS"
+    },
+    {
+      "source": "05_formalization/companion-en.md",
+      "source_sha256": "515c585a9733d77218ca3c33f940098f688b91a82f3dff5ce6b0a2b5c3e3a2db",
+      "pdf": "05_formalization/companion-en.pdf",
+      "pdf_sha256": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402",
+      "tex_sha256": "2065b41efd60132f93e080ce229c8b547a4054d56353369b20e1261116588193",
+      "pages": 4,
+      "mathematical_expressions": 22,
+      "visual_review": "PASS"
+    },
+    {
+      "source": "01_manuscript/paper-iv-preprint-1.0.1-es.md",
+      "source_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+      "pdf": "01_manuscript/paper-iv-preprint-1.0.1-es.pdf",
+      "pdf_sha256": "67edb78db3da1ead0c72f04a1de9528c3aa0090bcad21e4dd67986b9a2b1d38f",
+      "tex_sha256": "5e5eec97ec26d761fc23232c5250e6265130055c8fad12c547554e9f29f96a2d",
+      "pages": 51,
+      "mathematical_expressions": 1517,
+      "visual_review": "PASS"
+    },
+    {
+      "source": "05_formalization/companion-es.md",
+      "source_sha256": "927e56a7a161899e803cee174ffbc4fa4ef1cd2e808cb2a9f2295bdae27bfeff",
+      "pdf": "05_formalization/companion-es.pdf",
+      "pdf_sha256": "2f056883158c3b804ba1976eb13527794abffb31e5fb30f420dc9ff126300937",
+      "tex_sha256": "7f27d5243a85f67712ba9aab52be501dedf875bb628a47a3aede28c63765b42f",
+      "pages": 5,
+      "mathematical_expressions": 22,
+      "visual_review": "PASS"
+    }
+  ],
+  "selected_formal_endpoints": {
+    "count": 625,
+    "theorems": 541,
+    "definitions": 84,
+    "evidence": "05_formalization/source/audit/MANUSCRIPT-EXPORT-RECEIPT.json",
+    "receipt_sha256": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961"
+  },
+  "companion_markdown_identical_to_source_commit": true,
+  "bilingual_mathematics": "IDENTICAL",
+  "equation_tags_per_manuscript": 84,
+  "artifact_sha256": {
+    "01_manuscript/paper-iv-preprint-1.0.1-en.md": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+    "01_manuscript/paper-iv-preprint-1.0.1-en.tex": "45c70db200afd4aae0ca4229ee2aa02bf77c31850584336fcbf340c92233aeef",
+    "01_manuscript/paper-iv-preprint-1.0.1-en.pdf": "f46b8dfc5e0c40bcf2f1d34ebadd1fe9e3eaa4fc372c062f7b260cc166fcfb25",
+    "05_formalization/companion-en.md": "515c585a9733d77218ca3c33f940098f688b91a82f3dff5ce6b0a2b5c3e3a2db",
+    "05_formalization/companion-en.tex": "2065b41efd60132f93e080ce229c8b547a4054d56353369b20e1261116588193",
+    "05_formalization/companion-en.pdf": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402",
+    "01_manuscript/paper-iv-preprint-1.0.1-es.md": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+    "01_manuscript/paper-iv-preprint-1.0.1-es.tex": "5e5eec97ec26d761fc23232c5250e6265130055c8fad12c547554e9f29f96a2d",
+    "01_manuscript/paper-iv-preprint-1.0.1-es.pdf": "67edb78db3da1ead0c72f04a1de9528c3aa0090bcad21e4dd67986b9a2b1d38f",
+    "05_formalization/companion-es.md": "927e56a7a161899e803cee174ffbc4fa4ef1cd2e808cb2a9f2295bdae27bfeff",
+    "05_formalization/companion-es.tex": "7f27d5243a85f67712ba9aab52be501dedf875bb628a47a3aede28c63765b42f",
+    "05_formalization/companion-es.pdf": "2f056883158c3b804ba1976eb13527794abffb31e5fb30f420dc9ff126300937",
+    "scripts/apply_editorial_changes.py": "fc7d491ab35471d9bf2b3dfffdaa305e87c074bf60f2bc79a9724d80d57dabd6",
+    "scripts/finalize_companions.py": "8e0c273aa4223d7aba34749b9d380756c537452aad1135225a3d2ff38bc7b4cc",
+    "scripts/prepare_publication_tex.py": "f3015ffe257f37f46bc2c68ae957a55638c6ff98f31a8273448b71b5795ec369",
+    "scripts/render_publication.py": "93bf729744e7835e939f535c6ccb61c3d1be693ea3eb11605c39db77f584ab21",
+    "scripts/render_visual_review.py": "8e4e8dae2c993d1c2a28e68a382953bb3788387b4ff5af962147560d56278f08",
+    "release-links.json": "3c1892fa4cfeff3b0155cc66a679c5a6d920d00cc7f031c7d532e4d41f76dfbf",
+    "02_validation/MANUSCRIPT-STATEMENTS.json": "18ef5129f9ea664c4aa1ee4024d42485e055c36f10a50e7b320ae19e3978e07d",
+    "02_validation/EDITORIAL-FREEZE-REPORT.md": "febb6f476454b29038aad0c8ad8eefe820167063dc5e56a3ca91c595aabca24c"
+  },
+  "repository_public_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV",
+  "target_tag": "paper-iv-v1.0.1",
+  "repository_tag_activation_asserted": false
+}

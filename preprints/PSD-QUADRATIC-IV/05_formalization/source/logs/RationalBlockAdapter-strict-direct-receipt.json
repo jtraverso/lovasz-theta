@@ -1,0 +1,16 @@
+{
+  "module": "RationalBlockAdapter",
+  "status": "PASS",
+  "source_sha256": "ccc45ee9792d473be697a75a13bdd85e31753d841bb0da024a12c2dee4123e63",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPSDDecomposition": "e7a0a192438ea93c845b44cf4e93a02f58622a37804257aa0c7fef13d934ca5a",
+    "RationalNormalization": "00434d85c58d484e1503ef7e211566b07a5e0e62ccbc6688ebf712fa6d5713b5",
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.153,
+  "log": "logs/RationalBlockAdapter-strict-direct.log",
+  "olean_sha256": "5283a7e7cb84f3c9fd06a9300e432cb121b16c0b33639612169d5c4f8003ff04"
+}

@@ -1,0 +1,16 @@
+{
+  "module": "GraphHomogeneousAllocation",
+  "status": "PASS",
+  "source_sha256": "c2bbb96f82e0b731fc58dcf39f13a48e124e29d03547caffd76fcc56a4773f32",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingHomogeneous": "d21d18925ba02455cf891443ceb23e96376c9f6a38b3602cadd9a27851d99c48",
+    "GraphPoissonAllocation": "badbe6dc550f0638672f6f906d71d4327c42711a9ff516dd82a6adf6114ecd5d",
+    "GraphReciprocalHomogeneous": "e8d3e105b4ea7acec6e06e798afe992d96cd66df00bde5b307d033b8d86eb866"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.426,
+  "log": "logs/GraphHomogeneousAllocation-strict-direct.log",
+  "olean_sha256": "56241fafe69024b9618af6b6035c056cd21eea0b054d6df088ef4431c07f5141"
+}

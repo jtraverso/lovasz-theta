@@ -1,0 +1,15 @@
+{
+  "module": "GraphAllocationStateIdentity",
+  "status": "PASS",
+  "source_sha256": "107a79db82f00d0a6a0f481d4a94c6de2d75ead683de131c5a976541ee3e5201",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphSelectedValue": "78183055eb3c01ef0e02739b5576e69efd191beda7d1628bfcfcb3e99f943f4c",
+    "BlockAllocationStates": "21c6672917ffe943f831e083af6068ee510dffaaab11ff4a91852a678d7b1388"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.187,
+  "log": "logs/GraphAllocationStateIdentity-strict-direct.log",
+  "olean_sha256": "93da5ea3b68872abaf00e4638d4236ec512f32da61b6f1d557af4b0010137eae"
+}

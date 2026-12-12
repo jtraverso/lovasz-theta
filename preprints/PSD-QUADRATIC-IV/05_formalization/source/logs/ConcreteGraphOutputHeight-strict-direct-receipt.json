@@ -1,0 +1,14 @@
+{
+  "module": "ConcreteGraphOutputHeight",
+  "status": "PASS",
+  "source_sha256": "1b475b9562368f14394c7c6e508449f566c1f3a2adf7177fd1ffdf9b0917133c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphMessageHeight": "f06d78408967a2f1b1f1e90ffbdb0efdce02efd815453d456240d6b62e16ccff"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 87.624,
+  "log": "logs/ConcreteGraphOutputHeight-strict-direct.log",
+  "olean_sha256": "26b9923c027c0d65aa63094d3a50c5dabe04cd322eb8c7e6a78da789555c7b38"
+}

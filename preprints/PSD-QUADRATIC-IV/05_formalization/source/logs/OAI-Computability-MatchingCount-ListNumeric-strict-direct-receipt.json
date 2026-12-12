@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.ListNumeric",
+  "status": "PASS",
+  "source_sha256": "7ce21585397582f4cff127202e837e2bf111ef1b2454215f3eb8473bc4d68eae",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.IntegerRoutine": "d18ff4ad5a199e1b093f154cd917f0bdfa3984c85b037cf19ce91d09b4b8e7db"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.329,
+  "log": "logs/OAI-Computability-MatchingCount-ListNumeric-strict-direct.log",
+  "olean_sha256": "8305415b511c32960b88ec312d572dab1ca187e9f93c9ac3e0caacf5c7f82c61"
+}

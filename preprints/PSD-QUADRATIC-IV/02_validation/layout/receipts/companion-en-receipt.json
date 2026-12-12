@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "document": "05_formalization/companion-en.md",
+  "language": "en",
+  "source": "05_formalization/companion-en.md",
+  "pdf": "05_formalization/companion-en.pdf",
+  "source_sha256": "515c585a9733d77218ca3c33f940098f688b91a82f3dff5ce6b0a2b5c3e3a2db",
+  "tex_sha256": "2065b41efd60132f93e080ce229c8b547a4054d56353369b20e1261116588193",
+  "pdf_sha256": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402",
+  "pdf_bytes": 42828,
+  "equation_tags": [],
+  "math_expressions_preserved": 22,
+  "pdf_pages": 4,
+  "pages": 4,
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "pandoc": "pandoc 3.1.11.1",
+  "tex_issues": [],
+  "missing_glyphs": [],
+  "visual_review": "PASS",
+  "full_size_pages_observed": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "visual_coverage": "Every page previously inspected; all final page rasters verified identical after Repository URI change."
+}

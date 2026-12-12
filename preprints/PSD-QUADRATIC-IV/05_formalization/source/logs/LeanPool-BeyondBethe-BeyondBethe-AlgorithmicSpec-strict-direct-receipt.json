@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.AlgorithmicSpec",
+  "status": "PASS",
+  "source_sha256": "8f902ff5d2b56f4d3c7d249aca61018810ab17779109c65fe8e90517f218c926",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.Completion": "48bae9c3651c1fca98aa257dca8f1bed9a68823d224d636ea68a02140db6c4b4",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P": "a9b9558685dd896016bf795b395f56bef68f0c112499f70ef170d2eeb3c37b0f",
+    "LeanPool.BeyondBethe.Complexitylib.Encoding.DataEncode": "829708b34178483b269647a6b38f3e01b11cc8fe4cea1fcf6e14a8c5fabe4eae",
+    "LeanPool.BeyondBethe.Complexitylib.Encoding.Pairing": "3db4b138fd4f257d0d139a6f72e74c70f2edac1ff9140048f9f78d0e8ecd6730"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.572,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-AlgorithmicSpec-strict-direct.log",
+  "olean_sha256": "e61e3e37bbfebc43a0e44fd9e0d2da58f45348a7931b7091ef6499f00c1fec8e"
+}

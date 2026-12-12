@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.LawCriterion",
+  "status": "PASS",
+  "source_sha256": "3b0c944f12c75bb486f408911f4e3a85a4057dafee0d07545ca2db49b3ce1af9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Envelope": "99b91f38906ce19e607098ed44f065b558e7b662ae7ddf94e2a7adeddc00a147",
+    "Poisson.Polynomial": "946ec45e37620f818b5aa1ddaf696e739de49d6ba63d4c30e243c08f646f798d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.68,
+  "log": "logs/Poisson-LawCriterion-strict-direct.log",
+  "olean_sha256": "b3a64d53bc581992e16dd900b02550eab9679df9b9b34f879a2ee078e89baf95"
+}

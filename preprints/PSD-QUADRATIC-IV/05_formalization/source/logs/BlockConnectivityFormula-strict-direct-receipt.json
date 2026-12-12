@@ -1,0 +1,14 @@
+{
+  "module": "BlockConnectivityFormula",
+  "status": "PASS",
+  "source_sha256": "4f4c44a58e91aa288c03f00ee75f44ddbcafa9df8e8463758516e96c08905873",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "VertexInseparability": "229b80e5b7eec446bc8ecc200d21a26312c0fd110664cb12534d9d1e809848fb"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.87,
+  "log": "logs/BlockConnectivityFormula-strict-direct.log",
+  "olean_sha256": "2ac3de4ea0f157c51ad8749180bed6bea7316952be8ba17e841dd81ffcd0bf94"
+}

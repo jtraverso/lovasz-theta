@@ -1,0 +1,15 @@
+{
+  "module": "SquareBudgetFromKappa",
+  "status": "PASS",
+  "source_sha256": "195dbf155391c6deed4b34096f771634d9f3a93fde80217c2a241084d18d1784",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "WidthTwoScalar": "0a2e5aab8351a63093ae828427dfe4ea180b027ed1170b17b5a39085871ed9d2",
+    "GraphC4": "5820f5db41002ca270746227b4d2ad4044ab848c22f8aa4f81d731a67baa7b87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.957,
+  "log": "logs/SquareBudgetFromKappa-strict-direct.log",
+  "olean_sha256": "0eb46ae3fc03a810babb234c27707ac30a6105eec878ee08f069cc5fa9a620d8"
+}

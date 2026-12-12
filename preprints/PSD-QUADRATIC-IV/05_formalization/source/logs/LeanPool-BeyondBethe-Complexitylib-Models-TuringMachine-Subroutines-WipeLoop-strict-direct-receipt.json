@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.WipeLoop",
+  "status": "PASS",
+  "source_sha256": "4be04dec8952ca0f75aa0e1dfc33262eda51cb86e365d358b0322825bda2d502",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.ForReg": "2c9adc5b67f0e167443c495d53017ad753f5e3ecfe3568d729504f7334ef3479",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.WipeStep": "288d8c0eaced701a2ace8367274ce77e7148ecc1e51c9b61da7499a874d8aa50"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.855,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-WipeLoop-strict-direct.log",
+  "olean_sha256": "261281d82de78b1cadf1961e248e3ed2189f59f13cbe003847803e5d6a851ca3"
+}

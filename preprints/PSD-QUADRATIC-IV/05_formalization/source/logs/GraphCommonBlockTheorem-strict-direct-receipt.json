@@ -1,0 +1,16 @@
+{
+  "module": "GraphCommonBlockTheorem",
+  "status": "PASS",
+  "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphCommonBlockModels": "db00eaea5d3ac1a5523f53e2e8a75d8ec69c8a571141ccfdde493ae49ff20364",
+    "GraphHomogeneousBlocks": "9eeb8affeb39f0e2f9a31f5389acc890e38160cf541603ae2958293660ef030a",
+    "GraphBlockInduced": "7d609ada10192931f46c6e29639550b39f59962247e0e81fba540b136f4c63d0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.646,
+  "log": "logs/GraphCommonBlockTheorem-strict-direct.log",
+  "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+}

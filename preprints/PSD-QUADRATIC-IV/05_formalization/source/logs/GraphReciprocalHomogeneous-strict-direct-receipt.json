@@ -1,0 +1,16 @@
+{
+  "module": "GraphReciprocalHomogeneous",
+  "status": "PASS",
+  "source_sha256": "33752b9946d8071d537aaf4d90351c3e81cf1b5ae6a0b503a73a4651665b65ae",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteHomogeneous": "8522cc651ca18d9c998092a641453b32f16caa23a30d44038aad01e06f6fb8ab",
+    "GraphReciprocal": "2fbbf2bb41281c2d4b25f74c9f771eb9276c9c450de99404d929c7a91800a430",
+    "GraphPoweredRetention": "e1e723beb7f10454cc455a79da6bf7147547e25470986c958ce0675a3d9e556f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.451,
+  "log": "logs/GraphReciprocalHomogeneous-strict-direct.log",
+  "olean_sha256": "e8d3e105b4ea7acec6e06e798afe992d96cd66df00bde5b307d033b8d86eb866"
+}

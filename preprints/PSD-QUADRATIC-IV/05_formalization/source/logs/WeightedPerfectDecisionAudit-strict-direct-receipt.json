@@ -1,0 +1,15 @@
+{
+  "module": "WeightedPerfectDecisionAudit",
+  "status": "PASS",
+  "source_sha256": "a0b78458301375491aecd141938afe49c397855edb0b0d840da3336143e416ac",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "WeightedPerfectDecision": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.022,
+  "log": "logs/WeightedPerfectDecisionAudit-strict-direct.log",
+  "olean_sha256": "3aeebe2a01786009ff8f46816096d6b140f71815082ab7139626b610dced8296"
+}

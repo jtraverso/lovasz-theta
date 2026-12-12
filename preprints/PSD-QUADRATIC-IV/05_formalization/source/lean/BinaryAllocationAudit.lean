@@ -1,0 +1,20 @@
+import BinaryAllocationDriver
+import PaperIVEndpointAuditTools
+
+/-! Binary allocation composition; concrete local machine parameters remain
+explicit here and are instantiated by the graph-specific front end. -/
+
+audit_endpoint UnifiedPSD.MaterializedAllocationDriver.output_eq_runRecover
+audit_endpoint UnifiedPSD.MaterializedAllocationDriver.output_correct
+audit_endpoint UnifiedPSD.ConcreteAllocationUniformHeight.trace_scaled
+audit_endpoint UnifiedPSD.ConcreteAllocationUniformHeight.trace_bits
+audit_endpoint UnifiedPSD.ConcreteAllocationUniformHeight.everyState_bits
+audit_endpoint UnifiedPSD.ConcreteAllocationUniformHeight.messageBits_polynomial
+audit_endpoint UnifiedPSD.BinaryAllocationReplay.run_computes
+audit_endpoint UnifiedPSD.BinaryAllocationReplay.run_input
+audit_endpoint UnifiedPSD.BinaryAllocationStep.operation_computes
+audit_endpoint UnifiedPSD.BinaryAllocationStep.operation_input
+audit_endpoint UnifiedPSD.BinaryAllocationForward.run_computes
+audit_endpoint UnifiedPSD.BinaryAllocationForward.run_graph_input
+audit_endpoint UnifiedPSD.BinaryAllocationDriver.run_computes
+audit_endpoint UnifiedPSD.BinaryAllocationDriver.run_graph_input

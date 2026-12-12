@@ -1,0 +1,34 @@
+{
+  "status": "PRESERVED_AND_SUPPLEMENTED",
+  "files": [
+    {
+      "path": "05_formalization/third-party/LeanPool-LICENSE",
+      "bytes": 11358,
+      "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+      "upstream_url": "https://github.com/LeanPool/lean-pool/blob/8f8cc46fdf762fa4321869ca57151730d2d49e58/LICENSE",
+      "retrieval_date": "2026-12-12"
+    },
+    {
+      "path": "05_formalization/third-party/LeanPool-NOTICE",
+      "bytes": 62549,
+      "sha256": "292c1d93cba61ca7e5b4525df5b611845cea9ad250de22ed59b126e07ad60916",
+      "upstream_url": "https://github.com/LeanPool/lean-pool/blob/8f8cc46fdf762fa4321869ca57151730d2d49e58/NOTICE",
+      "retrieval_date": "2026-12-12"
+    }
+  ],
+  "historical_license_matches": true,
+  "historical_notice_available": true,
+  "notice_note": "Historical license and NOTICE are preserved under source/audit/vendor-licenses and match their historical hashes. Current pinned upstream copies provide supplemental attribution.",
+  "historical_files": [
+    {
+      "path": "05_formalization/source/audit/vendor-licenses/LeanPool-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+    },
+    {
+      "path": "05_formalization/source/audit/vendor-licenses/LeanPool-NOTICE.txt",
+      "bytes": 61695,
+      "sha256": "4ec937206e86c09a2a03b603ee3f65d2002346eda739a83bd38a36e323fbe570"
+    }
+  ]
+}

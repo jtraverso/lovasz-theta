@@ -1,0 +1,12 @@
+{
+  "module": "Poisson.Envelope",
+  "status": "PASS",
+  "source_sha256": "cacdc283746d164d6684e98b2d51503ae9408e0995e4fa38917c38da2407c432",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.194,
+  "log": "logs/Poisson-Envelope-strict-direct.log",
+  "olean_sha256": "99b91f38906ce19e607098ed44f065b558e7b662ae7ddf94e2a7adeddc00a147"
+}

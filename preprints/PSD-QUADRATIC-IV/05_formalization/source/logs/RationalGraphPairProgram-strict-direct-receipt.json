@@ -1,0 +1,16 @@
+{
+  "module": "RationalGraphPairProgram",
+  "status": "PASS",
+  "source_sha256": "9ed2c7c2d5195749f0deb207ac56a1756b1f5be0b8ef1dd33d98d35cb761c2db",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedPairLaws": "c65f623e571d0bed0bbffbc8fd4be73d001014f9ac70afa3dbbeb8b2d18a306e",
+    "RationalNormalization": "00434d85c58d484e1503ef7e211566b07a5e0e62ccbc6688ebf712fa6d5713b5",
+    "GraphPoissonAllocation": "badbe6dc550f0638672f6f906d71d4327c42711a9ff516dd82a6adf6114ecd5d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 12.755,
+  "log": "logs/RationalGraphPairProgram-strict-direct.log",
+  "olean_sha256": "dd1c6335d4c7eb48631629172aa7195330a6a7458dc3cdde64a1685bdd0220ac"
+}

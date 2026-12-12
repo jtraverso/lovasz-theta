@@ -1,0 +1,15 @@
+{
+  "module": "RationalEffectiveDescentAudit",
+  "status": "PASS",
+  "source_sha256": "42fbdae88577665374dcce7e496d6badd6dbd144248b03d833de7ecec0a6c80b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedBlockData": "c36bbb1ce34d212d6faaf5fb7cae382ac552b80ca62a7e2d9e476de45102f56e",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 22.376,
+  "log": "logs/RationalEffectiveDescentAudit-strict-direct.log",
+  "olean_sha256": "2e6dfa6eb7a30f9cfa081566f97d9febd95d78d97dffc00a434f4276f6ca6a6d"
+}

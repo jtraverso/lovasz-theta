@@ -1,0 +1,14 @@
+{
+  "module": "SeriesTailBounds",
+  "status": "PASS",
+  "source_sha256": "c55b78f53591cf767cff74f77c114a8f12e7b41537b3ca8900ac2df8aa6189d6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPowerBounds": "d9679fe062105ebe6c7d7d0152e87c21454a4661792daa22af2646b0585adddc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.526,
+  "log": "logs/SeriesTailBounds-strict-direct.log",
+  "olean_sha256": "f37586a8046198ff094eed27b9ddac7590644ee46d94bb52209c5f5dd4fab2dc"
+}

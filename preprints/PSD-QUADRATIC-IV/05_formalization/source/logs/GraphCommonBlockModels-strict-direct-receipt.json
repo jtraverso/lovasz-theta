@@ -1,0 +1,17 @@
+{
+  "module": "GraphCommonBlockModels",
+  "status": "PASS",
+  "source_sha256": "571512cdf9c7a9b3c8111a5ae830dad92791591e627f14ce1b488808be33caa4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphMatchingRank": "96d9c90a51408d5aee0d9d8902f27cd350fca6871e62b79b4a6b42c2b8c85223",
+    "GraphTriangleFreeOracle": "4f506f1e4c3e379738f4a596f342dd691a81bd2517b010eb17e7978140712e0f",
+    "GraphBookRetention": "60c949769577af8a6221592ede635f7745f6b0928456df78011fba34a2bf970f",
+    "GraphRationalOptimizer": "a962cc72b4487cdea9cb147aa63e783765eedb950c21d1058d9e059ba9f5a08a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 15.206,
+  "log": "logs/GraphCommonBlockModels-strict-direct.log",
+  "olean_sha256": "db00eaea5d3ac1a5523f53e2e8a75d8ec69c8a571141ccfdde493ae49ff20364"
+}

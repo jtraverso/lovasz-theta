@@ -1,0 +1,10 @@
+import ConcreteGraphStateHeight
+import PaperIVEndpointAuditTools
+
+/-! Numerator and denominator sizes of the actual rational messages. -/
+
+audit_endpoint UnifiedPSD.ConcreteGraphMessageHeight.trace_magnitude
+audit_endpoint UnifiedPSD.ConcreteGraphMessageHeight.trace_bits
+audit_endpoint UnifiedPSD.ConcreteGraphMessageHeight.modified_weight_bits
+audit_endpoint UnifiedPSD.ConcreteGraphMessageHeight.optimize_value_bits
+audit_endpoint UnifiedPSD.ConcreteGraphStateHeight.all_modified_inputs_bits

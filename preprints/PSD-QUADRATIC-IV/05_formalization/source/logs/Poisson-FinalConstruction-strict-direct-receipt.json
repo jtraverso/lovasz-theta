@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.FinalConstruction",
+  "status": "PASS",
+  "source_sha256": "7c0d524e18ed5f8601e064ef5f36780fa48dcf4d305c7090214e09703a46e96e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.MassConstruction": "f497751635e5e83d2be2f5bcaf1dc94b7f7c985814e27c6497a69662fa686bb1",
+    "Poisson.MassOptimization": "e3f55af44dbc5a40ea3ef84f149af51733f1d8cf296232288402f97911ff2d67"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.88,
+  "log": "logs/Poisson-FinalConstruction-strict-direct.log",
+  "olean_sha256": "d38270578cc63c67d11b6c5919eb17a1c639cc31496f9d9f792d0c62a0ed16b2"
+}

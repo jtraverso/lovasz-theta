@@ -1,0 +1,14 @@
+{
+  "module": "C4Curve",
+  "status": "PASS",
+  "source_sha256": "fb1b35be3b239db85dd63ec15aaf2018f1d501fda371269fb3708b5d46b4cdb2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPoweredRetention": "e1e723beb7f10454cc455a79da6bf7147547e25470986c958ce0675a3d9e556f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.602,
+  "log": "logs/C4Curve-strict-direct.log",
+  "olean_sha256": "a5d5bf98d799e4b01e32e248f9f67c1a281a20b30755af36c7f045b8ca575a29"
+}

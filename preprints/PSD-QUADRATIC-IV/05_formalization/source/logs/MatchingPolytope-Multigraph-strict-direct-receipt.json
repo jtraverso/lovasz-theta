@@ -1,0 +1,12 @@
+{
+  "module": "MatchingPolytope.Multigraph",
+  "status": "PASS",
+  "source_sha256": "2f0cd6b6513a63c95329deffca4e54451ce95cd09333a3642696729a6c1fdb3e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 4.422,
+  "log": "logs/MatchingPolytope-Multigraph-strict-direct.log",
+  "olean_sha256": "27807c4e21747719fbfecd16abdfc4ec0ac405970de50d7d159ffc45cb1b35b3"
+}

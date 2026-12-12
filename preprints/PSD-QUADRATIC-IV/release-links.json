@@ -1,0 +1,17 @@
+{
+  "companion_urls": {
+    "en": "https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md",
+    "es": "https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md"
+  },
+  "poisson_doi": "10.5281/zenodo.24954502",
+  "paper_iv_version_doi": "10.5281/zenodo.25058093",
+  "paper_iv_concept_doi": null,
+  "freeze_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "poisson_pdf_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0/poisson-matchings-en.pdf",
+  "poisson_release_url": "https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0",
+  "repo_preprint_path": "preprints/PSD-QUADRATIC-IV",
+  "github_repository": "jtraverso/lovasz-theta",
+  "paper_iv_omit_unpublished_doi": false,
+  "target_tag": "paper-iv-v1.0.1",
+  "repository_public_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "RationalDiagonalMaximum",
+  "status": "PASS",
+  "source_sha256": "edc940bf394eccc09c980e52852036ca6c51fb02cbb1496876cf2da9416a7495",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteCoordinatePairs": "726aeaf2072ab97aa163c5dcf79e6332cc4fb57df6196ace61f6929b489be549"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.531,
+  "log": "logs/RationalDiagonalMaximum-strict-direct.log",
+  "olean_sha256": "80977bd8383bf18059a5137e4dac3f5f39246c21184ca397eb30289a497f6918"
+}

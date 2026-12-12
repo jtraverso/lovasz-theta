@@ -1,0 +1,15 @@
+{
+  "module": "MixedBookSquareAudit",
+  "status": "PASS",
+  "source_sha256": "0c183fa93de392c67cbb0b8885a997af5c8d28cd49115779999a81037332cfa5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MixedBookSquareExample": "55baf4b6edb616b699a4a71fb00f4a0fceeaaaa529bdbc25c358925165069858",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 127.285,
+  "log": "logs/MixedBookSquareAudit-strict-direct.log",
+  "olean_sha256": "286692b5994c230faaa88de5d064796cb5a3d6f0c01ac74acf2b92b6fd4248f0"
+}

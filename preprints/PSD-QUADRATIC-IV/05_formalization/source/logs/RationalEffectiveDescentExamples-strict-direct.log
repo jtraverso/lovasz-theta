@@ -1,0 +1,8 @@
+PASS empty system
+PASS zero columns consistent
+PASS zero columns inconsistent
+PASS singular consistent
+PASS singular inconsistent
+PASS rectangular underdetermined
+PASS rectangular overdetermined
+PASS singular PSD cut

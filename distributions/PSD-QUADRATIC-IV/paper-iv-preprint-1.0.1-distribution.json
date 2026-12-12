@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "version": "1.0.1",
+  "archive": "psd-quadratic-paper-iv-v1.0.1.zip",
+  "bytes": 37637437,
+  "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+  "entries": 3755,
+  "byte_exact_fresh_extraction": true,
+  "verification": {
+    "status": "PASS",
+    "version": "1.0.1",
+    "checks": {
+      "frozen_source_files": 3519,
+      "local_lean_files": 1136,
+      "selected_endpoints": 625,
+      "selected_kinds": {
+        "theorem": 541,
+        "definition": 84
+      },
+      "declarations": 35526,
+      "theorems": 24464,
+      "proofs": 24774,
+      "public_proofs": 18513,
+      "proved_statement_entries": 38,
+      "open_statement_entries": 1,
+      "bilingual_math_expressions": 1517,
+      "equation_tags": 84,
+      "exact_replays": 3,
+      "certo_certificates": 9,
+      "recorded_compilation": "PASS",
+      "recorded_public_import_clients": "PASS",
+      "recorded_semantic_review": "PASS",
+      "lean_recompiled_by_this_verifier": false,
+      "checksummed_files": 3754
+    }
+  },
+  "publication_trigger": "Author-approved merge to main; verified release workflow",
+  "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1"
+}

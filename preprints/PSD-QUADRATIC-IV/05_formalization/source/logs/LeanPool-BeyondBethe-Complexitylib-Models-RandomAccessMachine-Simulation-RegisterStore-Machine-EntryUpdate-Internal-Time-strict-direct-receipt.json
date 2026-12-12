@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Time",
+  "status": "PASS",
+  "source_sha256": "40b04d57f9ba9561f00a3acc9c36a0dd6ec18d1e407a138c9b2a2e490587d9b8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Defs": "38c52926c71d5e88ec16035f6e8ba1349a8358aada2e89ec3a0fc9d204c417f3",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryPred": "6ad88cdba4050ca381ad53c6115beedbaf0239fc75a64bdf41c3573caf62e6f5",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinarySucc": "aca6bd4e4cb84311bc519ec5c61d3a7092eca8d88e706fd4f66873bebf1ec4f5",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany": "8835faa28950ee84ed54777b1ee02dde8692305b1d57f0f0fa9d73477efbbc7a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.86,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryUpdate-Internal-Time-strict-direct.log",
+  "olean_sha256": "8eab522d12d24daf78bc2b0eb7326193324b006a9ecaf789267c12443b960c2b"
+}

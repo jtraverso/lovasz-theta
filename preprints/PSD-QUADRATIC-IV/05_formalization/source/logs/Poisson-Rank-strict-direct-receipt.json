@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.Rank",
+  "status": "PASS",
+  "source_sha256": "dbdc95acb3da1e44a3a8b6d5c3f67f627fdf3b58ede1c6a62ddb94852d360795",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Equipartition": "a5b0e40e0100598f6abeb1ab65c289f0320fda499506ec4deda5cd75816a1153",
+    "Poisson.Transversal": "f66db50449057d74f461cbb291ba12879d91a31e3de9f81a53be4e0e0b8919ae"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.973,
+  "log": "logs/Poisson-Rank-strict-direct.log",
+  "olean_sha256": "41d2973831ce4d3eb330f355f8a9be420d1c0054dede5417bef9d7931537c6e0"
+}

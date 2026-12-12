@@ -1,0 +1,15 @@
+{
+  "module": "TriangleCycleFamilyAudit",
+  "status": "PASS",
+  "source_sha256": "69d153a872bbe5789e6f021c16249a054dad3f681b4b064fb3f015b7839ba99f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "TriangleCycleObstructions": "d166151fa7739a96a5faf4e418b72341cee3b2d0ce93c9ff2ea5b9607018ddaa"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.38,
+  "log": "logs/TriangleCycleFamilyAudit-strict-direct.log",
+  "olean_sha256": "bdb9f679599c17d0cb51032e952bb678408bcb3e005596b733037397b3f5c75f"
+}

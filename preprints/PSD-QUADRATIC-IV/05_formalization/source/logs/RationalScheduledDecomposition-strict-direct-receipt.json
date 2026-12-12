@@ -1,0 +1,16 @@
+{
+  "module": "RationalScheduledDecomposition",
+  "status": "PASS",
+  "source_sha256": "18c0034993ea9b35f9a334f5bedf92a8d7e3fcc4e34b549b61ed9e1094e45eb1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPivotTabulated": "e5c9c4b55be0100aa34e70327e7dd1a67d3f96363f681f477cb5e11142111ef4",
+    "ComputableBlockSchedule": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1",
+    "GraphPSDDecomposition": "d9a01499f289319c3b260c46a29c673e026f7ba1842ae7506c3ccd779397af23"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 12.343,
+  "log": "logs/RationalScheduledDecomposition-strict-direct.log",
+  "olean_sha256": "9cd33800d40268a411c7d9dfb05fbb9e39f74c48ee42be896d1f1e7fb7223515"
+}

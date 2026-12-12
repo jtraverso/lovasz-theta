@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-12-12T09:28:14.223077+00:00",
+  "archive_url": "https://github.com/leanprover/lean4/releases/download/v4.35.0-rc3/lean-4.35.0-rc3-linux.tar.zst",
+  "archive_bytes": 595611952,
+  "archive_sha256": "1526de16c0496f16b46a168f26c990af4e3796505273c3342fec17d72d763997",
+  "archive_hash_verified": true,
+  "compiler_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "compiler_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "commit": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "commit": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "commit": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "commit": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "commit": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "commit": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "commit": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+      "tracked_sources_clean": true
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "commit": "843844fa601dd56767b1eb22b7ada5b64d5e567a",
+      "tracked_sources_clean": true
+    }
+  ],
+  "mathlib_cache": "PASS",
+  "mathlib_cache_command_exit_code": 0,
+  "mathlib_cache_log_sha256": "fc489eaab4fdebbfd785e0faa9ed9b812f007737903a8f302ff08e2ca8716020",
+  "mathlib_cache_files": 8943,
+  "installed_archive_retained": false,
+  "smoke_test": {
+    "source": "cache-project/RecoverySmoke.lean",
+    "source_sha256": "bb220c10553168131d68c6c7a0fd1b9ea4347cc29fed13aac8f7192e20a1d99c",
+    "status": "PASS",
+    "exit_code": 0,
+    "import": "Mathlib.Data.Nat.Choose.Basic",
+    "proof": "Nat.add_comm",
+    "axioms": []
+  },
+  "compressed_cache_removed": {
+    "files": 8943,
+    "bytes": 450785518,
+    "installed_olean_files_retained": true
+  },
+  "free_bytes_after_cleanup": 6732488704
+}

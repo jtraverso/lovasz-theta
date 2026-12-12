@@ -1,0 +1,20 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction",
+  "status": "PASS",
+  "source_sha256": "019861d216e5660e838d1262f505289d04c43907b8eba984ff1b7fbfaf060c47",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Defs": "a4b76259f34d778d115c26c40b9510272315931a7dc1ab4a54377f2683194b02",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Internal": "b94aaaa5a5b4c8ab4e2aecffc714090fd61e64747638b308a212e3ac380de6d3",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Direct": "f2b37f5042f30648100a540ccf590ccc8388c152e1f785c6d0efcdf64d9db826",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Load": "316bd9e9bc6a2e6be86412b2fe379e10108ed58496e39ca57c8d5b990a1e2964",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Immediate": "59ccc23fcfd70d5ed7323c7bca17472cbbc1570233b2aa64f0b92189a7aa54a6",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Store": "d23a452aadafb416a693621b5ec18ebaf6691a6af19b46476e5eba50a996061c",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Control": "62cfbc9df8f79b5b2c20a1050e4d0cd1d4fbec284478c5a9d858e003e8c890f1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.833,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-Instruction-strict-direct.log",
+  "olean_sha256": "908db6d2a18552d9aa5453983f7e30a7686ef9e29a0b00397ade6414b0ba9259"
+}

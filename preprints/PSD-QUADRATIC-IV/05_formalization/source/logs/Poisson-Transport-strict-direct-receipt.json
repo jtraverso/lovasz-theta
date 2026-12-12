@@ -1,0 +1,12 @@
+{
+  "module": "Poisson.Transport",
+  "status": "PASS",
+  "source_sha256": "e3f7354fdfd9c97d9ea67e88f06819600a64c0b16aab88f45f64999c20d12d23",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.87,
+  "log": "logs/Poisson-Transport-strict-direct.log",
+  "olean_sha256": "c7ad6b2651c9ea4dfd0977fefca3f6893f8b58725dd578aa4bca10e3c2d8b2de"
+}

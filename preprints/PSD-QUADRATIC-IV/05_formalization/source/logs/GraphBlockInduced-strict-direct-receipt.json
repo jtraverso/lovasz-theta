@@ -1,0 +1,15 @@
+{
+  "module": "GraphBlockInduced",
+  "status": "PASS",
+  "source_sha256": "b551866cde4b623f6b52635d424937369a4d478fdd52603a49634a643bdbefbb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d",
+    "GraphEmbeddingTransport": "062edb00cacbd74547607f446498ebaef1de52e4b391c38936009bcfc13a1eda"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.72,
+  "log": "logs/GraphBlockInduced-strict-direct.log",
+  "olean_sha256": "7d609ada10192931f46c6e29639550b39f59962247e0e81fba540b136f4c63d0"
+}

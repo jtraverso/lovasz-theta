@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Strictness.LinearPayment",
+  "status": "PASS",
+  "source_sha256": "f4d82421a405e33019642573872359cbbc910eccb1fa604cfe65a699988cec6c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance": "381cd05a5e1dbc4097e15e26327f68baa3131ce0c7f5e9bef9116a67ed3b66df"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.917,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Strictness-LinearPayment-strict-direct.log",
+  "olean_sha256": "f447dca4bb5a6c82e433579142e2b09612cd94222264c01456cadff6ac940fe8"
+}

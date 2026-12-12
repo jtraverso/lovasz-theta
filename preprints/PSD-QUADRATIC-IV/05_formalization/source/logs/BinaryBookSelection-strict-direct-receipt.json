@@ -1,0 +1,15 @@
+{
+  "module": "BinaryBookSelection",
+  "status": "PASS",
+  "source_sha256": "58848b3150c58bf3673dfe4ef7198984bde82cce999226f866fde9f5fdc0c2f9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryBookScores": "c2cdb312422c527b077faa82540c6c22e0b997688efc2e601895ef297c0f68e3",
+    "ConstructiveAllocationDP": "2bd4f0c35e806d79ea48ec1edd86651dfac444b5ac5f130e47ac1f6d8e640587"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 120.784,
+  "log": "logs/BinaryBookSelection-strict-direct.log",
+  "olean_sha256": "0e5272f290e1e56b56ba6ab8cf74c1ee70e13182a07062397e998ea0703b0f0d"
+}

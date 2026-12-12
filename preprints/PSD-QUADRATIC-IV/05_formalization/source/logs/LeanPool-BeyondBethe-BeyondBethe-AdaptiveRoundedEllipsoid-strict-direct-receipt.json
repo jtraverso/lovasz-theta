@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.AdaptiveRoundedEllipsoid",
+  "status": "PASS",
+  "source_sha256": "d72ee6db67135ef415bacd03aad2e56fcafda14cb218c5eba41b635ff3b49360",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoidScales": "8cbf7e3b65925d858456754e0689bb332ea152f2fa9986b96f77a7168bcbba38"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.65,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-AdaptiveRoundedEllipsoid-strict-direct.log",
+  "olean_sha256": "32b4f2883e6eb1605996474659d944b62c93bb6d8eed48b05342ff8e1617eb62"
+}

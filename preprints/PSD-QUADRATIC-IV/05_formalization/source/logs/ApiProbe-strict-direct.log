@@ -1,0 +1,14 @@
+Fintype.sum_subtype_add_sum_subtype.{u_4, u_7} {M : Type u_4} {ι : Type u_7} [Fintype ι] [AddCommMonoid M]
+  (p : ι → Prop) (f : ι → M) [DecidablePred p] : ∑ i, f ↑i + ∑ i, f ↑i = ∑ i, f i
+Equiv.sum_comp.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [Fintype ι] [Fintype κ] [AddCommMonoid M]
+  (e : ι ≃ κ) (g : κ → M) : ∑ i, g (e i) = ∑ i, g i
+Fintype.sum_equiv.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [Fintype ι] [Fintype κ] [AddCommMonoid M]
+  (e : ι ≃ κ) (f : ι → M) (g : κ → M) (h : ∀ (x : ι), f x = g (e x)) : ∑ x, f x = ∑ x, g x
+Sym2.eq_iff.{u_1} {α : Type u_1} {x y z w : α} : s(x, y) = s(z, w) ↔ x = z ∧ y = w ∨ x = w ∧ y = z
+Sym2.mem_iff.{u_1} {α : Type u_1} {a b c : α} : a ∈ s(b, c) ↔ a = b ∨ a = c
+Sym2.other_spec'.{u_1} {α : Type u_1} [DecidableEq α] {a : α} {z : Sym2 α} (h : a ∈ z) : s(a, Sym2.Mem.other' h) = z
+Finset.sum_subtype.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [AddCommMonoid M] {p : ι → Prop} {F : Fintype (Subtype p)}
+  (s : Finset ι) (h : ∀ (x : ι), x ∈ s ↔ p x) (f : ι → M) : ∑ a ∈ s, f a = ∑ a, f ↑a
+Set.Pairwise.{u_1} {α : Type u_1} (s : Set α) (r : α → α → Prop) : Prop
+SimpleGraph.incidenceSetEquivNeighborSet.{u} {V : Type u} (G : SimpleGraph V) [DecidableEq V] (v : V) :
+  ↑(G.incidenceSet v) ≃ ↑(G.neighborSet v)

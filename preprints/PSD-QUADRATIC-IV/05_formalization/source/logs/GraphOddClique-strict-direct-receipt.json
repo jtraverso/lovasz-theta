@@ -1,0 +1,15 @@
+{
+  "module": "GraphOddClique",
+  "status": "PASS",
+  "source_sha256": "ea7c79c1da9c0c41051f26f991b8716ab9a34213a55b2b01ddb3bcb278307e62",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphEvenClique": "8c90b116fd40b2411a88a840cabb2731800565b9fb8e2b97ba661c4faa6d4223",
+    "Poisson.Odd": "899f0ff86e81f6d2d3ebed7e2fc751a7f78903c6cdb403850359c63878b3e49f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 71.963,
+  "log": "logs/GraphOddClique-strict-direct.log",
+  "olean_sha256": "37b01a11a4d26c185a334bc0a84c969659aa8d504e7cf8e19fdafeda41cec28e"
+}

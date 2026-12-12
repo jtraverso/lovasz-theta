@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Seq",
+  "status": "PASS",
+  "source_sha256": "4c6d9e1d044f0bd9c22e579f8ef488c250b2104f88742cd3f17193cc927f26a6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Generic": "a94d79f5698e07d6890d4fc217b52b4607a0d2772a485df45887b98bd1668836"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.624,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Combinators-Internal-Seq-strict-direct.log",
+  "olean_sha256": "4c6d5299a76dcc1d115f4d0b1e007dfcc40988e3fb9a6951da11d50766f7534b"
+}

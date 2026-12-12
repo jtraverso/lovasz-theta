@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineRationalMin",
+  "status": "PASS",
+  "source_sha256": "4209a07d41a4545a8ebc591514007ec58906265c016ddadee68dd2dd602d480b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineRationalCompare": "baae967deed66f1517f10cea21808b7b4402c9aad38ae47071222362d19e569b",
+    "LeanPool.BeyondBethe.BeyondBethe.MachineRationalNormalization": "3c7718c8287a5154ee19ae785dc9ade0381abcb83b650609ab947812cbc4fd5a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.246,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineRationalMin-strict-direct.log",
+  "olean_sha256": "ea1f5f51981eb9a5f145f6dec7d5169753c2c3dfc78f4f636db3855f6e348dbf"
+}

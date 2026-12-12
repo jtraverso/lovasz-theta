@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.UnaryLength",
+  "status": "PASS",
+  "source_sha256": "df7e518e27ee057402a3216a2b51590e8ae1c016a7e1a5d2ece84b1c601595b1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.UnaryLength.Defs": "a1b85fc889080c9a3d3ffef4f654cb6ceca829a4358f138a6c42e489ac852504",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.UnaryLength.Internal": "b9bf047cb7616a59ebdcd9eec5b006ac4c79211dd21b56d3ef572be37162a062"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.5,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-UnaryLength-strict-direct.log",
+  "olean_sha256": "9af53405952f9bc4bdc54a082458fb8c90b214cddf9401b79087da58691a2f72"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.Time",
+  "status": "PASS",
+  "source_sha256": "8568753314fc8591ac349e16b1651557e316b9e7e4f8d206fe5d3a1d04e30ff0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine": "beda1cabfcf9a5dc05f73240cd69b9de8dc7cee6fa3277b6fc670805e42c749b",
+    "LeanPool.BeyondBethe.Complexitylib.Asymptotics": "3c542342fa92a12105899cdff04405b9cefe86704de0ac98eedda8fefe4dca43"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.692,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-Time-strict-direct.log",
+  "olean_sha256": "1211557f19ce64ee94a97fc2dd7315480420765834a545a349096ef5cc038c96"
+}

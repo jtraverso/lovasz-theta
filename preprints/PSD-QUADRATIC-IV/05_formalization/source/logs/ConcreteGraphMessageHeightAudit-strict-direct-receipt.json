@@ -1,0 +1,15 @@
+{
+  "module": "ConcreteGraphMessageHeightAudit",
+  "status": "PASS",
+  "source_sha256": "e6989a859a806c641ba0b0819d29b87145a083d09aaf9a7c34f55250572c32f0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphStateHeight": "ba4bbe9c969c7c8a1463dd2ff91bbaa5c1a6d2fdd57edf350b104036cf6d2d36",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 87.081,
+  "log": "logs/ConcreteGraphMessageHeightAudit-strict-direct.log",
+  "olean_sha256": "524656eab478743407a05f6b13dee3587411a8ed442b4c8ed6d8296f17dd5c33"
+}

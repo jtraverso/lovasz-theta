@@ -1,0 +1,18 @@
+{
+  "module": "GraphMatchingMatrices",
+  "status": "PASS",
+  "source_sha256": "a80604a2bd04b2c3dda32b3a68fa1da349a7075f3000cb743cffa4c0976f1dd2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOptionalEncoding": "561a150b85520d4ee4c62490ed4a9a9b2e5776d1abc5966d52e068001bbf4b5e",
+    "SortedGraphMatching": "f6e2c50a90aba0be01095670ff1c9b602095c7f65c1f45cfe950cd78be5d5453",
+    "BookPaddedWeights": "4c007005693057afd9368516021eb42d3c96f5e9032cc7da8e8ce1e9271fc1a7",
+    "TriangleFreeConcreteOutput": "3cca220d4d008ebdf43df913b8d31a4ef3f44e4512fe7219703d67537e63475f",
+    "GraphResidualConnectivity": "2879d4b29d20f1ca39a0116bb4c0621bb91f6cb622b9cc68e942be42e309e267"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 58.998,
+  "log": "logs/GraphMatchingMatrices-strict-direct.log",
+  "olean_sha256": "d02c8257cf34883b3dd73f487c67211f080431ac85058b24021b54842e70d2c7"
+}

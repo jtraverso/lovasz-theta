@@ -1,0 +1,12 @@
+{
+  "module": "TwoMomentReduction",
+  "status": "PASS",
+  "source_sha256": "e0e252a3f09add27b998a43cf6d591684e58d33d6b19f88896a8a09125413cd0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.955,
+  "log": "logs/TwoMomentReduction-strict-direct.log",
+  "olean_sha256": "57d0a6a498d03e0db3bf447da4024b56b55a61df99a04f3a4f6528c0fbac31b4"
+}

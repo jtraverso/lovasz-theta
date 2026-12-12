@@ -1,0 +1,15 @@
+{
+  "module": "BinaryAllocationForward",
+  "status": "PASS",
+  "source_sha256": "deffdbe3091ce3674e7beedc6f979cecf9e772fee98aaf0f827665c4eca5bbc5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryAllocationStep": "6a72eecedc4ef27f730f8368b4b7d472dd37b0561d334f76eb0eeb796e6f2094",
+    "ConcreteAllocationUniformHeight": "17acf7a8161abc023b1714c97aa7674ef79e5f3f5a6d1ef9dea0585ac739837e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 76.67,
+  "log": "logs/BinaryAllocationForward-strict-direct.log",
+  "olean_sha256": "a8ffafdb31dad8dff2f36bf1fe573d50859881371de629912990762e8d2c47b3"
+}

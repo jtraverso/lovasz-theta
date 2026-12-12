@@ -1,11 +1,13 @@
-# Attribution / Atribución
+# Attribution and source notices
 
-Juan Pablo Traverso Gianini is the author of the manuscripts and formal companions. The English and Spanish editions contain the same mathematical statements and proofs. The acknowledgments and disclosure of assistance by artificial intelligence and computational tools appear in both manuscripts.
+Juan Pablo Traverso Gianini is the author of the bilingual manuscripts and formal companions. The mathematical statements and proofs agree across the two languages. Acknowledgments and the use-of-AI statement appear in the manuscripts.
 
-The manuscript layout follows the published PSD series. The two figures show the proved retention curve of the four-cycle and the rationality obstructions K4, gem, and house, together with the open five-vertex wheel case. The curve samples illustrate the theorem; the rational threshold certificate supplies the rigorous numerical enclosure.
+The original text and figures are licensed under CC BY 4.0. Original code is licensed under Apache 2.0, as specified in LICENSE.md. Each supplied third-party file retains its own copyright and license notices. The formal source contains original Paper IV developments and supporting sources; a module or declaration count is not a claim of common authorship or a count of new results.
 
-The formal sources are the unchanged snapshot fixed at commit e021d9a07d8877775e5d14f44e0266e578368bad. The source archive includes its pinned Lean and Mathlib dependency information and the original verification records. New graph proofs in this manuscript, including the pentagon and width-two block calculations, are not attributed to that Lean snapshot.
+The portable source preserves its exact Lean and Mathlib dependency pins. Lean, Mathlib, LeanPool, and other dependencies retain their upstream licenses. Installed compilers, dependency caches, and local compiled objects are not redistributed. Source and compiled-object hashes are retained as verification evidence.
 
-Lean, Mathlib, Python libraries, TeX, Pandoc, and other third-party dependencies retain their upstream licenses. Dependency caches and installed binaries are not redistributed. The author's original text and figures are under CC BY 4.0; original code is under Apache 2.0, as specified in LICENSE.md.
+The source includes LeanPool support and the BeyondBethe formalization by Nima Anari, with its Apache 2.0 headers. The historical LeanPool license and NOTICE are preserved unchanged under `05_formalization/source/audit/vendor-licenses/`, together with the OAI, Poisson, and Paper II notices. The supplemental copies under `05_formalization/third-party/` were recovered from LeanPool commit `8f8cc46fdf762fa4321869ca57151730d2d49e58`; the license is identical and the supplemental NOTICE is newer. `02_validation/THIRD-PARTY-NOTICES.json` records both sets of hashes.
 
-Esta es una edición privada para revisión del autor. No constituye un depósito público ni asigna un DOI al Paper IV.
+The chordal supplier attribution and license are preserved under `05_formalization/source/audit/chordal-supplier/`, with the source adaptation documented in `CHORDAL-SOURCE-PROVENANCE.md`. Other supporting sources retain their original file headers and dependency manifests.
+
+The source freeze and the complete release package are identified separately in `04_integrity/PROVENANCE.json`. The prior 1.0 tag and distribution remain historical records; this edition supplies the completed graph-level formalization and the optimized denominator bounds.

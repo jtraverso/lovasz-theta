@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.SpaceTime.Internal.Reachability",
+  "status": "PASS",
+  "source_sha256": "2f719113466cd80b72ed509ff0916bdb640ec4f76f2c41bc61e92a2570cc53a5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine": "beda1cabfcf9a5dc05f73240cd69b9de8dc7cee6fa3277b6fc670805e42c749b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.543,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-SpaceTime-Internal-Reachability-strict-direct.log",
+  "olean_sha256": "b127973fd50941d2e9b548c710848e4c147b40c121850de28da1c760afc5e8cf"
+}

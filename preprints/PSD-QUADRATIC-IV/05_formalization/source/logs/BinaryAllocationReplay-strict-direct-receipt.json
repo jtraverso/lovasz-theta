@@ -1,0 +1,15 @@
+{
+  "module": "BinaryAllocationReplay",
+  "status": "PASS",
+  "source_sha256": "e99b759c96d54adab425b845ec6de84d633aaa0b2ef131ea9c39a4d854522591",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68",
+    "MaterializedAllocationDriver": "2d1f267ef4c0b801937fc4886196c5270877f8a241cfcf679da9b9e4ea9c287b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 12.647,
+  "log": "logs/BinaryAllocationReplay-strict-direct.log",
+  "olean_sha256": "5dc597789fe08f7ce965320e6102c3ccdf0822a5d52e9f1a9b1b62379871fce1"
+}

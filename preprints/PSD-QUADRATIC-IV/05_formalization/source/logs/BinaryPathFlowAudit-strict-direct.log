@@ -1,0 +1,6 @@
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryPathFlow.run_computes
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"definition","module":"BinaryPathFlow","name":"UnifiedPSD.BinaryPathFlow.run_computes","type":"OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryPathFlow.run"}
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryPathFlow.run_input
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"theorem","module":"BinaryPathFlow","name":"UnifiedPSD.BinaryPathFlow.run_input","type":"∀ {n : ℕ} (p : List (Fin n)) (i j : Fin n),\n  UnifiedPSD.BinaryPathFlow.run (UnifiedPSD.BinaryPathFlow.input p i j) =\n    OAI.MetricKMedianRecovery.BitMachine.BinaryRational.encode ↑(OAI.BinaryMatching.UnitFlow.pathFlow p i j)"}
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryPathFlow.pathFlow
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"definition","module":"BinaryPathFlow","name":"UnifiedPSD.BinaryPathFlow.pathFlow","type":"Turing.TM2ComputableInPolyTime (fun x => UnifiedPSD.BinaryPathFlow.natInput x.1 x.2.1 x.2.2)\n  OAI.MetricKMedianRecovery.BitMachine.BinaryRational.encode fun x =>\n  ↑(UnifiedPSD.BinaryPathFlow.natFlow x.1 x.2.1 x.2.2)"}

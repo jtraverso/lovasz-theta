@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Placement.Internal",
+  "status": "PASS",
+  "source_sha256": "2cf19f649ec48ddbd127d97cc5e31c127f3d608e0c2588e7024695af70e6773a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Placement.Defs": "4d4633b60292bd8e336b0cef05a7f75b71c295461fb957a437ef9f3df49641eb"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.676,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Placement-Internal-strict-direct.log",
+  "olean_sha256": "f7dc58cacd05331481f64e1b1635fca6635dc22ad50b4c13791e80b80bbccbe5"
+}

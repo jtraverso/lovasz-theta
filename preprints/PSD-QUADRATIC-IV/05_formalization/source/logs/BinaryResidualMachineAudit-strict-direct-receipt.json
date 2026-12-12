@@ -1,0 +1,15 @@
+{
+  "module": "BinaryResidualMachineAudit",
+  "status": "PASS",
+  "source_sha256": "c073a7dc08121e0a1cd4c8b55bd3082675c7dc8077d8193a055ec08c86ef49b3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryResidualIteration": "69e05c5afa664f9109d080773e480ad841bf2582dd236d659c2f6e53e65933bc",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 10.187,
+  "log": "logs/BinaryResidualMachineAudit-strict-direct.log",
+  "olean_sha256": "d11aeb97ccf8665e671fa721162ca7bada57cd59775af88f47a0e165db1ca3d0"
+}

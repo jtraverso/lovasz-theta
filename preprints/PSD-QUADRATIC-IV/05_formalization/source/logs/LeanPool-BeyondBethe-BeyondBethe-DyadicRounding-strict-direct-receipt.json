@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.DyadicRounding",
+  "status": "PASS",
+  "source_sha256": "47a33790dd065d502d580ea765c5b21c13309312bee0bdf1c5de625920ad0394",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.AlgorithmicSpec": "e61e3e37bbfebc43a0e44fd9e0d2da58f45348a7931b7091ef6499f00c1fec8e",
+    "LeanPool.BeyondBethe.BeyondBethe.RationalEllipsoid": "69102fb270faed7e25777f8d2ee1fcfe40090ef58c899e8356304a544a470d2a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.314,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-DyadicRounding-strict-direct.log",
+  "olean_sha256": "f147c4a1088bbdff779dc62fbb21a82fd6511b229ba29f774439ac6efd3d99f9"
+}

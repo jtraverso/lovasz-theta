@@ -1,0 +1,18 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Defs",
+  "status": "PASS",
+  "source_sha256": "192d0bc864d5495502446d3dd6603f3e04cc8b86a376a29674ae454a7dd58ce7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork.Defs": "60be7665d70adc1dc8ecfcd5984468c4cf5ae031938249d38a40d95235b5ea11",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkSymbolBranch.Defs": "471c84522de2c44783c1da4824529abb7d14c7ff07392ad992cb64e23a728c61",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy.Defs": "65661659fba9a269aa3c515b86f9d5e9319244cbff874b724cf5c960be8468ed",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany.Defs": "aaee42d5d6138b82ff7004e8b0758a3e836dcaaf84240653e13974c8027f1b3b",
+    "LeanPool.BeyondBethe.Complexitylib.Mathlib.NatBits": "da0795d7245449ed17970b2772a25bc5fc093fc8d9de6f6f89ed8687fec25c66"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.704,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-BinaryShiftMul-Defs-strict-direct.log",
+  "olean_sha256": "a7729225b1fd328c25eb9b43afdee73bd48cf65b38cdbefe2d59784dc8f94cc4"
+}

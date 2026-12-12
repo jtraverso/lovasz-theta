@@ -1,0 +1,5 @@
+'UnifiedPSD.HouseCertificate.house_polynomial_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.HouseCertificate.house_global_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.HouseCertificate.house_upper_from_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.HouseCertificate.house_scalar_maximum_from_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.HouseCertificate.house_scalar_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

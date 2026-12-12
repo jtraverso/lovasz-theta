@@ -1,0 +1,15 @@
+{
+  "module": "BinaryPathFlow",
+  "status": "PASS",
+  "source_sha256": "972c10f84431ec097099c427d75bdf17bc2edb05b5a0802b5826796f54751d5d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645",
+    "OAI.Computability.MatchingCount.UnitFlow": "613f313a957b4132cfca59833aa74988b125af20d9bdf1cb573d65f1ce80e436"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.468,
+  "log": "logs/BinaryPathFlow-strict-direct.log",
+  "olean_sha256": "f28b305bb0557966af8aad8da04494eb2ae0b9907204a4e6a8b39f26be3d30bd"
+}

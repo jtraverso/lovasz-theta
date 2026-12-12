@@ -1,0 +1,20 @@
+import BinaryConcreteMatching
+import PaperIVEndpointAuditTools
+
+/-! Independent audit of the actual binary value-and-incidence machine.
+The last three endpoints have no external decision, value or matching oracle.
+-/
+
+audit_endpoint UnifiedPSD.BinaryThresholdSearch.run_computes
+audit_endpoint UnifiedPSD.BinaryThresholdSearch.run_input
+audit_endpoint UnifiedPSD.BinaryOptionalValue.run_computes
+audit_endpoint UnifiedPSD.BinaryOptionalValue.run_input
+audit_endpoint UnifiedPSD.ListMatchingRecovery.run_correct
+audit_endpoint UnifiedPSD.BinaryMatchingMask.erase_input
+audit_endpoint UnifiedPSD.BinaryMatchingMask.remainder_input
+audit_endpoint UnifiedPSD.BinaryOptionalRecovery.selected_correct
+audit_endpoint UnifiedPSD.BinaryOptionalRecovery.recover_input
+audit_endpoint UnifiedPSD.BinaryRationalMatching.selected_correct
+audit_endpoint UnifiedPSD.BinaryConcreteMatching.run_computes
+audit_endpoint UnifiedPSD.BinaryConcreteMatching.run_input
+audit_endpoint UnifiedPSD.BinaryConcreteMatching.run_correct

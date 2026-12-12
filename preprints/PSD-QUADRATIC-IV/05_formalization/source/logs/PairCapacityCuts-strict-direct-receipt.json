@@ -1,0 +1,16 @@
+{
+  "module": "PairCapacityCuts",
+  "status": "PASS",
+  "source_sha256": "c9d2a64719d8a51d45c8157837cdcc6fb5fe1ff8cac84f5ef2fdf94541cf4532",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GeneralPairCapacity": "f48a0d81921a4b2d3252204eb939f1210edd11dc4544532bbc80700e4d1124cd",
+    "BipartiteCapacity": "c809e7d6c133f22af5147beb5b7e2979e35262ca162979553b42aaa23412172c",
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.445,
+  "log": "logs/PairCapacityCuts-strict-direct.log",
+  "olean_sha256": "dfb2a2926b22d53f6a87ba554b0389228e278b4c184a36db29c00e79ca8cc5b1"
+}

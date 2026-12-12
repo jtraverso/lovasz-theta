@@ -1,0 +1,56 @@
+UnifiedPSD.BinaryGraphMaskOps.complement_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMaskOps.complement
+'UnifiedPSD.BinaryGraphMaskOps.complement_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.complement_input {n : ℕ} (S : Finset (Fin n)) :
+  UnifiedPSD.BinaryGraphMaskOps.complement (UnifiedPSD.BinaryGraphMask.maskCode S) =
+    UnifiedPSD.BinaryGraphMask.maskCode Sᶜ
+'UnifiedPSD.BinaryGraphMaskOps.complement_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.intersection_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMaskOps.intersection
+'UnifiedPSD.BinaryGraphMaskOps.intersection_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.intersection_input {n : ℕ} (S T : Finset (Fin n)) :
+  UnifiedPSD.BinaryGraphMaskOps.intersection
+      (OAI.MetricKMedianRecovery.pairBits
+        (UnifiedPSD.BinaryGraphMask.maskCode S, UnifiedPSD.BinaryGraphMask.maskCode T)) =
+    UnifiedPSD.BinaryGraphMask.maskCode (S ∩ T)
+'UnifiedPSD.BinaryGraphMaskOps.intersection_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMaskOps.cardinalRuler
+'UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_input {n : ℕ} (S : Finset (Fin n)) :
+  UnifiedPSD.BinaryGraphMaskOps.cardinalRuler (UnifiedPSD.BinaryGraphMask.maskCode S) = List.replicate S.card true
+'UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.odd_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes fun x => [UnifiedPSD.BinaryGraphMaskOps.odd x]
+'UnifiedPSD.BinaryGraphMaskOps.odd_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.odd_input {n : ℕ} (S : Finset (Fin n)) :
+  UnifiedPSD.BinaryGraphMaskOps.odd (UnifiedPSD.BinaryGraphMask.maskCode S) = decide (Odd S.card)
+'UnifiedPSD.BinaryGraphMaskOps.odd_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.outside_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMaskOps.outside
+'UnifiedPSD.BinaryGraphMaskOps.outside_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.outside_input {n : ℕ} (S : Finset (Fin n)) :
+  UnifiedPSD.BinaryGraphMaskOps.outside (UnifiedPSD.BinaryGraphMask.maskCode S) =
+    OAI.MetricKMedianRecovery.BitMachine.WordList.Find.optionEncode
+      (Option.map (fun v => (↑v).bits) (UnifiedPSD.BinaryOddMincut.outside S))
+'UnifiedPSD.BinaryGraphMaskOps.outside_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.contractVertex_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMaskOps.contractVertex
+'UnifiedPSD.BinaryGraphMaskOps.contractVertex_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.contractVertex_input {n : ℕ} (S : Finset (Fin n)) (r v : Fin n) :
+  UnifiedPSD.BinaryGraphMaskOps.contractVertex
+      (OAI.MetricKMedianRecovery.pairBits
+        (UnifiedPSD.BinaryGraphMask.maskCode S, OAI.MetricKMedianRecovery.pairBits ((↑r).bits, (↑v).bits))) =
+    (↑(OAI.BinaryMatching.OddCutParity.contractMap S r v)).bits
+'UnifiedPSD.BinaryGraphMaskOps.contractVertex_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.lift_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMaskOps.lift
+'UnifiedPSD.BinaryGraphMaskOps.lift_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMaskOps.lift_input {n : ℕ} (S X : Finset (Fin n)) (r : Fin n) :
+  UnifiedPSD.BinaryGraphMaskOps.lift
+      (OAI.MetricKMedianRecovery.pairBits
+        (UnifiedPSD.BinaryGraphMask.maskCode S,
+          OAI.MetricKMedianRecovery.pairBits ((↑r).bits, UnifiedPSD.BinaryGraphMask.maskCode X))) =
+    UnifiedPSD.BinaryGraphMask.maskCode
+      (OAI.BinaryMatching.CutAlgebra.lift (OAI.BinaryMatching.OddCutParity.contractMap S r) X)
+'UnifiedPSD.BinaryGraphMaskOps.lift_input' depends on axioms: [propext, Classical.choice, Quot.sound]

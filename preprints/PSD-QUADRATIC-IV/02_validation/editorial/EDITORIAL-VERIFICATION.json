@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "public_links_status": "PASS",
+  "edition": "1.0.1",
+  "publication_status": "PUBLICATION_CANDIDATE_AWAITING_AUTHOR_MERGE",
+  "outputs": [
+    {
+      "language": "en",
+      "source": "source-baseline/paper-iv-preprint-1.0.1-en.md",
+      "source_sha256": "51a54d4204d771ef887d21ba712d9d663b0d6a1ebb4e0bda0c83ea142dc1b2c8",
+      "output": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
+      "output_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+      "equation_tags": 84,
+      "mathematical_expressions": 1517,
+      "math_tokens_unchanged": true,
+      "named_statement_headers_unchanged": true,
+      "author_sections_unchanged": true,
+      "spacing_checks": [
+        {
+          "location": "Lemma 2.6",
+          "literal": "\\sqrt{d_{uB}d_{vB}}\\,R^B_{uv}",
+          "matches": 1
+        },
+        {
+          "location": "Lemma 3.1",
+          "literal": "c\\,u'^Tw=1",
+          "matches": 1
+        },
+        {
+          "location": "Theorem 4.3",
+          "literal": "\\frac{q_{ef}}{z_ez_f}\\,t^2",
+          "matches": 1
+        },
+        {
+          "location": "Theorem 4.7, first vector",
+          "literal": "\\sqrt{1-\\theta}\\,e+\\sqrt\\theta\\,f",
+          "matches": 1
+        },
+        {
+          "location": "Theorem 4.7, second vector",
+          "literal": "\\sqrt\\theta\\,e-\\sqrt{1-\\theta}\\,f",
+          "matches": 1
+        },
+        {
+          "location": "Equation C.4",
+          "literal": "M_{C_4}(a,b,c,d),\\;",
+          "matches": 1
+        },
+        {
+          "location": "Equation C.8",
+          "literal": "\\sqrt y\\,e_2",
+          "matches": 1
+        },
+        {
+          "location": "Appendix D.1",
+          "literal": "\\sum_{e\\in A,\\,f\\notin B}",
+          "matches": 1
+        }
+      ]
+    },
+    {
+      "language": "es",
+      "source": "source-baseline/paper-iv-preprint-1.0.1-es.md",
+      "source_sha256": "c1ad23f60e63e6f6745b43a9077c2b358c08d66e80b0bf5ce16dcf1562c1f726",
+      "output": "01_manuscript/paper-iv-preprint-1.0.1-es.md",
+      "output_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+      "equation_tags": 84,
+      "mathematical_expressions": 1517,
+      "math_tokens_unchanged": true,
+      "named_statement_headers_unchanged": true,
+      "author_sections_unchanged": true,
+      "spacing_checks": [
+        {
+          "location": "Lemma 2.6",
+          "literal": "\\sqrt{d_{uB}d_{vB}}\\,R^B_{uv}",
+          "matches": 1
+        },
+        {
+          "location": "Lemma 3.1",
+          "literal": "c\\,u'^Tw=1",
+          "matches": 1
+        },
+        {
+          "location": "Theorem 4.3",
+          "literal": "\\frac{q_{ef}}{z_ez_f}\\,t^2",
+          "matches": 1
+        },
+        {
+          "location": "Theorem 4.7, first vector",
+          "literal": "\\sqrt{1-\\theta}\\,e+\\sqrt\\theta\\,f",
+          "matches": 1
+        },
+        {
+          "location": "Theorem 4.7, second vector",
+          "literal": "\\sqrt\\theta\\,e-\\sqrt{1-\\theta}\\,f",
+          "matches": 1
+        },
+        {
+          "location": "Equation C.4",
+          "literal": "M_{C_4}(a,b,c,d),\\;",
+          "matches": 1
+        },
+        {
+          "location": "Equation C.8",
+          "literal": "\\sqrt y\\,e_2",
+          "matches": 1
+        },
+        {
+          "location": "Appendix D.1",
+          "literal": "\\sum_{e\\in A,\\,f\\notin B}",
+          "matches": 1
+        }
+      ]
+    }
+  ],
+  "bilingual_mathematics": "IDENTICAL",
+  "script_sha256": "fc7d491ab35471d9bf2b3dfffdaa305e87c074bf60f2bc79a9724d80d57dabd6",
+  "links_config_sha256": "3c1892fa4cfeff3b0155cc66a679c5a6d920d00cc7f031c7d532e4d41f76dfbf",
+  "public_links_scope": "Absolute companion URLs pinned to the immutable source commit; Repository header URL configured for the final version tag.",
+  "doi_metadata": {
+    "paper_iv": "10.5281/zenodo.25058093",
+    "poisson": "10.5281/zenodo.24954502"
+  },
+  "doi_activation_asserted": false
+}

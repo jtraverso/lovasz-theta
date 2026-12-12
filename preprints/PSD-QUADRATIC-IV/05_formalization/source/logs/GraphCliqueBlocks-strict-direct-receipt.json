@@ -1,0 +1,15 @@
+{
+  "module": "GraphCliqueBlocks",
+  "status": "PASS",
+  "source_sha256": "17d9de0fd298a9192a3e17973a58779f947c4ecf35e3b281f95e2bc6f4046d58",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphCliqueRetention": "6ccd3259a07df7c1b974a84be3224b28b97dae1dd4f8ec27eb9fc00a3688305a",
+    "GraphLocalityTheorems": "23aaa0af88dcfd6c978ae69835f57adec50526f44a872ffc5b74cc5a3cc18a8a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.999,
+  "log": "logs/GraphCliqueBlocks-strict-direct.log",
+  "olean_sha256": "238bb1343ef84d202b40c77c8ca26cf11166b97f7b73b3e4ec9a10a664e9e91d"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoid",
+  "status": "PASS",
+  "source_sha256": "29b63ff75e8270cb9536fec9238b34a6f9532b5775e96bdd28268d0dedcd4f3b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MatrixPerturbation": "675a7aae986275f952f1f8c9f59eb2b079c1d5e229b275e8f91637e0592e52cd"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.075,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-RoundedEllipsoid-strict-direct.log",
+  "olean_sha256": "faa87ab50fb73ce4cefae45e6102b05c62c768a4c313d49fb1d76c15e5d6da7a"
+}

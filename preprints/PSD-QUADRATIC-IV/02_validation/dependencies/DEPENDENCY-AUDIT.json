@@ -1,0 +1,220 @@
+{
+  "kind": "read_only_publication_and_dependency_review",
+  "recorded_utc": "2026-12-12T10:45:22.311649+00:00",
+  "new_lean_compilation_executed": false,
+  "new_release_published": false,
+  "repositories_modified": false,
+  "poisson_public_availability": "CONFIRMED_GITHUB_RELEASE_V1_0",
+  "poisson_doi_status": "NOT_REGISTERED_IN_PUBLIC_ZENODO_AND_DATACITE_APIS",
+  "paper_iv_doi_status": "NOT_REGISTERED_IN_PUBLIC_ZENODO_AND_DATACITE_APIS",
+  "paper_iv_public_concept_doi_identified": null,
+  "paper_iv_concept_doi_search_scope": "Exact manuscript title in public Zenodo and DataCite indexes; both returned zero results. This does not assert that no differently titled record can exist.",
+  "http_checks": [
+    {
+      "label": "poisson-datacite",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24954502",
+      "checked_utc": "2026-12-12T10:42:55.193993+00:00",
+      "status": 404,
+      "final_url": "https://api.datacite.org/dois/10.5281/zenodo.24954502",
+      "response_sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+      "response_bytes": 87,
+      "record": {}
+    },
+    {
+      "label": "poisson-zenodo",
+      "url": "https://zenodo.org/api/records/24954502",
+      "checked_utc": "2026-12-12T10:42:55.194989+00:00",
+      "status": 404,
+      "final_url": "https://zenodo.org/api/records/24954502",
+      "response_sha256": "f020857a9e3918cb9a9e74cd2e13aedbed18745ecd60081aab649ba8b957afaa",
+      "response_bytes": 74,
+      "record": {
+        "status": 404,
+        "message": "The persistent identifier is not registered."
+      }
+    },
+    {
+      "label": "paper-iv-datacite",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25058093",
+      "checked_utc": "2026-12-12T10:42:55.195522+00:00",
+      "status": 404,
+      "final_url": "https://api.datacite.org/dois/10.5281/zenodo.25058093",
+      "response_sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+      "response_bytes": 87,
+      "record": {}
+    },
+    {
+      "label": "paper-iv-zenodo",
+      "url": "https://zenodo.org/api/records/25058093",
+      "checked_utc": "2026-12-12T10:42:55.195902+00:00",
+      "status": 404,
+      "final_url": "https://zenodo.org/api/records/25058093",
+      "response_sha256": "f020857a9e3918cb9a9e74cd2e13aedbed18745ecd60081aab649ba8b957afaa",
+      "response_bytes": 74,
+      "record": {
+        "status": 404,
+        "message": "The persistent identifier is not registered."
+      }
+    }
+  ],
+  "concept_search": [
+    {
+      "label": "paper-iv-datacite-title-search",
+      "url": "https://api.datacite.org/dois?query=%22Block+allocation+for+sparse+semidefinite+images%22&page%5Bsize%5D=10",
+      "checked_utc": "2026-12-12T10:43:19.714650+00:00",
+      "status": 200,
+      "final_url": "https://api.datacite.org/dois?query=%22Block+allocation+for+sparse+semidefinite+images%22&page%5Bsize%5D=10",
+      "response_sha256": "0875549ed52552211f37e8ea2d2870639583c3344834d4fe7ebcd0fc08e66b1e",
+      "response_bytes": 186,
+      "total": 0,
+      "results": []
+    },
+    {
+      "label": "paper-iv-zenodo-title-search",
+      "url": "https://zenodo.org/api/records?q=%22Block+allocation+for+sparse+semidefinite+images%22&size=10",
+      "checked_utc": "2026-12-12T10:43:19.715453+00:00",
+      "status": 200,
+      "final_url": "https://zenodo.org/api/records?q=%22Block+allocation+for+sparse+semidefinite+images%22&size=10",
+      "response_sha256": "3d94dea4e47c180047f2a06d8f6cc778853a89f0d35d5c8976bbbbac9339ee3e",
+      "response_bytes": 479,
+      "total": 0,
+      "results": []
+    }
+  ],
+  "github_observations_file": "POISSON-PUBLICATION-OBSERVATIONS.json",
+  "historical_paper_iv_publication_receipt": {
+    "path": "/workspace/scratch/39dee16d8649/final-preprint-20261210/deliverables/paper-iv-preprint-1.0-publication-receipt.json",
+    "sha256": "d18a2fb3b2de2e18bdbf927c44eedf91b70dfc23e33b0d2f7f05bfad03e440a6",
+    "edition": "Preprint 1.0",
+    "release_commit": "42bb920360ece109f8959f82b72b53eae06855a9",
+    "release_url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0",
+    "doi": "10.5281/zenodo.25058093",
+    "doi_status": "OFFICIALLY_RESERVED_NOT_REGISTERED",
+    "zenodo_published": false,
+    "zenodo_last_observed_files": 0
+  },
+  "formal_sources_and_existing_receipts": [
+    {
+      "module": "GraphOddClique",
+      "source": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GraphOddClique.lean",
+      "source_relative_to_formal_root": "lean/GraphOddClique.lean",
+      "source_sha256": "ea7c79c1da9c0c41051f26f991b8716ab9a34213a55b2b01ddb3bcb278307e62",
+      "existing_receipt": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/logs/GraphOddClique-strict-direct-receipt.json",
+      "existing_receipt_sha256": "6f71c9e142a07ec2e9ec17107fee4fd5bf79e348a8ada066f54881b106e11100",
+      "existing_receipt_status": "PASS",
+      "existing_receipt_exit_code": 0,
+      "source_hash_matches_existing_receipt": true
+    },
+    {
+      "module": "GraphEvenClique",
+      "source": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GraphEvenClique.lean",
+      "source_relative_to_formal_root": "lean/GraphEvenClique.lean",
+      "source_sha256": "588d2453a38d6d8a06a64f6fffde0dcae5fc11a61ab2623e1cdb8606d8d614e2",
+      "existing_receipt": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/logs/GraphEvenClique-strict-direct-receipt.json",
+      "existing_receipt_sha256": "5e6bf05a4ce5525120447a9b51a897ac73b11228cf03c22bff5b671dd8c464b2",
+      "existing_receipt_status": "PASS",
+      "existing_receipt_exit_code": 0,
+      "source_hash_matches_existing_receipt": true
+    },
+    {
+      "module": "GeneralMassContact",
+      "source": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GeneralMassContact.lean",
+      "source_relative_to_formal_root": "lean/GeneralMassContact.lean",
+      "source_sha256": "23020433fc7feba5afd12ff55f26396aea43bae48fa4d29b402a11e773c1b7e0",
+      "existing_receipt": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/logs/GeneralMassContact-strict-direct-receipt.json",
+      "existing_receipt_sha256": "d573a534a49be001ae228ddd42ffd79f9d1b50260cce9877168a8a901a750afc",
+      "existing_receipt_status": "PASS",
+      "existing_receipt_exit_code": 0,
+      "source_hash_matches_existing_receipt": true
+    },
+    {
+      "module": "GeneralMassTranscendence",
+      "source": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GeneralMassTranscendence.lean",
+      "source_relative_to_formal_root": "lean/GeneralMassTranscendence.lean",
+      "source_sha256": "c6813c26ed7771aab73d98e57dfa010543f471244450f30d2b4e17cbaa5ef14a",
+      "existing_receipt": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/logs/GeneralMassTranscendence-strict-direct-receipt.json",
+      "existing_receipt_sha256": "8bfef7cd1e067148fea4b81a48e50b48c58b6726d0a3a4784306e59d27e16dee",
+      "existing_receipt_status": "PASS",
+      "existing_receipt_exit_code": 0,
+      "source_hash_matches_existing_receipt": true
+    },
+    {
+      "module": "GraphCliqueArithmetic",
+      "source": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GraphCliqueArithmetic.lean",
+      "source_relative_to_formal_root": "lean/GraphCliqueArithmetic.lean",
+      "source_sha256": "ac58456e82a5af114479628449304545fb004005ca87d6e2ad24674df4499de7",
+      "existing_receipt": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/logs/GraphCliqueArithmetic-strict-direct-receipt.json",
+      "existing_receipt_sha256": "b43e29d2df676fce17a2ef174e7f3c2c8ac82ac909c49f5b03c92310d3c8cce1",
+      "existing_receipt_status": "PASS",
+      "existing_receipt_exit_code": 0,
+      "source_hash_matches_existing_receipt": true
+    },
+    {
+      "module": "GraphCliqueBlocks",
+      "source": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/GraphCliqueBlocks.lean",
+      "source_relative_to_formal_root": "lean/GraphCliqueBlocks.lean",
+      "source_sha256": "17d9de0fd298a9192a3e17973a58779f947c4ecf35e3b281f95e2bc6f4046d58",
+      "existing_receipt": "/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/logs/GraphCliqueBlocks-strict-direct-receipt.json",
+      "existing_receipt_sha256": "445e1fc806de7206af180a34b9205ed7c933c77ed6def07f4fe305c4c823ecaf",
+      "existing_receipt_status": "PASS",
+      "existing_receipt_exit_code": 0,
+      "source_hash_matches_existing_receipt": true
+    }
+  ],
+  "independent_scope_review": {
+    "method": "Read source theorem statements and connecting proofs; compare source SHA-256 to existing strict Lean receipts. No kernel execution in this review.",
+    "finding": "Corollaries 5.4 and 5.5 have graph-level conclusions with the stated manuscript hypotheses. Paper IV supplies general stationary-contact existence and theta transcendence for every s >= 3; it does not rely solely on the r=3,4 formal cases in Poisson v1.0.",
+    "positive_contact_uniqueness_required_for_these_corollaries": false,
+    "statement_map": [
+      {
+        "paper_statement": "Corollary 5.4: odd orders",
+        "lean": "UnifiedPSD.GraphOddClique.kappa_odd",
+        "module": "GraphOddClique",
+        "hypotheses": "s >= 2; power exponent r >= 0; standard finite complete graph",
+        "source_line": 174
+      },
+      {
+        "paper_statement": "Corollary 5.4: even orders",
+        "lean": "UnifiedPSD.GraphEvenClique.kappa_even",
+        "module": "GraphEvenClique",
+        "hypotheses": "s >= 2; power exponent r >= 0; theta is chosen from the proved general mass optimum",
+        "source_line": 91
+      },
+      {
+        "paper_statement": "Corollary 5.4: general transcendence input",
+        "lean": "UnifiedPSD.GeneralMassContact.theta_transcendental",
+        "module": "GeneralMassContact",
+        "hypotheses": "s >= 3; positive stationary contact is constructed in exists_stationary_contact",
+        "source_line": 179
+      },
+      {
+        "paper_statement": "Corollary 5.4: arithmetic classification",
+        "lean": "UnifiedPSD.GraphCliqueArithmetic.kappa_transcendental_iff",
+        "module": "GraphCliqueArithmetic",
+        "hypotheses": "n >= 2; power exponent r >= 0; transcendence iff n >= 6 and n even",
+        "source_line": 43
+      },
+      {
+        "paper_statement": "Corollary 5.5: largest clique block",
+        "lean": "UnifiedPSD.GraphCliqueBlocks.kappa_eq_largest_clique",
+        "module": "GraphCliqueBlocks",
+        "hypotheses": "finite simple graph with an edge; all canonical blocks are cliques; exponent r >= 2",
+        "source_line": 27
+      },
+      {
+        "paper_statement": "Corollary 5.5: arithmetic classification",
+        "lean": "UnifiedPSD.GraphCliqueArithmetic.clique_blocks_transcendental_iff",
+        "module": "GraphCliqueArithmetic",
+        "hypotheses": "same finite graph and block hypotheses; exponent r >= 2",
+        "source_line": 78
+      }
+    ]
+  },
+  "release_header_recommendation": {
+    "english_date_line": "Preprint 1.0.1 · December 12, 2026",
+    "spanish_date_line": "Preprint 1.0.1 · 12 de diciembre de 2026",
+    "doi_line": "Omit a published DOI or conceptual DOI claim until a public registration is verified. Keep reserved identifiers in internal release metadata.",
+    "companion_url": "Use the immutable public commit URL supplied by the freeze integration; no relative file URL.",
+    "activation_note": "The existing Paper IV DOI identifies an unpublished reserved deposit. Do not infer a version DOI or concept DOI by changing or decrementing the record number."
+  }
+}

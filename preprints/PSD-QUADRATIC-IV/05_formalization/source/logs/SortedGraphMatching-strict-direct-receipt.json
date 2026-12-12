@@ -1,0 +1,17 @@
+{
+  "module": "SortedGraphMatching",
+  "status": "PASS",
+  "source_sha256": "75ff32413f8f9ce2d4e68f8ff08d7eb52e858941380436cf11c90608f842111f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOptionalMatching": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b",
+    "TriangleFreeFastMessages": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027",
+    "TriangleMatchingStateSelection": "69a4420973a7f5b6dc44323fd962639d39a298c612f8fac89ad4158a23f5c79d",
+    "GraphComputedFastDP": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.9,
+  "log": "logs/SortedGraphMatching-strict-direct.log",
+  "olean_sha256": "f6e2c50a90aba0be01095670ff1c9b602095c7f65c1f45cfe950cd78be5d5453"
+}

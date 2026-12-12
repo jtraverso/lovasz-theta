@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryReplace.Internal",
+  "status": "PASS",
+  "source_sha256": "39a1aad92ca77f0a5200e25ea6b00898f57dff2ef361e01c4df57f9d69b0ee4c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryReplace.Defs": "a5e0279d840b25bd7eca42dd9a242bcd37979c0d5a1c45a85d9b6ccc351674da",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryCleanup": "95ffb45b4d37cd95a897b0956d82e2f1a7d55e6ba3c2f6c35b7c9d2eb6cf695e",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryEncode": "cca1621073bf3a90ce2653e8ecc383658b1a485f810c115645fcbc6c5b09f8be"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.851,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryReplace-Internal-strict-direct.log",
+  "olean_sha256": "3d8e11b4275f9f1f1a2bbf77c30c4d269c735de34e4409bba0b3cdc60ff93228"
+}

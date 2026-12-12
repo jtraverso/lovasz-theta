@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.ObjectivePenalty",
+  "status": "PASS",
+  "source_sha256": "8a008e573b197f17d0fe7763b2641dc8dc076d62af58551922f536ed150631db",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.Violation": "b21160d47081398aa956c663d361c2230714a3d67fa268702b78632e24231c9c",
+    "OAI.Combinatorics.PerfectMatching.DyadicEnvelope": "fbf67961bd685e7b3c3c90057bc82550e020b225e559c3753d1ac7dbf6658cec"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.18,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-ObjectivePenalty-strict-direct.log",
+  "olean_sha256": "909332a943b54d7270ab8e2da460169ccf3db7e82bd0af20ccfd10d029d05784"
+}

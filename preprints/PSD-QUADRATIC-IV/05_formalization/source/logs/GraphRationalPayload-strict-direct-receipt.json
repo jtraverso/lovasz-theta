@@ -1,0 +1,15 @@
+{
+  "module": "GraphRationalPayload",
+  "status": "PASS",
+  "source_sha256": "1735b25b926c16944f274f74a6993737c8fa83cb7b875f2a33f1a0a7d6604fe2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphAllocation": "d9b6518cef8ef072329aa9e81ea9e4ad9ac33c4bad82bfa198af09a70c4f2924",
+    "GraphRationality": "1fcacc1f0ac1aa8634af3e35426ab91d49bad921f12bb7a7f869d9720d0c6b26"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.333,
+  "log": "logs/GraphRationalPayload-strict-direct.log",
+  "olean_sha256": "0a23abb6985a2eb297697ef70dd621ada993b3fd6a65aaef5f1b89899659bee8"
+}

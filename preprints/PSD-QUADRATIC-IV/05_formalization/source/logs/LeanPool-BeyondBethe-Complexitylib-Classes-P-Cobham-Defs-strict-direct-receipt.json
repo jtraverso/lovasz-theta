@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Defs",
+  "status": "PASS",
+  "source_sha256": "f3c67a7633dc861c32e45fe1b96780b8ae77350e88ed4aece5982e5c1db30be8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 0.506,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Cobham-Defs-strict-direct.log",
+  "olean_sha256": "f34346492e0994592d725e7824b940bff6a839c31daf5316560aeb99b7bfc911"
+}

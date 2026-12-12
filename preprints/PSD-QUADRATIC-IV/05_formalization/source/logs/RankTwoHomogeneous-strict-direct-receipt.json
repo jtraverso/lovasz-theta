@@ -1,0 +1,14 @@
+{
+  "module": "RankTwoHomogeneous",
+  "status": "PASS",
+  "source_sha256": "f56db570b594ffe8b1109260a35fa933ed15784ff9589d73e5efae68816a63dc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.596,
+  "log": "logs/RankTwoHomogeneous-strict-direct.log",
+  "olean_sha256": "2d81ebf0a77e92102115ec612a32a0b74ce222707a50691717593638a1d3d9fa"
+}

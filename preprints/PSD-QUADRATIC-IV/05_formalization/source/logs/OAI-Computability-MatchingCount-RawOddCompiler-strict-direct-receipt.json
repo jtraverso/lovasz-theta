@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.RawOddCompiler",
+  "status": "PASS",
+  "source_sha256": "d4e3372ff56c001ca2f9ae0df1332b49c5b57124af8319ceb7dc27d55a11d592",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RawOddBounds": "329569830e2101f4d0cc87ef264ebc6e490fc573c61cee87a7259da969c2df51"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.992,
+  "log": "logs/OAI-Computability-MatchingCount-RawOddCompiler-strict-direct.log",
+  "olean_sha256": "f72ce41f3a52b92ddd72f625b5c16df48a74343fabab3fed9b5d550c8188dc70"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "path": "LeanPool/BeyondBethe/LICENSE",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "LeanPool/BeyondBethe/NOTICE",
+    "available": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "path": "LICENSE",
+    "available": true,
+    "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+    "copy": "lean/LeanPool/BeyondBethe/UPSTREAM-LICENSE"
+  },
+  {
+    "path": "NOTICE",
+    "available": true,
+    "sha256": "4ec937206e86c09a2a03b603ee3f65d2002346eda739a83bd38a36e323fbe570",
+    "copy": "lean/LeanPool/BeyondBethe/UPSTREAM-NOTICE"
+  },
+  {
+    "path": "LeanPool/BeyondBethe/formalization.yaml",
+    "available": true,
+    "sha256": "cff56866db095a6c164458717284be681295b6f7f378214c7a2239f3b2fc791b",
+    "copy": "lean/LeanPool/BeyondBethe/UPSTREAM-LeanPool-BeyondBethe-formalization.yaml"
+  }
+]

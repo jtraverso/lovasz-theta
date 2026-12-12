@@ -1,0 +1,15 @@
+{
+  "module": "OptionalMatchingAudit",
+  "status": "PASS",
+  "source_sha256": "27a9d33a28cf080e51cbc13a870a9c162de3d4bb1a012d14e60c2e5efdcf0066",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "RationalOptionalMatching": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 18.823,
+  "log": "logs/OptionalMatchingAudit-strict-direct.log",
+  "olean_sha256": "58295fa46c271404dac63d5e95c2caa175cc48dede5f4581682de72888248a82"
+}

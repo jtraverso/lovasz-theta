@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseBounds",
+  "status": "PASS",
+  "source_sha256": "428af59d59c90adb48670c666cd930fd0b5402b9638395efa2bb5cc949477b2c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseBoundsDefs": "b22db2b226c288b8839941600b499b1f80d1d82f1e6a2f3f0918efb6cd8b49bd",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Program.DenseBoundsProof": "e97a8650e645a144341174e2a2433e7187609205fd6ed7fc4123438018127360"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.597,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-Program-DenseBounds-strict-direct.log",
+  "olean_sha256": "f7a3e52b7546f5e37c6d49b802537ea93096bc74f2d6ad3c9ced7c7abb5a88bf"
+}

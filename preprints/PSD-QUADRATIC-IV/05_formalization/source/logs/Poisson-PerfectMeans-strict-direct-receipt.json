@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.PerfectMeans",
+  "status": "PASS",
+  "source_sha256": "3dde00be1296caac4e173abcf2e549b21d048319b2414d6018c7d775c13578d9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.SharpObstruction": "ef7e711a7b81323aee1bda64a78c231c5bb199ac470d72dd1d23b81b9b9a7642"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.536,
+  "log": "logs/Poisson-PerfectMeans-strict-direct.log",
+  "olean_sha256": "811429a00e04b4a7d248ee97c41d7401e0032ee8f86493e1c061432d8ab58fdd"
+}

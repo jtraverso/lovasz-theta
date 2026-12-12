@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.Odd",
+  "status": "PASS",
+  "source_sha256": "d5217d2e1d0d3c302e1a2b110089b40eee00238d0f62e5623c866bed0a80f627",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Rank": "41d2973831ce4d3eb330f355f8a9be420d1c0054dede5417bef9d7931537c6e0",
+    "Poisson.Transport": "c7ad6b2651c9ea4dfd0977fefca3f6893f8b58725dd578aa4bca10e3c2d8b2de"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.28,
+  "log": "logs/Poisson-Odd-strict-direct.log",
+  "olean_sha256": "899f0ff86e81f6d2d3ebed7e2fc751a7f78903c6cdb403850359c63878b3e49f"
+}

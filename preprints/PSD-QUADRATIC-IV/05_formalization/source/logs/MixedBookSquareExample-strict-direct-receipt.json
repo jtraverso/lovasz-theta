@@ -1,0 +1,18 @@
+{
+  "module": "MixedBookSquareExample",
+  "status": "PASS",
+  "source_sha256": "afed49eb61fdc4f16d235c863d5f97b82da4eefb96f102457fa7d7237c45af83",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MixedBookSquareStructure": "cfd038ad848c237ba1c3ab4a1b6282fa45a70630b400a095b7383ff1ba85aab9",
+    "GraphCommonBlockModels": "db00eaea5d3ac1a5523f53e2e8a75d8ec69c8a571141ccfdde493ae49ff20364",
+    "GraphBlockLocality": "f04f9a95db3c83ded5929c99ea68d3680f3e88f420a5a721954d19bfe72518b6",
+    "GraphBlockInduced": "7d609ada10192931f46c6e29639550b39f59962247e0e81fba540b136f4c63d0",
+    "C4StrictCurve": "593670eb26308afc87733f24f9671758a8615f7a08ebb13f7cd10ed0ee3ce55d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 169.936,
+  "log": "logs/MixedBookSquareExample-strict-direct.log",
+  "olean_sha256": "55baf4b6edb616b699a4a71fb00f4a0fceeaaaa529bdbc25c358925165069858"
+}

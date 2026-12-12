@@ -1,0 +1,14 @@
+{
+  "module": "C4Arithmetic",
+  "status": "PASS",
+  "source_sha256": "b150c20dc1c522cc1e7e433b7dbecac9a394e34f6b744b641e0a48290f27b04a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4PowerCertificate": "d71b9852f116c208a295e0d18018d9d76bbead7eb5022ca13b5ab72f3802a127"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.587,
+  "log": "logs/C4Arithmetic-strict-direct.log",
+  "olean_sha256": "b669514fc15ab0aa47c6df3b574e7d251c7ffda21a70a975f741bb8a8dcff68f"
+}

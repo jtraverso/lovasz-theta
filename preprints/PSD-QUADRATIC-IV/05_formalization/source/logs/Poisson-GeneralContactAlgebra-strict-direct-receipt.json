@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.GeneralContactAlgebra",
+  "status": "PASS",
+  "source_sha256": "7a52e26bd8cfd7132fb9c9adbe7e5a2ae83777f176dacdefba2048095fad2a0a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Analytic": "421ff515ef9116123df907cc8061c78c37c7b7489ed4f626de15206c10b7a058"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.265,
+  "log": "logs/Poisson-GeneralContactAlgebra-strict-direct.log",
+  "olean_sha256": "65e02d3909047d2a95f7c43344c999803df9f47640efa7c77046af49f087ec1e"
+}

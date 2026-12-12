@@ -1,0 +1,14 @@
+{
+  "module": "RationalComputedLawExamples",
+  "status": "PASS",
+  "source_sha256": "76d08ac80d19fa7e6dfaf56d857d936da4eee2d08a3b642913c83f69cd9f65d7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedPairLaws": "c65f623e571d0bed0bbffbc8fd4be73d001014f9ac70afa3dbbeb8b2d18a306e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.287,
+  "log": "logs/RationalComputedLawExamples-strict-direct.log",
+  "olean_sha256": "c90a358a9e30d675377b0155953f94ffe3765094103f025d081e5ba4de0ae764"
+}

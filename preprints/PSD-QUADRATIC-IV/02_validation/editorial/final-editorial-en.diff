@@ -1,0 +1,44 @@
+--- private-review/paper-iv-preprint-1.0.1-en.md
++++ publication/paper-iv-preprint-1.0.1-en.md
+@@ -4,8 +4,8 @@
+ Independent researcher, Santiago, Chile  
+ [jtraverso@gmail.com](mailto:jtraverso@gmail.com) · [ORCID: 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)  
+ **Paper IV of Positive semidefinite completion and graph optimization**  
+-Preprint 1.0.1 · December 12, 2026 · Private author review  
+-[Published Preprint 1.0 DOI: 10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Repository](https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV)
++Preprint 1.0.1 · December 12, 2026  
++DOI: [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Repository](https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV)
+ 
+ **2020 Mathematics Subject Classification.** Primary 05C50, 90C22; Secondary 05C70, 60C05, 68V20.
+ 
+@@ -741,7 +741,7 @@
+ 
+ If every book block has at most $k$ edges, then $C_B\le4ke_B$ also gives $T(G)\le m+4km$.
+ 
+-The rational book oracle bounds every denominator in $\mathcal K$ by $2^{64(L+1)}$. Choose
++The rational book oracle bounds every denominator in $\mathcal K$ by $2^{64(L+1)}$. This bound follows from the fixed rational formulas of the two-leaf oracle, as recorded by `UnifiedPSD.BookValueScale.value_bits`. Choose
+ 
+ $$
+ D=\prod_{q\in\mathcal K}\operatorname{den}(q).
+@@ -1559,9 +1559,9 @@
+ 
+ The optimizer computes rational squared coordinates together with a feasible assignment of vertices to blocks. Its correctness theorem supplies the real PSD realization. The book routine applies to selected induced subgraphs by masking the objective weights, including negative weights; the triangle-free routine is a concrete exact weighted-matching algorithm. A common-denominator argument controls every dynamic-programming message, and separate bounds handle numerators, modified weights, local matching computations, and the output coordinates. The final computational statement is a polynomial bound for a binary Turing machine with all routines instantiated.
+ 
+-For the block class of Corollary 5.3 at $r=2$, a separate effective construction computes rational local tables from a rational supported correlation matrix and produces a compact matching law. Its computability is verified; no polynomial bound for that extraction is asserted here.
+-
+-The [formal companion](companion-en.md) gives the complete declaration map, exact hypotheses, and reproduction commands. Its audit permits only `propext`, `Classical.choice`, and `Quot.sound`, and records source and compiled-object hashes. Conjecture 7.1 and the questions explicitly left open in Section 7 remain open.
++For the block class of Corollary 5.3 at $r=2$, a separate effective construction computes rational local tables from a rational supported correlation matrix and produces a compact matching law. The companion verifies computability of this extraction without bounding its running time.
++
++The [formal companion](https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md) gives the complete declaration map, exact hypotheses, and reproduction commands. Its audit permits only `propext`, `Classical.choice`, and `Quot.sound`, and records source and compiled-object hashes.
+ 
+ ## 7. Further questions
+ 
+@@ -2323,7 +2323,7 @@
+ 9. C. Ling, J. Nie, L. Qi, and Y. Ye. Biquadratic optimization over unit spheres and semidefinite programming relaxations. *SIAM Journal on Optimization* **20**(3) (2009), 1286–1310. [DOI: 10.1137/080729104](https://doi.org/10.1137/080729104). [Institutional manuscript](https://ira.lib.polyu.edu.hk/bitstream/10397/4766/1/Ling_Biquadratic_optimization_unit.pdf).
+ 10. K. Joag-Dev and F. Proschan. Negative association of random variables, with applications. *The Annals of Statistics* **11**(1) (1983), 286–295. [DOI: 10.1214/aos/1176346079](https://doi.org/10.1214/aos/1176346079).
+ 11. Y. Yang and Q. Yang. On solving biquadratic optimization via semidefinite relaxation. *Computational Optimization and Applications* **53**(3) (2012), 845–867. [DOI: 10.1007/s10589-012-9462-2](https://doi.org/10.1007/s10589-012-9462-2). [Author-uploaded manuscript](https://www.researchgate.net/publication/257549040_On_solving_biquadratic_optimization_via_semidefinite_relaxation).
+-12. J. P. Traverso Gianini. *Poisson bounds for marked matchings and the optimal retained mass*. Preprint 1.0, December 7, 2026. [Versioned manuscript](https://github.com/jtraverso/poisson-matchings/blob/v1.0/preprints/POISSON/01_manuscript/poisson-matchings-en.md).
++12. J. P. Traverso Gianini. *Poisson bounds for marked matchings and the optimal retained mass*. Preprint 1.0, December 7, 2026. DOI: [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502). [Published PDF](https://github.com/jtraverso/poisson-matchings/releases/download/v1.0/poisson-matchings-en.pdf). [Release](https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0).
+ 13. L. Lovász. On the Shannon capacity of a graph. *IEEE Transactions on Information Theory* **25**(1) (1979), 1–7. [Original article](https://people.orie.cornell.edu/miketodd/cornellonly/or637/lovshannon.pdf).
+ 14. L. Lovász, M. Saks, and A. Schrijver. Orthogonal representations and connectivity of graphs. *Linear Algebra and its Applications* **114–115** (1989), 439–454. [DOI: 10.1016/0024-3795(89)90475-8](https://doi.org/10.1016/0024-3795(89)90475-8). [Original article](https://ir.cwi.nl/pub/10069/10069D.pdf).
+ 15. U. Feige and J. Vondrák. Approximation algorithms for allocation problems: Improving the factor of $1-1/e$. *Proceedings of the 47th IEEE Symposium on Foundations of Computer Science (FOCS)*, 2006, 667–676. [Author manuscript](https://theory.stanford.edu/~jvondrak/data/alloc-focs.pdf).

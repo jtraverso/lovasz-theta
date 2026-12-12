@@ -1,0 +1,14 @@
+{
+  "module": "HouseSideBranch",
+  "status": "PASS",
+  "source_sha256": "d73c97c7de4775eb154c0eb5cbac589b36eb53ab164d4e68a1bc045e1ed6276f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseWeightedObjectives": "61ed18806c33b7184cec465421bcea0cce21f1f7543bdbf28c80428b8f0b1070"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.634,
+  "log": "logs/HouseSideBranch-strict-direct.log",
+  "olean_sha256": "b19d2239a1f2a0e27a15c00f2d7b950139dbc6d581fe1c86fad8fe149e98eb1c"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "BookPairImages",
+  "status": "PASS",
+  "source_sha256": "f37dff642125fadb140d8ef5a718c15cf4f761b7505e886b2a90dddaf51c2e60",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TrianglePlanarHull": "6d9342bcbe961570a7f98b3ca35ad911b2d217eea65112dfef61349183b337ff",
+    "BookRationalOracle": "b54f7fc7ca8d99bcf890d658083755936fdaa6a9415050368560efc3ca2c6856"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.23,
+  "log": "logs/BookPairImages-strict-direct.log",
+  "olean_sha256": "70e7eefe5ac840f24788845adb182ce384b14d3b20f4139c0207ea7eed349293"
+}

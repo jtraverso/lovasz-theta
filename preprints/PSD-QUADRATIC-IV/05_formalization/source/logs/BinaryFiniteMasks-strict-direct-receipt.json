@@ -1,0 +1,15 @@
+{
+  "module": "BinaryFiniteMasks",
+  "status": "PASS",
+  "source_sha256": "b6d1e5c334423cb5da2b2d5977e1fff78859daa100b9a341c8c2cb1cd27717f6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68",
+    "BinaryWordLists": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.712,
+  "log": "logs/BinaryFiniteMasks-strict-direct.log",
+  "olean_sha256": "168a04a1ec4063b3277e9c01182d8fda060fb4857a67e42b140e0eba63056aa3"
+}

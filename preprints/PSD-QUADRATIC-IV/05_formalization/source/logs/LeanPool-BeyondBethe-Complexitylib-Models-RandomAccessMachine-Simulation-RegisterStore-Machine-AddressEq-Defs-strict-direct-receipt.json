@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.AddressEq.Defs",
+  "status": "PASS",
+  "source_sha256": "f96feb9c0b9bd472c84c8da65464d6f67217b07f43d4297f9cb2d68e20690435",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryEq.Defs": "cc968463fc0a877f817e49dbebf54efc010533e0a58f65b909acbc2219855f57",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines": "6aacdba46145ec08cf74e3b29cbcf430f9b2c56a6399dc5be35603391f19bb93"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.499,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-AddressEq-Defs-strict-direct.log",
+  "olean_sha256": "e8f02f212701598bb9022935137d2d411f241d4936b34cae9b8115e8c8668389"
+}

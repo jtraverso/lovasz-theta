@@ -1,0 +1,17 @@
+{
+  "module": "BinaryGraphOptimizer",
+  "status": "PASS",
+  "source_sha256": "565a3635030b72931b5fc1e3d2d93862d7f813809a770f2bf47c6a6cff01e4ce",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGlobalAllocation": "9f09b80e72d6076392664da1c552cc25c845e061c790fb4cfd8b4d014ffd83f0",
+    "BinaryLocalSemantics": "e2e5e2b40636aea449666298b7f4b5848a28fa3a08204333b3620143e98d9148",
+    "BinaryTriangleOracle": "2cebd729526c4e1e95753077eeb3a2cd882d7cb711ed7da6bbac2f9b9a728f67",
+    "BinaryGraphClassRecognition": "a86f326fb7969b2705cf2e84a3b6ca161ded27afa60ee4785d8a3416c0740e9a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 132.976,
+  "log": "logs/BinaryGraphOptimizer-strict-direct.log",
+  "olean_sha256": "6a7be94648266a4b811f93a23e76542e31ee3db77dee9e6217df22958a4ff1f8"
+}

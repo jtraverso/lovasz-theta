@@ -1,0 +1,16 @@
+{
+  "module": "GraphRationalOptimizer",
+  "status": "PASS",
+  "source_sha256": "c1805c06eb111f61242b344bca864edf25a9c6d563926d87f3a88d9f2c994d7d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphRationalityEmbedding": "d4f925286a4a7fda3b4ec7628bf5c72210351ac5fdab25046603d1027f447d8b",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d",
+    "BookRationalOracle": "b54f7fc7ca8d99bcf890d658083755936fdaa6a9415050368560efc3ca2c6856"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.747,
+  "log": "logs/GraphRationalOptimizer-strict-direct.log",
+  "olean_sha256": "a962cc72b4487cdea9cb147aa63e783765eedb950c21d1058d9e059ba9f5a08a"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "ComputableBookHubs",
+  "status": "PASS",
+  "source_sha256": "5de6e622e538afbcf9e216a9d676f3f72f6905276de507abc9c2416d870b9d9b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphLocalRecognition": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.391,
+  "log": "logs/ComputableBookHubs-strict-direct.log",
+  "olean_sha256": "2957788196341f23803da0113caeac5a19ba50614ded773208b15d1cbfd27de1"
+}

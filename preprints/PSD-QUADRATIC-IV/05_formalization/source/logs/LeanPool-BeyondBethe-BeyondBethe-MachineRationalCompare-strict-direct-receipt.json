@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineRationalCompare",
+  "status": "PASS",
+  "source_sha256": "a694ee4f3386ea1e970689625190c5370a24880c227b5c4cfe1655fdff816031",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerCompare": "70e1b2fd635ba12f839f227dbb0df1e5f7000656585d79f6a633d8c4311f1e46",
+    "LeanPool.BeyondBethe.BeyondBethe.MachineRationalArithmetic": "0d086d444397c2cda700f04bee4c9d95ac69a8e371e8a76c90f7d8fc0308e157"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.175,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineRationalCompare-strict-direct.log",
+  "olean_sha256": "baae967deed66f1517f10cea21808b7b4402c9aad38ae47071222362d19e569b"
+}

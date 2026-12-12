@@ -1,0 +1,14 @@
+{
+  "module": "BookPairInputMachine",
+  "status": "PASS",
+  "source_sha256": "4750a09bfbda0d9232140976348bf5f80f96430a7cb77ee9d75944b0d74b9aeb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairGraphMachine": "6532130f26550b2b583901278cacf0b7953aeaf94499b0b0ace8bf9f3a42c7fc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 26.085,
+  "log": "logs/BookPairInputMachine-strict-direct.log",
+  "olean_sha256": "d7bddab2fddcb9f65097d37cf331cbb76379ff321d4e552b6a52d052e69ee88a"
+}

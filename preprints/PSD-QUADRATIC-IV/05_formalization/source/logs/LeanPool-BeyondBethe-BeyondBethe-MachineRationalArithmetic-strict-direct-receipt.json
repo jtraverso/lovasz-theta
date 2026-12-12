@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineRationalArithmetic",
+  "status": "PASS",
+  "source_sha256": "44a42607fb6ce7abb3b92b7ca451f396b87810255de23c6a0611e5d34cdec231",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerArithmetic": "2694b3f7079c0dd76ef84c64ac458f83180f37f0edbda5e5c408127fa799b5ab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.219,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineRationalArithmetic-strict-direct.log",
+  "olean_sha256": "0d086d444397c2cda700f04bee4c9d95ac69a8e371e8a76c90f7d8fc0308e157"
+}

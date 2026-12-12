@@ -1,0 +1,15 @@
+{
+  "module": "MaterializedOddMincut",
+  "status": "PASS",
+  "source_sha256": "cc0cd67b022f6d6d6eab7cb9ded9ff80cf7166cdbbccb2c2d036f232fda26642",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedScalingFlow": "573c7c8c813af6662014929c673925b45996ec9da0d05c7fad64724b39e5894b",
+    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 19.432,
+  "log": "logs/MaterializedOddMincut-strict-direct.log",
+  "olean_sha256": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a"
+}

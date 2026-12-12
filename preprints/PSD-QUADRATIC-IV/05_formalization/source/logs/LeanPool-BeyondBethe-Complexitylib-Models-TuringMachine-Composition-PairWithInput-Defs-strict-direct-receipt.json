@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.PairWithInput.Defs",
+  "status": "PASS",
+  "source_sha256": "d6854f7260fa9c3cf8afac4feee142ce02b7197b7eb8f27d9be898197ce0822c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition.Defs": "12c8e8a2e6b3923098d66a04c6de65dea0e8a8bd68bf059e1f45405fbb540937",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit.Defs": "ed0b05eafbf386e23b4791d9ba955d2c75ddea40f7a1317af9a1bda78896b4cc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.529,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Composition-PairWithInput-Defs-strict-direct.log",
+  "olean_sha256": "00d7b4689c5f349d1a36a947b62d0868f44a5655b9b272cbae25b5d7fe7ac10f"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "C4StrictCurve",
+  "status": "PASS",
+  "source_sha256": "1814e574266051b4e674b96c6b76779d76bec289010d50f6fb090279a6fab944",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4PoweredCurve": "1fb0064e8dc653690368e71bb1a593a5b0863f6253771caa4035282e3c080741",
+    "GraphFullThreshold": "786cabc6ab50189b0d5ef363020f879bad903a10903514ea5ad49fdef9c1a6bf"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.072,
+  "log": "logs/C4StrictCurve-strict-direct.log",
+  "olean_sha256": "593670eb26308afc87733f24f9671758a8615f7a08ebb13f7cd10ed0ee3ce55d"
+}

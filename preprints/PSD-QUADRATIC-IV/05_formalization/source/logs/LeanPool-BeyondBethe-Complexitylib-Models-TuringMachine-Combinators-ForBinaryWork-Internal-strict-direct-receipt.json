@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork.Internal",
+  "status": "PASS",
+  "source_sha256": "0687a9000401654bc62e9839848c72631273c4cb29749863e947878c2f1514e1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForBinaryWork.Defs": "60be7665d70adc1dc8ecfcd5984468c4cf5ae031938249d38a40d95235b5ea11",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Generic": "a94d79f5698e07d6890d4fc217b52b4607a0d2772a485df45887b98bd1668836",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Internal": "21157ecaa2c1e2b9d292b4c19b59b20b76aac4f4d829ef19feb9098df6714eb1",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.SpaceTime.Internal.Reachability": "b127973fd50941d2e9b548c710848e4c147b40c121850de28da1c760afc5e8cf"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.024,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Combinators-ForBinaryWork-Internal-strict-direct.log",
+  "olean_sha256": "aacb2ad8e2621a123c64ade3f134bf589b6afba8bf0e30c6a03dee1b42ca3116"
+}

@@ -1,0 +1,24 @@
+{
+  "module": "ReleaseAudit",
+  "status": "PASS",
+  "source_sha256": "04a57229c57b12baed99165eb1eafc84d5d2b22b80a163ff5ad3d0d58fc81e63",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD": "cf379c35a259aa2b3345ae56d59f73b72fb8a49bc76fb0cb791af6256df7e925",
+    "GemPolynomial": "7606157d1f2caea925d7f90d3ca22ade9251e2a65ade8bf0633ca5ec85661b8f",
+    "GemPositiveRoot": "68ee648dae2b1e9d059111331116adc14ae347ff5871adb27fff811480109b2a",
+    "HouseScalar": "819f3d65b7518609e75f2f7f7f0cc161de4dda1f2db5dcfaafce3c8fd99b08b1",
+    "HouseCertificate": "edc37c720f176ad1a10f3fe58e6ea63360a3d8b667782e800cd51a324027e5ce",
+    "RetentionCertificates": "072ed871e074f96bf133357e20f098208a3c093b43a3424b549918456d7f4498",
+    "AllocationPrinciple": "d715d24eb9997c0fe9c1a0c5d69b8ee8192bac31edcdb8ecbc6d64c8fc9c54b8",
+    "GraphAllocation": "d9b6518cef8ef072329aa9e81ea9e4ad9ac33c4bad82bfa198af09a70c4f2924",
+    "HouseWeightedSos": "dc755723ea62c2b408713a5406fd02dc263f10cf93e8bf8f2bc17cd48114f52b",
+    "C5FourEdge": "470af17b803adaffcf0843050608a257e3ae28e9d78062e34bc878c44d0d2b8e",
+    "C5FullSupport": "ded3139fd51a29089061f3978feae3b791d0ec2ec81b2d2a2fea38bdfda4d874"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.487,
+  "log": "logs/ReleaseAudit-strict-direct.log",
+  "olean_sha256": "a2619b273d5a99de578a9a82df832d2dfc84b3cc2efebcd7ae90577f77722775"
+}

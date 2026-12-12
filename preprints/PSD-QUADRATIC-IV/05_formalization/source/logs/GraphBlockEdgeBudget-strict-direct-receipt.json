@@ -1,0 +1,15 @@
+{
+  "module": "GraphBlockEdgeBudget",
+  "status": "PASS",
+  "source_sha256": "1602c629ff612ca88b69f282076c9afe9ceb75df72b219f3ecb8ae4ca2b56aca",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphBlockEdgePartition": "d38cb99cc7462685360d064f43de2eaffefd8feed96a2303a7cd68a886c2a4bb",
+    "BookStructure": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.864,
+  "log": "logs/GraphBlockEdgeBudget-strict-direct.log",
+  "olean_sha256": "4e92c37390a8411eab152e732efec441ef4d3447feda45e93229f61cd982d33f"
+}

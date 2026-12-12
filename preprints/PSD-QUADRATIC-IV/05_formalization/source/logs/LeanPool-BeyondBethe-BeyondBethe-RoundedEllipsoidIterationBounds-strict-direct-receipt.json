@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoidIterationBounds",
+  "status": "PASS",
+  "source_sha256": "8395f909febd7e9a6a24ef6ccb43b689be6fe688e06973c3d9569013927b1116",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.RoundedEllipsoidBitBounds": "5f145c8c4c7109a27dd5ff1f73b2b2dccf87ed11c6eda2fd89952e4980fa1c6c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.748,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-RoundedEllipsoidIterationBounds-strict-direct.log",
+  "olean_sha256": "ec42de503d0f23d415b7fc2f30c5c09d54e1a80526901afea922a8a3d09e4d33"
+}

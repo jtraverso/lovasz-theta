@@ -1,0 +1,12 @@
+{
+  "module": "WeightedPerfectNumerics",
+  "status": "PASS",
+  "source_sha256": "3c9ec6c0b0fce53515a054f75167896ec0fcdfab756898a9be7a1a644252e0f7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.945,
+  "log": "logs/WeightedPerfectNumerics-strict-direct.log",
+  "olean_sha256": "9132aea22c1eea401fdc516f721539c54397c0fe37bf4337bc37c3b68c080576"
+}

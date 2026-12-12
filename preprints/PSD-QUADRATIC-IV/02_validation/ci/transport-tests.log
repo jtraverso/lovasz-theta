@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "artifacts": [
+    {
+      "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+      "bytes": 1504,
+      "sha256": "2b36418152fe755665ff60fd29645e8df5c6d0fcf1dbd16cc432028bfc231395",
+      "status": "MATERIALIZED"
+    },
+    {
+      "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+      "bytes": 154,
+      "sha256": "c4206e68cf33ded24e65ef64210b5b749a16bb6f1038d96c7b0641671858eb51",
+      "status": "MATERIALIZED"
+    }
+  ]
+}
+Verified all 6 ZIP members and staged 8 release files.
+{
+  "status": "PASS_BOUNDED_TRANSPORT_VALIDATION",
+  "passed_checks": 21
+}

@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.InflationPos",
+  "status": "PASS",
+  "source_sha256": "026cf876cf5023cea54a633428f4d1fb768c5f32dea108394f6758d4ebb3de0b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector": "980e1bdf05806e57a26296a4ef0be130405ea9db9c884e52ee921b5e5f9af932"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.761,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-InflationPos-strict-direct.log",
+  "olean_sha256": "ad670eb9ff6b352be9a69fbe62287b7b62eb6bdc77798abc81fc359bff3f5f95"
+}

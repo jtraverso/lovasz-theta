@@ -1,0 +1,12 @@
+'UnifiedPSD.GemPolynomial.gem_polynomial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPolynomial.gemQ_gemH_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPolynomial.gemScaledQ_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPolynomial.gemQ_rat_four_mul_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPolynomial.gemQ_root_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPolynomial.gemH_irrational_of_stationary_and_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.GemPolynomial.gemH_irrational_of_nonneg_stationary_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.GemPolynomial.gem_scalar_endpoint_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]

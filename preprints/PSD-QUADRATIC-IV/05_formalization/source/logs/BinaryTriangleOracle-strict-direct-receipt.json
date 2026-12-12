@@ -1,0 +1,15 @@
+{
+  "module": "BinaryTriangleOracle",
+  "status": "PASS",
+  "source_sha256": "6acda150ee29fe5fac546fc0e1d6fa2e63d99fe6a0464cc8c91147ab5c2f7d66",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryTriangleInput": "cc37d750c0f3c4091de79103ae8216d7a23dcdd4d0d400228e0d13f5e07cd5e8",
+    "BinaryAllocationSquares": "82ec92741c144d06361d95e4ff332525b54fb24bdf9396699827ff75b023e52c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 172.228,
+  "log": "logs/BinaryTriangleOracle-strict-direct.log",
+  "olean_sha256": "2cebd729526c4e1e95753077eeb3a2cd882d7cb711ed7da6bbac2f9b9a728f67"
+}

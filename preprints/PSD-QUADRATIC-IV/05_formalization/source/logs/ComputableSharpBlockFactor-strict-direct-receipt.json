@@ -1,0 +1,15 @@
+{
+  "module": "ComputableSharpBlockFactor",
+  "status": "PASS",
+  "source_sha256": "55d9d3d60e15a4572efbb93f57385b48c8e1a4607b6b88cf2f5d8b2039a3753f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphCommonBlockModels": "db00eaea5d3ac1a5523f53e2e8a75d8ec69c8a571141ccfdde493ae49ff20364",
+    "GraphLocalRecognition": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 101.409,
+  "log": "logs/ComputableSharpBlockFactor-strict-direct.log",
+  "olean_sha256": "ef7613fa615b2f010150eed4ad44028567cf77e776bc9b28bda63bfea911e4da"
+}

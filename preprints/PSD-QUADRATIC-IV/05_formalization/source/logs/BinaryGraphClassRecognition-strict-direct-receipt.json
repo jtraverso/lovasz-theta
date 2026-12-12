@@ -1,0 +1,16 @@
+{
+  "module": "BinaryGraphClassRecognition",
+  "status": "PASS",
+  "source_sha256": "a891fa0551d25017e709a76baf10a7fdb9e31a5efbc3f87c2ba25cecbd030563",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryBlockEnumeration": "f4405997016ee9b88ecc92e84ceade54cd030e767f6a4530fb392debeabe5c91",
+    "BinaryGraphRecognition": "0fac362ecc0b0636f047a4ae54b1d652844fd1ff2bfe165130f674f2884bc42f",
+    "GraphClassAlgorithm": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 84.987,
+  "log": "logs/BinaryGraphClassRecognition-strict-direct.log",
+  "olean_sha256": "a86f326fb7969b2705cf2e84a3b6ca161ded27afa60ee4785d8a3416c0740e9a"
+}

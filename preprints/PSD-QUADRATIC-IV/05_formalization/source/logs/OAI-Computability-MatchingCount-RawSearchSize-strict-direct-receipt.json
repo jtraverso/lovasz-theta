@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.RawSearchSize",
+  "status": "PASS",
+  "source_sha256": "2f69ac47eb74cf0b3f38306a2c6bdb0d324ae435adc12f42ef348f3a0a6c3614",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RawSearch": "15601255ee53f4151d3eb69d0cf19a0208e34e90158ba7fba437ac95b1f5ad24"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.746,
+  "log": "logs/OAI-Computability-MatchingCount-RawSearchSize-strict-direct.log",
+  "olean_sha256": "7537be49746a21049b639c867581002afce71c809e796abe1fe11cf6b7489752"
+}

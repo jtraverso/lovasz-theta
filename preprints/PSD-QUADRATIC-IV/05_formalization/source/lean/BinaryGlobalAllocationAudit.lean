@@ -1,0 +1,20 @@
+import PaperIVEndpointAuditTools
+import BinaryGlobalAllocation
+import BinaryGraphClassRecognition
+
+/-! Supplemental audit for graph preprocessing, complete allocation and
+rational-output assembly. Local numerical machines are instantiated in
+the final graph optimizer; the generic interfaces keep their contracts.
+-/
+
+audit_endpoint UnifiedPSD.BinaryGraphClassRecognition.run_computes
+audit_endpoint UnifiedPSD.BinaryGraphClassRecognition.run_input
+audit_endpoint UnifiedPSD.BinaryGraphClassRecognition.run_correct
+audit_endpoint UnifiedPSD.MaterializedAllocationTable.output_keys_nodup
+audit_endpoint UnifiedPSD.MaterializedAllocationPayload.squares_correct
+audit_endpoint UnifiedPSD.BinaryAllocationSquares.run_computes
+audit_endpoint UnifiedPSD.BinaryAllocationSquares.run_input
+audit_endpoint UnifiedPSD.BinaryGlobalAllocation.prepared_input
+audit_endpoint UnifiedPSD.BinaryGlobalAllocation.input_weight_bits
+audit_endpoint UnifiedPSD.BinaryGlobalAllocation.run_computes
+audit_endpoint UnifiedPSD.BinaryGlobalAllocation.run_correct

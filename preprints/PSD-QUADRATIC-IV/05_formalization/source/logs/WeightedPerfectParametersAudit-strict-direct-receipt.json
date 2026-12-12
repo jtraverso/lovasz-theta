@@ -1,0 +1,15 @@
+{
+  "module": "WeightedPerfectParametersAudit",
+  "status": "PASS",
+  "source_sha256": "2152b28691e97c8376aa1af87dd5ddc62cc8314ef5e96b8bb9cfdd958feacc6e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "WeightedPerfectParameters": "aa5c19790cc8b0ea9da85ba246e65588f6fe6c70226d60c8ce7f5930f5b0d698",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.048,
+  "log": "logs/WeightedPerfectParametersAudit-strict-direct.log",
+  "olean_sha256": "8bed7c459d664c066e9655935cd1ce25e39fbc1060cd25e3af84c4c9a4cc8439"
+}

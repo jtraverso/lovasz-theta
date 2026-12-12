@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.Polytope",
+  "status": "PASS",
+  "source_sha256": "e1c1e2cdd00e739fad23049751b06e5c82b07b83a4978cbf761f3006181f7906",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.Contraction": "146ae61695d63f9afa6575aa938daab05f4935c8da12ccfa79c7f14d4341e427",
+    "OAI.Combinatorics.PerfectMatching.Polyhedron": "d4aaaee9d24c1cb4aa3ac6e61f3c06223ccb9b7e7ad67a7a6392fd0a5d6853f3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.036,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-Polytope-strict-direct.log",
+  "olean_sha256": "bed386acfcedea3cc94948040697cff58e749ade39e69ad4f671d148f485c71d"
+}

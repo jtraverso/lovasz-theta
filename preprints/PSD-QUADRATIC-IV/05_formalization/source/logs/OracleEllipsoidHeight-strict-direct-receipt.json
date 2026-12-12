@@ -1,0 +1,15 @@
+{
+  "module": "OracleEllipsoidHeight",
+  "status": "PASS",
+  "source_sha256": "ba4e4aba7f22e241ba3b81f52d9c5d5fda3131ebeddb8d24ec9f0201ec031fd8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OracleEllipsoid": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.VectorHeight": "1b1a5ca5b969e1e926bf2e159f0434c9e59b83a364efb71ee8bb689db01fc03f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 20.686,
+  "log": "logs/OracleEllipsoidHeight-strict-direct.log",
+  "olean_sha256": "fc5b46a42a9f02902d4ba55c579e2fb0bedbab740a1b4699c46e91c637cee946"
+}

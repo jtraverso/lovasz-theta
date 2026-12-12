@@ -1,0 +1,14 @@
+{
+  "module": "TriangleRealSupport",
+  "status": "PASS",
+  "source_sha256": "f6cb8af926b296e2c8a59e2e75d3cd12a934f92d645314ccd5e93195e53f00c0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairImages": "70e7eefe5ac840f24788845adb182ce384b14d3b20f4139c0207ea7eed349293"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.816,
+  "log": "logs/TriangleRealSupport-strict-direct.log",
+  "olean_sha256": "1a126eb9644d8d3cafcc1c0b98dc4e9a7d093c2b929355f5d8b0ee76b3904f60"
+}

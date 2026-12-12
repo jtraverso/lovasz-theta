@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy.Defs",
+  "status": "PASS",
+  "source_sha256": "9866451bbba378e3ca48b1b84559c41984d66866a88bee29757c10a48da2987e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd.Defs": "2499c26d40c51302f56b4ccad9d319a6f1eb8b4fa55e2b731fc0e4101381af49",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork.Defs": "2ace06cbffb1d9e0b83936d7214812c32a87f38ae2f169565791d6de567792a0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.484,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-BinaryCopy-Defs-strict-direct.log",
+  "olean_sha256": "65661659fba9a269aa3c515b86f9d5e9319244cbff874b724cf5c960be8468ed"
+}

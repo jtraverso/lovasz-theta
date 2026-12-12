@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.Entropy",
+  "status": "PASS",
+  "source_sha256": "758c3dd5dc1a0f43c245e4b7c880927c0aa599d1e3b396ace0a7ff23e2361bad",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.Birkhoff": "bfdb75d7421d2202b9d432a991bde8a9f406f310c9347904d28e082800367628"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.925,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-Entropy-strict-direct.log",
+  "olean_sha256": "c05f7b47b4172ed6846d20b36217c5fff2b25ad132b64a4d7f3e3e9b557eec6e"
+}

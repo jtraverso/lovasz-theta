@@ -1,0 +1,16 @@
+{
+  "module": "WheelStructuralFacts",
+  "status": "PASS",
+  "source_sha256": "7c7b44ad39a01dd2fe36f1733bbfcfefd5a63d3c604a82065cbf31b84a355d13",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseForbiddenObstructions": "8e1e14a13e09645e84cd3c9703c019b3285332b80d500a3e45342d1fe44a72da",
+    "FiniteBlockConnectivity": "69bfa382bcb8ace19fcf9ac623271b9ba87dc778aff827f1dc6a7a620825a446",
+    "GraphC4": "5820f5db41002ca270746227b4d2ad4044ab848c22f8aa4f81d731a67baa7b87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 23.104,
+  "log": "logs/WheelStructuralFacts-strict-direct.log",
+  "olean_sha256": "7987f09d02f5e3cb61cd8775c3e8841fd9ef1f92acb1c9dc3aa676dc635b95d8"
+}

@@ -1,0 +1,16 @@
+{
+  "module": "MixedBookSquareStructure",
+  "status": "PASS",
+  "source_sha256": "e4b21fbe6d6f0e0d21cea8fb98c692c75229bf4d9e3458aa875d6e1f25c31e2d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBlockStructuralTools": "089071976d749284cfaeeaf4aa574d233ece0b67386a39410b49df6c1a553abf",
+    "BookGraphCoordinates": "4ab4cd6e9a8cc3314e56f4b8857987c64ca043e1ed0d54d9d3050ec159d0978c",
+    "GraphC4": "5820f5db41002ca270746227b4d2ad4044ab848c22f8aa4f81d731a67baa7b87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.601,
+  "log": "logs/MixedBookSquareStructure-strict-direct.log",
+  "olean_sha256": "cfd038ad848c237ba1c3ab4a1b6282fa45a70630b400a095b7383ff1ba85aab9"
+}

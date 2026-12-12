@@ -1,0 +1,14 @@
+{
+  "module": "BinaryScalingLevels",
+  "status": "PASS",
+  "source_sha256": "9b968efca64f58437a2ce980ba1a51d269aac81b17775d7c3657031e01a5d30f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedFlowStorage": "dd1ff72972ac06beafd62f02bc7933e8808ec953e0dbfed8cac97877b7e473ea"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.289,
+  "log": "logs/BinaryScalingLevels-strict-direct.log",
+  "olean_sha256": "b734da106ef55374bb8aa435ee507e418e09e1c2008822ccffacfe8985894061"
+}

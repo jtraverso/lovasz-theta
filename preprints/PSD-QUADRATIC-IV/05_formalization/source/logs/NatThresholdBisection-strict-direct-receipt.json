@@ -1,0 +1,12 @@
+{
+  "module": "NatThresholdBisection",
+  "status": "PASS",
+  "source_sha256": "ff5406ce42d246a64be9dac15ea5cb116a2ff078c6e6ef9ce38a9a21cabcad0f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 0.924,
+  "log": "logs/NatThresholdBisection-strict-direct.log",
+  "olean_sha256": "a9ff14918a7f44ac4b046393bdee69a0eaca98caf3437c55c6127e664427ef95"
+}

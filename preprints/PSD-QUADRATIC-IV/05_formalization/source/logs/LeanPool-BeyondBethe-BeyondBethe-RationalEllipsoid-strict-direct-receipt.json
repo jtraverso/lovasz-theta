@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.RationalEllipsoid",
+  "status": "PASS",
+  "source_sha256": "a3a47788a76e1b19e8ab5769fcd78f6b7faaf4a15c72088fef0d513bafe9e446",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 9.22,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-RationalEllipsoid-strict-direct.log",
+  "olean_sha256": "69102fb270faed7e25777f8d2ee1fcfe40090ef58c899e8356304a544a470d2a"
+}

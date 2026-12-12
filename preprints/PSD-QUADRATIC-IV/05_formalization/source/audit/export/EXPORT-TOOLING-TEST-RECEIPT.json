@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "positive_export": {
+    "declarations": 14,
+    "theorems": 5,
+    "proofs": 8,
+    "public_proofs": 6,
+    "private_proofs": 2
+  },
+  "positive_client": {
+    "public_proofs": 6,
+    "public_theorems": 4
+  },
+  "covered_cases": [
+    "private theorem",
+    "private Prop definition",
+    "public Prop definition",
+    "Prop constructor",
+    "quoted name containing a dot",
+    "quoted numeric string name",
+    "allowed classical axioms",
+    "unsafe non-proof flagged separately"
+  ],
+  "negative_type_mismatch_rejected": true,
+  "negative_additional_axiom_rejected": true,
+  "tool_sources": {
+    "lean/PaperIVExportTools.lean": "e77c8fbf5d6d18adcb4c7d6d43452832b2e3d438b3e46f737a0e6d93e4138e44",
+    "audit/export_run.py": "3d322e2f8a93f407fa66682954a93736bcdc1ec248b351b1a6e16f04252ccdd7",
+    "audit/export_verify.py": "b3f6abceca906bd70dd806cf36fa988ac09adc563861e21fb27498712b405917"
+  }
+}

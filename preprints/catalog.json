@@ -142,23 +142,20 @@
       "number": 4,
       "label": "IV",
       "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
-      "version": "1.0",
+      "version": "1.0.1",
       "path": "preprints/PSD-QUADRATIC-IV",
-      "tag": "paper-iv-v1.0",
-      "published_commit": "42bb920360ece109f8959f82b72b53eae06855a9",
-      "published_tree": "26eb81b92c36ceb8174c2bf795da272d3c47ec07",
+      "tag": "paper-iv-v1.0.1",
       "doi": "10.5281/zenodo.25058093",
-      "doi_status": "reserved",
       "manuscript": {
         "en": {
-          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.md",
-          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.tex",
-          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf"
+          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.md",
+          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.tex",
+          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.md",
-          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.tex",
-          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf"
+          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.md",
+          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.tex",
+          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf"
         }
       },
       "companion": {
@@ -175,14 +172,67 @@
       },
       "audit": "preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md",
       "release": {
-        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0",
-        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0/psd-quadratic-paper-iv-v1.0.zip",
-        "sha256": "2a469de516cf2be06e8891bb71f31dedb97d974604c33aa81199100da4e2300e",
-        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0/psd-quadratic-paper-iv-v1.0.zip.sha256"
+        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
+        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip",
+        "repository_archive_parts": "distributions/PSD-QUADRATIC-IV/archive-parts/manifest.json",
+        "repository_archive_materializer": ".github/scripts/materialize-paper-iv-archives.py",
+        "formal_zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-iv-formal-preprint-1.0.1.zip",
+        "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip.sha256"
       },
-      "formal_coverage_status": "incomplete",
-      "publication_gate": "blocked_pending_complete_formalization",
-      "formal_status_notice": "preprints/PAPER-IV-FORMAL-STATUS.md"
+      "formal_coverage_status": "complete_for_proved_manuscript_claims",
+      "formal_status_notice": "preprints/PAPER-IV-FORMAL-STATUS.md",
+      "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+      "previous_editions": [
+        {
+          "number": 4,
+          "label": "IV",
+          "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
+          "version": "1.0",
+          "path": "preprints/PSD-QUADRATIC-IV",
+          "tag": "paper-iv-v1.0",
+          "published_commit": "42bb920360ece109f8959f82b72b53eae06855a9",
+          "published_tree": "26eb81b92c36ceb8174c2bf795da272d3c47ec07",
+          "doi": "10.5281/zenodo.25058093",
+          "doi_status": "reserved",
+          "manuscript": {
+            "en": {
+              "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf"
+            },
+            "es": {
+              "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf"
+            }
+          },
+          "companion": {
+            "en": {
+              "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.pdf"
+            },
+            "es": {
+              "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.pdf"
+            }
+          },
+          "audit": "preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md",
+          "release": {
+            "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0",
+            "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0/psd-quadratic-paper-iv-v1.0.zip",
+            "sha256": "2a469de516cf2be06e8891bb71f31dedb97d974604c33aa81199100da4e2300e",
+            "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0/psd-quadratic-paper-iv-v1.0.zip.sha256"
+          },
+          "formal_coverage_status": "incomplete",
+          "publication_gate": "blocked_pending_complete_formalization",
+          "source_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0/preprints/PSD-QUADRATIC-IV"
+        }
+      ],
+      "public_manuscript_interfaces": 625,
+      "formal_api": "preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md"
     }
   ]
 }

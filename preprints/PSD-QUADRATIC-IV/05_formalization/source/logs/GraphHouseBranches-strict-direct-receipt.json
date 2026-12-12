@@ -1,0 +1,16 @@
+{
+  "module": "GraphHouseBranches",
+  "status": "PASS",
+  "source_sha256": "4dd5284103c4b08d05bfad0c573d137f951fb64427d92ba852590a01dd768784",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseCycleBranch": "549a6969c3d3ab1cf7296c04640153fbe395f0b33b6cd287ceb6e903967ac440",
+    "HouseTriangleBranch": "76fba9cbf93f3c10e677545fc6b1dbd5c4fb0b34f7441dd9631791fd0b85acf1",
+    "HouseSideBranch": "b19d2239a1f2a0e27a15c00f2d7b950139dbc6d581fe1c86fad8fe149e98eb1c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.512,
+  "log": "logs/GraphHouseBranches-strict-direct.log",
+  "olean_sha256": "b9092b9421e5e49dfbf24711dee249680b279f719d51ed0dccc1ac27a3f84a21"
+}

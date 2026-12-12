@@ -1,0 +1,15 @@
+{
+  "module": "MatchingGeometryRows",
+  "status": "PASS",
+  "source_sha256": "78b2733f31456c55973e7a20e6b10fb10b628acdea12c2948f78be6769a191fb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingSeparationRows": "0ab28da5919224185d9986d67380742f92e1902132f7fbed85f32da668b8415d",
+    "WeightedPerfectGeometry": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.03,
+  "log": "logs/MatchingGeometryRows-strict-direct.log",
+  "olean_sha256": "5243e049c4ff07a5defbdf4c1796580e24b1b797e8ec7d46748d9ddde364dda1"
+}

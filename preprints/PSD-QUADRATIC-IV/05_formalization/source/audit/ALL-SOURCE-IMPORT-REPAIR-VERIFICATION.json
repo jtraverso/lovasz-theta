@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "repaired_modules": 7,
+  "only_imports_added": true,
+  "normalization": "Delete only complete lines starting with import; preserve every other source line and order, joined by newline.",
+  "modules": [
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Ascent",
+      "source": "lean/OAI/Combinatorics/PerfectMatching/Ascent.lean",
+      "added_imports": [
+        "import OAI.Combinatorics.PerfectMatching.Entropy"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "3bf48f9833b25514543a6c60e56fbf2d599cde2b402f2641b6f180918b37b9e2",
+      "original_source_sha256": "b506c6b9e34715adebe791c86e1b3bb6be1c3c79ac850735faf2939ba24d242d",
+      "current_source_sha256": "c367e2633f2ef516b648d7a7aeaec1cecc5227ff257906308ba82306f356b753"
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.DyadicEntropy",
+      "source": "lean/OAI/Combinatorics/PerfectMatching/DyadicEntropy.lean",
+      "added_imports": [
+        "import OAI.Combinatorics.PerfectMatching.Entropy"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "0511c71395273f33eb2286cec4d450174d61aa6fc43bfce90c48c302a6085412",
+      "original_source_sha256": "7045adb9d8b198a608c6ddee7e3e622c2c8091003c4003727e09892d4e5d48fc",
+      "current_source_sha256": "95f24c038724a3aad81684f4bb1d1e3efa6ff3a5bbe7c256d10930f54e9ebb77"
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.ObjectivePenalty",
+      "source": "lean/OAI/Combinatorics/PerfectMatching/ObjectivePenalty.lean",
+      "added_imports": [
+        "import OAI.Combinatorics.PerfectMatching.DyadicEnvelope"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "b8463ec62784017cce7e2b5dce53c98d143dee1a0864191bb1006b92c35776f5",
+      "original_source_sha256": "883f33e4a0024c1b94bbed0ce8be8ed95117e77d206df2ad486b8a88f0291fd6",
+      "current_source_sha256": "8a008e573b197f17d0fe7763b2641dc8dc076d62af58551922f536ed150631db"
+    },
+    {
+      "module": "OAI.Combinatorics.PerfectMatching.Violation",
+      "source": "lean/OAI/Combinatorics/PerfectMatching/Violation.lean",
+      "added_imports": [
+        "import OAI.Computability.MatchingCount.BinaryAlgorithm"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "3e8b536282ef52fd41d42e9d9ced773fc28fb4938a9ffe585462bcfc9b161cb4",
+      "original_source_sha256": "689728546264d4cabd70ee1dc156510a031ab9f2ad286eec1bf0a7d514d626ee",
+      "current_source_sha256": "f8f150e8b172fe5c813f078749ea490dadc339c180f121e3ea000fab2c724c23"
+    },
+    {
+      "module": "OAI.Computability.MatchingCount.ArgRoutine",
+      "source": "lean/OAI/Computability/MatchingCount/ArgRoutine.lean",
+      "added_imports": [
+        "import OAI.Computability.MatchingCount.ListNumeric"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "d91c1c5967ca6a7971261a4afea148b764a1fd60caee747b4f6f8e5850f6ed51",
+      "original_source_sha256": "d8c474ce8347e63f0529a7c5fca26555188487e4180ef95b69e83125bbe7513d",
+      "current_source_sha256": "3be7f224332bca3165f6907872dbd194bbf5f5e772fa53aea1f264c77d036313"
+    },
+    {
+      "module": "OAI.Computability.MatchingCount.BinaryAlgorithm",
+      "source": "lean/OAI/Computability/MatchingCount/BinaryAlgorithm.lean",
+      "added_imports": [
+        "import OAI.Combinatorics.PerfectMatching.Model"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "f40fca26bb0c67443f444cb17514d6d0d001d2ee7f3ee0314d3a8fb890efc23f",
+      "original_source_sha256": "5342cc9e1d909e3fdcfe1fe93ec2ca88559e63247eab611735034572845dbe4d",
+      "current_source_sha256": "691f06cc0f726cf59a535055766ac345407ecd6fcf619a07386a71ccdaafd901"
+    },
+    {
+      "module": "OAI.Computability.MatchingCount.ParamRoutine",
+      "source": "lean/OAI/Computability/MatchingCount/ParamRoutine.lean",
+      "added_imports": [
+        "import OAI.Computability.MatchingCount.SumRoutine",
+        "import OAI.Computability.MatchingCount.SequenceRoutine"
+      ],
+      "non_import_lines_identical": true,
+      "non_import_lines_sha256": "db64c8a66c5e051f3be49af62f8151dd99edaccad361f841c189d2f865526c35",
+      "original_source_sha256": "fa495ceff365035c9668b58d028ef949eb45c79d1ce4529c07ca4ff96c2929f4",
+      "current_source_sha256": "8397148179959f2281441040e7243a231401d827e5e5f4416f92a418a71b031f"
+    }
+  ]
+}

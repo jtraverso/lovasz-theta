@@ -1,0 +1,15 @@
+{
+  "module": "TriangleElliptope",
+  "status": "PASS",
+  "source_sha256": "191ea069909f8b22eb98b498b74dcd46d88e214f4dc8d7bf5932635174f9a3a0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleRationalOracle": "8b6b65b1071b2d796b229a52fd35fba403b37122634910bd0a5710b3613d348a",
+    "GraphGramCut": "66fe46af0e401c3749925e2d65d2fdb934d3696cddb647300740e3e57e21c223"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.388,
+  "log": "logs/TriangleElliptope-strict-direct.log",
+  "olean_sha256": "34c2d007ccaa65811e33bae4b7d954188fb0f58becab4a572710e464aee416df"
+}

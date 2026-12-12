@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Height",
+  "status": "PASS",
+  "source_sha256": "97cf983dc7711b29ad4b0194ec514716ba50e5f341fdec78cae10da24cd691a5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.515,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-Height-strict-direct.log",
+  "olean_sha256": "00224362f93f0a1a0134c924f0ff4d59ad80b591c221257a657a766e8eca359a"
+}

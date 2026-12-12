@@ -1,0 +1,15 @@
+{
+  "module": "RationalPivotDescent",
+  "status": "PASS",
+  "source_sha256": "fc11733db2d1cb7adc1c0f8dec40312afb7ee284ae6cbd5ffb42e5ab0c5b2d29",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalLinearDescent": "56359f17731cda93c7a8ae736641dba8884fe42febbadf6eb6940945907684a5",
+    "RationalGramProjection": "37211fa43f6c1ea2918f15dda8c2cfc5481d82a9745df6f10f19401bb486de84"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.701,
+  "log": "logs/RationalPivotDescent-strict-direct.log",
+  "olean_sha256": "18fd1d47ba09cab1815eb8f368c94550d3f36e18609d8ec1decf2b808fa67586"
+}

@@ -1,0 +1,12 @@
+{
+  "module": "RetentionCertificates",
+  "status": "PASS",
+  "source_sha256": "fc763ea1c8cd487ea99f508f8199f5661c5d3c4cfc283327e6267eae13caafff",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.134,
+  "log": "logs/RetentionCertificates-strict-direct.log",
+  "olean_sha256": "072ed871e074f96bf133357e20f098208a3c093b43a3424b549918456d7f4498"
+}

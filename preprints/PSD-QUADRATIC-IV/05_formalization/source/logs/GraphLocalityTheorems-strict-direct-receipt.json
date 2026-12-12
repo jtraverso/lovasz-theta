@@ -1,0 +1,15 @@
+{
+  "module": "GraphLocalityTheorems",
+  "status": "PASS",
+  "source_sha256": "767cd240a3e7c04f7564a7f947b47ad6775f1c8c686ef9a9601a4a6dbe572d22",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphBlockLocality": "f04f9a95db3c83ded5929c99ea68d3680f3e88f420a5a721954d19bfe72518b6",
+    "GraphBlockInduced": "7d609ada10192931f46c6e29639550b39f59962247e0e81fba540b136f4c63d0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.271,
+  "log": "logs/GraphLocalityTheorems-strict-direct.log",
+  "olean_sha256": "23aaa0af88dcfd6c978ae69835f57adec50526f44a872ffc5b74cc5a3cc18a8a"
+}

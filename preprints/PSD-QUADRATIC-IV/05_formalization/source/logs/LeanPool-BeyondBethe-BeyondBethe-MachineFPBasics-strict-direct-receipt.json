@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineFPBasics",
+  "status": "PASS",
+  "source_sha256": "d0d97df3c14e4f6ff801185d9644492fd24e205c399f319906d40fed9584d2c4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineEncoding": "fa3de72e32f26429395d0784b1bf413c48907348c8244466d27a9469e08303b2",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Algebra": "79bb20bbf2d7ecd0d4fe7dcadc4cf2b7d5a2ad8900f1902584df6c85e6919148",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Reverse": "edd0cf36f45acf39f81232142f6c288ba3b8c125ba09e6161728bfe367e1e1f7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.954,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineFPBasics-strict-direct.log",
+  "olean_sha256": "3fec9b74f3138511173a16f9b54198a08d799301feda39ecc6b4af4e9e0350d9"
+}

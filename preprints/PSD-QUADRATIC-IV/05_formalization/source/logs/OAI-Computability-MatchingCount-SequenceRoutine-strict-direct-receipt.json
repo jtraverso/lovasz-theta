@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.SequenceRoutine",
+  "status": "PASS",
+  "source_sha256": "38fdc6a7b731b5b8b038791e3bc6e0c3cd42f6bf2fdf0a6f9003aa7014d325b6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.MapRoutine": "2d5f9b0523607d37a55f8383790670c8885a1ce9d317469f068d6d5f00ebb51f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.199,
+  "log": "logs/OAI-Computability-MatchingCount-SequenceRoutine-strict-direct.log",
+  "olean_sha256": "76ccadc767f03a48e828ae163a1e5f0818a5eca864492582cce93cd059b83c15"
+}

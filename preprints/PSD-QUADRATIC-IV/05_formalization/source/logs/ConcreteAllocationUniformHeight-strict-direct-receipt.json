@@ -1,0 +1,14 @@
+{
+  "module": "ConcreteAllocationUniformHeight",
+  "status": "PASS",
+  "source_sha256": "47263bd9ff3cc477b1701412123d5ce0e2f7b24d9412d7eb6aa8b878336a7909",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphStateHeight": "ba4bbe9c969c7c8a1463dd2ff91bbaa5c1a6d2fdd57edf350b104036cf6d2d36"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 114.162,
+  "log": "logs/ConcreteAllocationUniformHeight-strict-direct.log",
+  "olean_sha256": "17acf7a8161abc023b1714c97aa7674ef79e5f3f5a6d1ef9dea0585ac739837e"
+}

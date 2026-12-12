@@ -1,0 +1,15 @@
+{
+  "module": "RationalOddSeparationAudit",
+  "status": "PASS",
+  "source_sha256": "a63abd48732e0569dcf650fc9d218e509052f22cb2da695b55edde27c5838adf",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOddSeparation": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.274,
+  "log": "logs/RationalOddSeparationAudit-strict-direct.log",
+  "olean_sha256": "e962b54fb60365b62884b7433ea2b6f3c819142ffd02c7f8300d3a691d7fa450"
+}

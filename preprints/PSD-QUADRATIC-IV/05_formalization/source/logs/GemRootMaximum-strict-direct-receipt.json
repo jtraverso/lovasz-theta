@@ -1,0 +1,14 @@
+{
+  "module": "GemRootMaximum",
+  "status": "PASS",
+  "source_sha256": "492a694566f830571ca3f0a3b70f87c0d7a2ec08e0ccbe3fab46377ae98b3d3a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GemPositiveRoot": "68ee648dae2b1e9d059111331116adc14ae347ff5871adb27fff811480109b2a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.083,
+  "log": "logs/GemRootMaximum-strict-direct.log",
+  "olean_sha256": "67a9920b7012d2b833f1aef4d29679f994a866f1be35bb2a0b857fc6f7f6a9ba"
+}

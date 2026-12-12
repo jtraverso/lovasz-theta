@@ -1,0 +1,6 @@
+import BookPairGlobalMachine
+import PaperIVEndpointAuditTools
+
+audit_endpoint UnifiedPSD.RationalOracleMachine.pairProgram_realized
+audit_endpoint UnifiedPSD.BookPairGlobalMachine.bookProgram_polytime_realized
+audit_endpoint UnifiedPSD.BookPairMachineCorrectness.bookProgram_attains_padded

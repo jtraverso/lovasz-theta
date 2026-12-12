@@ -1,0 +1,16 @@
+{
+  "module": "BinaryTriangleState",
+  "status": "PASS",
+  "source_sha256": "e39f92a149aeec7f769ce42243049dc178ade9b23d937afaf6d309203e25f004",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphMatchingMatrices": "d02c8257cf34883b3dd73f487c67211f080431ac85058b24021b54842e70d2c7",
+    "BinaryConcreteMatching": "246b077f38dca1ac78ac7ddc3d62e2f477d016a921169617592b7651193f0100",
+    "ConstructiveAllocationDP": "2bd4f0c35e806d79ea48ec1edd86651dfac444b5ac5f130e47ac1f6d8e640587"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 132.273,
+  "log": "logs/BinaryTriangleState-strict-direct.log",
+  "olean_sha256": "bd9417f029e7633ec9e785fa010b69abc7a1e66e7dfe45afd9734fb1e3b58068"
+}

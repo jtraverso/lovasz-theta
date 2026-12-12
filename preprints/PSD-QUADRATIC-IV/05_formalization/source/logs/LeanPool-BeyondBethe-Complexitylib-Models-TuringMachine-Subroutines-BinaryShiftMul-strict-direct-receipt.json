@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul",
+  "status": "PASS",
+  "source_sha256": "099665007cc847414dc1c15f2064cddc5230f615bd90f806fbb69536a4876668",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Defs": "a7729225b1fd328c25eb9b43afdee73bd48cf65b38cdbefe2d59784dc8f94cc4",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Internal.Out": "d583757f03e2bb3754b7911bdb47b3abfadcc84325918451c498a9c5eaa66805",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Internal.Pure": "8ca2adf3f61985232e9fe7cd3daef3e9ea5343edc84aaa43c3d3095bfdbc3583",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryShiftMul.Internal.Sem": "e54e713ecb9e774a3db7db59b4ba5778cc5313c067ce4d1827fcd601e2271816"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.593,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-BinaryShiftMul-strict-direct.log",
+  "olean_sha256": "573987b011eed3a527ac0381a9656bc244b1101b5f5875d567b1278af6b03bea"
+}

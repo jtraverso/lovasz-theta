@@ -1,0 +1,5520 @@
+{
+  "status": "PREPARED; requires strict compilation and provenance verification",
+  "historical_count": 200,
+  "historical_endpoints": [
+    "UnifiedPSD.GraphBlockExtraction.exists_block_psd_decomposition",
+    "UnifiedPSD.GraphBlockExtraction.exists_block_adapter",
+    "UnifiedPSD.GraphRationalityInduced.universallyRational_iff_induced_blocks",
+    "UnifiedPSD.GraphLocalityTheorems.heterogeneous_retention_iff_induced",
+    "UnifiedPSD.GraphLocalityTheorems.kappa_eq_min_induced_blocks",
+    "UnifiedPSD.GraphBlockLocality.kappa_eq_one_of_no_blocks",
+    "UnifiedPSD.BookRationalOracle.rational_graph_maximum",
+    "UnifiedPSD.BookOracleEvaluation.support_eq_oracle",
+    "UnifiedPSD.BookOracleEvaluation.pairValue_eq_oracle",
+    "UnifiedPSD.BookRealOracle.real_book_formula",
+    "UnifiedPSD.GraphChordalRationality.chordal_four_conditions",
+    "UnifiedPSD.GraphChordalRationality.ternary_irrational_of_not_bookBlocks",
+    "UnifiedPSD.GraphPairCapacity.graph_weighted_compatibility_bound",
+    "UnifiedPSD.GraphPairCapacity.graph_poisson_iff_pair_capacities",
+    "UnifiedPSD.RankTwoHomogeneous.graph_homogeneous_bounds",
+    "UnifiedPSD.GraphC4.poisson_iff_seven",
+    "UnifiedPSD.GraphC4.kappa_square_two",
+    "UnifiedPSD.GraphMatchingPolytopeBridge.square_powered_hull",
+    "UnifiedPSD.GraphMatchingPolytopeBridge.square_convexified_retention",
+    "UnifiedPSD.C4PoweredCurve.kappa_square_eq_two_div_max",
+    "UnifiedPSD.C4PoweredCurve.continuousOn_kappa_square",
+    "UnifiedPSD.C4EtaCurve.kappa_square_eq_min_eta",
+    "UnifiedPSD.C4StrictCurve.kappa_strict_mono_below_full",
+    "UnifiedPSD.C4StrictCurve.exists_square_threshold",
+    "UnifiedPSD.C4ThresholdContact.exists_unique_threshold_solution",
+    "UnifiedPSD.C4CurveTheorem.unique_maximizer_below_full",
+    "UnifiedPSD.C4CurveTheorem.maximizers_at_threshold",
+    "UnifiedPSD.C4CurveTheorem.unique_zero_maximizer_above_threshold",
+    "UnifiedPSD.C4ThresholdEnclosure.exists_enclosed_square_threshold",
+    "UnifiedPSD.GraphGemRationality.phi_integer_witness",
+    "UnifiedPSD.GraphGemRationality.not_universallyRational",
+    "UnifiedPSD.GraphHouse.phi_integer_witness",
+    "UnifiedPSD.GraphHouse.not_universallyRational",
+    "UnifiedPSD.GraphHouseBranches.finite_branch_identity",
+    "UnifiedPSD.HouseForbiddenObstructions.house_not_chordal",
+    "UnifiedPSD.HouseForbiddenObstructions.forbidden_exclusions_do_not_imply_rationality",
+    "UnifiedPSD.PairPackingDual.strong_duality",
+    "UnifiedPSD.PairPackingDual.pair_capacity_duality",
+    "UnifiedPSD.PairPackingDual.graph_poisson_iff_dual_tests",
+    "UnifiedPSD.PairDualBinary.bipartite_iff_binary",
+    "UnifiedPSD.PairDualBinary.pentagon_iff_binary_and_mass",
+    "UnifiedPSD.GraphFullThreshold.threshold_finite_iff",
+    "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_attained",
+    "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_bounds",
+    "UnifiedPSD.GraphClassThresholds.forest_threshold",
+    "UnifiedPSD.GraphClassThresholds.universal_threshold_attained",
+    "UnifiedPSD.GraphClassThresholds.universal_threshold_bounds",
+    "UnifiedPSD.GraphClassThresholds.universal_threshold_eq_sup",
+    "UnifiedPSD.LocalMinimumTheorem.localMinimumExactLaw",
+    "UnifiedPSD.LocalMinimumTheorem.local_minimum_law_and_instance",
+    "UnifiedPSD.LocalMinimumRetention.half_le_kappa_triangleFree",
+    "UnifiedPSD.GraphExactFamilyThresholds.pentagon_threshold",
+    "UnifiedPSD.GraphExactFamilyThresholds.width_two_threshold",
+    "UnifiedPSD.RankTwoBlockRetention.block_classification",
+    "UnifiedPSD.RankTwoBlockRetention.kappa_blocks_matching_two",
+    "UnifiedPSD.GraphCommonBlockTheorem.rational_squared_optimizers",
+    "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_law_at_sharp_factors",
+    "UnifiedPSD.GraphCommonBlockTheorem.sharp_product_region",
+    "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_law",
+    "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_region",
+    "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_product_region",
+    "UnifiedPSD.GraphBookRetention.kappa_book",
+    "UnifiedPSD.GraphBookRetention.kappa_book_no_leaves",
+    "UnifiedPSD.GraphPentagon.kappa_cycleGraph_five",
+    "UnifiedPSD.GraphK2m.kappa_completeBipartite_fin_two",
+    "UnifiedPSD.GraphEvenClique.kappa_even",
+    "UnifiedPSD.GraphOddClique.kappa_odd",
+    "UnifiedPSD.GraphSmallCliques.kappa_K4",
+    "UnifiedPSD.GraphSmallCliques.kappa_K5",
+    "UnifiedPSD.GraphCliqueArithmetic.kappa_transcendental_iff",
+    "UnifiedPSD.GraphCliqueArithmetic.clique_blocks_transcendental_iff",
+    "UnifiedPSD.GraphCliqueBlocks.kappa_eq_largest_clique",
+    "UnifiedPSD.FiniteBoolTests.all_eq_true",
+    "UnifiedPSD.FiniteBoolTests.any_eq_true",
+    "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_eq",
+    "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_card_le",
+    "UnifiedPSD.GraphLocalRecognition.hubTest_eq_true",
+    "UnifiedPSD.GraphLocalRecognition.bookTest_eq_true",
+    "UnifiedPSD.GraphLocalRecognition.triangleFreeTest_eq_true",
+    "UnifiedPSD.GraphLocalRecognition.permittedTest_eq_true",
+    "UnifiedPSD.ComputableBlockSchedule.computeSchedule",
+    "UnifiedPSD.ComputableBlockSchedule.computeSchedule_length",
+    "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph",
+    "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph_length",
+    "UnifiedPSD.ComputableBookHubs.selectBookHubs",
+    "UnifiedPSD.ComputableBookHubs.findBookHubs_isSome",
+    "UnifiedPSD.GraphClassAlgorithm.classTest_eq_true",
+    "UnifiedPSD.GraphClassAlgorithm.rationalOptimizers_of_test",
+    "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule",
+    "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length",
+    "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length_le",
+    "UnifiedPSD.GraphClassAlgorithm.exact_value_and_backtracking_from_test",
+    "UnifiedPSD.ComputableLocalModel.selectModel",
+    "UnifiedPSD.ComputableLocalModel.model_sound",
+    "UnifiedPSD.RationalCompactDescription.exists_description",
+    "UnifiedPSD.RationalCompactAssembly.exists_rational_matching_law",
+    "UnifiedPSD.WeightedMatchingRecovery.recover_correct",
+    "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_eq",
+    "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_attained",
+    "UnifiedPSD.RankTwoMatchingOracle.code_count",
+    "UnifiedPSD.TriangleFreeSelectedReduction.phi_eq_matchingOptimum",
+    "UnifiedPSD.TriangleFreeSelectedReduction.selectedPSDOptimum_eq_modifiedMatching",
+    "UnifiedPSD.TriangleFreeFastMessages.matchingBlockMessage_eq",
+    "UnifiedPSD.BookStarPruning.book_state_candidate_complete",
+    "UnifiedPSD.BookFastMessages.fastBlockMessage_eq",
+    "UnifiedPSD.BookFastMessages.fastBlockMessage_attained",
+    "UnifiedPSD.SelectedValueScale.selected_book_commonDenominator",
+    "UnifiedPSD.SelectedValueScale.selected_triangleFree_scaled",
+    "UnifiedPSD.GraphFastAllocationDP.phi_eq_runFast",
+    "UnifiedPSD.BinaryCapacityScaling.maxFlow_correct",
+    "UnifiedPSD.BinaryCapacityScaling.minCut_correct",
+    "UnifiedPSD.BinaryCapacityScaling.countedFlow_fst",
+    "UnifiedPSD.BinaryCapacityScaling.countedFlow_calls",
+    "UnifiedPSD.BinaryTerminalMincut.terminalCut_correct",
+    "UnifiedPSD.BinaryTerminalMincut.pairCuts_length_le",
+    "UnifiedPSD.BinaryOddMincut.oddCut_correct",
+    "UnifiedPSD.BinaryOddMincut.countedRecurse_fst",
+    "UnifiedPSD.BinaryOddMincut.countedRecurse_calls",
+    "UnifiedPSD.SortedMatchingDoubling.threshold_iff",
+    "UnifiedPSD.RationalOddSeparation.minimumOddCut_correct",
+    "UnifiedPSD.RationalOddSeparation.separate_none_iff",
+    "UnifiedPSD.RationalOddSeparation.separate_some_spec",
+    "UnifiedPSD.RationalOracleMachine.pairProgram_realized",
+    "UnifiedPSD.BookPairGlobalMachine.bookProgram_polytime_realized",
+    "UnifiedPSD.BookPairMachineCorrectness.bookProgram_attains_padded",
+    "UnifiedPSD.GraphComputedFastDP.evaluateWith",
+    "UnifiedPSD.GraphComputedFastDP.runWithComputed",
+    "UnifiedPSD.GraphComputedFastDP.checkedRun",
+    "UnifiedPSD.GraphComputedFastDP.checkedRun_of_test",
+    "UnifiedPSD.GraphComputedFastDP.checkedRun_isSome",
+    "UnifiedPSD.GraphComputedFastDP.evaluateWith_correct",
+    "UnifiedPSD.GraphComputedFastDP.runWithComputed_eq_run",
+    "UnifiedPSD.GraphComputedFastDP.computed_query_count",
+    "UnifiedPSD.GraphComputedFastDP.exactRun_eq_run",
+    "UnifiedPSD.GraphComputedFastDP.phi_eq_exactRun",
+    "UnifiedPSD.GraphComputedFastDP.exists_exact_optimum",
+    "UnifiedPSD.PairMatrixBridge.oddSeparator_none_iff",
+    "UnifiedPSD.PairMatrixBridge.oddSeparator_some_spec",
+    "UnifiedPSD.RationalMatchingSeparation.separate_none_iff",
+    "UnifiedPSD.RationalMatchingSeparation.separate_some_row",
+    "UnifiedPSD.RationalMatchingCoordinates.coordinateEquiv",
+    "UnifiedPSD.RationalMatchingCoordinates.dimension_eq_choose",
+    "UnifiedPSD.MatchingSeparationRows.feasible_iff_rows",
+    "UnifiedPSD.MatchingSeparationRows.separate_none_iff",
+    "UnifiedPSD.MatchingSeparationRows.separate_some_spec",
+    "UnifiedPSD.OracleEllipsoid.badRow_none",
+    "UnifiedPSD.OracleEllipsoid.badRow_some",
+    "UnifiedPSD.OracleEllipsoid.iterate_contains",
+    "UnifiedPSD.OracleEllipsoid.iterate_block_growth",
+    "UnifiedPSD.OracleEllipsoid.determinant_budget",
+    "UnifiedPSD.OracleEllipsoid.weakSolve_sound",
+    "UnifiedPSD.OracleEllipsoid.weakSolve_complete_diameters",
+    "UnifiedPSD.WeightedPerfectGeometry.weightBound_pos",
+    "UnifiedPSD.WeightedPerfectGeometry.score_distance",
+    "UnifiedPSD.WeightedPerfectGeometry.integer_gap",
+    "UnifiedPSD.WeightedPerfectGeometry.center_mem",
+    "UnifiedPSD.WeightedPerfectGeometry.neighborhood_feasible",
+    "UnifiedPSD.WeightedPerfectParameters.parameter_bounds",
+    "UnifiedPSD.WeightedPerfectParameters.relaxedFeasible_iff_matching",
+    "UnifiedPSD.WeightedPerfectParameters.matching_has_feasible_cube",
+    "UnifiedPSD.MatchingOracleEllipsoid.solve_sound",
+    "UnifiedPSD.MatchingGeometryRows.relaxedFeasible_iff_rows",
+    "UnifiedPSD.MatchingGeometryRows.rational_feasible_cast",
+    "UnifiedPSD.WeightedPerfectDecision.solution_sound",
+    "UnifiedPSD.WeightedPerfectDecision.solution_complete",
+    "UnifiedPSD.WeightedPerfectDecision.decideThreshold_correct",
+    "UnifiedPSD.WeightedPerfectDecision.iteration_budget",
+    "UnifiedPSD.BookPairGraphMachine.bookProgram_graph_polytime",
+    "UnifiedPSD.BookPairInputMachine.leafProgram_graph_polytime",
+    "UnifiedPSD.NatThresholdBisection.search",
+    "UnifiedPSD.NatThresholdBisection.search_boundary",
+    "UnifiedPSD.NatThresholdBisection.search_queries",
+    "UnifiedPSD.NatThresholdBisection.search_threshold",
+    "UnifiedPSD.OptionalMatchingValue.decideThreshold",
+    "UnifiedPSD.OptionalMatchingValue.decideThreshold_correct",
+    "UnifiedPSD.OptionalMatchingValue.score_le_weightMass",
+    "UnifiedPSD.OptionalMatchingValue.valueWithCount",
+    "UnifiedPSD.OptionalMatchingValue.value_correct",
+    "UnifiedPSD.OptionalMatchingValue.value_queries",
+    "UnifiedPSD.OptionalMatchingValue.value_small",
+    "UnifiedPSD.OptionalMatchingAlgorithm.matching_iff_pairwise",
+    "UnifiedPSD.OptionalMatchingAlgorithm.rationalValue_correct",
+    "UnifiedPSD.OptionalMatchingAlgorithm.recover",
+    "UnifiedPSD.OptionalMatchingAlgorithm.recover_correct",
+    "UnifiedPSD.OptionalMatchingAlgorithm.recover_optimal",
+    "UnifiedPSD.OptionalMatchingAlgorithm.recover_small",
+    "UnifiedPSD.OptionalMatchingAlgorithm.subproblem_queries",
+    "UnifiedPSD.RationalOptionalMatching.denominator_pos",
+    "UnifiedPSD.RationalOptionalMatching.integerWeight_eq",
+    "UnifiedPSD.RationalOptionalMatching.score_scaled",
+    "UnifiedPSD.RationalOptionalMatching.valueWithCount",
+    "UnifiedPSD.RationalOptionalMatching.value_correct",
+    "UnifiedPSD.RationalOptionalMatching.value_queries",
+    "UnifiedPSD.RationalOptionalMatching.recover",
+    "UnifiedPSD.RationalOptionalMatching.recover_correct",
+    "UnifiedPSD.RationalOptionalMatching.recover_optimal",
+    "UnifiedPSD.RationalOptionalMatching.recover_small",
+    "UnifiedPSD.RationalOptionalMatching.reconstruction_subproblem_queries",
+    "UnifiedPSD.RationalOptionalMatching.denominator_binary_length",
+    "UnifiedPSD.RationalOptionalMatching.valueOracle"
+  ],
+  "additional_unique_count": 425,
+  "unique_count": 625,
+  "roots": [
+    {
+      "module": "PaperIVMathematicalAudit",
+      "source_sha256": "ca19993cc182ae9c1bb91d20bec98c086d406b2c6e2807c97e4e7d66f62db4de",
+      "endpoints": [
+        "UnifiedPSD.GraphBlockExtraction.exists_block_psd_decomposition",
+        "UnifiedPSD.GraphBlockExtraction.exists_block_adapter",
+        "UnifiedPSD.GraphRationalityInduced.universallyRational_iff_induced_blocks",
+        "UnifiedPSD.GraphLocalityTheorems.heterogeneous_retention_iff_induced",
+        "UnifiedPSD.GraphLocalityTheorems.kappa_eq_min_induced_blocks",
+        "UnifiedPSD.GraphBlockLocality.kappa_eq_one_of_no_blocks",
+        "UnifiedPSD.BookRationalOracle.rational_graph_maximum",
+        "UnifiedPSD.BookOracleEvaluation.support_eq_oracle",
+        "UnifiedPSD.BookOracleEvaluation.pairValue_eq_oracle",
+        "UnifiedPSD.BookRealOracle.real_book_formula",
+        "UnifiedPSD.GraphChordalRationality.chordal_four_conditions",
+        "UnifiedPSD.GraphChordalRationality.ternary_irrational_of_not_bookBlocks",
+        "UnifiedPSD.GraphPairCapacity.graph_weighted_compatibility_bound",
+        "UnifiedPSD.GraphPairCapacity.graph_poisson_iff_pair_capacities",
+        "UnifiedPSD.RankTwoHomogeneous.graph_homogeneous_bounds",
+        "UnifiedPSD.GraphC4.poisson_iff_seven",
+        "UnifiedPSD.GraphC4.kappa_square_two",
+        "UnifiedPSD.GraphMatchingPolytopeBridge.square_powered_hull",
+        "UnifiedPSD.GraphMatchingPolytopeBridge.square_convexified_retention",
+        "UnifiedPSD.C4PoweredCurve.kappa_square_eq_two_div_max",
+        "UnifiedPSD.C4PoweredCurve.continuousOn_kappa_square",
+        "UnifiedPSD.C4EtaCurve.kappa_square_eq_min_eta",
+        "UnifiedPSD.C4StrictCurve.kappa_strict_mono_below_full",
+        "UnifiedPSD.C4StrictCurve.exists_square_threshold",
+        "UnifiedPSD.C4ThresholdContact.exists_unique_threshold_solution",
+        "UnifiedPSD.C4CurveTheorem.unique_maximizer_below_full",
+        "UnifiedPSD.C4CurveTheorem.maximizers_at_threshold",
+        "UnifiedPSD.C4CurveTheorem.unique_zero_maximizer_above_threshold",
+        "UnifiedPSD.C4ThresholdEnclosure.exists_enclosed_square_threshold",
+        "UnifiedPSD.GraphGemRationality.phi_integer_witness",
+        "UnifiedPSD.GraphGemRationality.not_universallyRational",
+        "UnifiedPSD.GraphHouse.phi_integer_witness",
+        "UnifiedPSD.GraphHouse.not_universallyRational",
+        "UnifiedPSD.GraphHouseBranches.finite_branch_identity",
+        "UnifiedPSD.HouseForbiddenObstructions.house_not_chordal",
+        "UnifiedPSD.HouseForbiddenObstructions.forbidden_exclusions_do_not_imply_rationality",
+        "UnifiedPSD.PairPackingDual.strong_duality",
+        "UnifiedPSD.PairPackingDual.pair_capacity_duality",
+        "UnifiedPSD.PairPackingDual.graph_poisson_iff_dual_tests",
+        "UnifiedPSD.PairDualBinary.bipartite_iff_binary",
+        "UnifiedPSD.PairDualBinary.pentagon_iff_binary_and_mass",
+        "UnifiedPSD.GraphFullThreshold.threshold_finite_iff",
+        "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_attained",
+        "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_bounds",
+        "UnifiedPSD.GraphClassThresholds.forest_threshold",
+        "UnifiedPSD.GraphClassThresholds.universal_threshold_attained",
+        "UnifiedPSD.GraphClassThresholds.universal_threshold_bounds",
+        "UnifiedPSD.GraphClassThresholds.universal_threshold_eq_sup",
+        "UnifiedPSD.LocalMinimumTheorem.localMinimumExactLaw",
+        "UnifiedPSD.LocalMinimumTheorem.local_minimum_law_and_instance",
+        "UnifiedPSD.LocalMinimumRetention.half_le_kappa_triangleFree",
+        "UnifiedPSD.GraphExactFamilyThresholds.pentagon_threshold",
+        "UnifiedPSD.GraphExactFamilyThresholds.width_two_threshold",
+        "UnifiedPSD.RankTwoBlockRetention.block_classification",
+        "UnifiedPSD.RankTwoBlockRetention.kappa_blocks_matching_two",
+        "UnifiedPSD.GraphCommonBlockTheorem.rational_squared_optimizers",
+        "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_law_at_sharp_factors",
+        "UnifiedPSD.GraphCommonBlockTheorem.sharp_product_region",
+        "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_law",
+        "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_region",
+        "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_product_region",
+        "UnifiedPSD.GraphBookRetention.kappa_book",
+        "UnifiedPSD.GraphBookRetention.kappa_book_no_leaves",
+        "UnifiedPSD.GraphPentagon.kappa_cycleGraph_five",
+        "UnifiedPSD.GraphK2m.kappa_completeBipartite_fin_two",
+        "UnifiedPSD.GraphEvenClique.kappa_even",
+        "UnifiedPSD.GraphOddClique.kappa_odd",
+        "UnifiedPSD.GraphSmallCliques.kappa_K4",
+        "UnifiedPSD.GraphSmallCliques.kappa_K5",
+        "UnifiedPSD.GraphCliqueArithmetic.kappa_transcendental_iff",
+        "UnifiedPSD.GraphCliqueArithmetic.clique_blocks_transcendental_iff",
+        "UnifiedPSD.GraphCliqueBlocks.kappa_eq_largest_clique"
+      ],
+      "historical": true
+    },
+    {
+      "module": "BlockAlgorithmAudit",
+      "source_sha256": "d3b5c4a09eb934a0fc8160112913e10b07a439342149f19f39075a634a172a7a",
+      "endpoints": [
+        "UnifiedPSD.FiniteBoolTests.all_eq_true",
+        "UnifiedPSD.FiniteBoolTests.any_eq_true",
+        "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_eq",
+        "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_card_le",
+        "UnifiedPSD.GraphLocalRecognition.hubTest_eq_true",
+        "UnifiedPSD.GraphLocalRecognition.bookTest_eq_true",
+        "UnifiedPSD.GraphLocalRecognition.triangleFreeTest_eq_true",
+        "UnifiedPSD.GraphLocalRecognition.permittedTest_eq_true",
+        "UnifiedPSD.ComputableBlockSchedule.computeSchedule",
+        "UnifiedPSD.ComputableBlockSchedule.computeSchedule_length",
+        "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph",
+        "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph_length",
+        "UnifiedPSD.ComputableBookHubs.selectBookHubs",
+        "UnifiedPSD.ComputableBookHubs.findBookHubs_isSome",
+        "UnifiedPSD.GraphClassAlgorithm.classTest_eq_true",
+        "UnifiedPSD.GraphClassAlgorithm.rationalOptimizers_of_test",
+        "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule",
+        "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length",
+        "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length_le",
+        "UnifiedPSD.GraphClassAlgorithm.exact_value_and_backtracking_from_test",
+        "UnifiedPSD.ComputableLocalModel.selectModel",
+        "UnifiedPSD.ComputableLocalModel.model_sound"
+      ],
+      "historical": true
+    },
+    {
+      "module": "RationalCompactAudit",
+      "source_sha256": "f251d3740b9819fc750a097038da36d941b23c7bdbcff3073c7a290ef84b1cb0",
+      "endpoints": [
+        "UnifiedPSD.RationalCompactDescription.exists_description",
+        "UnifiedPSD.RationalCompactAssembly.exists_rational_matching_law"
+      ],
+      "historical": true
+    },
+    {
+      "module": "AlgorithmContinuationAudit",
+      "source_sha256": "67c15c6f8fda34480836239796730ff2ef007d5f1ea95d80fae40c99c47fc9aa",
+      "endpoints": [
+        "UnifiedPSD.WeightedMatchingRecovery.recover_correct",
+        "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_eq",
+        "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_attained",
+        "UnifiedPSD.RankTwoMatchingOracle.code_count",
+        "UnifiedPSD.TriangleFreeSelectedReduction.phi_eq_matchingOptimum",
+        "UnifiedPSD.TriangleFreeSelectedReduction.selectedPSDOptimum_eq_modifiedMatching",
+        "UnifiedPSD.TriangleFreeFastMessages.matchingBlockMessage_eq",
+        "UnifiedPSD.BookStarPruning.book_state_candidate_complete",
+        "UnifiedPSD.BookFastMessages.fastBlockMessage_eq",
+        "UnifiedPSD.BookFastMessages.fastBlockMessage_attained",
+        "UnifiedPSD.SelectedValueScale.selected_book_commonDenominator",
+        "UnifiedPSD.SelectedValueScale.selected_triangleFree_scaled",
+        "UnifiedPSD.GraphFastAllocationDP.phi_eq_runFast",
+        "UnifiedPSD.BinaryCapacityScaling.maxFlow_correct",
+        "UnifiedPSD.BinaryCapacityScaling.minCut_correct",
+        "UnifiedPSD.BinaryCapacityScaling.countedFlow_fst",
+        "UnifiedPSD.BinaryCapacityScaling.countedFlow_calls",
+        "UnifiedPSD.BinaryTerminalMincut.terminalCut_correct",
+        "UnifiedPSD.BinaryTerminalMincut.pairCuts_length_le",
+        "UnifiedPSD.BinaryOddMincut.oddCut_correct",
+        "UnifiedPSD.BinaryOddMincut.countedRecurse_fst",
+        "UnifiedPSD.BinaryOddMincut.countedRecurse_calls",
+        "UnifiedPSD.SortedMatchingDoubling.threshold_iff"
+      ],
+      "historical": true
+    },
+    {
+      "module": "RationalOddSeparationAudit",
+      "source_sha256": "a63abd48732e0569dcf650fc9d218e509052f22cb2da695b55edde27c5838adf",
+      "endpoints": [
+        "UnifiedPSD.RationalOddSeparation.minimumOddCut_correct",
+        "UnifiedPSD.RationalOddSeparation.separate_none_iff",
+        "UnifiedPSD.RationalOddSeparation.separate_some_spec"
+      ],
+      "historical": true
+    },
+    {
+      "module": "BookPairMachineAudit",
+      "source_sha256": "7c0937cc4a112117a0664e614922230a591f620c683dd46d35be404da8ac8708",
+      "endpoints": [
+        "UnifiedPSD.RationalOracleMachine.pairProgram_realized",
+        "UnifiedPSD.BookPairGlobalMachine.bookProgram_polytime_realized",
+        "UnifiedPSD.BookPairMachineCorrectness.bookProgram_attains_padded"
+      ],
+      "historical": true
+    },
+    {
+      "module": "ComputedFastDPAudit",
+      "source_sha256": "3b23fa96d2f72bc2b9da822138ca1d63289851707442672c3c5f17c49e5fdb1b",
+      "endpoints": [
+        "UnifiedPSD.GraphComputedFastDP.evaluateWith",
+        "UnifiedPSD.GraphComputedFastDP.runWithComputed",
+        "UnifiedPSD.GraphComputedFastDP.checkedRun",
+        "UnifiedPSD.GraphComputedFastDP.checkedRun_of_test",
+        "UnifiedPSD.GraphComputedFastDP.checkedRun_isSome",
+        "UnifiedPSD.GraphComputedFastDP.evaluateWith_correct",
+        "UnifiedPSD.GraphComputedFastDP.runWithComputed_eq_run",
+        "UnifiedPSD.GraphComputedFastDP.computed_query_count",
+        "UnifiedPSD.GraphComputedFastDP.exactRun_eq_run",
+        "UnifiedPSD.GraphComputedFastDP.phi_eq_exactRun",
+        "UnifiedPSD.GraphComputedFastDP.exists_exact_optimum"
+      ],
+      "historical": true
+    },
+    {
+      "module": "MatchingSeparationAudit",
+      "source_sha256": "9ea8481ed2795b8abab912482013393bc7774290e2665a44230278013bbd3bef",
+      "endpoints": [
+        "UnifiedPSD.PairMatrixBridge.oddSeparator_none_iff",
+        "UnifiedPSD.PairMatrixBridge.oddSeparator_some_spec",
+        "UnifiedPSD.RationalMatchingSeparation.separate_none_iff",
+        "UnifiedPSD.RationalMatchingSeparation.separate_some_row",
+        "UnifiedPSD.RationalMatchingCoordinates.coordinateEquiv",
+        "UnifiedPSD.RationalMatchingCoordinates.dimension_eq_choose",
+        "UnifiedPSD.MatchingSeparationRows.feasible_iff_rows",
+        "UnifiedPSD.MatchingSeparationRows.separate_none_iff",
+        "UnifiedPSD.MatchingSeparationRows.separate_some_spec"
+      ],
+      "historical": true
+    },
+    {
+      "module": "EllipsoidGeometryAudit",
+      "source_sha256": "47bb075331437417e4c0c68688c888fe350f70c6d503e681626b65b84b45b581",
+      "endpoints": [
+        "UnifiedPSD.OracleEllipsoid.badRow_none",
+        "UnifiedPSD.OracleEllipsoid.badRow_some",
+        "UnifiedPSD.OracleEllipsoid.iterate_contains",
+        "UnifiedPSD.OracleEllipsoid.iterate_block_growth",
+        "UnifiedPSD.OracleEllipsoid.determinant_budget",
+        "UnifiedPSD.OracleEllipsoid.weakSolve_sound",
+        "UnifiedPSD.OracleEllipsoid.weakSolve_complete_diameters",
+        "UnifiedPSD.WeightedPerfectGeometry.weightBound_pos",
+        "UnifiedPSD.WeightedPerfectGeometry.score_distance",
+        "UnifiedPSD.WeightedPerfectGeometry.integer_gap",
+        "UnifiedPSD.WeightedPerfectGeometry.center_mem",
+        "UnifiedPSD.WeightedPerfectGeometry.neighborhood_feasible"
+      ],
+      "historical": true
+    },
+    {
+      "module": "WeightedPerfectParametersAudit",
+      "source_sha256": "2152b28691e97c8376aa1af87dd5ddc62cc8314ef5e96b8bb9cfdd958feacc6e",
+      "endpoints": [
+        "UnifiedPSD.WeightedPerfectParameters.parameter_bounds",
+        "UnifiedPSD.WeightedPerfectParameters.relaxedFeasible_iff_matching",
+        "UnifiedPSD.WeightedPerfectParameters.matching_has_feasible_cube"
+      ],
+      "historical": true
+    },
+    {
+      "module": "WeightedPerfectDecisionAudit",
+      "source_sha256": "a0b78458301375491aecd141938afe49c397855edb0b0d840da3336143e416ac",
+      "endpoints": [
+        "UnifiedPSD.MatchingOracleEllipsoid.solve_sound",
+        "UnifiedPSD.MatchingGeometryRows.relaxedFeasible_iff_rows",
+        "UnifiedPSD.MatchingGeometryRows.rational_feasible_cast",
+        "UnifiedPSD.WeightedPerfectDecision.solution_sound",
+        "UnifiedPSD.WeightedPerfectDecision.solution_complete",
+        "UnifiedPSD.WeightedPerfectDecision.decideThreshold_correct",
+        "UnifiedPSD.WeightedPerfectDecision.iteration_budget"
+      ],
+      "historical": true
+    },
+    {
+      "module": "BookPairGraphMachineAudit",
+      "source_sha256": "ee46d3204099999ce16343f6235679eb3edae943c67e6e6b58c09461ab9f9f72",
+      "endpoints": [
+        "UnifiedPSD.BookPairGraphMachine.bookProgram_graph_polytime"
+      ],
+      "historical": true
+    },
+    {
+      "module": "BookPairInputMachineAudit",
+      "source_sha256": "18e9a693df6a1f6b93474dd7dc8e94ac761dc8f8fdc57be07bc97ce7798d4daa",
+      "endpoints": [
+        "UnifiedPSD.BookPairInputMachine.leafProgram_graph_polytime"
+      ],
+      "historical": true
+    },
+    {
+      "module": "OptionalMatchingAudit",
+      "source_sha256": "27a9d33a28cf080e51cbc13a870a9c162de3d4bb1a012d14e60c2e5efdcf0066",
+      "endpoints": [
+        "UnifiedPSD.NatThresholdBisection.search",
+        "UnifiedPSD.NatThresholdBisection.search_boundary",
+        "UnifiedPSD.NatThresholdBisection.search_queries",
+        "UnifiedPSD.NatThresholdBisection.search_threshold",
+        "UnifiedPSD.OptionalMatchingValue.decideThreshold",
+        "UnifiedPSD.OptionalMatchingValue.decideThreshold_correct",
+        "UnifiedPSD.OptionalMatchingValue.score_le_weightMass",
+        "UnifiedPSD.OptionalMatchingValue.valueWithCount",
+        "UnifiedPSD.OptionalMatchingValue.value_correct",
+        "UnifiedPSD.OptionalMatchingValue.value_queries",
+        "UnifiedPSD.OptionalMatchingValue.value_small",
+        "UnifiedPSD.OptionalMatchingAlgorithm.matching_iff_pairwise",
+        "UnifiedPSD.OptionalMatchingAlgorithm.rationalValue_correct",
+        "UnifiedPSD.OptionalMatchingAlgorithm.recover",
+        "UnifiedPSD.OptionalMatchingAlgorithm.recover_correct",
+        "UnifiedPSD.OptionalMatchingAlgorithm.recover_optimal",
+        "UnifiedPSD.OptionalMatchingAlgorithm.recover_small",
+        "UnifiedPSD.OptionalMatchingAlgorithm.subproblem_queries",
+        "UnifiedPSD.RationalOptionalMatching.denominator_pos",
+        "UnifiedPSD.RationalOptionalMatching.integerWeight_eq",
+        "UnifiedPSD.RationalOptionalMatching.score_scaled",
+        "UnifiedPSD.RationalOptionalMatching.valueWithCount",
+        "UnifiedPSD.RationalOptionalMatching.value_correct",
+        "UnifiedPSD.RationalOptionalMatching.value_queries",
+        "UnifiedPSD.RationalOptionalMatching.recover",
+        "UnifiedPSD.RationalOptionalMatching.recover_correct",
+        "UnifiedPSD.RationalOptionalMatching.recover_optimal",
+        "UnifiedPSD.RationalOptionalMatching.recover_small",
+        "UnifiedPSD.RationalOptionalMatching.reconstruction_subproblem_queries",
+        "UnifiedPSD.RationalOptionalMatching.denominator_binary_length",
+        "UnifiedPSD.RationalOptionalMatching.valueOracle"
+      ],
+      "historical": true
+    },
+    {
+      "module": "BinaryAllocationAudit",
+      "source_sha256": "8b6444135aeb12b316e7ed3aa7c9112014571a08511333dc197136c594106499",
+      "endpoints": [
+        "UnifiedPSD.MaterializedAllocationDriver.output_eq_runRecover",
+        "UnifiedPSD.MaterializedAllocationDriver.output_correct",
+        "UnifiedPSD.ConcreteAllocationUniformHeight.trace_scaled",
+        "UnifiedPSD.ConcreteAllocationUniformHeight.trace_bits",
+        "UnifiedPSD.ConcreteAllocationUniformHeight.everyState_bits",
+        "UnifiedPSD.ConcreteAllocationUniformHeight.messageBits_polynomial",
+        "UnifiedPSD.BinaryAllocationReplay.run_computes",
+        "UnifiedPSD.BinaryAllocationReplay.run_input",
+        "UnifiedPSD.BinaryAllocationStep.operation_computes",
+        "UnifiedPSD.BinaryAllocationStep.operation_input",
+        "UnifiedPSD.BinaryAllocationForward.run_computes",
+        "UnifiedPSD.BinaryAllocationForward.run_graph_input",
+        "UnifiedPSD.BinaryAllocationDriver.run_computes",
+        "UnifiedPSD.BinaryAllocationDriver.run_graph_input"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryBookConnectivityAudit",
+      "source_sha256": "82fa699490d6386bd86057068b0c5afe060d686484beb1d6a34d75ec2aa53ea7",
+      "endpoints": [
+        "UnifiedPSD.BinaryBookPadded.run_computes",
+        "UnifiedPSD.BinaryBookPadded.run_realized",
+        "UnifiedPSD.BinaryGraphConnectivity.run_computes",
+        "UnifiedPSD.BinaryGraphConnectivity.graph_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryBookLocalAudit",
+      "source_sha256": "5466629c4dcfab225dc405e068ab0325dff30c36b6bd1d815bfb9505801f3c59",
+      "endpoints": [
+        "UnifiedPSD.BinaryBookSelection.run_computes",
+        "UnifiedPSD.BinaryBookSelection.run_correct",
+        "UnifiedPSD.BinaryBookMatrix.run_computes",
+        "UnifiedPSD.BinaryBookOutput.run_correct",
+        "UnifiedPSD.BinaryRationalDenominator.run_computes",
+        "UnifiedPSD.BinaryRationalDenominator.run_input",
+        "UnifiedPSD.BinaryBookHubs.run_computes",
+        "UnifiedPSD.BinaryBookHubs.chosen_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryConcreteMatchingAudit",
+      "source_sha256": "a07c25b9603ef20185652faf45a0eefb262d52660a56982767bd6c6fb04aac50",
+      "endpoints": [
+        "UnifiedPSD.BinaryThresholdSearch.run_computes",
+        "UnifiedPSD.BinaryThresholdSearch.run_input",
+        "UnifiedPSD.BinaryOptionalValue.run_computes",
+        "UnifiedPSD.BinaryOptionalValue.run_input",
+        "UnifiedPSD.ListMatchingRecovery.run_correct",
+        "UnifiedPSD.BinaryMatchingMask.erase_input",
+        "UnifiedPSD.BinaryMatchingMask.remainder_input",
+        "UnifiedPSD.BinaryOptionalRecovery.selected_correct",
+        "UnifiedPSD.BinaryOptionalRecovery.recover_input",
+        "UnifiedPSD.BinaryRationalMatching.selected_correct",
+        "UnifiedPSD.BinaryConcreteMatching.run_computes",
+        "UnifiedPSD.BinaryConcreteMatching.run_input",
+        "UnifiedPSD.BinaryConcreteMatching.run_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryConcreteMatchingDecisionAudit",
+      "source_sha256": "0cfff66d04242f2b63e3f659895752ff8139e9952a8d5c5f363725f19113be1b",
+      "endpoints": [
+        "UnifiedPSD.BinaryOptionalLift.lift_computes",
+        "UnifiedPSD.BinaryOptionalLift.lift_context",
+        "UnifiedPSD.BinaryConcreteMatchingDecision.perfect_computes",
+        "UnifiedPSD.BinaryConcreteMatchingDecision.perfect_input",
+        "UnifiedPSD.BinaryConcreteMatchingDecision.run_computes",
+        "UnifiedPSD.BinaryConcreteMatchingDecision.thresholdContract",
+        "UnifiedPSD.BinaryConcreteMatchingDecision.run_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryGlobalAllocationAudit",
+      "source_sha256": "cd386c68cb9729639ac6846114373117fa17e616d29f599ed7dc05ff71949e6e",
+      "endpoints": [
+        "UnifiedPSD.BinaryGraphClassRecognition.run_computes",
+        "UnifiedPSD.BinaryGraphClassRecognition.run_input",
+        "UnifiedPSD.BinaryGraphClassRecognition.run_correct",
+        "UnifiedPSD.MaterializedAllocationTable.output_keys_nodup",
+        "UnifiedPSD.MaterializedAllocationPayload.squares_correct",
+        "UnifiedPSD.BinaryAllocationSquares.run_computes",
+        "UnifiedPSD.BinaryAllocationSquares.run_input",
+        "UnifiedPSD.BinaryGlobalAllocation.prepared_input",
+        "UnifiedPSD.BinaryGlobalAllocation.input_weight_bits",
+        "UnifiedPSD.BinaryGlobalAllocation.run_computes",
+        "UnifiedPSD.BinaryGlobalAllocation.run_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryGraphMaskOpsAudit",
+      "source_sha256": "0f4609f7c015c6a7e7d7a4e2af763fb63b4a74a0460bfa471fa82e3a85d207dc",
+      "endpoints": [
+        "UnifiedPSD.BinaryGraphMaskOps.complement_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.complement_input",
+        "UnifiedPSD.BinaryGraphMaskOps.intersection_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.intersection_input",
+        "UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_input",
+        "UnifiedPSD.BinaryGraphMaskOps.odd_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.odd_input",
+        "UnifiedPSD.BinaryGraphMaskOps.outside_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.outside_input",
+        "UnifiedPSD.BinaryGraphMaskOps.contractVertex_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.contractVertex_input",
+        "UnifiedPSD.BinaryGraphMaskOps.lift_computes",
+        "UnifiedPSD.BinaryGraphMaskOps.lift_input"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryGraphOptimizerAudit",
+      "source_sha256": "bdcf2daa27bf00ecb9c0be9041bc34cf1940a6027974fc80a86833aede3728f7",
+      "endpoints": [
+        "UnifiedPSD.BinaryGraphOptimizer.run_computes",
+        "UnifiedPSD.BinaryGraphOptimizer.run_tm2",
+        "UnifiedPSD.BinaryGraphOptimizer.run_correct",
+        "UnifiedPSD.BinaryGraphOptimizer.recognize_correct",
+        "UnifiedPSD.BinaryGraphOptimizer.checked_computes",
+        "UnifiedPSD.BinaryGraphOptimizer.checked_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryGraphRecognitionAudit",
+      "source_sha256": "4fcd899b53ace2ebe1cf056174837152041b77af99532de996bee659950a066e",
+      "endpoints": [
+        "UnifiedPSD.BinaryGraphQuery.adjacent_computes",
+        "UnifiedPSD.BinaryGraphQuery.adjacent_graph",
+        "UnifiedPSD.BinaryGraphRecognition.hub_computes",
+        "UnifiedPSD.BinaryGraphRecognition.hub_graph",
+        "UnifiedPSD.BinaryGraphRecognition.book_computes",
+        "UnifiedPSD.BinaryGraphRecognition.book_graph",
+        "UnifiedPSD.BinaryGraphRecognition.triangleFree_computes",
+        "UnifiedPSD.BinaryGraphRecognition.triangleFree_graph",
+        "UnifiedPSD.BinaryGraphRecognition.permitted_computes",
+        "UnifiedPSD.BinaryGraphRecognition.permitted_graph"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryImplicitEllipsoidAudit",
+      "source_sha256": "1afce561b6ed94b7dd9397d7b535df1338739b81f7a9d1df136602d383b9f1ae",
+      "endpoints": [
+        "UnifiedPSD.BinaryOracleEllipsoidStep.step_computes",
+        "UnifiedPSD.BinaryOracleEllipsoidStep.iterate_pack",
+        "UnifiedPSD.BinaryOracleEllipsoidIteration.run_computes",
+        "UnifiedPSD.BinaryOracleEllipsoidIteration.run_pack_of_budget",
+        "UnifiedPSD.BinaryOracleWeakSolve.run_computes",
+        "UnifiedPSD.BinaryOracleWeakSolve.run_matching",
+        "UnifiedPSD.BinaryPairCoordinates.run_computes",
+        "UnifiedPSD.BinaryPairCoordinates.run_ofFn",
+        "UnifiedPSD.BinaryPerfectParameters.prepared_computes",
+        "UnifiedPSD.BinaryPerfectParameters.prepared_input",
+        "UnifiedPSD.BinaryPerfectParameters.run_computes",
+        "UnifiedPSD.BinaryPerfectParameters.run_input"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryOddSeparatorAudit",
+      "source_sha256": "20e5992ea8cbf5852ce2bbc5224bc330623df2f07250f44f641daf90ea48acd7",
+      "endpoints": [
+        "UnifiedPSD.BinaryMinCut.run_computes",
+        "UnifiedPSD.BinaryMinCut.run_input",
+        "UnifiedPSD.BinaryTerminalCutMachine.run_computes",
+        "UnifiedPSD.BinaryTerminalCutMachine.run_input",
+        "UnifiedPSD.BinaryOddRecursion.cost_bound",
+        "UnifiedPSD.BinaryOddMachine.iterate_length_bound",
+        "UnifiedPSD.BinaryOddMachine.run_computes",
+        "UnifiedPSD.BinaryOddMachine.run_input",
+        "UnifiedPSD.BinaryRationalCapacity.run_computes",
+        "UnifiedPSD.BinaryRationalCapacity.run_input",
+        "UnifiedPSD.BinaryRationalOddSeparator.run_computes",
+        "UnifiedPSD.BinaryRationalOddSeparator.run_input",
+        "UnifiedPSD.BinaryMatchingSeparator.run_computes",
+        "UnifiedPSD.BinaryMatchingSeparator.run_input"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryPathFlowAudit",
+      "source_sha256": "87df376e402d1ae728ed783116e83b2b8c907b80be8b173fd9787b0f164d2ba0",
+      "endpoints": [
+        "UnifiedPSD.BinaryPathFlow.run_computes",
+        "UnifiedPSD.BinaryPathFlow.run_input",
+        "UnifiedPSD.BinaryPathFlow.pathFlow"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryPreprocessingAudit",
+      "source_sha256": "f28143dc82678acb049d6eccb00924b4ef8e53ffc6d20b62e46d2e38ed7ab295",
+      "endpoints": [
+        "UnifiedPSD.BinaryGraphMask.run_computes",
+        "UnifiedPSD.BinaryGraphMask.run_graph",
+        "UnifiedPSD.BinaryBlockInseparability.inseparable_computes",
+        "UnifiedPSD.BinaryBlockInseparability.inseparable_input",
+        "UnifiedPSD.BinaryBlockEnumeration.flat_computes",
+        "UnifiedPSD.BinaryBlockEnumeration.flat_input",
+        "UnifiedPSD.BinaryBlockEnumeration.candidate_family",
+        "UnifiedPSD.ListBlockSchedule.run_correct",
+        "UnifiedPSD.BinaryListSchedule.runGraph_computes",
+        "UnifiedPSD.BinaryListSchedule.runGraph_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryResidualMachineAudit",
+      "source_sha256": "c073a7dc08121e0a1cd4c8b55bd3082675c7dc8077d8193a055ec08c86ef49b3",
+      "endpoints": [
+        "UnifiedPSD.BinaryResidualTable.run_computes",
+        "UnifiedPSD.BinaryResidualTable.run_pack",
+        "UnifiedPSD.BinaryResidualIteration.run_computes",
+        "UnifiedPSD.BinaryResidualIteration.run_input"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryScalingMachineAudit",
+      "source_sha256": "ec7f9e30ff223a743ebd79b4f5be9c9a99df464d88bf8be009b9842aa7100f31",
+      "endpoints": [
+        "UnifiedPSD.BinaryFlowAugment.run_computes",
+        "UnifiedPSD.BinaryFlowAugment.run_integerInput",
+        "UnifiedPSD.BinaryFlowWarm.run_computes",
+        "UnifiedPSD.BinaryFlowWarm.run_input",
+        "UnifiedPSD.MaterializedFlowStorage.scaling_warm_entry_abs",
+        "UnifiedPSD.BinaryScalingLevels.flow_eq_maxFlow",
+        "UnifiedPSD.BinaryScalingMachine.run_computes",
+        "UnifiedPSD.BinaryScalingMachine.run_input"
+      ],
+      "historical": false
+    },
+    {
+      "module": "BinaryTriangleOracleAudit",
+      "source_sha256": "1d1b02f973fb8a5c9d4620054a1c896abcf285bc8242b6c9ba1a3d339d86117a",
+      "endpoints": [
+        "UnifiedPSD.BinaryTriangleOracle.value_computes",
+        "UnifiedPSD.BinaryTriangleOracle.squares_computes",
+        "UnifiedPSD.BinaryTriangleOracle.select_computes",
+        "UnifiedPSD.BinaryTriangleOracle.value_contract",
+        "UnifiedPSD.BinaryTriangleOracle.squares_contract",
+        "UnifiedPSD.BinaryTriangleOracle.selector_contract",
+        "UnifiedPSD.BinaryTriangleOracle.localValue_correct",
+        "UnifiedPSD.BinaryTriangleOracle.localOutput_correct",
+        "UnifiedPSD.BinaryTriangleOracle.selector_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "ConcreteGraphMessageHeightAudit",
+      "source_sha256": "e6989a859a806c641ba0b0819d29b87145a083d09aaf9a7c34f55250572c32f0",
+      "endpoints": [
+        "UnifiedPSD.ConcreteGraphMessageHeight.trace_magnitude",
+        "UnifiedPSD.ConcreteGraphMessageHeight.trace_bits",
+        "UnifiedPSD.ConcreteGraphMessageHeight.modified_weight_bits",
+        "UnifiedPSD.ConcreteGraphMessageHeight.optimize_value_bits",
+        "UnifiedPSD.ConcreteGraphStateHeight.all_modified_inputs_bits"
+      ],
+      "historical": false
+    },
+    {
+      "module": "ConcreteGraphOptimizerAudit",
+      "source_sha256": "b55f98394218e124eb71fd9cf134f46d1f236221455a1c8153d3dcc029eb578f",
+      "endpoints": [
+        "UnifiedPSD.TriangleFreeConcreteOutput.matching_realized",
+        "UnifiedPSD.TriangleFreeConcreteOutput.localOutput_correct",
+        "UnifiedPSD.TriangleFreeConcreteOutput.value_eq_selectedValue",
+        "UnifiedPSD.ComputedGraphRecovery.select_correct",
+        "UnifiedPSD.ComputedGraphRecovery.recover_correct",
+        "UnifiedPSD.GraphSelectedPayload.sum_blocks",
+        "UnifiedPSD.GraphSelectedPayload.assemble_correct",
+        "UnifiedPSD.ConcreteGraphOptimizer.localValue_correct",
+        "UnifiedPSD.ConcreteGraphOptimizer.localOutput_correct",
+        "UnifiedPSD.ConcreteGraphOptimizer.optimize_correct",
+        "UnifiedPSD.ConcreteGraphOptimizer.checked_isSome",
+        "UnifiedPSD.ConcreteGraphOptimizer.checked_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "ConcreteGraphOutputHeightAudit",
+      "source_sha256": "17c97bf33ba5c04f33ff817bb42dfe6d21105323d5ef11cfcc432631abaaf5f1",
+      "endpoints": [
+        "UnifiedPSD.ConcreteGraphOutputHeight.output_squares_bits",
+        "UnifiedPSD.ConcreteGraphOutputHeight.optimize_squares_bits"
+      ],
+      "historical": false
+    },
+    {
+      "module": "ConcreteGraphScaleAudit",
+      "source_sha256": "8d0f946509018f8855f7c433796ef9b66d18794b751f09ac8521fe744e4552cc",
+      "endpoints": [
+        "UnifiedPSD.BookValueScale.padded_value_bits",
+        "UnifiedPSD.BookValueScale.value_mem_constants",
+        "UnifiedPSD.BookValueScale.constants_card_square",
+        "UnifiedPSD.GraphBlockEdgeBudget.book_vertices_card_le_twice_edges",
+        "UnifiedPSD.GraphBlockEdgeBudget.sum_card_block_edges",
+        "UnifiedPSD.ConcreteGraphScale.localValue_scaled",
+        "UnifiedPSD.ConcreteGraphScale.constants_card",
+        "UnifiedPSD.ConcreteGraphScale.denominator_budget",
+        "UnifiedPSD.ConstructiveAllocationTrace.trace_eq",
+        "UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator",
+        "UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator",
+        "UnifiedPSD.ConcreteGraphExecutionScale.trace_length_le"
+      ],
+      "historical": false
+    },
+    {
+      "module": "ConcreteOptimizerAudit",
+      "source_sha256": "1ef40bc7bff50749eea200fa54fc7a671fc8fc191d52d0b7633dfefdcbde42e6",
+      "endpoints": [
+        "UnifiedPSD.SortedGraphMatching.concreteValue_eq",
+        "UnifiedPSD.SortedGraphMatching.recoverState_endpoints",
+        "UnifiedPSD.SortedGraphMatching.recoverState_score",
+        "UnifiedPSD.SortedGraphMatching.concreteMessage_eq",
+        "UnifiedPSD.SortedGraphMatching.selectState_mem",
+        "UnifiedPSD.SortedGraphMatching.selectState_correct",
+        "UnifiedPSD.SortedGraphMatching.runWithBookValues_eq_exactRun",
+        "UnifiedPSD.ConcreteBookState.selectState_correct",
+        "UnifiedPSD.BookDirect.output_correct",
+        "UnifiedPSD.SelectedMask.phi_mask_eq_zero_extension",
+        "UnifiedPSD.GraphRationalityExtension.phi_embedding_extend",
+        "UnifiedPSD.BookDirectMatrix.squaredMatrix_correct",
+        "UnifiedPSD.BookPaddedOptimizer.value_eq_selectedValue",
+        "UnifiedPSD.BookPaddedOptimizer.localOutput_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "MaterializedSeparatorAudit",
+      "source_sha256": "64e997660351b0fac5c6b327e5cb541e540ef3742d43607d1229e903ca2ef9b1",
+      "endpoints": [
+        "UnifiedPSD.MaterializedResidualSearch.read_freeze",
+        "UnifiedPSD.MaterializedResidualSearch.findCount_fst",
+        "UnifiedPSD.MaterializedResidualSearch.findCount_calls",
+        "UnifiedPSD.MaterializedResidualSearch.nextVertex_fst",
+        "UnifiedPSD.MaterializedResidualSearch.nextVertex_calls",
+        "UnifiedPSD.MaterializedResidualSearch.step_read",
+        "UnifiedPSD.MaterializedResidualSearch.step_calls",
+        "UnifiedPSD.MaterializedResidualSearch.search_read",
+        "UnifiedPSD.MaterializedResidualSearch.search_calls",
+        "UnifiedPSD.MaterializedResidualSearch.search_path_length",
+        "UnifiedPSD.MaterializedResidualSearch.search_storage",
+        "UnifiedPSD.MaterializedScalingFlow.matrix_freeze",
+        "UnifiedPSD.MaterializedScalingFlow.residualFlag_mem_FP",
+        "UnifiedPSD.MaterializedScalingFlow.residualFlag_correct",
+        "UnifiedPSD.MaterializedScalingFlow.augment_matrix",
+        "UnifiedPSD.MaterializedScalingFlow.augment_calls",
+        "UnifiedPSD.MaterializedScalingFlow.warm_matrix",
+        "UnifiedPSD.MaterializedScalingFlow.warm_calls",
+        "UnifiedPSD.MaterializedScalingFlow.flow_matrix",
+        "UnifiedPSD.MaterializedScalingFlow.flow_calls",
+        "UnifiedPSD.MaterializedScalingFlow.maxFlow_matrix",
+        "UnifiedPSD.MaterializedScalingFlow.maxFlow_calls",
+        "UnifiedPSD.MaterializedScalingFlow.minCut_fst",
+        "UnifiedPSD.MaterializedScalingFlow.minCut_calls",
+        "UnifiedPSD.MaterializedOddMincut.entry_le_mass",
+        "UnifiedPSD.MaterializedOddMincut.mass_push_le",
+        "UnifiedPSD.MaterializedOddMincut.capacityBits_le_mass",
+        "UnifiedPSD.MaterializedOddMincut.terminalPairs_length",
+        "UnifiedPSD.MaterializedOddMincut.terminalCut_fst",
+        "UnifiedPSD.MaterializedOddMincut.terminalCut_calls",
+        "UnifiedPSD.MaterializedOddMincut.recurse_fst",
+        "UnifiedPSD.MaterializedOddMincut.recurse_calls",
+        "UnifiedPSD.MaterializedOddMincut.oddCut_fst",
+        "UnifiedPSD.MaterializedOddMincut.oddCut_calls",
+        "UnifiedPSD.MaterializedRationalSeparator.entries_card",
+        "UnifiedPSD.MaterializedRationalSeparator.denominator_le",
+        "UnifiedPSD.MaterializedRationalSeparator.capacity_le",
+        "UnifiedPSD.MaterializedRationalSeparator.capacity_mass_le",
+        "UnifiedPSD.MaterializedRationalSeparator.capacity_mass_bits",
+        "UnifiedPSD.MaterializedRationalSeparator.minimumOddCut_fst",
+        "UnifiedPSD.MaterializedRationalSeparator.minimumOddCut_calls",
+        "UnifiedPSD.MachineResidualScan.step_mem_FP",
+        "UnifiedPSD.MachineResidualScan.step_pack",
+        "UnifiedPSD.MachineResidualScan.step_pack_length",
+        "UnifiedPSD.MachineResidualScan.step_pack_exists",
+        "UnifiedPSD.MachineResidualScan.iterate_length",
+        "UnifiedPSD.MachineResidualScan.finalState_mem_FP",
+        "UnifiedPSD.MachineResidualScan.findFirst_mem_FP",
+        "UnifiedPSD.MachineResidualScan.iterate_done",
+        "UnifiedPSD.MachineResidualScan.findFirst_correct",
+        "UnifiedPSD.MachineResidualScan.candidateTest_mem_FP",
+        "UnifiedPSD.MachineResidualScan.candidateTest_code",
+        "UnifiedPSD.MachineResidualScan.residualScan_mem_FP",
+        "UnifiedPSD.MachineResidualScan.residualScan_correct",
+        "UnifiedPSD.MachineResidualScan.residualScan_findCount",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.symmetricMatrix_height",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.oddSeparator_fst",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.oddSeparator_calls",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.separate_fst",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.separate_calls",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.atState_fst",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.atState_calls",
+        "UnifiedPSD.MatchingSeparatorComparisonBound.totalCalls_le"
+      ],
+      "historical": false
+    },
+    {
+      "module": "MixedBookSquareAudit",
+      "source_sha256": "0c183fa93de392c67cbb0b8885a997af5c8d28cd49115779999a81037332cfa5",
+      "endpoints": [
+        "UnifiedPSD.MixedBookSquare.blocks_eq",
+        "UnifiedPSD.MixedBookSquare.bookIso",
+        "UnifiedPSD.MixedBookSquare.squareIso",
+        "UnifiedPSD.MixedBookSquare.rationalOptimizers",
+        "UnifiedPSD.MixedBookSquare.universallyRational",
+        "UnifiedPSD.MixedBookSquare.block_factors_two",
+        "UnifiedPSD.MixedBookSquare.product_region",
+        "UnifiedPSD.MixedBookSquare.retentionRegionTwo_eq",
+        "UnifiedPSD.MixedBookSquare.uniform_factor"
+      ],
+      "historical": false
+    },
+    {
+      "module": "OptimizerPayloadAudit",
+      "source_sha256": "4195e9bc3ab6d9624b7fff557d014262be1cd4bd1b27837dd9d7695cfb2db268",
+      "endpoints": [
+        "UnifiedPSD.ConstructiveAllocationDP.recoverLeaf_correct",
+        "UnifiedPSD.ConstructiveAllocationDP.runRecover_correct",
+        "UnifiedPSD.ConstructiveAllocationDP.runRecover_zero_correct",
+        "UnifiedPSD.GraphRationalPayload.assembleSquares_realized",
+        "UnifiedPSD.GraphRationalPayload.firstOwner_eq_some",
+        "UnifiedPSD.GraphRationalPayload.assembleSquares_eq_sum",
+        "UnifiedPSD.GraphRationalPayload.assembled_score",
+        "UnifiedPSD.UniformMessageScale.allMasks_length",
+        "UnifiedPSD.UniformMessageScale.mem_allMasks",
+        "UnifiedPSD.UniformMessageScale.pairConstants_card",
+        "UnifiedPSD.UniformMessageScale.pairConstants_bits",
+        "UnifiedPSD.UniformMessageScale.selected_mask_mem",
+        "UnifiedPSD.UniformMessageScale.constants_card_budget",
+        "UnifiedPSD.UniformMessageScale.denominator_budget",
+        "UnifiedPSD.UniformMessageScale.trace_uniform_denominator"
+      ],
+      "historical": false
+    },
+    {
+      "module": "OracleEllipsoidHeightAudit",
+      "source_sha256": "1cde93bffc5fdc274d37d1f332196eebb9bdc3d5011ecdf08fe1b75c9dec692c",
+      "endpoints": [
+        "UnifiedPSD.OracleEllipsoid.advance_upper",
+        "UnifiedPSD.OracleEllipsoid.iterate_shape_upper",
+        "UnifiedPSD.OracleEllipsoid.iterate_shape_entry_bound",
+        "UnifiedPSD.OracleEllipsoid.iterate_onGrid",
+        "UnifiedPSD.OracleEllipsoid.iterate_shape_height",
+        "UnifiedPSD.OracleEllipsoid.iterate_shape_Height",
+        "UnifiedPSD.OracleEllipsoid.iterate_center_height",
+        "UnifiedPSD.MatchingEllipsoidHeight.weight_height",
+        "UnifiedPSD.MatchingEllipsoidHeight.coefficients_height",
+        "UnifiedPSD.MatchingEllipsoidHeight.valid_row_height",
+        "UnifiedPSD.MatchingEllipsoidHeight.radiusBits_le",
+        "UnifiedPSD.MatchingEllipsoidHeight.budget_le",
+        "UnifiedPSD.MatchingEllipsoidHeight.storageExponent_formula",
+        "UnifiedPSD.MatchingEllipsoidHeight.state_shape_height",
+        "UnifiedPSD.MatchingEllipsoidHeight.state_center_height",
+        "UnifiedPSD.MatchingEllipsoidHeight.solution_height"
+      ],
+      "historical": false
+    },
+    {
+      "module": "RationalComputedLawAudit",
+      "source_sha256": "a5a51bff00cd01afd46c69b9ac28360ca56c2e14490d4ce038b8988f5498e5c5",
+      "endpoints": [
+        "UnifiedPSD.RationalComputedFlow.flow_realizes",
+        "UnifiedPSD.RationalOrderedFlow.flow_realizes",
+        "UnifiedPSD.RationalComputedPairLaws.matrix_correct",
+        "UnifiedPSD.RationalComputedPairLaws.pairMass_feasible",
+        "UnifiedPSD.RationalComputedPairLaws.computed_pair_law",
+        "UnifiedPSD.RationalGraphPairProgram.weight_realizes",
+        "UnifiedPSD.RationalGraphPairProgram.squaredEdge_eq",
+        "UnifiedPSD.RationalComputedCompactTables.localLaws_correct",
+        "UnifiedPSD.RationalComputedCompactTables.compute_correct",
+        "UnifiedPSD.RationalComputedCompactLaw.compute_correct",
+        "UnifiedPSD.ComputableSharpBlockFactor.blockFactor_model",
+        "UnifiedPSD.RationalComputedSharpLaw.compute_correct"
+      ],
+      "historical": false
+    },
+    {
+      "module": "RationalEffectiveDescentAudit",
+      "source_sha256": "42fbdae88577665374dcce7e496d6badd6dbd144248b03d833de7ecec0a6c80b",
+      "endpoints": [
+        "UnifiedPSD.RationalPivotDescent.solve_sound",
+        "UnifiedPSD.RationalPivotDescent.solve_complete_real",
+        "UnifiedPSD.RationalPivotDescent.projectionMass_correct",
+        "UnifiedPSD.RationalEffectiveCut.split_correct",
+        "UnifiedPSD.RationalPivotTabulated.solve_eq",
+        "UnifiedPSD.RationalPivotTabulated.solve_sound",
+        "UnifiedPSD.RationalPivotTabulated.solve_complete_real",
+        "UnifiedPSD.RationalPivotTabulated.projectionMass_correct",
+        "UnifiedPSD.RationalPivotTabulated.split_correct",
+        "UnifiedPSD.RationalScheduledDecomposition.run_correct",
+        "UnifiedPSD.RationalScheduledDecomposition.runGraph_correct",
+        "UnifiedPSD.RationalComputedBlockData.computed_block_data"
+      ],
+      "historical": false
+    },
+    {
+      "module": "ScaleOptimizationAudit",
+      "source_sha256": "5e9f89760205b63915a94b6355ff5ce0a3de60825bb8bd3eff30273e7be8977c",
+      "endpoints": [
+        "UnifiedPSD.BookValueScale.hub_candidate_union_card",
+        "UnifiedPSD.BookValueScale.candidateBudget",
+        "UnifiedPSD.BookValueScale.candidateBudget_double",
+        "UnifiedPSD.BookValueScale.constants_card_sharp",
+        "UnifiedPSD.GraphBlockEdgeBudget.book_edgeFinset",
+        "UnifiedPSD.GraphBlockEdgeBudget.book_edges_card",
+        "UnifiedPSD.ConcreteGraphScale.localCandidateBudget",
+        "UnifiedPSD.ConcreteGraphScale.candidateBudget",
+        "UnifiedPSD.ConcreteGraphScale.localConstants_card_sharp",
+        "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_double_le",
+        "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_le_four_square",
+        "UnifiedPSD.ConcreteGraphScale.constants_card_candidateBudget",
+        "UnifiedPSD.ConcreteGraphScale.candidateBudget_double_le",
+        "UnifiedPSD.ConcreteGraphScale.candidateBudget_bounded_books",
+        "UnifiedPSD.ConcreteGraphScale.denominator_candidate_budget",
+        "UnifiedPSD.ConcreteGraphScale.denominator_budget_sharp",
+        "UnifiedPSD.ConcreteGraphScale.trace_uniform_denominator_sharp",
+        "UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator_sharp",
+        "UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator_sharp"
+      ],
+      "historical": false
+    },
+    {
+      "module": "SupplementalManuscriptAudit",
+      "source_sha256": "f8b584c5eb64f302a796245917a5f454ac4d8192452a5ee07f2e075e1d4a6539",
+      "endpoints": [
+        "UnifiedPSD.AllocationPrinciple.endpoint_indicator_moment",
+        "UnifiedPSD.AllocationMatchingMoments.graph_matching_endpoint_moment",
+        "UnifiedPSD.GraphAllocation.exists_supported_signed_selection",
+        "UnifiedPSD.MatchingGenerating.glueFinitePoissonLaw",
+        "UnifiedPSD.MatchingGenerating.gluedState_matching",
+        "UnifiedPSD.GraphPoissonAllocation.poissonAdmissible_allocate",
+        "UnifiedPSD.MatchingHomogeneous.allocatedPoissonLaw_homogeneous",
+        "UnifiedPSD.GraphHomogeneousAllocation.homogeneousAdmissible_allocate",
+        "UnifiedPSD.C4PositiveCorrelation.uniform_two_perfect_poisson",
+        "UnifiedPSD.C4PositiveCorrelation.opposite_joint_and_product",
+        "UnifiedPSD.GraphC4Nonconvex.mixture_not_admissible",
+        "UnifiedPSD.GraphC4Nonconvex.poissonAdmissible_not_convex",
+        "UnifiedPSD.GraphPoissonTopology.isCompact_poissonAdmissible",
+        "UnifiedPSD.GraphPoissonThinning.poissonAdmissible_downward",
+        "UnifiedPSD.EdgeLawTransport.restrictGraphLaw",
+        "UnifiedPSD.GraphPoweredRetention.powered_retentionFactors_eq_Icc",
+        "UnifiedPSD.GraphPoweredRetention.edgeless_kappa_eq_one",
+        "UnifiedPSD.GraphAllocationStateIdentity.exists_dominating_selected_state",
+        "UnifiedPSD.GraphAllocationStateIdentity.selected_state_realization",
+        "UnifiedPSD.GraphSubquadraticObstruction.no_full_retention",
+        "UnifiedPSD.GraphSubquadraticObstruction.path_kappa_lt_one",
+        "UnifiedPSD.GraphSubquadraticObstruction.bridge_kappa_one",
+        "UnifiedPSD.DiagonalCouplingMaximum.exists_two_coordinate_matrix_maximum",
+        "UnifiedPSD.BookExactExamples.triangle_optimizer",
+        "UnifiedPSD.BookExactExamples.triangle_phi",
+        "UnifiedPSD.BookExactExamples.diamond_optimizer",
+        "UnifiedPSD.BookExactExamples.diamond_phi",
+        "UnifiedPSD.BookElliptopeHull.convexImage_eq_elliptope_hull",
+        "UnifiedPSD.BookElliptopeHull.number_of_pairs",
+        "UnifiedPSD.BookSemidefiniteLift.convexImage_iff_lift",
+        "UnifiedPSD.BookSemidefiniteLift.scalar_variable_count",
+        "UnifiedPSD.BookSemidefiniteLift.scalar_variable_quadratic_bound",
+        "UnifiedPSD.RationalPairLaws.graph_exists_rational_law",
+        "UnifiedPSD.PoissonChernoff.weighted_exponential_bound",
+        "UnifiedPSD.PoissonChernoff.upper_tail_chernoff",
+        "UnifiedPSD.PoissonChernoff.zero_mean_score",
+        "UnifiedPSD.GraphThresholdLocality.threshold_eq_max_induced_blocks",
+        "UnifiedPSD.GemPositiveRoot.gemP_existsUnique_nonneg_root",
+        "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_bracket",
+        "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_value_bracket",
+        "UnifiedPSD.GemPositiveRoot.gemH_irrational_of_nonneg_root",
+        "UnifiedPSD.GemRootMaximum.root_global_maximum",
+        "UnifiedPSD.HouseCertificate.house_global_sos",
+        "UnifiedPSD.HouseCertificate.house_scalar_maximum_from_sos",
+        "UnifiedPSD.HouseCertificate.house_scalar_equality_iff",
+        "UnifiedPSD.GraphPentagonConvexified.badVector_value",
+        "UnifiedPSD.GraphPentagonConvexified.badVector_mem_convexified",
+        "UnifiedPSD.GraphPentagonConvexified.badVector_not_poisson",
+        "UnifiedPSD.GraphPentagonConvexified.convexified_not_full",
+        "UnifiedPSD.PentagonPSD.squaredEdges_constraints",
+        "UnifiedPSD.GraphK2m.squaredRow_budgets",
+        "UnifiedPSD.GraphK2m.retention_of_square",
+        "UnifiedPSD.WheelStructuralFacts.wheel_description",
+        "UnifiedPSD.WheelStructuralFacts.wheel_one_block",
+        "UnifiedPSD.WheelStructuralFacts.wheel_has_triangle",
+        "UnifiedPSD.WheelStructuralFacts.wheel_not_chordal",
+        "UnifiedPSD.WheelStructuralFacts.wheel_not_book",
+        "UnifiedPSD.WheelStructuralFacts.wheel_noK4",
+        "UnifiedPSD.WheelStructuralFacts.wheel_noGem",
+        "UnifiedPSD.WheelStructuralFacts.wheel_noHouse",
+        "UnifiedPSD.GraphQuadraticInfima.infima_bounds",
+        "UnifiedPSD.GraphQuadraticInfima.triangleFree_value_mem",
+        "UnifiedPSD.GraphQuadraticInfima.bipartite_value_mem",
+        "UnifiedPSD.TableOneConsequences.complete_not_universallyRational",
+        "UnifiedPSD.TableOneConsequences.gem_retention_le_third",
+        "UnifiedPSD.TableOneConsequences.house_retention_le_third"
+      ],
+      "historical": false
+    },
+    {
+      "module": "TriangleCycleFamilyAudit",
+      "source_sha256": "69d153a872bbe5789e6f021c16249a054dad3f681b4b064fb3f015b7839ba99f",
+      "endpoints": [
+        "UnifiedPSD.ChordalBookStructure.BookOn.irreducible",
+        "UnifiedPSD.FiniteBlockDecomposition.Irreducible.union_of_inter_card_ge_two",
+        "UnifiedPSD.TriangleCycleFamily.adj_some",
+        "UnifiedPSD.TriangleCycleFamily.adj_apex",
+        "UnifiedPSD.TriangleCycleFamily.houseIso",
+        "UnifiedPSD.TriangleCycleFamily.houseIso_apex",
+        "UnifiedPSD.TriangleCycleFamily.houseIso_cycle",
+        "UnifiedPSD.TriangleCycleFamily.has_triangle",
+        "UnifiedPSD.TriangleCycleFamily.triangle_set_eq_core",
+        "UnifiedPSD.TriangleCycleFamily.degree_le_three",
+        "UnifiedPSD.TriangleCycleFamily.not_book",
+        "UnifiedPSD.TriangleCycleFamily.graph_irreducible",
+        "UnifiedPSD.TriangleCycleFamily.one_block",
+        "UnifiedPSD.TriangleCycleFamily.proper_block_cases",
+        "UnifiedPSD.TriangleCycleFamily.proper_blockGraph_positive",
+        "UnifiedPSD.TriangleCycleFamily.proper_induced_universallyRational",
+        "UnifiedPSD.TriangleCycleFamily.house_minimal_obstruction",
+        "UnifiedPSD.TriangleCycleFamily.conditional_minimal_obstruction",
+        "UnifiedPSD.TriangleCycleFamily.pairwise_nonisomorphic",
+        "UnifiedPSD.TriangleCycleFamily.infinitely_many_orders",
+        "UnifiedPSD.TriangleCycleFamily.infinite_conditional_obstructions"
+      ],
+      "historical": false
+    }
+  ],
+  "endpoints": [
+    {
+      "name": "UnifiedPSD.GraphBlockExtraction.exists_block_psd_decomposition",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphBlockExtraction.exists_block_adapter",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphRationalityInduced.universallyRational_iff_induced_blocks",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphLocalityTheorems.heterogeneous_retention_iff_induced",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphLocalityTheorems.kappa_eq_min_induced_blocks",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphBlockLocality.kappa_eq_one_of_no_blocks",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookRationalOracle.rational_graph_maximum",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookOracleEvaluation.support_eq_oracle",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookOracleEvaluation.pairValue_eq_oracle",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookRealOracle.real_book_formula",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphChordalRationality.chordal_four_conditions",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphChordalRationality.ternary_irrational_of_not_bookBlocks",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphPairCapacity.graph_weighted_compatibility_bound",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphPairCapacity.graph_poisson_iff_pair_capacities",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RankTwoHomogeneous.graph_homogeneous_bounds",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphC4.poisson_iff_seven",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphC4.kappa_square_two",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphMatchingPolytopeBridge.square_powered_hull",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphMatchingPolytopeBridge.square_convexified_retention",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4PoweredCurve.kappa_square_eq_two_div_max",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4PoweredCurve.continuousOn_kappa_square",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4EtaCurve.kappa_square_eq_min_eta",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4StrictCurve.kappa_strict_mono_below_full",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4StrictCurve.exists_square_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4ThresholdContact.exists_unique_threshold_solution",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4CurveTheorem.unique_maximizer_below_full",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4CurveTheorem.maximizers_at_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4CurveTheorem.unique_zero_maximizer_above_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.C4ThresholdEnclosure.exists_enclosed_square_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphGemRationality.phi_integer_witness",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphGemRationality.not_universallyRational",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphHouse.phi_integer_witness",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphHouse.not_universallyRational",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphHouseBranches.finite_branch_identity",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.HouseForbiddenObstructions.house_not_chordal",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.HouseForbiddenObstructions.forbidden_exclusions_do_not_imply_rationality",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairPackingDual.strong_duality",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairPackingDual.pair_capacity_duality",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairPackingDual.graph_poisson_iff_dual_tests",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairDualBinary.bipartite_iff_binary",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairDualBinary.pentagon_iff_binary_and_mass",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphFullThreshold.threshold_finite_iff",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_attained",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_bounds",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassThresholds.forest_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassThresholds.universal_threshold_attained",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassThresholds.universal_threshold_bounds",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassThresholds.universal_threshold_eq_sup",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.LocalMinimumTheorem.localMinimumExactLaw",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.LocalMinimumTheorem.local_minimum_law_and_instance",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.LocalMinimumRetention.half_le_kappa_triangleFree",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphExactFamilyThresholds.pentagon_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphExactFamilyThresholds.width_two_threshold",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RankTwoBlockRetention.block_classification",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RankTwoBlockRetention.kappa_blocks_matching_two",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCommonBlockTheorem.rational_squared_optimizers",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_law_at_sharp_factors",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCommonBlockTheorem.sharp_product_region",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_law",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_region",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_product_region",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphBookRetention.kappa_book",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphBookRetention.kappa_book_no_leaves",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphPentagon.kappa_cycleGraph_five",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphK2m.kappa_completeBipartite_fin_two",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphEvenClique.kappa_even",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphOddClique.kappa_odd",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphSmallCliques.kappa_K4",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphSmallCliques.kappa_K5",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCliqueArithmetic.kappa_transcendental_iff",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCliqueArithmetic.clique_blocks_transcendental_iff",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphCliqueBlocks.kappa_eq_largest_clique",
+      "audit_roots": [
+        "PaperIVMathematicalAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.FiniteBoolTests.all_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.FiniteBoolTests.any_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_eq",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_card_le",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphLocalRecognition.hubTest_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphLocalRecognition.bookTest_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphLocalRecognition.triangleFreeTest_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphLocalRecognition.permittedTest_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBlockSchedule.computeSchedule",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBlockSchedule.computeSchedule_length",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph_length",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBookHubs.selectBookHubs",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableBookHubs.findBookHubs_isSome",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassAlgorithm.classTest_eq_true",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassAlgorithm.rationalOptimizers_of_test",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length_le",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphClassAlgorithm.exact_value_and_backtracking_from_test",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableLocalModel.selectModel",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.ComputableLocalModel.model_sound",
+      "audit_roots": [
+        "BlockAlgorithmAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalCompactDescription.exists_description",
+      "audit_roots": [
+        "RationalCompactAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalCompactAssembly.exists_rational_matching_law",
+      "audit_roots": [
+        "RationalCompactAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedMatchingRecovery.recover_correct",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_eq",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_attained",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RankTwoMatchingOracle.code_count",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.TriangleFreeSelectedReduction.phi_eq_matchingOptimum",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.TriangleFreeSelectedReduction.selectedPSDOptimum_eq_modifiedMatching",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.TriangleFreeFastMessages.matchingBlockMessage_eq",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookStarPruning.book_state_candidate_complete",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookFastMessages.fastBlockMessage_eq",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookFastMessages.fastBlockMessage_attained",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.SelectedValueScale.selected_book_commonDenominator",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.SelectedValueScale.selected_triangleFree_scaled",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphFastAllocationDP.phi_eq_runFast",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryCapacityScaling.maxFlow_correct",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryCapacityScaling.minCut_correct",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryCapacityScaling.countedFlow_fst",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryCapacityScaling.countedFlow_calls",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryTerminalMincut.terminalCut_correct",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryTerminalMincut.pairCuts_length_le",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddMincut.oddCut_correct",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddMincut.countedRecurse_fst",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddMincut.countedRecurse_calls",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.SortedMatchingDoubling.threshold_iff",
+      "audit_roots": [
+        "AlgorithmContinuationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOddSeparation.minimumOddCut_correct",
+      "audit_roots": [
+        "RationalOddSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOddSeparation.separate_none_iff",
+      "audit_roots": [
+        "RationalOddSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOddSeparation.separate_some_spec",
+      "audit_roots": [
+        "RationalOddSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOracleMachine.pairProgram_realized",
+      "audit_roots": [
+        "BookPairMachineAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookPairGlobalMachine.bookProgram_polytime_realized",
+      "audit_roots": [
+        "BookPairMachineAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookPairMachineCorrectness.bookProgram_attains_padded",
+      "audit_roots": [
+        "BookPairMachineAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.evaluateWith",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.runWithComputed",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.checkedRun",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.checkedRun_of_test",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.checkedRun_isSome",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.evaluateWith_correct",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.runWithComputed_eq_run",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.computed_query_count",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.exactRun_eq_run",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.phi_eq_exactRun",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.GraphComputedFastDP.exists_exact_optimum",
+      "audit_roots": [
+        "ComputedFastDPAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairMatrixBridge.oddSeparator_none_iff",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.PairMatrixBridge.oddSeparator_some_spec",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalMatchingSeparation.separate_none_iff",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalMatchingSeparation.separate_some_row",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalMatchingCoordinates.coordinateEquiv",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalMatchingCoordinates.dimension_eq_choose",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparationRows.feasible_iff_rows",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparationRows.separate_none_iff",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparationRows.separate_some_spec",
+      "audit_roots": [
+        "MatchingSeparationAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.badRow_none",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.badRow_some",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_contains",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_block_growth",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.determinant_budget",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.weakSolve_sound",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.weakSolve_complete_diameters",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectGeometry.weightBound_pos",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectGeometry.score_distance",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectGeometry.integer_gap",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectGeometry.center_mem",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectGeometry.neighborhood_feasible",
+      "audit_roots": [
+        "EllipsoidGeometryAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectParameters.parameter_bounds",
+      "audit_roots": [
+        "WeightedPerfectParametersAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectParameters.relaxedFeasible_iff_matching",
+      "audit_roots": [
+        "WeightedPerfectParametersAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectParameters.matching_has_feasible_cube",
+      "audit_roots": [
+        "WeightedPerfectParametersAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MatchingOracleEllipsoid.solve_sound",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MatchingGeometryRows.relaxedFeasible_iff_rows",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MatchingGeometryRows.rational_feasible_cast",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectDecision.solution_sound",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectDecision.solution_complete",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectDecision.decideThreshold_correct",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.WeightedPerfectDecision.iteration_budget",
+      "audit_roots": [
+        "WeightedPerfectDecisionAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookPairGraphMachine.bookProgram_graph_polytime",
+      "audit_roots": [
+        "BookPairGraphMachineAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.BookPairInputMachine.leafProgram_graph_polytime",
+      "audit_roots": [
+        "BookPairInputMachineAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.NatThresholdBisection.search",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.NatThresholdBisection.search_boundary",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.NatThresholdBisection.search_queries",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.NatThresholdBisection.search_threshold",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.decideThreshold",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.decideThreshold_correct",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.score_le_weightMass",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.valueWithCount",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.value_correct",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.value_queries",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingValue.value_small",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.matching_iff_pairwise",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.rationalValue_correct",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover_correct",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover_optimal",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover_small",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.OptionalMatchingAlgorithm.subproblem_queries",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.denominator_pos",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.integerWeight_eq",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.score_scaled",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.valueWithCount",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.value_correct",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.value_queries",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.recover",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.recover_correct",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.recover_optimal",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.recover_small",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.reconstruction_subproblem_queries",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.denominator_binary_length",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.RationalOptionalMatching.valueOracle",
+      "audit_roots": [
+        "OptionalMatchingAudit"
+      ],
+      "historical": true
+    },
+    {
+      "name": "UnifiedPSD.MaterializedAllocationDriver.output_eq_runRecover",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedAllocationDriver.output_correct",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteAllocationUniformHeight.trace_scaled",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteAllocationUniformHeight.trace_bits",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteAllocationUniformHeight.everyState_bits",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteAllocationUniformHeight.messageBits_polynomial",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationReplay.run_computes",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationReplay.run_input",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationStep.operation_computes",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationStep.operation_input",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationForward.run_computes",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationForward.run_graph_input",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationDriver.run_computes",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationDriver.run_graph_input",
+      "audit_roots": [
+        "BinaryAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookPadded.run_computes",
+      "audit_roots": [
+        "BinaryBookConnectivityAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookPadded.run_realized",
+      "audit_roots": [
+        "BinaryBookConnectivityAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphConnectivity.run_computes",
+      "audit_roots": [
+        "BinaryBookConnectivityAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphConnectivity.graph_correct",
+      "audit_roots": [
+        "BinaryBookConnectivityAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookSelection.run_computes",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookSelection.run_correct",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookMatrix.run_computes",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookOutput.run_correct",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalDenominator.run_computes",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalDenominator.run_input",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookHubs.run_computes",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBookHubs.chosen_correct",
+      "audit_roots": [
+        "BinaryBookLocalAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryThresholdSearch.run_computes",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryThresholdSearch.run_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOptionalValue.run_computes",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOptionalValue.run_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ListMatchingRecovery.run_correct",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryMatchingMask.erase_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryMatchingMask.remainder_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOptionalRecovery.selected_correct",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOptionalRecovery.recover_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalMatching.selected_correct",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatching.run_computes",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatching.run_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatching.run_correct",
+      "audit_roots": [
+        "BinaryConcreteMatchingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOptionalLift.lift_computes",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOptionalLift.lift_context",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatchingDecision.perfect_computes",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatchingDecision.perfect_input",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatchingDecision.run_computes",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatchingDecision.thresholdContract",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryConcreteMatchingDecision.run_correct",
+      "audit_roots": [
+        "BinaryConcreteMatchingDecisionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphClassRecognition.run_computes",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphClassRecognition.run_input",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphClassRecognition.run_correct",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedAllocationTable.output_keys_nodup",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedAllocationPayload.squares_correct",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationSquares.run_computes",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryAllocationSquares.run_input",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGlobalAllocation.prepared_input",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGlobalAllocation.input_weight_bits",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGlobalAllocation.run_computes",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGlobalAllocation.run_correct",
+      "audit_roots": [
+        "BinaryGlobalAllocationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.complement_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.complement_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.intersection_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.intersection_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.cardinalRuler_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.odd_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.odd_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.outside_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.outside_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.contractVertex_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.contractVertex_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.lift_computes",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMaskOps.lift_input",
+      "audit_roots": [
+        "BinaryGraphMaskOpsAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphOptimizer.run_computes",
+      "audit_roots": [
+        "BinaryGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphOptimizer.run_tm2",
+      "audit_roots": [
+        "BinaryGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphOptimizer.run_correct",
+      "audit_roots": [
+        "BinaryGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphOptimizer.recognize_correct",
+      "audit_roots": [
+        "BinaryGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphOptimizer.checked_computes",
+      "audit_roots": [
+        "BinaryGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphOptimizer.checked_correct",
+      "audit_roots": [
+        "BinaryGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphQuery.adjacent_computes",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphQuery.adjacent_graph",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.hub_computes",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.hub_graph",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.book_computes",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.book_graph",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.triangleFree_computes",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.triangleFree_graph",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.permitted_computes",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphRecognition.permitted_graph",
+      "audit_roots": [
+        "BinaryGraphRecognitionAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOracleEllipsoidStep.step_computes",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOracleEllipsoidStep.iterate_pack",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOracleEllipsoidIteration.run_computes",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOracleEllipsoidIteration.run_pack_of_budget",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOracleWeakSolve.run_computes",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOracleWeakSolve.run_matching",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPairCoordinates.run_computes",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPairCoordinates.run_ofFn",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPerfectParameters.prepared_computes",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPerfectParameters.prepared_input",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPerfectParameters.run_computes",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPerfectParameters.run_input",
+      "audit_roots": [
+        "BinaryImplicitEllipsoidAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryMinCut.run_computes",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryMinCut.run_input",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTerminalCutMachine.run_computes",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTerminalCutMachine.run_input",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddRecursion.cost_bound",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddMachine.iterate_length_bound",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddMachine.run_computes",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryOddMachine.run_input",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalCapacity.run_computes",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalCapacity.run_input",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalOddSeparator.run_computes",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryRationalOddSeparator.run_input",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryMatchingSeparator.run_computes",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryMatchingSeparator.run_input",
+      "audit_roots": [
+        "BinaryOddSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPathFlow.run_computes",
+      "audit_roots": [
+        "BinaryPathFlowAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPathFlow.run_input",
+      "audit_roots": [
+        "BinaryPathFlowAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryPathFlow.pathFlow",
+      "audit_roots": [
+        "BinaryPathFlowAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMask.run_computes",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryGraphMask.run_graph",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBlockInseparability.inseparable_computes",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBlockInseparability.inseparable_input",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBlockEnumeration.flat_computes",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBlockEnumeration.flat_input",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryBlockEnumeration.candidate_family",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ListBlockSchedule.run_correct",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryListSchedule.runGraph_computes",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryListSchedule.runGraph_correct",
+      "audit_roots": [
+        "BinaryPreprocessingAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryResidualTable.run_computes",
+      "audit_roots": [
+        "BinaryResidualMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryResidualTable.run_pack",
+      "audit_roots": [
+        "BinaryResidualMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryResidualIteration.run_computes",
+      "audit_roots": [
+        "BinaryResidualMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryResidualIteration.run_input",
+      "audit_roots": [
+        "BinaryResidualMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryFlowAugment.run_computes",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryFlowAugment.run_integerInput",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryFlowWarm.run_computes",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryFlowWarm.run_input",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedFlowStorage.scaling_warm_entry_abs",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryScalingLevels.flow_eq_maxFlow",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryScalingMachine.run_computes",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryScalingMachine.run_input",
+      "audit_roots": [
+        "BinaryScalingMachineAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.value_computes",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.squares_computes",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.select_computes",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.value_contract",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.squares_contract",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.selector_contract",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.localValue_correct",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.localOutput_correct",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BinaryTriangleOracle.selector_correct",
+      "audit_roots": [
+        "BinaryTriangleOracleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphMessageHeight.trace_magnitude",
+      "audit_roots": [
+        "ConcreteGraphMessageHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphMessageHeight.trace_bits",
+      "audit_roots": [
+        "ConcreteGraphMessageHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphMessageHeight.modified_weight_bits",
+      "audit_roots": [
+        "ConcreteGraphMessageHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphMessageHeight.optimize_value_bits",
+      "audit_roots": [
+        "ConcreteGraphMessageHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphStateHeight.all_modified_inputs_bits",
+      "audit_roots": [
+        "ConcreteGraphMessageHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleFreeConcreteOutput.matching_realized",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleFreeConcreteOutput.localOutput_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleFreeConcreteOutput.value_eq_selectedValue",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ComputedGraphRecovery.select_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ComputedGraphRecovery.recover_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphSelectedPayload.sum_blocks",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphSelectedPayload.assemble_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOptimizer.localValue_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOptimizer.localOutput_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOptimizer.optimize_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOptimizer.checked_isSome",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOptimizer.checked_correct",
+      "audit_roots": [
+        "ConcreteGraphOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOutputHeight.output_squares_bits",
+      "audit_roots": [
+        "ConcreteGraphOutputHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphOutputHeight.optimize_squares_bits",
+      "audit_roots": [
+        "ConcreteGraphOutputHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.padded_value_bits",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.value_mem_constants",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.constants_card_square",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphBlockEdgeBudget.book_vertices_card_le_twice_edges",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphBlockEdgeBudget.sum_card_block_edges",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.localValue_scaled",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.constants_card",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.denominator_budget",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConstructiveAllocationTrace.trace_eq",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphExecutionScale.trace_length_le",
+      "audit_roots": [
+        "ConcreteGraphScaleAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.concreteValue_eq",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.recoverState_endpoints",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.recoverState_score",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.concreteMessage_eq",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.selectState_mem",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.selectState_correct",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SortedGraphMatching.runWithBookValues_eq_exactRun",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteBookState.selectState_correct",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookDirect.output_correct",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.SelectedMask.phi_mask_eq_zero_extension",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphRationalityExtension.phi_embedding_extend",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookDirectMatrix.squaredMatrix_correct",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookPaddedOptimizer.value_eq_selectedValue",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookPaddedOptimizer.localOutput_correct",
+      "audit_roots": [
+        "ConcreteOptimizerAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.read_freeze",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.findCount_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.findCount_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.nextVertex_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.nextVertex_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.step_read",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.step_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.search_read",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.search_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.search_path_length",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedResidualSearch.search_storage",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.matrix_freeze",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.residualFlag_mem_FP",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.residualFlag_correct",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.augment_matrix",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.augment_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.warm_matrix",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.warm_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.flow_matrix",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.flow_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.maxFlow_matrix",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.maxFlow_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.minCut_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedScalingFlow.minCut_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.entry_le_mass",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.mass_push_le",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.capacityBits_le_mass",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.terminalPairs_length",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.terminalCut_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.terminalCut_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.recurse_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.recurse_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.oddCut_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedOddMincut.oddCut_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.entries_card",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.denominator_le",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.capacity_le",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.capacity_mass_le",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.capacity_mass_bits",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.minimumOddCut_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MaterializedRationalSeparator.minimumOddCut_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.step_mem_FP",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.step_pack",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.step_pack_length",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.step_pack_exists",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.iterate_length",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.finalState_mem_FP",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.findFirst_mem_FP",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.iterate_done",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.findFirst_correct",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.candidateTest_mem_FP",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.candidateTest_code",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.residualScan_mem_FP",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.residualScan_correct",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MachineResidualScan.residualScan_findCount",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.symmetricMatrix_height",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.oddSeparator_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.oddSeparator_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.separate_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.separate_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.atState_fst",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.atState_calls",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingSeparatorComparisonBound.totalCalls_le",
+      "audit_roots": [
+        "MaterializedSeparatorAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.blocks_eq",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.bookIso",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.squareIso",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.rationalOptimizers",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.universallyRational",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.block_factors_two",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.product_region",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.retentionRegionTwo_eq",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MixedBookSquare.uniform_factor",
+      "audit_roots": [
+        "MixedBookSquareAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConstructiveAllocationDP.recoverLeaf_correct",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConstructiveAllocationDP.runRecover_correct",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConstructiveAllocationDP.runRecover_zero_correct",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphRationalPayload.assembleSquares_realized",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphRationalPayload.firstOwner_eq_some",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphRationalPayload.assembleSquares_eq_sum",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphRationalPayload.assembled_score",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.allMasks_length",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.mem_allMasks",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.pairConstants_card",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.pairConstants_bits",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.selected_mask_mem",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.constants_card_budget",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.denominator_budget",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.UniformMessageScale.trace_uniform_denominator",
+      "audit_roots": [
+        "OptimizerPayloadAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.advance_upper",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_shape_upper",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_shape_entry_bound",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_onGrid",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_shape_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_shape_Height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.OracleEllipsoid.iterate_center_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.weight_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.coefficients_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.valid_row_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.radiusBits_le",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.budget_le",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.storageExponent_formula",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.state_shape_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.state_center_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingEllipsoidHeight.solution_height",
+      "audit_roots": [
+        "OracleEllipsoidHeightAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedFlow.flow_realizes",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalOrderedFlow.flow_realizes",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedPairLaws.matrix_correct",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedPairLaws.pairMass_feasible",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedPairLaws.computed_pair_law",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalGraphPairProgram.weight_realizes",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalGraphPairProgram.squaredEdge_eq",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedCompactTables.localLaws_correct",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedCompactTables.compute_correct",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedCompactLaw.compute_correct",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ComputableSharpBlockFactor.blockFactor_model",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedSharpLaw.compute_correct",
+      "audit_roots": [
+        "RationalComputedLawAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotDescent.solve_sound",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotDescent.solve_complete_real",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotDescent.projectionMass_correct",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalEffectiveCut.split_correct",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotTabulated.solve_eq",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotTabulated.solve_sound",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotTabulated.solve_complete_real",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotTabulated.projectionMass_correct",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPivotTabulated.split_correct",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalScheduledDecomposition.run_correct",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalScheduledDecomposition.runGraph_correct",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalComputedBlockData.computed_block_data",
+      "audit_roots": [
+        "RationalEffectiveDescentAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.hub_candidate_union_card",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.candidateBudget",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.candidateBudget_double",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookValueScale.constants_card_sharp",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphBlockEdgeBudget.book_edgeFinset",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphBlockEdgeBudget.book_edges_card",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.localCandidateBudget",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.candidateBudget",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.localConstants_card_sharp",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_double_le",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_le_four_square",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.constants_card_candidateBudget",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.candidateBudget_double_le",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.candidateBudget_bounded_books",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.denominator_candidate_budget",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.denominator_budget_sharp",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphScale.trace_uniform_denominator_sharp",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator_sharp",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator_sharp",
+      "audit_roots": [
+        "ScaleOptimizationAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.AllocationPrinciple.endpoint_indicator_moment",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.AllocationMatchingMoments.graph_matching_endpoint_moment",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocation.exists_supported_signed_selection",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.glueFinitePoissonLaw",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingGenerating.gluedState_matching",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPoissonAllocation.poissonAdmissible_allocate",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.MatchingHomogeneous.allocatedPoissonLaw_homogeneous",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphHomogeneousAllocation.homogeneousAdmissible_allocate",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.C4PositiveCorrelation.uniform_two_perfect_poisson",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.C4PositiveCorrelation.opposite_joint_and_product",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphC4Nonconvex.mixture_not_admissible",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphC4Nonconvex.poissonAdmissible_not_convex",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPoissonTopology.isCompact_poissonAdmissible",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPoissonThinning.poissonAdmissible_downward",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.EdgeLawTransport.restrictGraphLaw",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPoweredRetention.powered_retentionFactors_eq_Icc",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPoweredRetention.edgeless_kappa_eq_one",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocationStateIdentity.exists_dominating_selected_state",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphAllocationStateIdentity.selected_state_realization",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphSubquadraticObstruction.no_full_retention",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphSubquadraticObstruction.path_kappa_lt_one",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphSubquadraticObstruction.bridge_kappa_one",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.DiagonalCouplingMaximum.exists_two_coordinate_matrix_maximum",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookExactExamples.triangle_optimizer",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookExactExamples.triangle_phi",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookExactExamples.diamond_optimizer",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookExactExamples.diamond_phi",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookElliptopeHull.convexImage_eq_elliptope_hull",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookElliptopeHull.number_of_pairs",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookSemidefiniteLift.convexImage_iff_lift",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookSemidefiniteLift.scalar_variable_count",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.BookSemidefiniteLift.scalar_variable_quadratic_bound",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.RationalPairLaws.graph_exists_rational_law",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.PoissonChernoff.weighted_exponential_bound",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.PoissonChernoff.upper_tail_chernoff",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.PoissonChernoff.zero_mean_score",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphThresholdLocality.threshold_eq_max_induced_blocks",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_existsUnique_nonneg_root",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_bracket",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_value_bracket",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GemPositiveRoot.gemH_irrational_of_nonneg_root",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GemRootMaximum.root_global_maximum",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_global_sos",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_scalar_maximum_from_sos",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.HouseCertificate.house_scalar_equality_iff",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPentagonConvexified.badVector_value",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPentagonConvexified.badVector_mem_convexified",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPentagonConvexified.badVector_not_poisson",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphPentagonConvexified.convexified_not_full",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.PentagonPSD.squaredEdges_constraints",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphK2m.squaredRow_budgets",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphK2m.retention_of_square",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_description",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_one_block",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_has_triangle",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_not_chordal",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_not_book",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_noK4",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_noGem",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.WheelStructuralFacts.wheel_noHouse",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphQuadraticInfima.infima_bounds",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphQuadraticInfima.triangleFree_value_mem",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.GraphQuadraticInfima.bipartite_value_mem",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TableOneConsequences.complete_not_universallyRational",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TableOneConsequences.gem_retention_le_third",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TableOneConsequences.house_retention_le_third",
+      "audit_roots": [
+        "SupplementalManuscriptAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.ChordalBookStructure.BookOn.irreducible",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.FiniteBlockDecomposition.Irreducible.union_of_inter_card_ge_two",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.adj_some",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.adj_apex",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.houseIso",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.houseIso_apex",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.houseIso_cycle",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.has_triangle",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.triangle_set_eq_core",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.degree_le_three",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.not_book",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.graph_irreducible",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.one_block",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.proper_block_cases",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.proper_blockGraph_positive",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.proper_induced_universallyRational",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.house_minimal_obstruction",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.conditional_minimal_obstruction",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.pairwise_nonisomorphic",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.infinitely_many_orders",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    },
+    {
+      "name": "UnifiedPSD.TriangleCycleFamily.infinite_conditional_obstructions",
+      "audit_roots": [
+        "TriangleCycleFamilyAudit"
+      ],
+      "historical": false
+    }
+  ]
+}

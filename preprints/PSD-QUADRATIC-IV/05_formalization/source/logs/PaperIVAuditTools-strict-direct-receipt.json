@@ -1,0 +1,12 @@
+{
+  "module": "PaperIVAuditTools",
+  "status": "PASS",
+  "source_sha256": "de5d8d3a08a55d33f56718a46048f682c9dbca0a2a40df31f2f5b349503e88af",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 4.504,
+  "log": "logs/PaperIVAuditTools-strict-direct.log",
+  "olean_sha256": "5ed76d55fd0898b20855809320bceaff40cc7561c496de224cd02e29d1f1c123"
+}

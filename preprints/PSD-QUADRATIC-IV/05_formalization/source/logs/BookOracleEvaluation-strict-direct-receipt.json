@@ -1,0 +1,15 @@
+{
+  "module": "BookOracleEvaluation",
+  "status": "PASS",
+  "source_sha256": "9dcc3016e3ee0434ddce38d06f551d8cc6300600adb0bcd692a735d050aeaabe",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookRealOracle": "d0e88419882127e8820e136d849da80af769c616bb5c6b9efbdbad6605b5d440",
+    "PairRationalOracle": "e3ae1b438d8677b71e806ec62af4d6a626495c5ca18e766b08ebe44f53fecae4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.666,
+  "log": "logs/BookOracleEvaluation-strict-direct.log",
+  "olean_sha256": "5eaf5685ff65a530d14a6f13f886222f2aad8759076dff11ca15219e10e50f82"
+}

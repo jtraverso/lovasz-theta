@@ -1,0 +1,15 @@
+{
+  "module": "TriangleRationalOracle",
+  "status": "PASS",
+  "source_sha256": "4da2987b3484096c764621fd178e1a683e9ccdc2a3e34af574f7849fb0009052",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleSupportScalar": "e73ebbae714981e9c79d8bc3be9d3989ba7540db162eb916d594fe87390af748",
+    "PlaneUnit": "a3c6c86444d1ab534ab5d7b3c5b96c9722be92dfc9c6300d0166337617958e27"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.727,
+  "log": "logs/TriangleRationalOracle-strict-direct.log",
+  "olean_sha256": "8b6b65b1071b2d796b229a52fd35fba403b37122634910bd0a5710b3613d348a"
+}

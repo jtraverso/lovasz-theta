@@ -1,0 +1,12 @@
+{
+  "module": "PaperIVEndpointAuditTools",
+  "status": "PASS",
+  "source_sha256": "09209fde10f66a902c229f23409539bdd447b431b890753b1adc0900004a807d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.733,
+  "log": "logs/PaperIVEndpointAuditTools-strict-direct.log",
+  "olean_sha256": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+}

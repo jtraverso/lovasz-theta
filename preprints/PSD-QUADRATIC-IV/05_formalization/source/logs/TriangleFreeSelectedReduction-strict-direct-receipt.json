@@ -1,0 +1,15 @@
+{
+  "module": "TriangleFreeSelectedReduction",
+  "status": "PASS",
+  "source_sha256": "0f89bfc46b8db247189fab110c3bb98a67a0e3c9b38ec8aee1ceeda3feb2f39f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingSelectedTransport": "47fe02d828cabb44a43ca54e87840e15bdd97530d5a15b579a71c9d1f41641a3",
+    "GraphMatchingStateBridge": "9b92dac79eadbc6804853e6bec274c232689a20cf0bb7457920620e440e79dac"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.067,
+  "log": "logs/TriangleFreeSelectedReduction-strict-direct.log",
+  "olean_sha256": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab"
+}

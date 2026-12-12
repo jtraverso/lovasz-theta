@@ -1,0 +1,17 @@
+{
+  "module": "BookValueScale",
+  "status": "PASS",
+  "source_sha256": "0537ab7a8e825e32bc8b6608e32ed3f4d2cd3bc7139355dea7ff94fe16614c3f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPaddedOptimizer": "48a2636b45d1d123f29e8edef368b9926022d9f1c9be8d3c392dcceba80844c7",
+    "BookCandidateEnumeration": "9c2db48446319d297bb4271ebf741391ebe4345fe2a0423e109669d79be93817",
+    "SelectedValueScale": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e",
+    "UniformMessageScale": "3f1f2a456eb8cea5df5adf6de83d6a6c547102cfd3e0418c3994ebc561683583"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.686,
+  "log": "logs/BookValueScale-strict-direct.log",
+  "olean_sha256": "0a5d267d867b8ff953d6d1ff0500f43251f22764089ebc00039fdb69306aa875"
+}

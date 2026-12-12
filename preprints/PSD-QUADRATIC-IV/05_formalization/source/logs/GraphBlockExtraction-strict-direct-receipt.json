@@ -1,0 +1,14 @@
+{
+  "module": "GraphBlockExtraction",
+  "status": "PASS",
+  "source_sha256": "ac6a991fc24948afe2dae1de853de16bc8fa22ef4a3ee10e4cfceddb2323d40d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPSDDecomposition": "d9a01499f289319c3b260c46a29c673e026f7ba1842ae7506c3ccd779397af23"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.457,
+  "log": "logs/GraphBlockExtraction-strict-direct.log",
+  "olean_sha256": "d9f8ab55381884ecb60eaf9f97019905e4e708530fabba64968414020c7f730f"
+}

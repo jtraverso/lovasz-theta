@@ -1,0 +1,15 @@
+'UnifiedPSD.GemPositiveRoot.gemP_strictMonoOn_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemP_lower_bracket_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemP_upper_bracket_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemH_lower_gap_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemH_gt_nine_quarters_of_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemP_nonneg_root_value_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemH_irrational_of_nonneg_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gem_scalar_endpoint_irrational_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gemP_existsUnique_nonneg_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.GemPositiveRoot.gem_exists_positive_root_irrational_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

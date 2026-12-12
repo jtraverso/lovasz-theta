@@ -1,0 +1,15 @@
+{
+  "module": "BinaryOddSeparatorAudit",
+  "status": "PASS",
+  "source_sha256": "20e5992ea8cbf5852ce2bbc5224bc330623df2f07250f44f641daf90ea48acd7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryMatchingSeparator": "d8f55a64721235afd384ae15e617854420bc4e4364e7f4ee6c159db79c9407e4",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 12.427,
+  "log": "logs/BinaryOddSeparatorAudit-strict-direct.log",
+  "olean_sha256": "ea2dc6460955da505a4f03a80dc83286a0cf5deb37397323afcd6d2cce9074a1"
+}

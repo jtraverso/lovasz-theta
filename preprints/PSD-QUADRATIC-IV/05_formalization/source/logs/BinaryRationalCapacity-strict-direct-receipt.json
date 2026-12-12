@@ -1,0 +1,16 @@
+{
+  "module": "BinaryRationalCapacity",
+  "status": "PASS",
+  "source_sha256": "fe2c107221cf5fd6907aa0f3b84cf5fc3f283f1f02a87dce9a20727751a9ae6e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryRationalDenominator": "371c5bf3018fd538f085a9d2fac78bd97e1d30275f253e9a0dd6b1f3894ae341",
+    "BinaryMatrixTransform": "4a09bb2770dcc6d099a62006912e35db8fd68fdec7e0744d32cca03cc0039f96",
+    "RationalOddSeparation": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.104,
+  "log": "logs/BinaryRationalCapacity-strict-direct.log",
+  "olean_sha256": "b572678f035ae8d957330bbfb09566a2a545a86e24cd55609db9c587b3430736"
+}

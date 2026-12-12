@@ -1,0 +1,15 @@
+{
+  "module": "MatchingSelectedTransport",
+  "status": "PASS",
+  "source_sha256": "ece9a373e3ee74cee55c01ecc6513b18be827c7427194f4d111714d3851d7dc2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingStateReduction": "f72a29bef39971066156f662e0807d2f9a1577d29e04764813f00e02bf7178ff",
+    "GraphSelectedValue": "78183055eb3c01ef0e02739b5576e69efd191beda7d1628bfcfcb3e99f943f4c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.603,
+  "log": "logs/MatchingSelectedTransport-strict-direct.log",
+  "olean_sha256": "47fe02d828cabb44a43ca54e87840e15bdd97530d5a15b579a71c9d1f41641a3"
+}

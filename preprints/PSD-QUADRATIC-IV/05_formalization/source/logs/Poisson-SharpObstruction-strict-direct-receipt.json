@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.SharpObstruction",
+  "status": "PASS",
+  "source_sha256": "c746db7fdbcbcaeebff53d3c7479256f6bdc35e62cf9564f9aded2b72c575fee",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.UniformPartition": "38ce4c0151f51f21c1d676afc2c6f49fd19c3320b02fa416992d3aec5c713240"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 15.289,
+  "log": "logs/Poisson-SharpObstruction-strict-direct.log",
+  "olean_sha256": "ef7e711a7b81323aee1bda64a78c231c5bb199ac470d72dd1d23b81b9b9a7642"
+}

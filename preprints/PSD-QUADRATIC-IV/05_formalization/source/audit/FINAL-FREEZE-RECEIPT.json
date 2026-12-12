@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-12T11:06:30.332968+00:00",
+  "scope": "Explicit final manuscript endpoints and every local import in their dependency closure",
+  "historical_endpoints": 200,
+  "additional_unique_endpoints": 425,
+  "unique_endpoints": 625,
+  "endpoint_kinds": {
+    "theorem": 541,
+    "definition": 84
+  },
+  "local_modules": 1017,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": [],
+  "configuration": {
+    "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
+    "lean/lakefile.toml": "f8373c4f5f19ac7b5c9cfad9809273bbf34ecb4bfcfa30723f2740370165928b",
+    "lean/lake-manifest.json": "a5387c0963a5a522ac515fd1963b72123f8afbe8f8e218605f5db6f52bf82f69"
+  },
+  "errors": [],
+  "final_audit_source_sha256": "11593451160cad36a3b830c13744d1b8df70de0725f7dd4b3bef6da76751f16f",
+  "final_audit_log_sha256": "bddcb1f6140a88f422436540970bd43459b9a39bed8c3079de6ce2d6f93e50b4",
+  "endpoint_inventory_sha256": "df158db77aa5d6a8b5121f2eb0bda1d5ce02fe2bb0c95f448222ad7dae426bf8",
+  "historical_endpoint_snapshot_sha256": "eb429c52880c93607ec606136c81ba76eeab86d65b77e42ef8d8b191904a2083",
+  "reproduction": "python3 audit/build_selected.py --jobs 1 PaperIVFinalAudit; python3 audit/verify_final_freeze.py",
+  "provenance_sha256": "58e121aa434bc9eb1e28c38e59c770061b6650401ddded84aca8dea7836b8c67",
+  "endpoints_sha256": "ab0a49646f46634c4a2dd06e69204bbd53c89ba0221124f63d619f54258153d7"
+}

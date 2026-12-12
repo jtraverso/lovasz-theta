@@ -1,0 +1,14 @@
+{
+  "module": "UnifiedPSD.C4Gram",
+  "status": "PASS",
+  "source_sha256": "20796b07af81e67f1c7a6ea9f41752179bc9962ddeebc89219e8e29df81e9c26",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.BookPoisson": "2a110216433ffe673b2ef97d8999725c98414c34173129731d80751a518ea6d5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.047,
+  "log": "logs/UnifiedPSD-C4Gram-strict-direct.log",
+  "olean_sha256": "004b526082f3f68d1c15a3bf02f37fad8b2fcb2e855ba20f02d0d042974db97c"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "FiniteHomogeneous",
+  "status": "PASS",
+  "source_sha256": "f5b1d4d03a6bcdeeb9e6f6b7c74321f0c57acdc2e49886371f56ae0ab5c83634",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RankTwoHomogeneous": "2d81ebf0a77e92102115ec612a32a0b74ce222707a50691717593638a1d3d9fa",
+    "UnifiedPSD.MatchingGenerating": "1d65137129803c347c485a6bdf9d2dfde0cf32014ee41562152fafe53b7561ce"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.494,
+  "log": "logs/FiniteHomogeneous-strict-direct.log",
+  "olean_sha256": "8522cc651ca18d9c998092a641453b32f16caa23a30d44038aad01e06f6fb8ab"
+}

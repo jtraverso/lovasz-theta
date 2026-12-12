@@ -1,0 +1,14 @@
+{
+  "module": "VertexInseparability",
+  "status": "PASS",
+  "source_sha256": "4d76499c2aafad472b45a9e794809627c4495f73a4b507f4f5f233c88171c5ee",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OneBoundaryReachability": "ae816eef1ae0034f293584ecd5a7482a31f49bf6f9063d590bc8c82330fb13f7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.925,
+  "log": "logs/VertexInseparability-strict-direct.log",
+  "olean_sha256": "229b80e5b7eec446bc8ecc200d21a26312c0fd110664cb12534d9d1e809848fb"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "BookElliptopeHull",
+  "status": "PASS",
+  "source_sha256": "24a164e2b4290ae2ca88b107c9ed74d8dfacb5421fa208c2426c209b407368b6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairImages": "70e7eefe5ac840f24788845adb182ce384b14d3b20f4139c0207ea7eed349293",
+    "FiniteConvexUnion": "0fd1b4940fb2575aa5913bd0fd965ffb626bdfdc44fab3f26aaa294ca7d68ce3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.726,
+  "log": "logs/BookElliptopeHull-strict-direct.log",
+  "olean_sha256": "a1c580823639cdbbf4af29b0ca8544f97059ee961dfeaf3323fc9f55763a5eae"
+}

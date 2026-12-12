@@ -1,0 +1,14 @@
+{
+  "module": "ActivityCompression",
+  "status": "PASS",
+  "source_sha256": "a6e4ed36b655e51bfe1f558e995770b96f1bafcf003e952f18647899356563c7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.341,
+  "log": "logs/ActivityCompression-strict-direct.log",
+  "olean_sha256": "a69d503b674ebcf5f2fc46f47518b64e1ed7eec6a10a357f5b4a691e6b0298a8"
+}

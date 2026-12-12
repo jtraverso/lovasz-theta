@@ -1,0 +1,17 @@
+{
+  "module": "GraphC4",
+  "status": "PASS",
+  "source_sha256": "565f51744a4b8ecc6467817c3d3749cab4ac1753d6c34f0b473d4193b43af3f8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPoweredRetention": "e1e723beb7f10454cc455a79da6bf7147547e25470986c958ce0675a3d9e556f",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d",
+    "EdgeLawTransport": "79ea91a06029939def21ef6013688755551d7e568b4ed9a0662727eaf69a328d",
+    "UnifiedPSD.C4Gram": "004b526082f3f68d1c15a3bf02f37fad8b2fcb2e855ba20f02d0d042974db97c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.353,
+  "log": "logs/GraphC4-strict-direct.log",
+  "olean_sha256": "5820f5db41002ca270746227b4d2ad4044ab848c22f8aa4f81d731a67baa7b87"
+}

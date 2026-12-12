@@ -1,0 +1,15 @@
+{
+  "module": "RationalOddSeparation",
+  "status": "PASS",
+  "source_sha256": "ede0bc76f8a5f983a990128676e2a8c9173d7228b318e007b943ee12377e6fe5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+    "CommonDenominatorBounds": "752538751024205024583f935ba3414b3c7d769773533d763cc3bc75e19640a3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.599,
+  "log": "logs/RationalOddSeparation-strict-direct.log",
+  "olean_sha256": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "BookPairBinaryMachine",
+  "status": "PASS",
+  "source_sha256": "3518eae3acb4ff531141150321d2be3a38fdcda969517da210d603e53fe83966",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ContextScanMachine": "a4e70373549346b085bd0f89ded749eadd7c3d7de572cb05be226d4cc2596a54",
+    "RationalOracleMachine": "8b86ce8ad8ad5303fabca311f911c803f25f6680cac1fb525dbfd6b3fd123912"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.663,
+  "log": "logs/BookPairBinaryMachine-strict-direct.log",
+  "olean_sha256": "305fb72077301da95c77942185d2e5584c3683466c7db5642948ad1abdc4b2b2"
+}

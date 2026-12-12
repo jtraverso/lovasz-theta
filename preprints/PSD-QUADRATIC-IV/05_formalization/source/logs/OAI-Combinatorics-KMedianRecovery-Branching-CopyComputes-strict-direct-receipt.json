@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Branching.CopyComputes",
+  "status": "PASS",
+  "source_sha256": "ae439055ebd3fc844453b563aaab74232f4cbe4df6dbbabc508af79e1799ef77",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Op": "9b5a6d97c1c4b5ededa6c0423bd8bb38e8c03a10dfd7784629e3985764b7c1da"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 20.249,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Branching-CopyComputes-strict-direct.log",
+  "olean_sha256": "f023fb0e5717a7726fe340d14bd6f497b867bf5d2b0502ef03ed40d2f8ee4e49"
+}

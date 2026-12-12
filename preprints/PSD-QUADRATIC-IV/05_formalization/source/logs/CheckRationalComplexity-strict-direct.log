@@ -1,0 +1,4 @@
+Int.natCast_natAbs (n : ℤ) : ↑n.natAbs = |n|
+abs_add_le.{u_1} {α : Type u_1} [Lattice α] [AddCommGroup α] [AddLeftMono α] (a b : α) : |a + b| ≤ |a| + |b|
+Int.cast_abs.{u_1} {R : Type u_1} [Ring R] [LinearOrder R] [IsStrictOrderedRing R] {a : ℤ} : ↑|a| = |↑a|
+Int.natCast_natAbs (n : ℤ) : ↑n.natAbs = |n|

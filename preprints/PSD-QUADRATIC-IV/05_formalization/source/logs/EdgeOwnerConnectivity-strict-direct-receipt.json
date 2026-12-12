@@ -1,0 +1,15 @@
+{
+  "module": "EdgeOwnerConnectivity",
+  "status": "PASS",
+  "source_sha256": "4cdc5879f3f9796fc05b2161d3565332bd1b9b33176b64c318e1e2e1571ada8e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BlockConnectivityFormula": "2ac3de4ea0f157c51ad8749180bed6bea7316952be8ba17e841dd81ffcd0bf94",
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 34.375,
+  "log": "logs/EdgeOwnerConnectivity-strict-direct.log",
+  "olean_sha256": "714b2fe690f96ab2e2a6c0f03f532b5627821d613052a661f3516c23d34409dc"
+}

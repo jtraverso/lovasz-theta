@@ -1,0 +1,15 @@
+{
+  "module": "BookStateOptimality",
+  "status": "PASS",
+  "source_sha256": "beb68935d198b398f5b9fed754fa3b7f5e7032d6cb17586ea3167ee07475c35d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookSelectedPruning": "f0993fc9417bd3e0432e574a0285ae90e0e149010c577aeb95a13466d83adb53",
+    "BookStateCandidates": "e12757a6f80a5ffeb00666c9341989051aea753292167121e31f30b9d15c48b2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.789,
+  "log": "logs/BookStateOptimality-strict-direct.log",
+  "olean_sha256": "6c5b28e3c880da8c0106e3e0ceb9d226c1babf1ee1a0d6a4af17dcca2499ef92"
+}

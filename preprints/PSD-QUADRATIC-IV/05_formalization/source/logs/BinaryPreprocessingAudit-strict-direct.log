@@ -1,0 +1,48 @@
+UnifiedPSD.BinaryGraphMask.run_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryGraphMask.run
+'UnifiedPSD.BinaryGraphMask.run_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryGraphMask.run_graph {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj] (S : Finset (Fin n)) :
+  UnifiedPSD.BinaryGraphMask.run
+      (UnifiedPSD.BinaryGraphMask.input (UnifiedPSD.GraphResidualConnectivity.capacity G) S) =
+    OAI.MetricKMedianRecovery.BitMachine.RationalMatrix.encode
+      (UnifiedPSD.GraphResidualConnectivity.capacity (UnifiedPSD.GraphBlockGraphs.blockGraph G S))
+'UnifiedPSD.BinaryGraphMask.run_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryBlockInseparability.inseparable_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes fun x => [UnifiedPSD.BinaryBlockInseparability.inseparable x]
+'UnifiedPSD.BinaryBlockInseparability.inseparable_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryBlockInseparability.inseparable_input {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]
+  (S : Finset (Fin n)) (u v : Fin n) :
+  UnifiedPSD.BinaryBlockInseparability.inseparable (UnifiedPSD.BinaryBlockInseparability.input G S u v) =
+    UnifiedPSD.ComputableBlockEnumeration.inseparableTest G S u v
+'UnifiedPSD.BinaryBlockInseparability.inseparable_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryBlockEnumeration.flat_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryBlockEnumeration.flat
+'UnifiedPSD.BinaryBlockEnumeration.flat_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryBlockEnumeration.flat_input {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]
+  (S : Finset (Fin n)) :
+  UnifiedPSD.BinaryBlockEnumeration.flat
+      (UnifiedPSD.BinaryGraphMask.input (UnifiedPSD.GraphResidualConnectivity.capacity G) S) =
+    OAI.MetricKMedianRecovery.BitMachine.WordList.encode
+      (List.map UnifiedPSD.BinaryGraphMask.maskCode (UnifiedPSD.BinaryBlockEnumeration.candidateList G S))
+'UnifiedPSD.BinaryBlockEnumeration.flat_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryBlockEnumeration.candidate_family {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]
+  (S : Finset (Fin n)) :
+  UnifiedPSD.ListBlockSchedule.family (UnifiedPSD.BinaryBlockEnumeration.candidateList G S) =
+    UnifiedPSD.ComputableBlockEnumeration.computedBlocks G S
+'UnifiedPSD.BinaryBlockEnumeration.candidate_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.ListBlockSchedule.run_correct {n : ℕ} (G : SimpleGraph (Fin n)) (S : Finset (Fin n))
+  (cs : List (Finset (Fin n)))
+  (hcs : UnifiedPSD.ListBlockSchedule.family cs ⊆ UnifiedPSD.FiniteBlockDecomposition.blocks G S) (k : ℕ)
+  (hk : (UnifiedPSD.ListBlockSchedule.family cs).card ≤ k) :
+  ∃ schedule, UnifiedPSD.ListBlockSchedule.scheduleList schedule = UnifiedPSD.ListBlockSchedule.run k cs
+'UnifiedPSD.ListBlockSchedule.run_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryListSchedule.runGraph_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryListSchedule.runGraph
+'UnifiedPSD.BinaryListSchedule.runGraph_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryListSchedule.runGraph_correct {n : ℕ} (G : SimpleGraph (Fin n)) [DecidableRel G.Adj]
+  (S : Finset (Fin n)) :
+  ∃ schedule,
+    UnifiedPSD.BinaryListSchedule.runGraph
+        (UnifiedPSD.BinaryGraphMask.input (UnifiedPSD.GraphResidualConnectivity.capacity G) S) =
+      UnifiedPSD.BinaryListSchedule.stepsCode (UnifiedPSD.ListBlockSchedule.scheduleList schedule)
+'UnifiedPSD.BinaryListSchedule.runGraph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

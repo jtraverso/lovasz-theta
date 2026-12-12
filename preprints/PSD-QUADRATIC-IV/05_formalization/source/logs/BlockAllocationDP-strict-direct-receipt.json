@@ -1,0 +1,14 @@
+{
+  "module": "BlockAllocationDP",
+  "status": "PASS",
+  "source_sha256": "6baafeef420a6f862742a3ef142784467ba214a37d8834c173ccfceaa4128724",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BlockLeafMessages": "0e6ebdd5e278952e30ba25ae8daca7e9c6480c47f065d9c22270443e02aa3c63"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.259,
+  "log": "logs/BlockAllocationDP-strict-direct.log",
+  "olean_sha256": "c79201cea532be289fae1766903a3cb0dade3705ddf33abc55315802dbdd4129"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "BinaryLocalSemantics",
+  "status": "PASS",
+  "source_sha256": "aff7f6cee4c8ffa2cfaea23084bb14c7179bed42af3ee56cfcda24b47c2e19a2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryLocalDispatch": "2cfe63e123304d9109bd575007a3f5614832956791954033dc1c9d80e2a26f0a",
+    "GraphClassAlgorithm": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 132.329,
+  "log": "logs/BinaryLocalSemantics-strict-direct.log",
+  "olean_sha256": "e2e5e2b40636aea449666298b7f4b5848a28fa3a08204333b3620143e98d9148"
+}

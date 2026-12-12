@@ -1,0 +1,15 @@
+{
+  "module": "ConstructiveAllocationTrace",
+  "status": "PASS",
+  "source_sha256": "34a0ad38a2ea88a0e064c20e59b641ddcb61a4ef9097fba9b5e3b8c266836337",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConstructiveAllocationDP": "2bd4f0c35e806d79ea48ec1edd86651dfac444b5ac5f130e47ac1f6d8e640587",
+    "AllocationExecutionArithmetic": "4e047ff1ec881acbf49091efcee27469d59b42aadebae5ee9c3bbcc0ce60af46"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.851,
+  "log": "logs/ConstructiveAllocationTrace-strict-direct.log",
+  "olean_sha256": "3eb7917b2f88115a5bae7694fcc63a6f84f795a4f654ccd03238693474e7eae8"
+}

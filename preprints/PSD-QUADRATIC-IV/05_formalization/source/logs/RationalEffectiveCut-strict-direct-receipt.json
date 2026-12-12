@@ -1,0 +1,15 @@
+{
+  "module": "RationalEffectiveCut",
+  "status": "PASS",
+  "source_sha256": "391cc05be02d130ff9ef891aa7fdbb4450407b18262cdf26b9000318e001644a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPivotDescent": "18fd1d47ba09cab1815eb8f368c94550d3f36e18609d8ec1decf2b808fa67586",
+    "GraphCutAdapter": "a6a11cc189c2c42fa16d61299651ff3f9797a968b19a4c6e0c6c3d39bd8c4f3a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.079,
+  "log": "logs/RationalEffectiveCut-strict-direct.log",
+  "olean_sha256": "547325e3a4164a8b24644c1767de2906d3ef9a1d23909051e63d1ef21fa83213"
+}

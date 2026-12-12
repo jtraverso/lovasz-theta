@@ -1,0 +1,207 @@
+[
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookValueScale",
+    "name": "UnifiedPSD.BookValueScale.hub_candidate_union_card",
+    "type": "\u2200 {V : Type u_1} [inst : DecidableEq V] (a b : V) (L : Finset V),\n  (UnifiedPSD.BookCandidateEnumeration.explicitCandidates a b L a false \u222a\n        UnifiedPSD.BookCandidateEnumeration.explicitCandidates a b L a true).card \u2264\n    4 * (1 + L.card + L.card.choose 2)"
+  },
+  {
+    "axioms": [],
+    "kind": "definition",
+    "module": "BookValueScale",
+    "name": "UnifiedPSD.BookValueScale.candidateBudget",
+    "type": "\u2115 \u2192 \u2115"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookValueScale",
+    "name": "UnifiedPSD.BookValueScale.candidateBudget_double",
+    "type": "\u2200 (leaves : \u2115), 2 * UnifiedPSD.BookValueScale.candidateBudget leaves = (2 * leaves + 1) ^ 2 + 7"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookValueScale",
+    "name": "UnifiedPSD.BookValueScale.constants_card_sharp",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a) {B : Finset (Fin n)} {a b : Fin n}\n  (hbook : UnifiedPSD.ChordalBookStructure.BookOn G B a b),\n  (UnifiedPSD.BookValueScale.constants G w hbook).card \u2264 UnifiedPSD.BookValueScale.candidateBudget (B \\ {a, b}).card"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBlockEdgeBudget",
+    "name": "UnifiedPSD.GraphBlockEdgeBudget.book_edgeFinset",
+    "type": "\u2200 {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  {B : Finset V} {a b : V},\n  UnifiedPSD.ChordalBookStructure.BookOn G B a b \u2192\n    (UnifiedPSD.GraphBlockGraphs.blockGraph G B).edgeFinset =\n      insert s(a, b) (Finset.image (fun v => s(a, v)) (B \\ {a, b}) \u222a Finset.image (fun v => s(b, v)) (B \\ {a, b}))"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBlockEdgeBudget",
+    "name": "UnifiedPSD.GraphBlockEdgeBudget.book_edges_card",
+    "type": "\u2200 {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  {B : Finset V} {a b : V},\n  UnifiedPSD.ChordalBookStructure.BookOn G B a b \u2192\n    Fintype.card \u2191(UnifiedPSD.GraphBlockGraphs.blockGraph G B).edgeSet = 2 * (B \\ {a, b}).card + 1"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.localCandidateBudget",
+    "type": "{n : \u2115} \u2192\n  (G : SimpleGraph (Fin n)) \u2192\n    [inst : DecidableRel G.Adj] \u2192 UnifiedPSD.GraphClassAlgorithm.classTest G = true \u2192 Finset (Fin n) \u2192 \u2115"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.candidateBudget",
+    "type": "{n : \u2115} \u2192\n  (G : SimpleGraph (Fin n)) \u2192 [inst : DecidableRel G.Adj] \u2192 UnifiedPSD.GraphClassAlgorithm.classTest G = true \u2192 \u2115"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.localConstants_card_sharp",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true) (B : Finset (Fin n)),\n  (UnifiedPSD.ConcreteGraphScale.localConstants G w hG B).card \u2264\n    UnifiedPSD.ConcreteGraphScale.localCandidateBudget G hG B"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_double_le",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true)\n  (B : Finset (Fin n)),\n  2 * UnifiedPSD.ConcreteGraphScale.localCandidateBudget G hG B \u2264\n    Fintype.card \u2191(UnifiedPSD.GraphBlockGraphs.blockGraph G B).edgeSet ^ 2 +\n      7 * Fintype.card \u2191(UnifiedPSD.GraphBlockGraphs.blockGraph G B).edgeSet"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.localCandidateBudget_le_four_square",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true)\n  (B : Finset (Fin n)),\n  UnifiedPSD.ConcreteGraphScale.localCandidateBudget G hG B \u2264\n    4 * Fintype.card \u2191(UnifiedPSD.GraphBlockGraphs.blockGraph G B).edgeSet ^ 2"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.constants_card_candidateBudget",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true),\n  (UnifiedPSD.ConcreteGraphScale.constants G w hG).card \u2264 UnifiedPSD.ConcreteGraphScale.candidateBudget G hG"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.candidateBudget_double_le",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj]\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true),\n  2 * UnifiedPSD.ConcreteGraphScale.candidateBudget G hG \u2264 Fintype.card \u2191G.edgeSet ^ 2 + 9 * Fintype.card \u2191G.edgeSet"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.candidateBudget_bounded_books",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true)\n  (k : \u2115),\n  (\u2200 B \u2208 UnifiedPSD.ComputableBlockEnumeration.computedBlocks G Finset.univ,\n      \u2200 (a b : Fin n),\n        UnifiedPSD.ChordalBookStructure.BookOn G B a b \u2192\n          Fintype.card \u2191(UnifiedPSD.GraphBlockGraphs.blockGraph G B).edgeSet \u2264 k) \u2192\n    UnifiedPSD.ConcreteGraphScale.candidateBudget G hG \u2264 Fintype.card \u2191G.edgeSet + 4 * k * Fintype.card \u2191G.edgeSet"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.denominator_candidate_budget",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true) (L : \u2115),\n  (\u2200 (e : \u2191G.edgeSet), UnifiedPSD.RationalHeightBounds.BitsBound (w e) L) \u2192\n    have D := UnifiedPSD.CommonDenominatorBounds.commonDenominator (UnifiedPSD.ConcreteGraphScale.constants G w hG);\n    have T := UnifiedPSD.ConcreteGraphScale.candidateBudget G hG;\n    0 < D \u2227 D \u2264 2 ^ (64 * (L + 1) * T) \u2227 D.size \u2264 64 * (L + 1) * T + 1"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.denominator_budget_sharp",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true) (L : \u2115),\n  (\u2200 (e : \u2191G.edgeSet), UnifiedPSD.RationalHeightBounds.BitsBound (w e) L) \u2192\n    have D := UnifiedPSD.CommonDenominatorBounds.commonDenominator (UnifiedPSD.ConcreteGraphScale.constants G w hG);\n    have m := Fintype.card \u2191G.edgeSet;\n    0 < D \u2227 D \u2264 2 ^ (32 * (L + 1) * (m ^ 2 + 9 * m)) \u2227 D.size \u2264 32 * (L + 1) * (m ^ 2 + 9 * m) + 1"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphScale",
+    "name": "UnifiedPSD.ConcreteGraphScale.trace_uniform_denominator_sharp",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true) (L : \u2115),\n  (\u2200 (e : \u2191G.edgeSet), UnifiedPSD.RationalHeightBounds.BitsBound (w e) L) \u2192\n    have D := UnifiedPSD.CommonDenominatorBounds.commonDenominator (UnifiedPSD.ConcreteGraphScale.constants G w hG);\n    have m := Fintype.card \u2191G.edgeSet;\n    \u2200\n      q \u2208\n        UnifiedPSD.AllocationExecutionBounds.trace (UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph G Finset.univ)\n          (UnifiedPSD.ConcreteGraphOptimizer.localValue G w hG) (fun x => 0) fun x => 0,\n      q.den \u2223 D \u2227 q.den.size \u2264 32 * (L + 1) * (m ^ 2 + 9 * m) + 1"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphExecutionScale",
+    "name": "UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator_sharp",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true) (L : \u2115),\n  (\u2200 (e : \u2191G.edgeSet), UnifiedPSD.RationalHeightBounds.BitsBound (w e) L) \u2192\n    have D := UnifiedPSD.CommonDenominatorBounds.commonDenominator (UnifiedPSD.ConcreteGraphScale.constants G w hG);\n    have m := Fintype.card \u2191G.edgeSet;\n    \u2200 q \u2208 UnifiedPSD.ConcreteGraphExecutionScale.trace G w hG,\n      q.den \u2223 D \u2227 q.den.size \u2264 32 * (L + 1) * (m ^ 2 + 9 * m) + 1"
+  },
+  {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ConcreteGraphExecutionScale",
+    "name": "UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator_sharp",
+    "type": "\u2200 {n : \u2115} (G : SimpleGraph (Fin n)) [inst : DecidableRel G.Adj] (w : \u2191G.edgeSet \u2192 \u211a)\n  (hG : UnifiedPSD.GraphClassAlgorithm.classTest G = true) (L : \u2115),\n  (\u2200 (e : \u2191G.edgeSet), UnifiedPSD.RationalHeightBounds.BitsBound (w e) L) \u2192\n    have D := UnifiedPSD.CommonDenominatorBounds.commonDenominator (UnifiedPSD.ConcreteGraphScale.constants G w hG);\n    have m := Fintype.card \u2191G.edgeSet;\n    (UnifiedPSD.ConcreteGraphOptimizer.optimize G w hG).value.den \u2223 D \u2227\n      (UnifiedPSD.ConcreteGraphOptimizer.optimize G w hG).value.den.size \u2264 32 * (L + 1) * (m ^ 2 + 9 * m) + 1"
+  }
+]

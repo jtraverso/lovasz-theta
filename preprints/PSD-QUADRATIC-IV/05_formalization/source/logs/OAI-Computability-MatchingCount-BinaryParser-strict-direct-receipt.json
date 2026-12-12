@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.BinaryParser",
+  "status": "PASS",
+  "source_sha256": "93f56b9b77d578821ead38702d1afd06ff815d2d20887bd1f514c906d01422be",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.ParserSupport": "e6d9a85d20365ead6fa42ffb4dd47317a0b08c627e7c56931caa3fe20ddf8cc6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.354,
+  "log": "logs/OAI-Computability-MatchingCount-BinaryParser-strict-direct.log",
+  "olean_sha256": "f662bfc72337aca6e0d6c5c113d5848250d4fdee00137b33b68a62402d295ce8"
+}

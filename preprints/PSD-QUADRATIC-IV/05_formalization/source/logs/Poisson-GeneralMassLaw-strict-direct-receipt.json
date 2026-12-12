@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.GeneralMassLaw",
+  "status": "PASS",
+  "source_sha256": "09b84ae510795eb15c4f5414c0eaa47d2d91a54660778eb85bf2826f3e7b16a7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.GeneralMassRay": "b147964ec411785fe22fbfeb5c05f2dd9b824436e63d26e613345676e728acec",
+    "Poisson.HypothesisOptimization": "4443104b481d7e9c7ac9a4d3129887cb6143c35a4796991cd0efccdde264763a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.71,
+  "log": "logs/Poisson-GeneralMassLaw-strict-direct.log",
+  "olean_sha256": "b6245817b5a5588079838b5919e6bbb69def2ac7fd430e583a00763ae62e5131"
+}

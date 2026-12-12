@@ -1,0 +1,14 @@
+{
+  "module": "GraphPairCapacity",
+  "status": "PASS",
+  "source_sha256": "63ccdf5a9c605eb9609eb20e86be7d4f79dda1a95291b56aca8065f401296cac",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairCapacityTransport": "d4d5837ef8334f43b6f67b3ecb1bdc7db9e2d1b19912c3a9eb07bafef428968c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.336,
+  "log": "logs/GraphPairCapacity-strict-direct.log",
+  "olean_sha256": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+}

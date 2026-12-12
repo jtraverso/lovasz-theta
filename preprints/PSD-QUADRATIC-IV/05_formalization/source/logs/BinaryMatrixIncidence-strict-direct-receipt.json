@@ -1,0 +1,16 @@
+{
+  "module": "BinaryMatrixIncidence",
+  "status": "PASS",
+  "source_sha256": "761f3a59ecc4ee8347685ce16ff4a731ee4cdfdb2851876f214b59a54fe65841",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryMatrixTransform": "4a09bb2770dcc6d099a62006912e35db8fd68fdec7e0744d32cca03cc0039f96",
+    "BinaryFiniteMasks": "168a04a1ec4063b3277e9c01182d8fda060fb4857a67e42b140e0eba63056aa3",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 22.657,
+  "log": "logs/BinaryMatrixIncidence-strict-direct.log",
+  "olean_sha256": "2567399f6f6d5d9c4b815c5c88775b04e4fad670038d90045c1a790cad76ee2d"
+}

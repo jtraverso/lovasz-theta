@@ -1,0 +1,15 @@
+{
+  "module": "RationalCompactAudit",
+  "status": "PASS",
+  "source_sha256": "f251d3740b9819fc750a097038da36d941b23c7bdbcff3073c7a290ef84b1cb0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalCompactDescription": "f2b2d5c3fd5ea73c142b83e3085fbc26e7bc19a5c4947060cba1a4c018dd70be",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 70.208,
+  "log": "logs/RationalCompactAudit-strict-direct.log",
+  "olean_sha256": "a8e1bbd2b40160f9ef79b8b8e8362703e8fc3ae1f3d2c3a4074cb17e3ad5bc5f"
+}

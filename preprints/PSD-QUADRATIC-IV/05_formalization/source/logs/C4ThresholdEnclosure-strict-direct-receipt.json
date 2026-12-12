@@ -1,0 +1,15 @@
+{
+  "module": "C4ThresholdEnclosure",
+  "status": "PASS",
+  "source_sha256": "176ea7b49ca45e6a0c6e84b5a524e027fdba7492634ff470bceb91a35bbfa48e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4CriticalBracket": "8dc0a059d063fbafd7b8018a070b68c38578202273378b5045a7450a83977937",
+    "C4Arithmetic": "b669514fc15ab0aa47c6df3b574e7d251c7ffda21a70a975f741bb8a8dcff68f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.81,
+  "log": "logs/C4ThresholdEnclosure-strict-direct.log",
+  "olean_sha256": "22bf3315774d8fa67525f650cf472938797e51b02fcc3439cb1e3dde2afa7a1a"
+}

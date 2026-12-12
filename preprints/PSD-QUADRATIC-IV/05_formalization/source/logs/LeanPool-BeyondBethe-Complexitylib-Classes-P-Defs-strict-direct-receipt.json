@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Defs",
+  "status": "PASS",
+  "source_sha256": "65c88a17f64dd04d3f2d25165e2377dc2db44fbc5773f5749bde6c4ae31fa639",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.Time": "1211557f19ce64ee94a97fc2dd7315480420765834a545a349096ef5cc038c96",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.Space": "bc0b53792cb4a6fefec4c6e6f6a2459dcf305fed399f940bdbc3f6bb955a3735"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.735,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Defs-strict-direct.log",
+  "olean_sha256": "65918af623b27c6c53d6c5579fa1501499173057447aae52c5823107f682df51"
+}

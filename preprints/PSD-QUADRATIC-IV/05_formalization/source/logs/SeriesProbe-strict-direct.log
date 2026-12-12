@@ -1,0 +1,28 @@
+Sym2.ext.{u_1} {α : Type u_1} {p q : Sym2 α} (h : ∀ (x : α), x ∈ p ↔ x ∈ q) : p = q
+Sym2.ext_iff.{u_1} {α : Type u_1} {p q : Sym2 α} : p = q ↔ ∀ (x : α), x ∈ p ↔ x ∈ q
+SimpleGraph.not_isDiag_of_mem_edgeSet.{u} {V : Type u} (G : SimpleGraph V) {e : Sym2 V} : e ∈ G.edgeSet → ¬e.IsDiag
+Finset.card_eq_two.{u_1} {α : Type u_1} {s : Finset α} [DecidableEq α] : s.card = 2 ↔ ∃ x y, x ≠ y ∧ s = {x, y}
+Finset.card_eq_two.mp : Finset.card ?m.2 = 2 → ∃ x y, x ≠ y ∧ ?m.2 = {x, y}
+SimpleGraph.Iso.toEmbedding.{u_1, u_2} {V : Type u_1} {W : Type u_2} {G : SimpleGraph V} {G' : SimpleGraph W}
+  (f : G ≃g G') : G ↪g G'
+PoissonRoute.general_layer_parameters {r : ℕ} (hr : 2 ≤ r) {μ : ℝ} (h2 : ↑r - 1 ≤ μ) (h3 : μ ≤ ↑r) :
+  (∀ (ω : PoissonRoute.LayerSample r), 0 ≤ PoissonRoute.generalLayerWeight μ ω) ∧
+    ∑ ω, PoissonRoute.generalLayerWeight μ ω = 1 ∧
+      (∀ (ω : PoissonRoute.LayerSample r),
+          PoissonMatching.pairCompatible PoissonRoute.blockDisjoint (PoissonRoute.generalLayerEdges ω)) ∧
+        (∀ (e : PoissonRoute.Block r 2),
+            PoissonMatching.inclusionMass (PoissonRoute.generalLayerWeight μ) PoissonRoute.generalLayerEdges {e} =
+              μ / (↑r * (2 * ↑r - 1))) ∧
+          ∑ ω, PoissonRoute.generalLayerWeight μ ω * ↑(PoissonRoute.generalLayerEdges ω).card = μ
+PoissonMatching.pairCompatible.{u_1} {E : Type u_1} (R : E → E → Prop) (T : Finset E) : Prop
+PoissonRoute.blockDisjoint {m q : ℕ} (a b : PoissonRoute.Block m q) : Prop
+PoissonMatching.transform.{u_1, u_2} {E : Type u_1} {Ω : Type u_2} [DecidableEq E] [Fintype Ω] (w : Ω → ℝ)
+  (M : Ω → Finset E) (H : Finset E) (a : E → ℝ) : ℝ
+PoissonMatching.inclusionMass.{u_1, u_2} {E : Type u_1} {Ω : Type u_2} [DecidableEq E] [Fintype Ω] (w : Ω → ℝ)
+  (M : Ω → Finset E) (T : Finset E) : ℝ
+PoissonRoute.general_layer_poisson_iff {r : ℕ} (hr : 2 ≤ r) {μ : ℝ} (h2 : ↑r - 1 ≤ μ) (h3 : μ ≤ ↑r) :
+  (∀ (a : PoissonRoute.Block r 2 → ℝ),
+      (∀ (e : PoissonRoute.Block r 2), 0 ≤ a e) →
+        PoissonMatching.transform (PoissonRoute.generalLayerWeight μ) PoissonRoute.generalLayerEdges Finset.univ a ≤
+          Real.exp (μ / (↑r * (2 * ↑r - 1)) * ∑ e, a e)) ↔
+    ∀ (t : ℝ), 0 ≤ t → PoissonRoute.generalLayerRay r μ t ≤ Real.exp (μ * t / (2 * ↑r - 1))

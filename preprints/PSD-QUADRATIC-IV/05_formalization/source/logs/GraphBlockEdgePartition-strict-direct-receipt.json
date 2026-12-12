@@ -1,0 +1,15 @@
+{
+  "module": "GraphBlockEdgePartition",
+  "status": "PASS",
+  "source_sha256": "a8860156510b3fdff3c678f4a9e4dd285f8dfed3642952d2a62f348becfcf8c6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d",
+    "EdgeLawTransport": "79ea91a06029939def21ef6013688755551d7e568b4ed9a0662727eaf69a328d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.374,
+  "log": "logs/GraphBlockEdgePartition-strict-direct.log",
+  "olean_sha256": "d38cb99cc7462685360d064f43de2eaffefd8feed96a2303a7cd68a886c2a4bb"
+}

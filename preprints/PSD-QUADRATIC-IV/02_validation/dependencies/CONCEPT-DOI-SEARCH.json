@@ -1,0 +1,24 @@
+[
+  {
+    "label": "paper-iv-datacite-title-search",
+    "url": "https://api.datacite.org/dois?query=%22Block+allocation+for+sparse+semidefinite+images%22&page%5Bsize%5D=10",
+    "checked_utc": "2026-12-12T10:43:19.714650+00:00",
+    "status": 200,
+    "final_url": "https://api.datacite.org/dois?query=%22Block+allocation+for+sparse+semidefinite+images%22&page%5Bsize%5D=10",
+    "response_sha256": "0875549ed52552211f37e8ea2d2870639583c3344834d4fe7ebcd0fc08e66b1e",
+    "response_bytes": 186,
+    "total": 0,
+    "results": []
+  },
+  {
+    "label": "paper-iv-zenodo-title-search",
+    "url": "https://zenodo.org/api/records?q=%22Block+allocation+for+sparse+semidefinite+images%22&size=10",
+    "checked_utc": "2026-12-12T10:43:19.715453+00:00",
+    "status": 200,
+    "final_url": "https://zenodo.org/api/records?q=%22Block+allocation+for+sparse+semidefinite+images%22&size=10",
+    "response_sha256": "3d94dea4e47c180047f2a06d8f6cc778853a89f0d35d5c8976bbbbac9339ee3e",
+    "response_bytes": 479,
+    "total": 0,
+    "results": []
+  }
+]

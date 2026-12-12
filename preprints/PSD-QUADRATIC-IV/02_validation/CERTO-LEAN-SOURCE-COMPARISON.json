@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "file": "HouseWeightedSos.lean",
+      "identical": true,
+      "sha256": "bd44ab57c0b82fdaceb2102aca3102c5ed5da4f3bd76e1316683fa4b7a86c579"
+    },
+    {
+      "file": "C5FourEdge.lean",
+      "identical": true,
+      "sha256": "481fc849a397db0e3a8c11311378aca33d9421344a258406339dca34bf750211"
+    },
+    {
+      "file": "C5FullSupport.lean",
+      "identical": true,
+      "sha256": "ab5eb467668816285a62478f465796392ffe50d6864e5bb6329b4dae14563211"
+    }
+  ]
+}

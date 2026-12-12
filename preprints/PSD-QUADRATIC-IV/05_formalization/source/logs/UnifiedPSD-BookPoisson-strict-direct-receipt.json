@@ -1,0 +1,14 @@
+{
+  "module": "UnifiedPSD.BookPoisson",
+  "status": "PASS",
+  "source_sha256": "5bdd7afb889281388fbc7df364fe215cc64be0acd74bb7bfe4d44c6f67b2564a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.PoissonRankTwo": "c0fe05c8af797593e5234159c1670bb8e20ce467109c9b4de3ceabc82ef528ef"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.727,
+  "log": "logs/UnifiedPSD-BookPoisson-strict-direct.log",
+  "olean_sha256": "2a110216433ffe673b2ef97d8999725c98414c34173129731d80751a518ea6d5"
+}

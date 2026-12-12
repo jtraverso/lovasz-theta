@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.UniformPartition",
+  "status": "PASS",
+  "source_sha256": "4f76fbad3940c7309ead613b76ecccff9b4c8a2bc2baac4f9ab1600ed0d5ff3b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.Equipartition": "a5b0e40e0100598f6abeb1ab65c289f0320fda499506ec4deda5cd75816a1153"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.824,
+  "log": "logs/Poisson-UniformPartition-strict-direct.log",
+  "olean_sha256": "38ce4c0151f51f21c1d676afc2c6f49fd19c3320b02fa416992d3aec5c713240"
+}

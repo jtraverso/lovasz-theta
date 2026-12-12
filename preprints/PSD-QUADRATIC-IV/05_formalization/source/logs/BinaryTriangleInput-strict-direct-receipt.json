@@ -1,0 +1,16 @@
+{
+  "module": "BinaryTriangleInput",
+  "status": "PASS",
+  "source_sha256": "cf3ab3498caad652347c5693b9c0968b2c84ac291858aebac361f46c0e5b16fd",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryTriangleState": "bd9417f029e7633ec9e785fa010b69abc7a1e66e7dfe45afd9734fb1e3b58068",
+    "BinaryAllocationStep": "6a72eecedc4ef27f730f8368b4b7d472dd37b0561d334f76eb0eeb796e6f2094",
+    "BinaryMatrixIncidence": "2567399f6f6d5d9c4b815c5c88775b04e4fad670038d90045c1a790cad76ee2d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 172.712,
+  "log": "logs/BinaryTriangleInput-strict-direct.log",
+  "olean_sha256": "cc37d750c0f3c4091de79103ae8216d7a23dcdd4d0d400228e0d13f5e07cd5e8"
+}

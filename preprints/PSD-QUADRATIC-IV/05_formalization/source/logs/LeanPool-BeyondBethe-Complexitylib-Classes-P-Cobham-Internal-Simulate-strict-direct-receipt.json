@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Simulate",
+  "status": "PASS",
+  "source_sha256": "a849e88a9f4a121349ee9d9a12bde30b36555ce4174420e7320bb47ebd6f06ec",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Extract": "b2e37754afe173c8a736b7f1176c1d816f43b10bf87b04a687fafa3a6af3e1af",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.StepAlgebra": "a89c4d3ae25d0a08a0e9da24e9e57bbe095e04a1f2f01ab33ae48abedc83e02e",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.OutputBounds": "a1cd493d840179b31ea14919435c8cd59a44c6f486f9aa19bbdc6b4c314215d2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.452,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Cobham-Internal-Simulate-strict-direct.log",
+  "olean_sha256": "39d56fbe8427f2d7ceaec5c3377b94cc60f036fa42e3e5a55b4be9dd0b404379"
+}

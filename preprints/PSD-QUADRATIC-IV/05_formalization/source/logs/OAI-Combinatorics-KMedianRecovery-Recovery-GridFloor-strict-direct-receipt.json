@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.GridFloor",
+  "status": "PASS",
+  "source_sha256": "f431a4d663b8098f65c917916dc69a6a4e07c5c4b4d18066c6f860de8a2ade62",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.735,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-GridFloor-strict-direct.log",
+  "olean_sha256": "8badaa722f17d0c6c9f9dee39a44f864ae1ded28c9f5d98ef9da59a12514b7b8"
+}

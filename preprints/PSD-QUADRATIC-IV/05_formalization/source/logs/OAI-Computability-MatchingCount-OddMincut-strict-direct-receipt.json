@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.OddMincut",
+  "status": "PASS",
+  "source_sha256": "7f555e5c04e1694a87c013b3592c91215ad0779382d0eb4355a3da55ae01111b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.OddCutUncross": "7d694f262ddbc9b8eb13ea2777bddfac1182204cd00d0f6afd38c1bb21e39ca5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.832,
+  "log": "logs/OAI-Computability-MatchingCount-OddMincut-strict-direct.log",
+  "olean_sha256": "540e8f8bf4e981796d95b58b7e5930e1cb6f3b25fb711ede22a7e5d4e52235a1"
+}

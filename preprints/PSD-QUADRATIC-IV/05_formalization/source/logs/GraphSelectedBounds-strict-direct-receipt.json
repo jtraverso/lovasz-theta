@@ -1,0 +1,14 @@
+{
+  "module": "GraphSelectedBounds",
+  "status": "PASS",
+  "source_sha256": "1d977ea6e26344ffb421a3a0b0d99ef35f65b0d7d1c7f1961a134c32519c49ca",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphSelectedValue": "78183055eb3c01ef0e02739b5576e69efd191beda7d1628bfcfcb3e99f943f4c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.628,
+  "log": "logs/GraphSelectedBounds-strict-direct.log",
+  "olean_sha256": "f0542b4744fe37fa4ee8f53c67e6e8fd3157d3bddd5e084a44770e98cc19d125"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.StackEmbed",
+  "status": "PASS",
+  "source_sha256": "d622a3f12a4f6757a41ccdb18243f4b5a59815e5f5058339f0e16940b1a79efb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.StackCopy": "146ef4717a65323a86f6094218d60ae87f5d2680c1a2a3dcd49d1115be018d87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.92,
+  "log": "logs/OAI-Computability-MatchingCount-StackEmbed-strict-direct.log",
+  "olean_sha256": "b2cf4e13552b08f1a4ce355fbb172f8c50bccfea674fc8bedfd976d96c4d4911"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "RationalCompactAssembly",
+  "status": "PASS",
+  "source_sha256": "d1d904125dc38872f92f14d63ec0167e209df828413463d606b5dc14c79dd7a0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalRankTwoRecipe": "c58a4b7641479a1c9e6920aa0661c518a0e5841fde96495f68f1cd23e09ba5d5",
+    "MatchingHomogeneous": "d21d18925ba02455cf891443ceb23e96376c9f6a38b3602cadd9a27851d99c48"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 66.236,
+  "log": "logs/RationalCompactAssembly-strict-direct.log",
+  "olean_sha256": "c4f1e3bffedbb2a557d28e1d1a7f3d4dfffa42fa4d737499e0aa1686a94e8d04"
+}

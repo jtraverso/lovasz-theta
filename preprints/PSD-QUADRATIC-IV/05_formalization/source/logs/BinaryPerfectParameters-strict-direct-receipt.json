@@ -1,0 +1,17 @@
+{
+  "module": "BinaryPerfectParameters",
+  "status": "PASS",
+  "source_sha256": "c2d87d6bffcfcd63caba53422af36fc70bc29c44d5dc20555939bd7232d98fc0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOracleWeakSolve": "861d187cc4b33b02ab75f696ee3649c35821c0b6e03e1b14e57ecd7c7b160f93",
+    "BinaryMatchingContext": "921928e2b6ffc00fcbb02ac37d5442badf3456282fd6b9f81fc0e4651a8c40ab",
+    "BinaryResidualIteration": "69e05c5afa664f9109d080773e480ad841bf2582dd236d659c2f6e53e65933bc",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Encode": "6ca4f68f9fc19d1c6664b115d2704b6778c414d055fe270d66adc4281dafce93"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 25.011,
+  "log": "logs/BinaryPerfectParameters-strict-direct.log",
+  "olean_sha256": "b060d92e4ba35082928491de311b001609df60ff64ceef6b69ae3fea34c00269"
+}

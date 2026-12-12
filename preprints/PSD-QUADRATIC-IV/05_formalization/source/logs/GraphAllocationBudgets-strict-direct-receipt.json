@@ -1,0 +1,17 @@
+{
+  "module": "GraphAllocationBudgets",
+  "status": "PASS",
+  "source_sha256": "e87b46c085a175ba0531f851c1b2f915a303bc5ed3c94f412408a6b2172e63a0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphSelectedBounds": "f0542b4744fe37fa4ee8f53c67e6e8fd3157d3bddd5e084a44770e98cc19d125",
+    "GraphBlockEdgePartition": "d38cb99cc7462685360d064f43de2eaffefd8feed96a2303a7cd68a886c2a4bb",
+    "AllocationExecutionBounds": "00dc091c5cd6919502dc6289410510790d2edd76fedc895209bdb8a610dbbcf7",
+    "BlockFastDP": "3c729685469cfdac048c8eccc9fc592bccf218428a5b199b6eb080c124901e66"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 24.657,
+  "log": "logs/GraphAllocationBudgets-strict-direct.log",
+  "olean_sha256": "22ac3bfcac3f0d57245b734a93f0224f4dd33374736d4781f83e42dfff023549"
+}

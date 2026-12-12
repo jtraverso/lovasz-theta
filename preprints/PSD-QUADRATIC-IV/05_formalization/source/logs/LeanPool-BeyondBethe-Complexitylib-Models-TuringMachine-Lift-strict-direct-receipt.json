@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Lift",
+  "status": "PASS",
+  "source_sha256": "28c1d184b6c77502095a265fc00ef5aa5ed6d24fa8ff6ff692f9e5f9568a5ba2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators": "bc74923207acc9a15960fad6910fcd361f8206cb0a161f92877907b10d994935"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.087,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Lift-strict-direct.log",
+  "olean_sha256": "03718374ed6e7035798af35744a713daac4c953f5b3c7ad90b0136f4f1f4ce99"
+}

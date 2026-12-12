@@ -1,0 +1,13 @@
+import BinaryScalingMachine
+import PaperIVEndpointAuditTools
+
+/-! Kernel audit of complete binary augmentation, warm-start and scaling machines. -/
+
+audit_endpoint UnifiedPSD.BinaryFlowAugment.run_computes
+audit_endpoint UnifiedPSD.BinaryFlowAugment.run_integerInput
+audit_endpoint UnifiedPSD.BinaryFlowWarm.run_computes
+audit_endpoint UnifiedPSD.BinaryFlowWarm.run_input
+audit_endpoint UnifiedPSD.MaterializedFlowStorage.scaling_warm_entry_abs
+audit_endpoint UnifiedPSD.BinaryScalingLevels.flow_eq_maxFlow
+audit_endpoint UnifiedPSD.BinaryScalingMachine.run_computes
+audit_endpoint UnifiedPSD.BinaryScalingMachine.run_input

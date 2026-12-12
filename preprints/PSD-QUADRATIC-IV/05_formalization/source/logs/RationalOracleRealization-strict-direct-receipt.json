@@ -1,0 +1,14 @@
+{
+  "module": "RationalOracleRealization",
+  "status": "PASS",
+  "source_sha256": "54a2509d468e7eac0ab828419903e9f02d262170fb605a84e5a5da8b4e748c2b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOracleBounds": "0618c9e7ab93e9edd3921dab1633fb126eac31c6199685ea9b4af3f10f116c3b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.147,
+  "log": "logs/RationalOracleRealization-strict-direct.log",
+  "olean_sha256": "40a681afafa93a8152f6adbd4b00aa393e0e64d2dbb9e27c58de3bcd99fb6ce9"
+}

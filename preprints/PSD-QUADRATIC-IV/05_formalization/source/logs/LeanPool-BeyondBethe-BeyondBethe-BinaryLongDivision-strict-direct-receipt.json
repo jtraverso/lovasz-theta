@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.BinaryLongDivision",
+  "status": "PASS",
+  "source_sha256": "88fe992b07b7a558fdb49574dcd158bfc9f64811d9396ef612e7f750b850ed5f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Mathlib.NatBits": "da0795d7245449ed17970b2772a25bc5fc093fc8d9de6f6f89ed8687fec25c66"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.917,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-BinaryLongDivision-strict-direct.log",
+  "olean_sha256": "2ff689f1b590292c1a5e1bed8be09adeef678f0961980b3cf291884d0b2bbb90"
+}
