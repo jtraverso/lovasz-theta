@@ -1,0 +1,14 @@
+{
+  "module": "BinaryOptionalRecovery",
+  "status": "PASS",
+  "source_sha256": "557be4aed17a4be1a34e914e9bcd0134508e2574d25977e9078c53c1b5fbd54b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOptionalRecoveryStep": "58764160c5273a59af414a2ddb6d02935036afc963dae7d6a2c2510555c2bd82"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 20.898,
+  "log": "logs/BinaryOptionalRecovery-strict-direct.log",
+  "olean_sha256": "a8deea8453f88d6a4c5f37f5159a1125ff9e67a4f5dc54e5c728fd3973419c21"
+}

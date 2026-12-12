@@ -1,0 +1,15 @@
+{
+  "module": "C4CurveTheorem",
+  "status": "PASS",
+  "source_sha256": "1f209f48129098eb909677de75a2f4f3d7bf1aaa40d9374ce3ef1906e56e56f8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4ThresholdContact": "d21c8a0cd50b780e9bd9bffed72e6fa58fe92614f20f1e9eb0b20838cf43c738",
+    "C4EtaCurve": "0936a27a1c0fbc6016f1bc5bbca70b16d5837b691186d7dd039e8150a2502f56"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.101,
+  "log": "logs/C4CurveTheorem-strict-direct.log",
+  "olean_sha256": "8d18dbbd36e7b11b120231c36dd50c71a7c08193a68bd38c5c7b9405bb462ffe"
+}

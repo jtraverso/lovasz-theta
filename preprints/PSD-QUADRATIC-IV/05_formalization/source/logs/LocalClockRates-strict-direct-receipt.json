@@ -1,0 +1,14 @@
+{
+  "module": "LocalClockRates",
+  "status": "PASS",
+  "source_sha256": "a41508a78b9a72dd70a888ee6b78935eca8bc1afd4fd8c3c590f8cf956f9ffe4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalClockConditionalExpectation": "a4c82f30699303a855f4c804523e658f7c2c1307220b1fd18db46a571b4f8d54"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.607,
+  "log": "logs/LocalClockRates-strict-direct.log",
+  "olean_sha256": "e8ff7fdba727511dba1aa65b39d0fce7bc97c535757ae822e954fac5358844f2"
+}

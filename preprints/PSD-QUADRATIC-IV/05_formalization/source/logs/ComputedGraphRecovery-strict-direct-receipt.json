@@ -1,0 +1,16 @@
+{
+  "module": "ComputedGraphRecovery",
+  "status": "PASS",
+  "source_sha256": "83ebe775179970aa85c738df3ad0e2a2d54243eac3b2ab3ceca08314ac1848ce",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConstructiveAllocationDP": "2bd4f0c35e806d79ea48ec1edd86651dfac444b5ac5f130e47ac1f6d8e640587",
+    "ConcreteBookState": "ff3266bf5dcb997c2a74dc15e8b8175ed6553859b6e5c035f60cc2f3c956de33",
+    "SortedGraphMatching": "f6e2c50a90aba0be01095670ff1c9b602095c7f65c1f45cfe950cd78be5d5453"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.794,
+  "log": "logs/ComputedGraphRecovery-strict-direct.log",
+  "olean_sha256": "1b0b7a8c9ce4de8655996e9f901fc738e3825cd57ce798ea0551ab1009c69893"
+}

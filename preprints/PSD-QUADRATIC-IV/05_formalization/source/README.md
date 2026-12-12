@@ -1,47 +1,108 @@
-# Paper IV formal sources — private Preprint 1.0
+# Reproducing the Paper IV 1.0.1 formal freeze
 
-This snapshot contains the finite allocation construction, its realization by supported positive semidefinite correlation matrices, the local square and book laws, and exact scalar certificates for the gem, the house, and the retention calculations.
+Lean: `leanprover/lean4:v4.35.0-rc3`.
+Mathlib: `c55e6e786f49471c72fbddbec5415808896aec1e`.
+All transitive packages are pinned in [lake-manifest.json](lean/lake-manifest.json).
 
-The current development has **259 named declarations, including 195 theorems**. The 220 inherited declarations remain present. The additional mathematical modules contribute 36 declarations, including 29 theorems; three further theorems are the direct Lean exports of the verified Certo identities. The complete declaration list and transitive axiom closures are in `declaration-manifest.json`.
+## Compiling and importing the source
 
-## Mathematical scope
+From this directory, with the pinned Lean toolchain installed:
 
-`AllocationPrinciple.lean` proves the first moment of the actual categorical endpoint indicators, signed selection, heterogeneous power budgets, and composition of finite Poisson laws with the same budgets. The first-moment identity is proved; it is not an input assumption.
-
-`GraphAllocation.lean` constructs the matrix belonging to each assignment by diagonal masking. It proves positive semidefiniteness, unit diagonal, the required graph zeros, the squared-coordinate identity, and its barycenter. Its `supported_common_budget_principle` gives both a feasible matrix for signed selection and a finite Poisson law with exact marginals and matching support. Its inputs are an explicit finite family of supported correlation matrices, vertex budgets, and local matching laws.
-
-The extraction of that family from an arbitrary graph-supported matrix by recursive block splitting is **not formalized in this snapshot**. Neither unconditional universal-rationality locality nor the full graph-level retention theorem is asserted by the new Lean statements. The manuscript proves the recursive adapter and those graph-level results. The inherited `GramSplit` module proves an actual single-cut projection split.
-
-`HouseCertificate.lean` replaces the multi-step scalar upper bound by one polynomial sum-of-squares identity. It also proves that equality in the scalar problem holds exactly at the stated three scalar parameters. This is not a uniqueness theorem for Gram realizations. The graph-to-scalar reduction for the house remains in the manuscript.
-
-`RetentionCertificates.lean` checks the pentagon numerator identity, its zero-budget boundary case, the corner margin, the full-support identities and half-cube bound, and the width-two three-column inequality. It does not assert the complete graph or matching-law reductions from these inequalities.
-
-`HouseWeightedSos.lean`, `C5FourEdge.lean`, and `C5FullSupport.lean` are the three exact Certo-generated Lean exports. Their layer is recorded separately as `certo_export`. Their proofs use only the standard `propext` and `Quot.sound` axioms; the complete current development uses only `propext`, `Classical.choice`, and `Quot.sound`.
-
-## Reproduction
-
-The toolchain is Lean **4.35.0-rc3**. Mathlib is fixed at `c55e6e786f49471c72fbddbec5415808896aec1e`, and `lean/lake-manifest.json` fixes the remaining dependencies. No toolchain, dependency cache, or compiled binary is included here.
-
-From this directory, run:
-
-```sh
-python3 rebuild_formal.py --lake /path/to/lake --get-cache
-```
-
-Omit `--lake` when the correct `lake` is already on `PATH`. Omit `--get-cache` when the pinned dependency artifacts are already available. The script verifies source hashes, checks the Lean version and dependency revisions, builds every module with warnings treated as errors, repeats the declaration audit, and writes `verification-run/verification-receipt.json` plus its logs. It does not install Lean.
-
-The equivalent direct build, after fetching the required Mathlib cache, is:
-
-```sh
+```bash
 cd lean
-lake build
-lake env lean -DwarningAsError=true ReleaseAudit.lean
+lake exe cache get
+lake build +PaperIVFinalAudit +PaperIV +PaperIVExportImports
 ```
 
-The default targets in `lakefile.toml` are `UnifiedPSD` and `PaperIVAddenda`. The second library declares every addendum and the current audit as roots. `cache-modules.json` records the selected Mathlib imports used by the helper, avoiding an unnecessary full-library cache download.
+The project registers its local modules in `lakefile.toml` and enables
+`-DwarningAsError=true`. The selected manuscript audit lists its endpoints explicitly
+and rejects transitive axioms outside `propext`, `Classical.choice`, and `Quot.sound`.
 
-## Provenance and integrity
+The public entry point is `import PaperIV`. Use the project's legacy module format:
 
-The eleven inherited mathematical source files are byte-identical to the formal freeze at commit `e021d9a07d8877775e5d14f44e0266e578368bad`. The historical freeze is unchanged. This is a new aggregate snapshot: its build configuration, audit, documentation, and additional modules are current, so no claim is made that all files of the older archive are identical.
+```lean
+import PaperIV
 
-`SOURCE-MANIFEST.json` identifies the reproducible source files. `build-receipt.json` and `logs/` record the current build and the reproduction check from a clean copy of this portable package. All project modules were compiled from their sources; pinned Mathlib dependency artifacts were reused. There was no new native or independent external kernel replay.
+#check UnifiedPSD.BookValueScale.value_bits
+#check UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator_sharp
+#check UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator_sharp
+#check UnifiedPSD.BinaryGraphOptimizer.run_correct
+```
+
+The public client checks every public proposition-valued declaration listed by
+the exported kernel environment. Private declarations remain documented in the
+catalog with their original visibility.
+
+## Reproducing the audit receipts
+
+To use the archived receipt format, place the pinned toolchain under
+`runtime/lean-4.35.0-rc3-linux/`. From this directory run:
+
+```bash
+python3 audit/build_selected.py --jobs 1 PaperIVFinalAudit PaperIVExportImports PaperIVExportTools ApiProbe SeriesProbe CheckLocalClock CheckRationalComplexity PaperIVAuditTools
+python3 audit/export_run.py build
+python3 audit/verify_all_sources.py
+python3 audit/verify_final_freeze.py
+python3 audit/verify_optimization_compatibility.py
+python3 audit/export_run.py export
+python3 audit/export_verify.py
+python3 audit/export_run.py client
+python3 audit/prepare_catalog_parts.py
+python3 audit/verify_export_closure.py
+python3 audit/verify_manuscript_exports.py
+```
+
+For a clean rebuild of the complete release, run the following command from the
+preprint package root:
+
+```bash
+python3 03_reproducibility/rebuild_formal.py --output-dir /path/to/new-build --get-cache
+```
+
+The helper checks the frozen source and dependency pins, creates an isolated
+output tree, and follows the command order above. The supplied package is kept
+unchanged. A reused dependency cache is distinct from local compiled project objects.
+
+The verifiers check source hashes, compiled objects, direct dependencies, compiler
+receipts, exact endpoint types, and permitted axioms. The original 200 selected
+endpoints retain their own historical inventory. Generated proof objects can be
+rebuilt from the frozen sources; their observed hashes are included in the receipts.
+
+The selected audit and the exhaustive declaration census have different scopes.
+Their exact counts and hashes appear in [the selected receipt](audit/FINAL-FREEZE-RECEIPT.json),
+[the export verification](audit/export/EXPORT-VERIFICATION.json), and
+[the public-import receipt](audit/export/public-client-receipt.json).
+
+## Reading the complete catalog
+
+The part index records the order, size, and hash of each archived binary part. To
+reconstruct and verify the exact compressed declaration catalog, run:
+
+```bash
+python3 audit/assemble_export_catalog.py
+```
+
+The command reconstructs `audit/export/kernel-declarations.jsonl.gz`. The
+[human-readable proof index](audit/export/THEOREMS.md) and
+[machine-readable index](audit/export/all-proofs-index.jsonl) provide direct access
+to theorem names and exact kernel types.
+
+## Rebuilding the publication PDFs
+
+The bilingual Markdown, series layout, figure sources, and rendering scripts are
+included in the Paper IV preprint directory. From that directory, with Pandoc,
+XeTeX, Latin Modern fonts, and Poppler installed, run:
+
+```bash
+python3 scripts/prepare_publication_tex.py
+python3 scripts/render_publication.py
+python3 scripts/render_visual_review.py
+```
+
+The first command initializes a local XeLaTeX format under `tmp/pdfs/`. The
+renderer preserves mathematical expressions and equation tags and records source,
+layout, figure, and PDF hashes. It turns companion links into absolute URLs at the
+public source commit recorded in `release-links.json`.
+
+The visual review script renders every page and writes contact sheets. A fresh
+render leaves visual review pending until the new images have been inspected.

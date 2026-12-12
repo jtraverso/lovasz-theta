@@ -1,0 +1,15 @@
+{
+  "module": "GeneralMassContact",
+  "status": "PASS",
+  "source_sha256": "23020433fc7feba5afd12ff55f26396aea43bae48fa4d29b402a11e773c1b7e0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GeneralMassTranscendence": "ace3855ac9f6872e70c11c2419d8cc0c2b6ad0d1d4e6d8d1b1c0139a2aed6d63",
+    "FinitePowerPolynomial": "074ca298db8e125285d92de0c2192a7ce9652cb84a3dbf6b77fb2509dd9464fb"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 23.714,
+  "log": "logs/GeneralMassContact-strict-direct.log",
+  "olean_sha256": "84df757e6f4a72f985cdf67489ffeb9cbd57cc52b98e80c7bdeae549911e7444"
+}

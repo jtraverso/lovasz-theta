@@ -1,0 +1,16 @@
+{
+  "module": "BinaryCutCapacity",
+  "status": "PASS",
+  "source_sha256": "f2aba30a7f5f69fd766b0de242aa2b9bf0362ec7b742f551851d0231e12eac8c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryMatrixTransform": "4a09bb2770dcc6d099a62006912e35db8fd68fdec7e0744d32cca03cc0039f96",
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68",
+    "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.548,
+  "log": "logs/BinaryCutCapacity-strict-direct.log",
+  "olean_sha256": "38e2d4e1ec31b8b12b1774d9cb000d0aaabb9156b76cf1418c527a235184ca51"
+}

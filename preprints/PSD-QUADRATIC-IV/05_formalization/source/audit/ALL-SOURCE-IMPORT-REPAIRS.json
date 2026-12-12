@@ -1,0 +1,74 @@
+[
+  {
+    "module": "OAI.Computability.MatchingCount.BinaryAlgorithm",
+    "change": "Add direct import OAI.Combinatorics.PerfectMatching.Model for Pair, Record, Input, and multiplicity.",
+    "source_before_sha256": "5342cc9e1d909e3fdcfe1fe93ec2ca88559e63247eab611735034572845dbe4d",
+    "source_after_sha256": "691f06cc0f726cf59a535055766ac345407ecd6fcf619a07386a71ccdaafd901",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/BinaryAlgorithm-before.log"
+  },
+  {
+    "module": "OAI.Computability.MatchingCount.ParamRoutine",
+    "change": "Add direct import OAI.Computability.MatchingCount.SequenceRoutine for Coding, Poly, comp, listMapParam, listFilter, and listFlatten.",
+    "source_before_sha256": "fa495ceff365035c9668b58d028ef949eb45c79d1ce4529c07ca4ff96c2929f4",
+    "source_after_sha256": "a1c294c58ce917a82443237c151224446c32dd89990815ff3ba2fdc62dc6d7da",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/ParamRoutine-before.log"
+  },
+  {
+    "module": "OAI.Combinatorics.PerfectMatching.Violation",
+    "change": "Add direct import OAI.Computability.MatchingCount.BinaryAlgorithm for Affine, zeroRow, degreeRow, cutRow, Table, capacities, and activeRows.",
+    "source_before_sha256": "689728546264d4cabd70ee1dc156510a031ab9f2ad286eec1bf0a7d514d626ee",
+    "source_after_sha256": "f8f150e8b172fe5c813f078749ea490dadc339c180f121e3ea000fab2c724c23",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/Violation-before.log"
+  },
+  {
+    "module": "OAI.Combinatorics.PerfectMatching.ObjectivePenalty",
+    "change": "Add direct import OAI.Combinatorics.PerfectMatching.DyadicEnvelope for real dyadic-envelope definitions and their selection lemmas.",
+    "source_before_sha256": "883f33e4a0024c1b94bbed0ce8be8ed95117e77d206df2ad486b8a88f0291fd6",
+    "source_after_sha256": "8a008e573b197f17d0fe7763b2641dc8dc076d62af58551922f536ed150631db",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/ObjectivePenalty-before.log"
+  },
+  {
+    "module": "OAI.Computability.MatchingCount.ParamRoutine",
+    "change": "Add direct import OAI.Computability.MatchingCount.SumRoutine for Coding (Option α) and polynomial-time Option.some.",
+    "source_before_sha256": "a1c294c58ce917a82443237c151224446c32dd89990815ff3ba2fdc62dc6d7da",
+    "source_after_sha256": "8397148179959f2281441040e7243a231401d827e5e5f4416f92a418a71b031f",
+    "mathematical_bodies_changed": false,
+    "reason": "Strict compilation after restoring basic routine imports exposed the separate missing Option coding import.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/ParamRoutine-option-before.log"
+  },
+  {
+    "module": "OAI.Computability.MatchingCount.ArgRoutine",
+    "change": "Add direct import OAI.Computability.MatchingCount.ListNumeric for option-code equations and polynomial listFoldAdd.",
+    "source_before_sha256": "d8c474ce8347e63f0529a7c5fca26555188487e4180ef95b69e83125bbe7513d",
+    "source_after_sha256": "3be7f224332bca3165f6907872dbd194bbf5f5e772fa53aea1f264c77d036313",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/ArgRoutine-before.log"
+  },
+  {
+    "module": "OAI.Combinatorics.PerfectMatching.DyadicEntropy",
+    "change": "Add direct import OAI.Combinatorics.PerfectMatching.Entropy for entropy, probabilitySimplex, entropy_le_log_card, and Real.negMulLog.",
+    "source_before_sha256": "7045adb9d8b198a608c6ddee7e3e622c2c8091003c4003727e09892d4e5d48fc",
+    "source_after_sha256": "95f24c038724a3aad81684f4bb1d1e3efa6ff3a5bbe7c256d10930f54e9ebb77",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/DyadicEntropy-before.log"
+  },
+  {
+    "module": "OAI.Combinatorics.PerfectMatching.Ascent",
+    "change": "Add direct import OAI.Combinatorics.PerfectMatching.Entropy for LooplessGraph.coordinate_mem_Icc.",
+    "source_before_sha256": "b506c6b9e34715adebe791c86e1b3bb6be1c3c79ac850735faf2939ba24d242d",
+    "source_after_sha256": "c367e2633f2ef516b648d7a7aeaec1cecc5227ff257906308ba82306f356b753",
+    "mathematical_bodies_changed": false,
+    "reason": "The independent all-source build exposed a missing direct import in this support module.",
+    "prior_diagnostic_log": "audit/compatibility-repairs/Ascent-before.log"
+  }
+]

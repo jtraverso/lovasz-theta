@@ -1,0 +1,15 @@
+{
+  "module": "GemApexMaximum",
+  "status": "PASS",
+  "source_sha256": "866a262549458ed963d30d41a1837b328144b741e52538b62d2f3510652e706c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "QuadraticMaximum": "dbfb6fc2ce03b59b1ec591e67d13c54096bdb074375cc4313c2185abb2156829",
+    "GemEigenScalars": "560df7635ab11a1322a8f560c4b90a582959b185319f0df073a18613a351a52d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.343,
+  "log": "logs/GemApexMaximum-strict-direct.log",
+  "olean_sha256": "b136e6a57fc3343daf42e91a472ae436cfc6fbeb521580dc1aa4d335bc49a71d"
+}

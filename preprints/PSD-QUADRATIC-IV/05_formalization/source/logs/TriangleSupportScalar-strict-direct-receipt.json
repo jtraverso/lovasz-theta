@@ -1,0 +1,14 @@
+{
+  "module": "TriangleSupportScalar",
+  "status": "PASS",
+  "source_sha256": "faa05acc25fc35d0d848c131da87491a9999396fe18915ea3eed354d402a2bec",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleScalar": "486b13b133d09088d104268cb6473b456a40ca3cdf7e017e4f4ba143d77afd99"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.949,
+  "log": "logs/TriangleSupportScalar-strict-direct.log",
+  "olean_sha256": "e73ebbae714981e9c79d8bc3be9d3989ba7540db162eb916d594fe87390af748"
+}

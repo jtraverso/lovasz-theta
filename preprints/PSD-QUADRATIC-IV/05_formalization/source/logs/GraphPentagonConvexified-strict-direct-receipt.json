@@ -1,0 +1,15 @@
+{
+  "module": "GraphPentagonConvexified",
+  "status": "PASS",
+  "source_sha256": "27879f6d59d9ccf510f1e8be4a98c8b9e4807d7c105047e43d345b5b80e655a1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPentagon": "b35903b9e6fe444b0fb806ac033bbf8f762129371ac19dede84afd41fcf0398d",
+    "GraphMatchingPolytopeBridge": "20f7031b26430a0e978d96e3d796d0e4da4c111d18fa09ebbd3d32055f13e25c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 64.692,
+  "log": "logs/GraphPentagonConvexified-strict-direct.log",
+  "olean_sha256": "6c348fe87bc6771223d25eb542ea207864fef8645217d391fa740a186a3374a1"
+}

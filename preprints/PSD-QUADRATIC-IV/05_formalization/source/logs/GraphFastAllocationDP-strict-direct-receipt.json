@@ -1,0 +1,17 @@
+{
+  "module": "GraphFastAllocationDP",
+  "status": "PASS",
+  "source_sha256": "6cf13adc0aef98bb7d51d4b42ae8c74664a2c6a5e4b510be6571a60800d1a9ef",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookFastMessages": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9",
+    "TriangleFreeFastMessages": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027",
+    "GraphAllocationDP": "3717945d85547b1a46e2d28bcc3f1ab5e7baccb5c9cbfcc2b966b8aed960a269",
+    "BlockFastDP": "3c729685469cfdac048c8eccc9fc592bccf218428a5b199b6eb080c124901e66"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 61.704,
+  "log": "logs/GraphFastAllocationDP-strict-direct.log",
+  "olean_sha256": "597a442919324895c8ced1d38d4770a9723d0aa498bcd3d4ac811d9060bef2d4"
+}

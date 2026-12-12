@@ -1,0 +1,15 @@
+{
+  "module": "BookStarPruning",
+  "status": "PASS",
+  "source_sha256": "37ae846ca072b80fc20c6ea06349a099ff376aac976a0b232e185e510d774562",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookStateOptimality": "6c5b28e3c880da8c0106e3e0ceb9d226c1babf1ee1a0d6a4af17dcca2499ef92",
+    "TriangleFreeSelectedReduction": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.092,
+  "log": "logs/BookStarPruning-strict-direct.log",
+  "olean_sha256": "bb5d8f3b9cb7f57240de46e333959299c00d0477d13f3dcc1f1dd790faeeea64"
+}

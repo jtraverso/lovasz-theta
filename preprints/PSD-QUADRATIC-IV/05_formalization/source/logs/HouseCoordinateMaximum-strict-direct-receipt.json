@@ -1,0 +1,15 @@
+{
+  "module": "HouseCoordinateMaximum",
+  "status": "PASS",
+  "source_sha256": "9ffc70d057cb35b5678e43d6bcd937082c3e91e0d1b81c384774ff1e2672a06b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseCertificate": "edc37c720f176ad1a10f3fe58e6ea63360a3d8b667782e800cd51a324027e5ce",
+    "DiagonalCouplingMaximum": "e3e1fe0c406bb32f3b8d309ff259897f09873f67b25fa737cb163d07dfb25a04"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.116,
+  "log": "logs/HouseCoordinateMaximum-strict-direct.log",
+  "olean_sha256": "252a6cea42466e6318776395e1233e0e9ab7085ae3691c703e6d88a56c1bc7da"
+}

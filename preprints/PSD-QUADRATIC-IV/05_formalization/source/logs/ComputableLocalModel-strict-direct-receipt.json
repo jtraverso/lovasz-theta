@@ -1,0 +1,14 @@
+{
+  "module": "ComputableLocalModel",
+  "status": "PASS",
+  "source_sha256": "a3cfb73541c1ca9eab893246dc3cfb29ede17c487d3e2d7e7f80cf199ea99f07",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ComputableBookHubs": "2957788196341f23803da0113caeac5a19ba50614ded773208b15d1cbfd27de1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.313,
+  "log": "logs/ComputableLocalModel-strict-direct.log",
+  "olean_sha256": "a498a7e50dc1c822c34b6b635a488d0de5fca90c2fa82e8863801c1231303b49"
+}

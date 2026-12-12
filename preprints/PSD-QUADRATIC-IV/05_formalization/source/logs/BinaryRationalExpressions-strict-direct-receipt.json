@@ -1,0 +1,16 @@
+{
+  "module": "BinaryRationalExpressions",
+  "status": "PASS",
+  "source_sha256": "5d1750d60be703c8ad635b32b1569719197992d63b9433a3afc00111190862ed",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOracleMachine": "8b86ce8ad8ad5303fabca311f911c803f25f6680cac1fb525dbfd6b3fd123912",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.064,
+  "log": "logs/BinaryRationalExpressions-strict-direct.log",
+  "olean_sha256": "f9ef5d5243315fdfcf3912783bb9ac1fa06923d2ab875ad70ee0ce6a76d33681"
+}

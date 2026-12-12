@@ -1,0 +1,16 @@
+{
+  "module": "GraphThresholdLocality",
+  "status": "PASS",
+  "source_sha256": "fc542b078616b8707efeb10f1d39427a9b9cedb86ef9a9f17bda0ab315b470e3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphFullThreshold": "786cabc6ab50189b0d5ef363020f879bad903a10903514ea5ad49fdef9c1a6bf",
+    "GraphBlockLocality": "f04f9a95db3c83ded5929c99ea68d3680f3e88f420a5a721954d19bfe72518b6",
+    "GraphBlockInduced": "7d609ada10192931f46c6e29639550b39f59962247e0e81fba540b136f4c63d0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.542,
+  "log": "logs/GraphThresholdLocality-strict-direct.log",
+  "olean_sha256": "a76a86163a6636674224bacf9a352ad5ca30e96f25305141887c03835a5e6e38"
+}

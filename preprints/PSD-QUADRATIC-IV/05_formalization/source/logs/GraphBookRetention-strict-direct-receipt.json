@@ -1,0 +1,15 @@
+{
+  "module": "GraphBookRetention",
+  "status": "PASS",
+  "source_sha256": "10df22c789adea9faa16fbf41b9977888ef8603184631b06b4e7309b7d7205e7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookEdges": "7c6ad986e6830def53c4ac5294be3346c380fab727580f00a4d0a14030dfce53",
+    "GraphPoweredRetention": "e1e723beb7f10454cc455a79da6bf7147547e25470986c958ce0675a3d9e556f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.088,
+  "log": "logs/GraphBookRetention-strict-direct.log",
+  "olean_sha256": "60c949769577af8a6221592ede635f7745f6b0928456df78011fba34a2bf970f"
+}

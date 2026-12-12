@@ -1,0 +1,15 @@
+{
+  "module": "ChordalSeparators",
+  "status": "PASS",
+  "source_sha256": "5d5b42dd86d77c6ca1848cb5fa8f6b90b1422ae19d3371755229459203055a17",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ChordalDirac": "6d533d03e1c27b1b555370cf760337b68427ae7e80f07fd6b5b9549f0bc43482",
+    "FiniteBlockConnectivity": "69bfa382bcb8ace19fcf9ac623271b9ba87dc778aff827f1dc6a7a620825a446"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.013,
+  "log": "logs/ChordalSeparators-strict-direct.log",
+  "olean_sha256": "119785df755efa8e9f31658961c9d97dda2c379bbf17893712642ac86e07563f"
+}

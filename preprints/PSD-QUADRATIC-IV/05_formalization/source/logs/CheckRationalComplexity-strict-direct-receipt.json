@@ -1,0 +1,14 @@
+{
+  "module": "CheckRationalComplexity",
+  "status": "PASS",
+  "source_sha256": "5b76ca9c71eaee66aa568a2a6c087774a152ea31d6f9682bb23196e2b13e9220",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalHeightBounds": "4e53b747cc0e61e72056965430aa66f0d5fcbbfd0e8b6d644c285e544ca491cc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.03,
+  "log": "logs/CheckRationalComplexity-strict-direct.log",
+  "olean_sha256": "607a84673c9d91c2aecf87f0c3776b826df18b71d9e0e51050aaabda7bdf735f"
+}

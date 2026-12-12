@@ -1,0 +1,12 @@
+{
+  "module": "BookStructure",
+  "status": "PASS",
+  "source_sha256": "37ed8911b2c2df6e1e4dd6485f039f066929a3a919e90454fecaec6e6c8baa9b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 0.746,
+  "log": "logs/BookStructure-strict-direct.log",
+  "olean_sha256": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5"
+}

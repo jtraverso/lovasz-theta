@@ -1,0 +1,17 @@
+{
+  "module": "BinaryBlockInseparability",
+  "status": "PASS",
+  "source_sha256": "34afe52bd5ed3cf6f69150fabe085a197c072846334c01894e4990317d46d1b1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68",
+    "BinaryGraphConnectivity": "154aae67790b1b8f7a39d5b0ff0260c773c6f66165b049ab7cc3b8e9b098f32f",
+    "GraphMaskedConnectivity": "8cacedf04a1264436f61da119223a4f7a50e7094b6607d9094cad28ccd8a3d1a",
+    "ComputableBlockEnumeration": "10109014f09651f070308a14c62ad97c5f475daf4165d1782c700f72dd8ec19c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.029,
+  "log": "logs/BinaryBlockInseparability-strict-direct.log",
+  "olean_sha256": "c2f50570927b6e79c88774c0cd4b267aa6b597435089f7c3fc385f6f483af631"
+}

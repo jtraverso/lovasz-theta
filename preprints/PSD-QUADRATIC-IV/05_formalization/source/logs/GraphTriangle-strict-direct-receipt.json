@@ -1,0 +1,14 @@
+{
+  "module": "GraphTriangle",
+  "status": "PASS",
+  "source_sha256": "562b23ff16073bf231b5a1a0d9ec02a8147050eef49a5701eb31e6f482150c50",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphReciprocal": "2fbbf2bb41281c2d4b25f74c9f771eb9276c9c450de99404d929c7a91800a430"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.703,
+  "log": "logs/GraphTriangle-strict-direct.log",
+  "olean_sha256": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
+}

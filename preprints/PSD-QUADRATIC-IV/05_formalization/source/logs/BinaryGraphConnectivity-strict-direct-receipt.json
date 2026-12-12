@@ -1,0 +1,15 @@
+{
+  "module": "BinaryGraphConnectivity",
+  "status": "PASS",
+  "source_sha256": "ae1753a3c22bd33905d3f63cdeb8fd76618006c50761aa72738619cce63d69ec",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryResidualIteration": "69e05c5afa664f9109d080773e480ad841bf2582dd236d659c2f6e53e65933bc",
+    "GraphResidualConnectivity": "2879d4b29d20f1ca39a0116bb4c0621bb91f6cb622b9cc68e942be42e309e267"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 24.972,
+  "log": "logs/BinaryGraphConnectivity-strict-direct.log",
+  "olean_sha256": "154aae67790b1b8f7a39d5b0ff0260c773c6f66165b049ab7cc3b8e9b098f32f"
+}

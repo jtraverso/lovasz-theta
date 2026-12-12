@@ -1,0 +1,16 @@
+{
+  "module": "RankTwoBlockRetention",
+  "status": "PASS",
+  "source_sha256": "11b5c6a44733eb2b7cb9388fcaafe52f2d437319d422ae69a9a3b87144554923",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RankTwoBlockClassification": "fc2e27ff244a238501ed98e124536c73868fa1763addd63ea6c295b04d90c683",
+    "GraphBookRetention": "60c949769577af8a6221592ede635f7745f6b0928456df78011fba34a2bf970f",
+    "GraphLocalityTheorems": "23aaa0af88dcfd6c978ae69835f57adec50526f44a872ffc5b74cc5a3cc18a8a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.826,
+  "log": "logs/RankTwoBlockRetention-strict-direct.log",
+  "olean_sha256": "23387b16c7182c544d186fe4075ca909964eebfc699ecc0fb1a4acf2dabe1f82"
+}

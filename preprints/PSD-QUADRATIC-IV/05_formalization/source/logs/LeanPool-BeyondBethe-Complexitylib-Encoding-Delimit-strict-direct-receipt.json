@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Encoding.Delimit",
+  "status": "PASS",
+  "source_sha256": "37671e73b8c54d38bfb58a1183a65ab39edf6604833e666b88e3008b4c318b18",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 0.964,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Encoding-Delimit-strict-direct.log",
+  "olean_sha256": "a1cd8a31b18aa29e7968b2e9245352d02878c2241d03889e7a8265cf6cd5dbe8"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "GraphC4Nonconvex",
+  "status": "PASS",
+  "source_sha256": "fdd8cf291871f8c8d8fd77666fae014dfda96eb337b8f996181dfac87666fe6f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphC4Power": "51108d24024dc52b6a6788cbea1711f46762e45f93fa96e1611601ce6ce5a1fe"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 26.479,
+  "log": "logs/GraphC4Nonconvex-strict-direct.log",
+  "olean_sha256": "2578274ba52ae86bedf553a3992f5b7ff262a0dd7e9e2a0be4e30073fef867aa"
+}

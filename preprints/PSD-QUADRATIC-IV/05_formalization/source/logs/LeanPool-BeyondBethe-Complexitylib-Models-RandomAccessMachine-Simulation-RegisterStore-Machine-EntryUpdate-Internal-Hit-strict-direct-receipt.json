@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Hit",
+  "status": "PASS",
+  "source_sha256": "746ac3ec7a3ee512361184a40bea9e10100be0f7aadf587b049f6e4b183bf560",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Loop": "f15cdfea7f2d23a7809a9f73b4365461b48ac63e24a8ee752774424a838db812",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Out": "d5f5684f18469abcde54528a36deb3edf69f7e0402434811a05449f51fd836e9",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Internal.Time": "8eab522d12d24daf78bc2b0eb7326193324b006a9ecaf789267c12443b960c2b",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.WorkBranch": "312b89a4800aa465b737f06381d1ae4a9afe5222f14b2ba2b72d3e3d6b8ed220"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.094,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryUpdate-Internal-Hit-strict-direct.log",
+  "olean_sha256": "1033e3cb1e841d85d96cfe50945b45fa06c14658461aa8b309dd556f441163d5"
+}

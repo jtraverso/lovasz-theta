@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryGCD",
+  "status": "PASS",
+  "source_sha256": "33f1d27da1928a1e7ac83b0f0a001f29fc226c46e2a17245371d1b03d045ee17",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryDivision": "4cc9aecb8a4a62529132097dc72852dd3eb681e4fb4899938dfe47d30b4fcf21",
+    "LeanPool.BeyondBethe.BeyondBethe.MachineTrimHighZeros": "9dd49e7bcd7766b454a3a289523f34354292d8faceca43096f1188587fe811ab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.334,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineBinaryGCD-strict-direct.log",
+  "olean_sha256": "11b76ebc2f778e78fd755210c4ba0bd8a9cbdae15b386b795812fcf64a2efc15"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "GraphRationalSelected",
+  "status": "PASS",
+  "source_sha256": "8d35213e5fb1e63eea6273c421bbca15949f4a601dda88151ac9953a73f4f146",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphAllocationStateIdentity": "93da5ea3b68872abaf00e4638d4236ec512f32da61b6f1d557af4b0010137eae",
+    "GraphRationalOptimizer": "a962cc72b4487cdea9cb147aa63e783765eedb950c21d1058d9e059ba9f5a08a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.678,
+  "log": "logs/GraphRationalSelected-strict-direct.log",
+  "olean_sha256": "9d30d922a7cefae210d9d035df22d5352050a25a04df6027581b66a0f9446992"
+}

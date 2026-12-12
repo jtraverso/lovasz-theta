@@ -1,0 +1,17 @@
+{
+  "module": "GraphBookTriangleDP",
+  "status": "PASS",
+  "source_sha256": "fb78c1f02d859489092f830d19d8ea64406c14ee08314244c6df85b627e0d023",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphAllocationDP": "3717945d85547b1a46e2d28bcc3f1ab5e7baccb5c9cbfcc2b966b8aed960a269",
+    "GraphRationalSelected": "9d30d922a7cefae210d9d035df22d5352050a25a04df6027581b66a0f9446992",
+    "BookGraphIsomorphism": "e70b004b00cc76db6d7b314bfc7dc4374b7ec98714da9e4e85526dbe410133fe",
+    "GraphTriangleFreeOracle": "4f506f1e4c3e379738f4a596f342dd691a81bd2517b010eb17e7978140712e0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.952,
+  "log": "logs/GraphBookTriangleDP-strict-direct.log",
+  "olean_sha256": "c177eb45ac6cdadb0c01a3f9f1ff8808d49c2c369126f2afd914ba1433effef0"
+}

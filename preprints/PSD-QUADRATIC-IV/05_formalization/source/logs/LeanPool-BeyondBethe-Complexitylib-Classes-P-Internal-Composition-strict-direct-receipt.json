@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.Composition",
+  "status": "PASS",
+  "source_sha256": "d0bc1e52d394274b72cce4c0033ef35485f723dc6b0f6e291c75f7df0d5c1efe",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Asymptotics.PolynomialComposition": "0e1fa19ca5903b5dd41dbae981fb47d1d4d7e351aa6045d86d4f839bd7e7e010",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.NormalForm": "0db49b79cb893fac3aa17c547bd441b42ac21fba9e33cd2eaaaf2ed081b53dd1",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Composition": "063e7e18673b7570ecda48a14155ec842e26f8e0a3e6a13c20a08d19a2fce525"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.671,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Internal-Composition-strict-direct.log",
+  "olean_sha256": "3500868ce22f6c5795286440130e8c0967ef615a4a3a3dbef400e8f013fa055d"
+}

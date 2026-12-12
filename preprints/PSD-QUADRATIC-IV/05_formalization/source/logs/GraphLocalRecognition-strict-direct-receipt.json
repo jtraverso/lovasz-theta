@@ -1,0 +1,16 @@
+{
+  "module": "GraphLocalRecognition",
+  "status": "PASS",
+  "source_sha256": "f5e820fe8594aedd265d69f1ce546368735546c24a02f12dcdacec1a5ae4335b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBoolTests": "680b0c16b0db73271deecb7487444ba139eca1bc92f45bf8c1b193db42087c5e",
+    "BookStructure": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5",
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.37,
+  "log": "logs/GraphLocalRecognition-strict-direct.log",
+  "olean_sha256": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+}

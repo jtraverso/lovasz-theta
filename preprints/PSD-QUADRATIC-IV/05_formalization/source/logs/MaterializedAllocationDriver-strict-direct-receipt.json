@@ -1,0 +1,15 @@
+{
+  "module": "MaterializedAllocationDriver",
+  "status": "PASS",
+  "source_sha256": "480e7596a64ef1e46f0a3c66cf39b95fa7d07d09a1b86dbd66b01178acf42785",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConstructiveAllocationDP": "2bd4f0c35e806d79ea48ec1edd86651dfac444b5ac5f130e47ac1f6d8e640587",
+    "ListBlockSchedule": "c8aa095d373f1fe8956feeda6f4266ad2751077177261d7acd714358ffe34b96"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.417,
+  "log": "logs/MaterializedAllocationDriver-strict-direct.log",
+  "olean_sha256": "2d1f267ef4c0b801937fc4886196c5270877f8a241cfcf679da9b9e4ea9c287b"
+}

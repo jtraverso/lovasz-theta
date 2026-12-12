@@ -1,0 +1,14 @@
+{
+  "module": "MaterializedResidualSearch",
+  "status": "PASS",
+  "source_sha256": "10200d6f8d5663c507a23d95a5b2d1fc9fc55709a78d089a07208b2a0f5b10d2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.595,
+  "log": "logs/MaterializedResidualSearch-strict-direct.log",
+  "olean_sha256": "9a2f496b94f60dcc88771dc63e791ba64a4c70bf438f1a22b184b4300534c484"
+}

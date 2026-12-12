@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.GeneralMassProfile",
+  "status": "PASS",
+  "source_sha256": "4a2e9e0af6d8faa1e1bb4d9dbccf98d8adbd65a0372c2411cce41eb2718230ae",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.GeneralMassRay": "b147964ec411785fe22fbfeb5c05f2dd9b824436e63d26e613345676e728acec",
+    "Poisson.GeneralContactAlgebra": "65e02d3909047d2a95f7c43344c999803df9f47640efa7c77046af49f087ec1e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.837,
+  "log": "logs/Poisson-GeneralMassProfile-strict-direct.log",
+  "olean_sha256": "6cbc22fcb9d6ab6053985f03c74c6947955f116d12ea087e70b55df49b1f5609"
+}

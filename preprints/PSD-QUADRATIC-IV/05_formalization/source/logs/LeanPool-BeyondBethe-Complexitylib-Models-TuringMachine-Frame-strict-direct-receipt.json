@@ -1,0 +1,18 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Frame",
+  "status": "PASS",
+  "source_sha256": "13aaac396b0a1691dbe774e6dd1c3c026d18360ec6982f9e3ae0446f0d4487ec",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal": "c025e6a7a861ca3cd1ca1f1242119817e6f7f443a86781bda7b4fe13940e0939",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare": "35128239e8e4426888ed30505cdcfa314690383b6573d80e3f5418f73b176c8f",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Internal": "21157ecaa2c1e2b9d292b4c19b59b20b76aac4f4d829ef19feb9098df6714eb1",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Placement": "1f533c43e73a5124435c5b9ae4eb5d81dbc770eeb85f84af69971f7ec23c63e4",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers": "06d55ce8e81975cb7f1d57874118d520ff3a7dd76718f0f507e91fc35e5000be"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.705,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Frame-strict-direct.log",
+  "olean_sha256": "22875088570e13e583456020216b3918c870f4c5c29aee6e2e771e130a4ad3e2"
+}

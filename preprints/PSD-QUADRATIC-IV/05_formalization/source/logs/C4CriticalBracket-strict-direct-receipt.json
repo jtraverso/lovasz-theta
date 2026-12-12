@@ -1,0 +1,14 @@
+{
+  "module": "C4CriticalBracket",
+  "status": "PASS",
+  "source_sha256": "f46b08ab103cd9fd2a62c074e03b82c908dec4d17bfe7b1c07e8c7c2adfbf3c0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4CurveTheorem": "8d18dbbd36e7b11b120231c36dd50c71a7c08193a68bd38c5c7b9405bb462ffe"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.925,
+  "log": "logs/C4CriticalBracket-strict-direct.log",
+  "olean_sha256": "8dc0a059d063fbafd7b8018a070b68c38578202273378b5045a7450a83977937"
+}

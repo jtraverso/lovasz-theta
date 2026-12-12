@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.DyadicEnvelope",
+  "status": "PASS",
+  "source_sha256": "526845bcf95f3537a55cf2c2bfff03c4585a45737023b143aa3fb7fa6881dbf0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.BinaryParser": "f662bfc72337aca6e0d6c5c113d5848250d4fdee00137b33b68a62402d295ce8"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.907,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-DyadicEnvelope-strict-direct.log",
+  "olean_sha256": "fbf67961bd685e7b3c3c90057bc82550e020b225e559c3753d1ac7dbf6658cec"
+}

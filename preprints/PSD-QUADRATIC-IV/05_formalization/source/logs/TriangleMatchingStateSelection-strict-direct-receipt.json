@@ -1,0 +1,14 @@
+{
+  "module": "TriangleMatchingStateSelection",
+  "status": "PASS",
+  "source_sha256": "599d3a8a5fdc6cfe568373d178392f6e9ed549c8ba84f62e6a3589812804cabc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleFreeFastMessages": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.868,
+  "log": "logs/TriangleMatchingStateSelection-strict-direct.log",
+  "olean_sha256": "69a4420973a7f5b6dc44323fd962639d39a298c612f8fac89ad4158a23f5c79d"
+}

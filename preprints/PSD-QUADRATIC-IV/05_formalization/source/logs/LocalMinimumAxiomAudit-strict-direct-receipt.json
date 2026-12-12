@@ -1,0 +1,14 @@
+{
+  "module": "LocalMinimumAxiomAudit",
+  "status": "PASS",
+  "source_sha256": "ad703fc22fb2b0fd2870ab5649ae8faea0f7aeb483d36abc09012879158e3927",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalMinimumTheorem": "b9c1c437364d9515921781380bc99266e41df6efaf85d35bc7d48723f695fb0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.561,
+  "log": "logs/LocalMinimumAxiomAudit-strict-direct.log",
+  "olean_sha256": "7ff0ff1b4fc2c22015243c13cedcb47f26cc611213894c9c3de31f4ff9c80505"
+}

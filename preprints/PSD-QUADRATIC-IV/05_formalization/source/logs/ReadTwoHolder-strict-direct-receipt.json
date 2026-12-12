@@ -1,0 +1,12 @@
+{
+  "module": "ReadTwoHolder",
+  "status": "PASS",
+  "source_sha256": "79a154df020aee930505514c7cfcfd3ecc65e52de9056dccc2edc614e561087b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.731,
+  "log": "logs/ReadTwoHolder-strict-direct.log",
+  "olean_sha256": "464b9485c3ffaf07bb4c225a663876f15e2c9bc4b137d47832574e02dfd19ac7"
+}

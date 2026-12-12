@@ -1,0 +1,12 @@
+{
+  "module": "PaperIVExportTools",
+  "status": "PASS",
+  "source_sha256": "e77c8fbf5d6d18adcb4c7d6d43452832b2e3d438b3e46f737a0e6d93e4138e44",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.274,
+  "log": "logs/PaperIVExportTools-strict-direct.log",
+  "olean_sha256": "0e8912ef52d32668911158d4f05d4e1d31ce224f1dc8ac4ed5b981d5aa6b9903"
+}

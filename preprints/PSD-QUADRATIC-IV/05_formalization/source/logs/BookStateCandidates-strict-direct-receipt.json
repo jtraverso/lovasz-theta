@@ -1,0 +1,14 @@
+{
+  "module": "BookStateCandidates",
+  "status": "PASS",
+  "source_sha256": "baf904ca749c3ff2840d69fd1723de85a8c27df6c8102e744f2d929817a2e7d6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "AllocationMessages": "35d8fcbde05f40d9b2747c608a917ac07d6237a7203449b60755efa2bf97a579"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.899,
+  "log": "logs/BookStateCandidates-strict-direct.log",
+  "olean_sha256": "e12757a6f80a5ffeb00666c9341989051aea753292167121e31f30b9d15c48b2"
+}

@@ -1,0 +1,12 @@
+import RationalPairEnumeration
+import CommonDenominatorBounds
+
+#print axioms UnifiedPSD.RationalOracleRealization.triangleOracle_realized
+#print axioms UnifiedPSD.RationalOracleBounds.triangleOracle_binary_lengths
+#print axioms UnifiedPSD.PairRationalOracle.pairOracle_realized
+#print axioms UnifiedPSD.PairRationalOracle.pairOracle_binary_lengths
+#print axioms UnifiedPSD.RationalPairEnumeration.coordinatePairs_cover
+#print axioms UnifiedPSD.RationalPairEnumeration.book_pairTable_calls
+#print axioms UnifiedPSD.RationalPairEnumeration.pairTable_binary_lengths
+#print axioms UnifiedPSD.CommonDenominatorBounds.commonDenominator_binary_length
+#print axioms UnifiedPSD.CommonDenominatorBounds.scaled_integer_binary_length

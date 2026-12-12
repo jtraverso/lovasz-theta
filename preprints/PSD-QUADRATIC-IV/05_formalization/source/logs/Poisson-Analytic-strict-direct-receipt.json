@@ -1,0 +1,12 @@
+{
+  "module": "Poisson.Analytic",
+  "status": "PASS",
+  "source_sha256": "3217fe098a26d23f5053b71eb393045c8dfea37cbf53bd8418e3b7c7d4dc567b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.882,
+  "log": "logs/Poisson-Analytic-strict-direct.log",
+  "olean_sha256": "421ff515ef9116123df907cc8061c78c37c7b7489ed4f626de15206c10b7a058"
+}

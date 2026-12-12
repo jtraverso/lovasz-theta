@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.MassOptimization",
+  "status": "PASS",
+  "source_sha256": "d5684ba58cb91d2ad7da70ff0c624718c263000b064f46b693d44898ee2e4d58",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.SharpObstruction": "ef7e711a7b81323aee1bda64a78c231c5bb199ac470d72dd1d23b81b9b9a7642"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.678,
+  "log": "logs/Poisson-MassOptimization-strict-direct.log",
+  "olean_sha256": "e3f55af44dbc5a40ea3ef84f149af51733f1d8cf296232288402f97911ff2d67"
+}

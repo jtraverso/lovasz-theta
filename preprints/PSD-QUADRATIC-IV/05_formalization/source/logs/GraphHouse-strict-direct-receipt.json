@@ -1,0 +1,16 @@
+{
+  "module": "GraphHouse",
+  "status": "PASS",
+  "source_sha256": "1e0b7326993a6db8470d05f6e3aaad704739002112c2e9431d17284c6dd93e82",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseGramCoordinates": "a294754bc5244b2697f0b072a13a203207d27dd6dc30e7a7b3f9695c2c87372a",
+    "GraphRationality": "1fcacc1f0ac1aa8634af3e35426ab91d49bad921f12bb7a7f869d9720d0c6b26",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.533,
+  "log": "logs/GraphHouse-strict-direct.log",
+  "olean_sha256": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "C4Critical",
+  "status": "PASS",
+  "source_sha256": "f85089c878c47995198c6111a41d98b61ceabb7f94d562642325fc5215adcc18",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4StrictCurve": "593670eb26308afc87733f24f9671758a8615f7a08ebb13f7cd10ed0ee3ce55d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.466,
+  "log": "logs/C4Critical-strict-direct.log",
+  "olean_sha256": "17d5ec5a1ec3a2610b9095aa2da1212e313e58717d185d93cc47f6acb0f5cc00"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "BinaryOracleEllipsoidStep",
+  "status": "PASS",
+  "source_sha256": "ae45930299062cc257954e77f0fba06d8aa08e7502ba27bac29c432d2495d382",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OracleEllipsoid": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.472,
+  "log": "logs/BinaryOracleEllipsoidStep-strict-direct.log",
+  "olean_sha256": "776f5065b788d47edd6c0277df9aded052ea1e2f87c33b5c53d8649447f385ed"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryDivision",
+  "status": "PASS",
+  "source_sha256": "77d4a69512d516fd53a6edbd5c6d1207405d2f4f4ea54f9f521c412ef838ba18",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryCompare": "b62fc7bb4f8f76974887c06cb47aa2c418ff2a0104a14767c15496c900c7eca9",
+    "LeanPool.BeyondBethe.BeyondBethe.BinaryLongDivision": "2ff689f1b590292c1a5e1bed8be09adeef678f0961980b3cf291884d0b2bbb90"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.851,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineBinaryDivision-strict-direct.log",
+  "olean_sha256": "4cc9aecb8a4a62529132097dc72852dd3eb681e4fb4899938dfe47d30b4fcf21"
+}

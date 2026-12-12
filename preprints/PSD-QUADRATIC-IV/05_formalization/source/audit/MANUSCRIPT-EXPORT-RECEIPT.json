@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "public_import": "PaperIV",
+  "endpoints": 625,
+  "kinds": {
+    "theorem": 541,
+    "definition": 84
+  },
+  "public_endpoints": 625,
+  "missing_or_private_endpoints": [],
+  "catalog_declarations": 35526,
+  "comparison": "Exact ordered endpoint names, types, kinds, modules, and transitive axiom sets after independent public import",
+  "anchors": {
+    "audit/FINAL-FREEZE-RECEIPT.json": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e",
+    "audit/EXPORT-CLOSURE-RECEIPT.json": "75c752c21d4cab064083f06173ccd70fe8eaf8ae65a627bee1cbf182073569d5",
+    "audit/FINAL-ENDPOINTS.json": "ab0a49646f46634c4a2dd06e69204bbd53c89ba0221124f63d619f54258153d7",
+    "audit/export/kernel-declarations.jsonl.gz": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053",
+    "lean/PaperIV.lean": "f96a275676a6a4ffcbf9d060046d9f6780d3ebaea89e2550bc7233b602459aa0",
+    "lean/PaperIVEndpointAuditTools.lean": "09209fde10f66a902c229f23409539bdd447b431b890753b1adc0900004a807d",
+    "audit/export/ManuscriptPublicClient.lean": "6559b7cc6820ba358074b5392b65bf25856675a4716e6652981f7e65de0300c4",
+    "audit/export/manuscript-public-client.log": "bddcb1f6140a88f422436540970bd43459b9a39bed8c3079de6ce2d6f93e50b4",
+    "audit/export/MANUSCRIPT-EXPORTED-API.json": "63abb85a4e2066ec3606e8b5d6e413565ac363c202cf92f1b393471e0626bfe3",
+    "audit/export/MANUSCRIPT-EXPORTED-API.md": "21559c27a3427a2e00accd585df80782fc741bd99c1de6aae63f6dce152b32c8",
+    "audit/verify_manuscript_exports.py": "3ff89e42e5a1f72be7b638b329f36b9609e76c9d225024a33be0e2838fb998a1"
+  }
+}

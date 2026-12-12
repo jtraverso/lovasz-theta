@@ -1,0 +1,14 @@
+{
+  "module": "C4ThresholdContact",
+  "status": "PASS",
+  "source_sha256": "71204594edfde69d295f00c334446e07b3a78a3c5981949965be64fc9634f394",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4Maximizer": "69cf8018aa246d257fd523084267dfb1d4863ef1645460570175159343a6d36e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.127,
+  "log": "logs/C4ThresholdContact-strict-direct.log",
+  "olean_sha256": "d21c8a0cd50b780e9bd9bffed72e6fa58fe92614f20f1e9eb0b20838cf43c738"
+}

@@ -1,0 +1,16 @@
+{
+  "module": "BinaryGlobalAllocation",
+  "status": "PASS",
+  "source_sha256": "977c043483afe02991bf2aa059fd9c74e18d0927facaa1e45a2e0d6cf8791c27",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryAllocationSquares": "82ec92741c144d06361d95e4ff332525b54fb24bdf9396699827ff75b023e52c",
+    "BinaryListSchedule": "9430964afee284c11621c35628896fa40795e4a58e5d96254bba7bfd6643c190",
+    "BookPaddedWeights": "4c007005693057afd9368516021eb42d3c96f5e9032cc7da8e8ce1e9271fc1a7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 77.327,
+  "log": "logs/BinaryGlobalAllocation-strict-direct.log",
+  "olean_sha256": "9f09b80e72d6076392664da1c552cc25c845e061c790fb4cfd8b4d014ffd83f0"
+}

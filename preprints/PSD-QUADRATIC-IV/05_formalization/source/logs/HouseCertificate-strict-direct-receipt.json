@@ -1,0 +1,14 @@
+{
+  "module": "HouseCertificate",
+  "status": "PASS",
+  "source_sha256": "a421d56119c889973c71b559e9c0048b32194d5b4a2b6d01fe5735a149dbe952",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseScalar": "819f3d65b7518609e75f2f7f7f0cc161de4dda1f2db5dcfaafce3c8fd99b08b1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.649,
+  "log": "logs/HouseCertificate-strict-direct.log",
+  "olean_sha256": "edc37c720f176ad1a10f3fe58e6ea63360a3d8b667782e800cd51a324027e5ce"
+}

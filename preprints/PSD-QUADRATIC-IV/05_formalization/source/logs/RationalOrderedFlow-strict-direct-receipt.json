@@ -1,0 +1,14 @@
+{
+  "module": "RationalOrderedFlow",
+  "status": "PASS",
+  "source_sha256": "bddaf0fbd08177462ba8f135ba36aaa752a62c269f5d3ef4ef109ba9fbcd4aa7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedFlow": "d29a3ee56df10af7863a1499ad9b0f73e67963cdd03ce2f6bc25023f4058617f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 22.246,
+  "log": "logs/RationalOrderedFlow-strict-direct.log",
+  "olean_sha256": "b7d20998b0c2b8ddc494cb54187a35b637a686f6cdfbe2df530f8811fba38545"
+}

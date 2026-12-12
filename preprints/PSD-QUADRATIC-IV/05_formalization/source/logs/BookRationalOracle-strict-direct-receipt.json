@@ -1,0 +1,17 @@
+{
+  "module": "BookRationalOracle",
+  "status": "PASS",
+  "source_sha256": "47ec5c18d9d5404e4ee34dc5ca7d279df77fe8f181d797e73b02ebbfc60b9f78",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookGraphReduction": "4006ef05d3ae3f1decb0be344d9acf5a67f8c208bcfc619c2af50409454f28d9",
+    "BookEdges": "7c6ad986e6830def53c4ac5294be3346c380fab727580f00a4d0a14030dfce53",
+    "RationalDiagonalMaximum": "80977bd8383bf18059a5137e4dac3f5f39246c21184ca397eb30289a497f6918",
+    "GraphRationality": "1fcacc1f0ac1aa8634af3e35426ab91d49bad921f12bb7a7f869d9720d0c6b26"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.699,
+  "log": "logs/BookRationalOracle-strict-direct.log",
+  "olean_sha256": "b54f7fc7ca8d99bcf890d658083755936fdaa6a9415050368560efc3ca2c6856"
+}

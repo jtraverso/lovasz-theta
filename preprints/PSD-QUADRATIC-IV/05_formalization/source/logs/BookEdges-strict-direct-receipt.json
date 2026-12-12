@@ -1,0 +1,16 @@
+{
+  "module": "BookEdges",
+  "status": "PASS",
+  "source_sha256": "76b4d4a758b2caaae8dc25636b7e4f0e53ad22c644b3ba623cb4b27e9b168861",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookGraphCoordinates": "4ab4cd6e9a8cc3314e56f4b8857987c64ca043e1ed0d54d9d3050ec159d0978c",
+    "UnifiedPSD.BookPoisson": "2a110216433ffe673b2ef97d8999725c98414c34173129731d80751a518ea6d5",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.704,
+  "log": "logs/BookEdges-strict-direct.log",
+  "olean_sha256": "7c6ad986e6830def53c4ac5294be3346c380fab727580f00a4d0a14030dfce53"
+}

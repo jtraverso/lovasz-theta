@@ -1,0 +1,18 @@
+import PaperIVEndpointAuditTools
+import ComputableLocalModel
+import GraphComputedFastDP
+
+set_option pp.fullNames true
+set_option pp.universes true
+
+audit_endpoint UnifiedPSD.GraphComputedFastDP.evaluateWith
+audit_endpoint UnifiedPSD.GraphComputedFastDP.runWithComputed
+audit_endpoint UnifiedPSD.GraphComputedFastDP.checkedRun
+audit_endpoint UnifiedPSD.GraphComputedFastDP.checkedRun_of_test
+audit_endpoint UnifiedPSD.GraphComputedFastDP.checkedRun_isSome
+audit_endpoint UnifiedPSD.GraphComputedFastDP.evaluateWith_correct
+audit_endpoint UnifiedPSD.GraphComputedFastDP.runWithComputed_eq_run
+audit_endpoint UnifiedPSD.GraphComputedFastDP.computed_query_count
+audit_endpoint UnifiedPSD.GraphComputedFastDP.exactRun_eq_run
+audit_endpoint UnifiedPSD.GraphComputedFastDP.phi_eq_exactRun
+audit_endpoint UnifiedPSD.GraphComputedFastDP.exists_exact_optimum

@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork",
+  "status": "PASS",
+  "source_sha256": "d1884f0bf84997f79f5f8e8adacf84d7ff2829eb49545b30d5a7cb0c382db6ba",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork.Defs": "2ace06cbffb1d9e0b83936d7214812c32a87f38ae2f169565791d6de567792a0",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork.Internal": "4ffa1ad956bb42d3577b8fc9f54f90d39bdee2f5c74f5d154401f4898a37fe8a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.506,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-ClearWork-strict-direct.log",
+  "olean_sha256": "8c38766494a74dd59033417e3233c3c4a32922e20018d07b6ed220727d4e9e5d"
+}

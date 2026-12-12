@@ -1,0 +1,15 @@
+{
+  "module": "RationalPairSelection",
+  "status": "PASS",
+  "source_sha256": "ca97c346377537bb81d3dc69104622c6ea9d6fce36d05ad1eef1c8d314e7114e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPairEnumeration": "6b763b912cd4d33c198a428e97fe2a8485eaefb795c3ded8dc4127a9651678c5",
+    "RationalDiagonalMaximum": "80977bd8383bf18059a5137e4dac3f5f39246c21184ca397eb30289a497f6918"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.736,
+  "log": "logs/RationalPairSelection-strict-direct.log",
+  "olean_sha256": "02a345ec2fd1593b1876b5e53b2e4ee7a1f1b7eb0286f122bd6e57d1ae5e5dda"
+}

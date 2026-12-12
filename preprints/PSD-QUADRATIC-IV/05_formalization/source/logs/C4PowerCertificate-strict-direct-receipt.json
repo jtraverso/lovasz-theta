@@ -1,0 +1,14 @@
+{
+  "module": "C4PowerCertificate",
+  "status": "PASS",
+  "source_sha256": "75cdc0286c43d4b832baf38437fadc44c34444342ba94ff2c9912a99b1333362",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4LogCertificate": "5924b81115ec8358845ccba82c27801cc4c84c50bc9ba4a42e09daa6e5970b37"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.624,
+  "log": "logs/C4PowerCertificate-strict-direct.log",
+  "olean_sha256": "d71b9852f116c208a295e0d18018d9d76bbead7eb5022ca13b5ab72f3802a127"
+}

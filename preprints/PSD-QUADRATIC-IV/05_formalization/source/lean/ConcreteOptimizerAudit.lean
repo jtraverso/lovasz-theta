@@ -1,0 +1,24 @@
+import SortedGraphMatching
+import ConcreteBookState
+import BookDirectMatrix
+import BookPaddedOptimizer
+import PaperIVEndpointAuditTools
+
+/-! Strict public endpoint audit for executable local optimization and
+rational squared-matrix transport. These declarations supplement the
+historical audit; they do not alter its fixed declaration count. -/
+
+audit_endpoint UnifiedPSD.SortedGraphMatching.concreteValue_eq
+audit_endpoint UnifiedPSD.SortedGraphMatching.recoverState_endpoints
+audit_endpoint UnifiedPSD.SortedGraphMatching.recoverState_score
+audit_endpoint UnifiedPSD.SortedGraphMatching.concreteMessage_eq
+audit_endpoint UnifiedPSD.SortedGraphMatching.selectState_mem
+audit_endpoint UnifiedPSD.SortedGraphMatching.selectState_correct
+audit_endpoint UnifiedPSD.SortedGraphMatching.runWithBookValues_eq_exactRun
+audit_endpoint UnifiedPSD.ConcreteBookState.selectState_correct
+audit_endpoint UnifiedPSD.BookDirect.output_correct
+audit_endpoint UnifiedPSD.SelectedMask.phi_mask_eq_zero_extension
+audit_endpoint UnifiedPSD.GraphRationalityExtension.phi_embedding_extend
+audit_endpoint UnifiedPSD.BookDirectMatrix.squaredMatrix_correct
+audit_endpoint UnifiedPSD.BookPaddedOptimizer.value_eq_selectedValue
+audit_endpoint UnifiedPSD.BookPaddedOptimizer.localOutput_correct

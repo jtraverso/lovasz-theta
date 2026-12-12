@@ -1,0 +1,14 @@
+{
+  "module": "GaleHoffmanLib.Circulation",
+  "status": "PASS",
+  "source_sha256": "7e923411be8c7e4ea9daeb02397d3a5108faf1784906596c06912a23010fc793",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GaleHoffmanLib.Feasibility": "0a0e4d19f81fa75ffead658222a732dc7c42d8f9d78b8aa19dfd6d1ae48176b8"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.044,
+  "log": "logs/GaleHoffmanLib-Circulation-strict-direct.log",
+  "olean_sha256": "993d99813b9cb595015196e5391118760dad972b86a7071e60be78689215bb14"
+}

@@ -1,0 +1,12 @@
+{
+  "module": "OAI.MatchingDependencies",
+  "status": "PASS",
+  "source_sha256": "27f73e13345d58686e7343374bbea763b58dd238d413a0c012e09ad988f114ee",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.188,
+  "log": "logs/OAI-MatchingDependencies-strict-direct.log",
+  "olean_sha256": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+}

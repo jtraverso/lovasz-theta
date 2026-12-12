@@ -1,0 +1,12 @@
+{
+  "module": "HouseWeightedSos",
+  "status": "PASS",
+  "source_sha256": "bd44ab57c0b82fdaceb2102aca3102c5ed5da4f3bd76e1316683fa4b7a86c579",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 4.19,
+  "log": "logs/HouseWeightedSos-strict-direct.log",
+  "olean_sha256": "dc755723ea62c2b408713a5406fd02dc263f10cf93e8bf8f2bc17cd48114f52b"
+}

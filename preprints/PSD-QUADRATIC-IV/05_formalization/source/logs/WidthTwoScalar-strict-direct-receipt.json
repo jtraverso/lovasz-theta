@@ -1,0 +1,15 @@
+{
+  "module": "WidthTwoScalar",
+  "status": "PASS",
+  "source_sha256": "2ca354be1e3682baf9152506b9e90849a861a1d67d328cd9f540951882e53348",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "CappedPowerSupport": "f91aa400c56c98d66e26f7a4327a58b285a5bce9997701f4cce17243eb0d4545",
+    "RetentionCertificates": "072ed871e074f96bf133357e20f098208a3c093b43a3424b549918456d7f4498"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.435,
+  "log": "logs/WidthTwoScalar-strict-direct.log",
+  "olean_sha256": "0a2e5aab8351a63093ae828427dfe4ea180b027ed1170b17b5a39085871ed9d2"
+}

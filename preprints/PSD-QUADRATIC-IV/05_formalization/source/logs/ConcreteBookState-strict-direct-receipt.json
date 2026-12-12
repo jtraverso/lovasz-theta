@@ -1,0 +1,14 @@
+{
+  "module": "ConcreteBookState",
+  "status": "PASS",
+  "source_sha256": "617ff0f6f1868ffe299414ee67a511ec439c6c83f6bfcea7487fdf9d1713b93f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookFastMessages": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.988,
+  "log": "logs/ConcreteBookState-strict-direct.log",
+  "olean_sha256": "ff3266bf5dcb997c2a74dc15e8b8175ed6553859b6e5c035f60cc2f3c956de33"
+}

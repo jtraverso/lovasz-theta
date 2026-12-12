@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.RecursiveCoding",
+  "status": "PASS",
+  "source_sha256": "aaab85387fe86775b991d8772f8aa6b3a4b44d31283fcca2741bcc27c3ef397a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RawOddCut": "4c5ae8dbb4a21a0e7554a13921224a564e38a86daa7c7b250ecea23e9d04d246"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.747,
+  "log": "logs/OAI-Computability-MatchingCount-RecursiveCoding-strict-direct.log",
+  "olean_sha256": "600631ca61a81d0c5bde359f6e171ec7d1ce1c78ab680e8cb3a1cbdc9b42e18e"
+}

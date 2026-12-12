@@ -1,0 +1,14 @@
+{
+  "module": "QuadraticMaximum",
+  "status": "PASS",
+  "source_sha256": "3c0bd0184973499ed455fbaff2813a20934d21cadc02210c8977a054fbd8f3e4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "DiagonalCouplingMaximum": "e3e1fe0c406bb32f3b8d309ff259897f09873f67b25fa737cb163d07dfb25a04"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.713,
+  "log": "logs/QuadraticMaximum-strict-direct.log",
+  "olean_sha256": "dbfb6fc2ce03b59b1ec591e67d13c54096bdb074375cc4313c2185abb2156829"
+}

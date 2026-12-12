@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Encode3",
+  "status": "PASS",
+  "source_sha256": "d5cf738ef6300581446a487cf33bc9d2a4edfcac34fd3600631f108357944512",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack7": "7eb9f60ac4f21577ca00b400f0c3cd2c2ebe7839328e939e487120b28738bae9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 20.516,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Encoding-Encode3-strict-direct.log",
+  "olean_sha256": "3c5d2641d418a7e86ae244a687d44214605e256cf2c8d483859901996f66bb0b"
+}

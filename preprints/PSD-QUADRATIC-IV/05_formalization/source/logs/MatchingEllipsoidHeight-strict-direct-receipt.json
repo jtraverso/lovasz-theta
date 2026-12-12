@@ -1,0 +1,15 @@
+{
+  "module": "MatchingEllipsoidHeight",
+  "status": "PASS",
+  "source_sha256": "e16c5aa26e143850b0733fd3efdf5db18b90e9333601f1df4b7dcebd9d675236",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OracleEllipsoidHeight": "fc5b46a42a9f02902d4ba55c579e2fb0bedbab740a1b4699c46e91c637cee946",
+    "WeightedPerfectDecision": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 45.24,
+  "log": "logs/MatchingEllipsoidHeight-strict-direct.log",
+  "olean_sha256": "63e8db37d62e4acef94a325503036ad5301e655f48f93b950d69afff0495d9ba"
+}

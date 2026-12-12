@@ -1,0 +1,16 @@
+{
+  "module": "GraphSubquadraticObstruction",
+  "status": "PASS",
+  "source_sha256": "18912da5c61ca018d78b5901bc06cc910bfbff326e3475cce690c66aae8b90a9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphTriangleFreeOracle": "4f506f1e4c3e379738f4a596f342dd691a81bd2517b010eb17e7978140712e0f",
+    "GraphBookRetention": "60c949769577af8a6221592ede635f7745f6b0928456df78011fba34a2bf970f",
+    "TriangleElliptope": "34c2d007ccaa65811e33bae4b7d954188fb0f58becab4a572710e464aee416df"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 60.622,
+  "log": "logs/GraphSubquadraticObstruction-strict-direct.log",
+  "olean_sha256": "9b0893cf6d2cf38af8052aebf5231dec2f2a3c4831efd579000ef04ac81bddb9"
+}

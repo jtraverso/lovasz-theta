@@ -1,0 +1,15 @@
+{
+  "module": "MaterializedRationalSeparator",
+  "status": "PASS",
+  "source_sha256": "4e1c2c95ebda217e9b42b1d315416be6e472d2493ad0768700887537b3e2fe99",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedOddMincut": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a",
+    "RationalOddSeparation": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 26.082,
+  "log": "logs/MaterializedRationalSeparator-strict-direct.log",
+  "olean_sha256": "2d9dd5d0a90c01bea50a5d23a67a97c3cb1dd9b67fd02368addb8042b35cc246"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Space",
+  "status": "PASS",
+  "source_sha256": "763a6e416f8877827f2f43e564c1bc08a380ea12ca0b8c09c6881bde35822976",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Space.Defs": "7c4dd33e990b1758ce309a1be81d7a16f933b46b19373e94329ff5449979c5d6",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Hoare.Space.Internal": "81e278632e38c38b8cedd9589efd3a1a527981e1f5d7457729264a83ee587c82"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.577,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Hoare-Space-strict-direct.log",
+  "olean_sha256": "67ef74091816555323bc4e903ce47a4cf50515f5272015d64ac40f3132b1c5a0"
+}

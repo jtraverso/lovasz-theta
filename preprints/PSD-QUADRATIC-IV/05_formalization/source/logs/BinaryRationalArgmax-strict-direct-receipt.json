@@ -1,0 +1,15 @@
+{
+  "module": "BinaryRationalArgmax",
+  "status": "PASS",
+  "source_sha256": "34b5560787830e8ae4834cbdb7337bacf0a84574deee47093069755d0a274fd1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryContextMaximum": "715f8a991c6c6922c792ee3ae1b067850e42dd4d3db43c84127ce58fa687938f",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.429,
+  "log": "logs/BinaryRationalArgmax-strict-direct.log",
+  "olean_sha256": "af36dc8d52751c8c9f4ed2f6ee963076126fbcd8e7e968b8cb8498bfe2ddffdd"
+}

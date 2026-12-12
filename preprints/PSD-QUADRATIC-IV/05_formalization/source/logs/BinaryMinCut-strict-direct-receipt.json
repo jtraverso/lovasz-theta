@@ -1,0 +1,15 @@
+{
+  "module": "BinaryMinCut",
+  "status": "PASS",
+  "source_sha256": "b88f73cc376c31612484f449a6fad776e79fd3b5fe423307dceb739c66cf157c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryScalingMachine": "60e8dfdc2e2180f446fb812909238dea14d1e7570ad3e6027a75c7486a9e5120",
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.108,
+  "log": "logs/BinaryMinCut-strict-direct.log",
+  "olean_sha256": "2a23712cb8c2e44ce55b6ed99896b2d00d9ddee326a9aa9c887c6ea68650efd4"
+}

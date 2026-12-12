@@ -1,0 +1,29 @@
+{
+  "module": "PaperIVMathematicalAudit",
+  "status": "PASS",
+  "source_sha256": "ca19993cc182ae9c1bb91d20bec98c086d406b2c6e2807c97e4e7d66f62db4de",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "GraphCommonBlockTheorem": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e",
+    "GraphRationalityInduced": "49c9028e885ca39afa2b5a2ba7908e4ca475ee2dd7aad7ee1772f8d16c59386d",
+    "GraphLocalityTheorems": "23aaa0af88dcfd6c978ae69835f57adec50526f44a872ffc5b74cc5a3cc18a8a",
+    "GraphChordalRationality": "b4765760efaff0ec0f38cb2fcf45a34e7709ac293afc65f3b32fadbf075a90aa",
+    "BookOracleEvaluation": "5eaf5685ff65a530d14a6f13f886222f2aad8759076dff11ca15219e10e50f82",
+    "C4CurveTheorem": "8d18dbbd36e7b11b120231c36dd50c71a7c08193a68bd38c5c7b9405bb462ffe",
+    "C4ThresholdEnclosure": "22bf3315774d8fa67525f650cf472938797e51b02fcc3439cb1e3dde2afa7a1a",
+    "GraphHouseBranches": "b9092b9421e5e49dfbf24711dee249680b279f719d51ed0dccc1ac27a3f84a21",
+    "HouseForbiddenObstructions": "8e1e14a13e09645e84cd3c9703c019b3285332b80d500a3e45342d1fe44a72da",
+    "PairDualBinary": "4cad56c3178d1b25aa0770c524dceff2e3773e057abc1f72406e8e99c49c57c5",
+    "GraphClassThresholds": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d",
+    "LocalMinimumTheorem": "b9c1c437364d9515921781380bc99266e41df6efaf85d35bc7d48723f695fb0f",
+    "GraphMatchingPolytopeBridge": "20f7031b26430a0e978d96e3d796d0e4da4c111d18fa09ebbd3d32055f13e25c",
+    "GraphCliqueArithmetic": "bae71587334339bfdaf4452b9eb3c7f9decf0c9169ef988545ca955700999950",
+    "GraphCliqueBlocks": "238bb1343ef84d202b40c77c8ca26cf11166b97f7b73b3e4ec9a10a664e9e91d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 142.416,
+  "log": "logs/PaperIVMathematicalAudit-strict-direct.log",
+  "olean_sha256": "2ea53f8836aa7958ea5d6fe27aef4547e4b48c00827dbf0abbcdf423dd81d107"
+}

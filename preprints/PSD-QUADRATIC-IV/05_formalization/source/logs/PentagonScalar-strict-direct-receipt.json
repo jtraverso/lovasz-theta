@@ -1,0 +1,15 @@
+{
+  "module": "PentagonScalar",
+  "status": "PASS",
+  "source_sha256": "79537fa240c38b7b08a7c327fc58a21dd03d7a618ee307bc7412459a5f80faef",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryPairCuts": "add9bbaf362e8432ed685b192386808e8832b9e9028c313733dfbd1c7f8bd6f5",
+    "RetentionCertificates": "072ed871e074f96bf133357e20f098208a3c093b43a3424b549918456d7f4498"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.066,
+  "log": "logs/PentagonScalar-strict-direct.log",
+  "olean_sha256": "d08c5e4d8a917a01180105f317190c2673a6e2d88e25998d2b2bd43e297e6e50"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.SequentialNormalization",
+  "status": "PASS",
+  "source_sha256": "8b5d1bace05e1113fbd5c40d30f2882d5d8067a3f3ef3d05c20b286f44cb045b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.Entropy": "c05f7b47b4172ed6846d20b36217c5fff2b25ad132b64a4d7f3e3e9b557eec6e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.141,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-SequentialNormalization-strict-direct.log",
+  "olean_sha256": "a088ec6d8197fd378f9ff0d163f5c2f1902878cbf5174cfd70cd23d5fec0cc79"
+}

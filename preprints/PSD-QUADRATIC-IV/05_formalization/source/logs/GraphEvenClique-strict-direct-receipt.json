@@ -1,0 +1,14 @@
+{
+  "module": "GraphEvenClique",
+  "status": "PASS",
+  "source_sha256": "588d2453a38d6d8a06a64f6fffde0dcae5fc11a61ab2623e1cdb8606d8d614e2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PoissonGraphBridge": "3e77979269174ef22f55e0d43dc6c53ff10f274cd6dd3cd28501919391560e98"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 70.979,
+  "log": "logs/GraphEvenClique-strict-direct.log",
+  "olean_sha256": "8c90b116fd40b2411a88a840cabb2731800565b9fb8e2b97ba661c4faa6d4223"
+}

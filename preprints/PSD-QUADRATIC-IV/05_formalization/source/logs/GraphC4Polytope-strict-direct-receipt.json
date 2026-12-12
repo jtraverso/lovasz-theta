@@ -1,0 +1,14 @@
+{
+  "module": "GraphC4Polytope",
+  "status": "PASS",
+  "source_sha256": "5eebf81a81fac7384efa1c370ed8aeb4f194c8b382cc6d196d276fe7fecf5d12",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphC4": "5820f5db41002ca270746227b4d2ad4044ab848c22f8aa4f81d731a67baa7b87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.979,
+  "log": "logs/GraphC4Polytope-strict-direct.log",
+  "olean_sha256": "0ee7232f8c7b839a732c6b0af378c90f65eb6d9da930effead43a36a9bc5a7e9"
+}

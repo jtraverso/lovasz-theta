@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.TakeLen",
+  "status": "PASS",
+  "source_sha256": "1e1e9b213138a68e6ece9263137cf27451da71fa629aa11d16a51e91c7cdc3bc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Defs": "65918af623b27c6c53d6c5579fa1501499173057447aae52c5823107f682df51",
+    "LeanPool.BeyondBethe.Complexitylib.Encoding.Pairing": "3db4b138fd4f257d0d139a6f72e74c70f2edac1ff9140048f9f78d0e8ecd6730",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers": "06d55ce8e81975cb7f1d57874118d520ff3a7dd76718f0f507e91fc35e5000be",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Tape.Encoding": "3f3a5b6f5dd5dc17f0a7313790874cb79fb736fed5d30c320d6dec8f25958174"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.943,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Cobham-Internal-TakeLen-strict-direct.log",
+  "olean_sha256": "bbe0876d5cfa028ad18cffb568a4844b780c5ab6248c1a6e1272ef7d00eeca57"
+}

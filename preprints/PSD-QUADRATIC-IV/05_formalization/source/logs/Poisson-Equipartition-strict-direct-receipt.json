@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.Equipartition",
+  "status": "PASS",
+  "source_sha256": "a9b3e06314b679816040592152005f4a424dff9b0d0b84f81d4744b356508db6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.BlockLaw": "ab6f7a9ce9f9d670de2c29e5ae9311c8b2b40e5a4a7bba1e4b9f479c0417959b",
+    "Poisson.LawCriterion": "b3a64d53bc581992e16dd900b02550eab9679df9b9b34f879a2ee078e89baf95"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.689,
+  "log": "logs/Poisson-Equipartition-strict-direct.log",
+  "olean_sha256": "a5b0e40e0100598f6abeb1ab65c289f0320fda499506ec4deda5cd75816a1153"
+}

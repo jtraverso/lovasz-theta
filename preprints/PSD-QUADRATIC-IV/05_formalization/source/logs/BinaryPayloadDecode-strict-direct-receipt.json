@@ -1,0 +1,14 @@
+{
+  "module": "BinaryPayloadDecode",
+  "status": "PASS",
+  "source_sha256": "7c19cf713a4a11e4ffde395019f1dba6ed2571bcbb76f12a8211adf5677f8126",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.568,
+  "log": "logs/BinaryPayloadDecode-strict-direct.log",
+  "olean_sha256": "bf80dc08f4aa38c786e6301f79eb44fe9746fc63be7a4b344ce550ab241e8a8f"
+}

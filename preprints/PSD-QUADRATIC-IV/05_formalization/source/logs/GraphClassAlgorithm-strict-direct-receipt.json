@@ -1,0 +1,16 @@
+{
+  "module": "GraphClassAlgorithm",
+  "status": "PASS",
+  "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ComputableBlockSchedule": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1",
+    "GraphLocalRecognition": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287",
+    "GraphBookTriangleDP": "c177eb45ac6cdadb0c01a3f9f1ff8808d49c2c369126f2afd914ba1433effef0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 11.324,
+  "log": "logs/GraphClassAlgorithm-strict-direct.log",
+  "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+}

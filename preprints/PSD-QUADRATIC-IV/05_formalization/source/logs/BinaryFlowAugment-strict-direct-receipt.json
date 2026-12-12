@@ -1,0 +1,15 @@
+{
+  "module": "BinaryFlowAugment",
+  "status": "PASS",
+  "source_sha256": "7bead0c959cb6f3b89d6a2b60da7a19e7401744df3f2ac984528ee13933c1930",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryResidualIteration": "69e05c5afa664f9109d080773e480ad841bf2582dd236d659c2f6e53e65933bc",
+    "BinaryPathFlow": "f28b305bb0557966af8aad8da04494eb2ae0b9907204a4e6a8b39f26be3d30bd"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.124,
+  "log": "logs/BinaryFlowAugment-strict-direct.log",
+  "olean_sha256": "1e3a8cbe4dfc0f9d22d755c7cddf34212c7bbe53d61a76e092533e95f26124f1"
+}

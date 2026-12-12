@@ -1,0 +1,8 @@
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryResidualTable.run_computes
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"definition","module":"BinaryResidualTable","name":"UnifiedPSD.BinaryResidualTable.run_computes","type":"OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryResidualTable.run"}
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryResidualTable.run_pack
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"theorem","module":"BinaryResidualTable","name":"UnifiedPSD.BinaryResidualTable.run_pack","type":"∀ {n : ℕ} (c b : Fin n → Fin n → ℚ) (p : OAI.BinaryMatching.ResidualSearch.Table n),\n  UnifiedPSD.BinaryResidualTable.run (UnifiedPSD.BinaryResidualTable.pack c b p) =\n    UnifiedPSD.BinaryResidualTable.pack c b (OAI.BinaryMatching.ResidualSearch.step (fun u v => b u v < c u v) p)"}
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryResidualIteration.run_computes
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"definition","module":"BinaryResidualIteration","name":"UnifiedPSD.BinaryResidualIteration.run_computes","type":"OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryResidualIteration.run"}
+IV_ENDPOINT_AUDIT_START UnifiedPSD.BinaryResidualIteration.run_input
+IV_ENDPOINT_AUDIT_PASS {"axioms":["propext","Classical.choice","Quot.sound"],"kind":"theorem","module":"BinaryResidualIteration","name":"UnifiedPSD.BinaryResidualIteration.run_input","type":"∀ {n : ℕ} (c b : Fin n → Fin n → ℚ) (a : Fin n),\n  UnifiedPSD.BinaryResidualIteration.run (UnifiedPSD.BinaryResidualIteration.input c b a) =\n    UnifiedPSD.BinaryResidualTable.pack c b (OAI.BinaryMatching.ResidualSearch.search (fun u v => b u v < c u v) a n)"}

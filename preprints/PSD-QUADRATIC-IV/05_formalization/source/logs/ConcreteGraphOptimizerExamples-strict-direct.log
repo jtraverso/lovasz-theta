@@ -1,0 +1,5 @@
+empty: PASS value=0
+isolated: PASS value=0
+positive bridge: PASS value=7/5
+negative bridge: PASS value=0
+signed triangle: PASS value=5/4

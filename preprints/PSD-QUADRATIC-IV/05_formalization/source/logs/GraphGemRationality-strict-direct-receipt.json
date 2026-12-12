@@ -1,0 +1,16 @@
+{
+  "module": "GraphGemRationality",
+  "status": "PASS",
+  "source_sha256": "acebfc5655fa5384e29c6907aa92d3f7b83fe8bb1be50f27c9e7906c76375a98",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GemRealization": "6b52f774f7bc45f1b0cd3f2bf92153990ed13489d7b22b184620edfe8864aed8",
+    "GraphRationality": "1fcacc1f0ac1aa8634af3e35426ab91d49bad921f12bb7a7f869d9720d0c6b26",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.224,
+  "log": "logs/GraphGemRationality-strict-direct.log",
+  "olean_sha256": "4a528169a3e9c4ba7a47393a2633b308c883a64605aea6487da1cccb16e27034"
+}

@@ -1,0 +1,12 @@
+{
+  "module": "C5FourEdge",
+  "status": "PASS",
+  "source_sha256": "481fc849a397db0e3a8c11311378aca33d9421344a258406339dca34bf750211",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.548,
+  "log": "logs/C5FourEdge-strict-direct.log",
+  "olean_sha256": "470af17b803adaffcf0843050608a257e3ae28e9d78062e34bc878c44d0d2b8e"
+}

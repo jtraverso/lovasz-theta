@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerSignedMagnitude",
+  "status": "PASS",
+  "source_sha256": "128257081d257cc8cd07c2ff10268ba293c356812b9d700e9ff12e655c3767a2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryGCD": "11b76ebc2f778e78fd755210c4ba0bd8a9cbdae15b386b795812fcf64a2efc15",
+    "LeanPool.BeyondBethe.BeyondBethe.MachineOutputEncoding": "370d1ae0d8c2d44690fd73938a898dfb1cb7afe124be26a40cb6f5f8a3cc9f1f",
+    "LeanPool.BeyondBethe.BeyondBethe.RawRational": "95e59cfa158aa760a24e165ed614a957833f042ec2a9d20d11a5a5a90c174663"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.187,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineIntegerSignedMagnitude-strict-direct.log",
+  "olean_sha256": "6af04ba181d3dab4d0716584599c8b299f132a9be3d5c9d15fac7d01aa1702dc"
+}

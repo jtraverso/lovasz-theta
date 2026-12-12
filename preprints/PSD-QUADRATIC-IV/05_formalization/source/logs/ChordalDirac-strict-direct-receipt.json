@@ -1,0 +1,12 @@
+{
+  "module": "ChordalDirac",
+  "status": "PASS",
+  "source_sha256": "90efac0c2359a7f77868e2a93c67146c2261012c6c34594f6fa9e074bde18f1f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.826,
+  "log": "logs/ChordalDirac-strict-direct.log",
+  "olean_sha256": "6d533d03e1c27b1b555370cf760337b68427ae7e80f07fd6b5b9549f0bc43482"
+}

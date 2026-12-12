@@ -1,0 +1,16 @@
+{
+  "module": "ChordalForbidden",
+  "status": "PASS",
+  "source_sha256": "ca2fb2bf65a7ae7ae2f66bb398be22b3b27e02b13277ff12a7e7fc769bcf3ae5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ChordalSeparators": "119785df755efa8e9f31658961c9d97dda2c379bbf17893712642ac86e07563f",
+    "GraphK4Rationality": "a57dc91005be5b0746ffe133409121bd526c2c3e2b5e0e10ca6b8aff703425fc",
+    "GraphGemRationality": "4a528169a3e9c4ba7a47393a2633b308c883a64605aea6487da1cccb16e27034"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.956,
+  "log": "logs/ChordalForbidden-strict-direct.log",
+  "olean_sha256": "843382bd9893d58f470c44347dd0a400f813a01b0384510d0f0001df87679c11"
+}

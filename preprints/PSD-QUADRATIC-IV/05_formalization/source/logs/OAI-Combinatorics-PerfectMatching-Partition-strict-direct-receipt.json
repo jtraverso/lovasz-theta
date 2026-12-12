@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.Partition",
+  "status": "PASS",
+  "source_sha256": "08dab9638e36cad6cdc7548e0b912e457343b0ce3e3d403914bdc58eac09a729",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.EntropyUpper": "59305fc043b91c85f4f5e1542910254c078b9a5f7442ff38f1f57b59c69bb590",
+    "OAI.Combinatorics.PerfectMatching.DyadicEntropy": "6226b94a152c2971f782210e4830f8cd7c3571d54e6a0acd6f6d76b904a4ab01"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.134,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-Partition-strict-direct.log",
+  "olean_sha256": "d63cad5dc8f0714f0224865011af92b3b8b6228d5af134ebf7689efb74831481"
+}

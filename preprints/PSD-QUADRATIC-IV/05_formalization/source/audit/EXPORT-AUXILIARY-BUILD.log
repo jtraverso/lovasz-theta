@@ -1,0 +1,87 @@
+{"targets": ["OAI.Combinatorics.KMedianRecovery.Recovery.BoundOp", "OAI.Combinatorics.KMedianRecovery.Recovery.BoundRow", "OAI.Combinatorics.PerfectMatching.Main"], "closure": 101, "jobs": 3}
+{"module": "OAI.MatchingDependencies", "status": "REUSED", "seconds": 0, "complete": 1, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Height", "status": "REUSED", "seconds": 0, "complete": 2, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Geometry.NearestDistance", "status": "REUSED", "seconds": 0, "complete": 3, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Row", "status": "REUSED", "seconds": 0, "complete": 4, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.GridFloor", "status": "REUSED", "seconds": 0, "complete": 5, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Strictness.LinearPayment", "status": "REUSED", "seconds": 0, "complete": 6, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Form", "status": "REUSED", "seconds": 0, "complete": 7, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Freeze", "status": "REUSED", "seconds": 0, "complete": 8, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Model", "status": "REUSED", "seconds": 0, "complete": 9, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.ExecutionState", "status": "REUSED", "seconds": 0, "complete": 10, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.CommonDen", "status": "REUSED", "seconds": 0, "complete": 11, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Machines.Program", "status": "REUSED", "seconds": 0, "complete": 12, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Region", "status": "REUSED", "seconds": 0, "complete": 13, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Stack", "status": "REUSED", "seconds": 0, "complete": 14, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Geometry.Nearest", "status": "REUSED", "seconds": 0, "complete": 15, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.StackLength", "status": "REUSED", "seconds": 0, "complete": 16, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.BoundedMinimizingExtreme", "status": "REUSED", "seconds": 0, "complete": 17, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.EnumeratedRow", "status": "REUSED", "seconds": 0, "complete": 18, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen", "status": "REUSED", "seconds": 0, "complete": 19, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Model", "status": "REUSED", "seconds": 0, "complete": 20, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Sampling.ExtractPrefix", "status": "REUSED", "seconds": 0, "complete": 21, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Encoding.PushWord", "status": "REUSED", "seconds": 0, "complete": 22, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Encoding.Reencode", "status": "REUSED", "seconds": 0, "complete": 23, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.FrameStacks", "status": "REUSED", "seconds": 0, "complete": 24, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Value", "status": "REUSED", "seconds": 0, "complete": 25, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.KindRows", "status": "REUSED", "seconds": 0, "complete": 26, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.EvalTrans", "status": "REUSED", "seconds": 0, "complete": 27, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Normalize", "status": "REUSED", "seconds": 0, "complete": 28, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Store", "status": "REUSED", "seconds": 0, "complete": 29, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.BorrowBit", "status": "REUSED", "seconds": 0, "complete": 30, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Machines.SubProgram", "status": "REUSED", "seconds": 0, "complete": 31, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Store2", "status": "REUSED", "seconds": 0, "complete": 32, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Stack2", "status": "REUSED", "seconds": 0, "complete": 33, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Encoding.CutMatrix", "status": "REUSED", "seconds": 0, "complete": 34, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Machines.Program2", "status": "REUSED", "seconds": 0, "complete": 35, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Computes", "status": "REUSED", "seconds": 0, "complete": 36, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.QuadSmulVec", "status": "REUSED", "seconds": 0, "complete": 37, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.SqNorm", "status": "REUSED", "seconds": 0, "complete": 38, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack", "status": "REUSED", "seconds": 0, "complete": 39, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Mul", "status": "REUSED", "seconds": 0, "complete": 40, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Simplex", "status": "REUSED", "seconds": 0, "complete": 41, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Strictness.NormalizedDual", "status": "REUSED", "seconds": 0, "complete": 42, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Basic", "status": "REUSED", "seconds": 0, "complete": 43, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.DigitBit", "status": "REUSED", "seconds": 0, "complete": 44, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector", "status": "REUSED", "seconds": 0, "complete": 45, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack2", "status": "REUSED", "seconds": 0, "complete": 46, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.InflationPos", "status": "REUSED", "seconds": 0, "complete": 47, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.ProcessOutputs", "status": "REUSED", "seconds": 0, "complete": 48, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.MulComputes", "status": "REUSED", "seconds": 0, "complete": 49, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.LeftNum", "status": "REUSED", "seconds": 0, "complete": 50, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.CenterUpdate", "status": "REUSED", "seconds": 0, "complete": 51, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Encoding.RationalInflatedShape", "status": "REUSED", "seconds": 0, "complete": 52, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.FormTrans", "status": "REUSED", "seconds": 0, "complete": 53, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.State", "status": "REUSED", "seconds": 0, "complete": 54, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.IterationBlocks", "status": "REUSED", "seconds": 0, "complete": 55, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.InitialState", "status": "REUSED", "seconds": 0, "complete": 56, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Grid", "status": "REUSED", "seconds": 0, "complete": 57, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.VectorHeight", "status": "REUSED", "seconds": 0, "complete": 58, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Encoding.DivNatWords", "status": "PASS", "seconds": 1.929, "complete": 59, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.BoundRow", "status": "REUSED", "seconds": 0, "complete": 60, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.OddCuts", "status": "REUSED", "seconds": 0, "complete": 61, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Coupling", "status": "REUSED", "seconds": 0, "complete": 62, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Contraction", "status": "REUSED", "seconds": 0, "complete": 63, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Polyhedron", "status": "REUSED", "seconds": 0, "complete": 64, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Polytope", "status": "REUSED", "seconds": 0, "complete": 65, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Entropy", "status": "PASS", "seconds": 2.226, "complete": 66, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Pack3", "status": "PASS", "seconds": 2.313, "complete": 67, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Step", "status": "PASS", "seconds": 2.075, "complete": 68, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Optimizer", "status": "PASS", "seconds": 2.558, "complete": 69, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Face", "status": "PASS", "seconds": 2.833, "complete": 70, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Duality", "status": "PASS", "seconds": 1.786, "complete": 71, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Copies", "status": "PASS", "seconds": 3.852, "complete": 72, "total": 101}
+{"module": "OAI.Combinatorics.PerfectMatching.Calculus", "status": "FAIL", "seconds": 2.625, "complete": 73, "total": 101}
+/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/OAI/Combinatorics/PerfectMatching/Calculus.lean:177:15: error(lean.unknownIdentifier): Unknown identifier `isLocalMin_of_deriv_deriv_pos`
+/workspace/scratch/079e273c40df/recovery/formal-closure-20261210/lean/OAI/Combinatorics/PerfectMatching/Calculus.lean:174:77: error: unsolved goals
+f : ℝ → ℝ
+x : ℝ
+hm : IsLocalMax f x
+hc : ContinuousAt f x
+h : ¬deriv (deriv f) x ≤ 0
+hp : 0 < deriv (deriv f) x
+⊢ False
+
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.LengthPolynomial", "status": "PASS", "seconds": 5.092, "complete": 73, "total": 101}
+{"module": "OAI.Combinatorics.KMedianRecovery.Recovery.Next", "status": "PASS", "seconds": 2.135, "complete": 74, "total": 101}
+{"passed_or_reused": 74, "total": 101, "failed": ["OAI.Combinatorics.PerfectMatching.Calculus"]}

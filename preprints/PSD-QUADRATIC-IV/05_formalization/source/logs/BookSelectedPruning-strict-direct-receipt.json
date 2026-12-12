@@ -1,0 +1,16 @@
+{
+  "module": "BookSelectedPruning",
+  "status": "PASS",
+  "source_sha256": "38fe096223c3aad4e945f063f92f38e4d76f6712badf6016534156ce8f69be25",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookSparseOptimizer": "8e79e00dcf836e84c39f9cad4d511c6fcefc58631e59958a23c7e84018236fde",
+    "BookGraphIsomorphism": "e70b004b00cc76db6d7b314bfc7dc4374b7ec98714da9e4e85526dbe410133fe",
+    "GraphSelectedValue": "78183055eb3c01ef0e02739b5576e69efd191beda7d1628bfcfcb3e99f943f4c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.74,
+  "log": "logs/BookSelectedPruning-strict-direct.log",
+  "olean_sha256": "f0993fc9417bd3e0432e574a0285ae90e0e149010c577aeb95a13466d83adb53"
+}

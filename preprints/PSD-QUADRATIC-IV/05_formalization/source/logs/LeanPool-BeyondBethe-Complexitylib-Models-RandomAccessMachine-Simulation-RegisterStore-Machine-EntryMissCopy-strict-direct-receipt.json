@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy",
+  "status": "PASS",
+  "source_sha256": "58e96b733f51fe08f422d65a516a839309aa6a17ae8e28cd6845208ae2fe0392",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy.Defs": "cafaa0e2d28160b6897fbb244dc6245a9bc03746e28c8cf5d8656a2d4c9c8256",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryMissCopy.Internal": "be019c98c5260caf1b6000bd9758309cd8602b6aebeb212c5366d81f9c2f2d41"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.578,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryMissCopy-strict-direct.log",
+  "olean_sha256": "60faaa08df295a00b20df8191b30716e32fc4d77f2ac9c47df4b11c28084eebe"
+}

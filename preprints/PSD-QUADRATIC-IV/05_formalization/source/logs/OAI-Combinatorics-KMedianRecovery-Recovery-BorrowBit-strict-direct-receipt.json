@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.BorrowBit",
+  "status": "PASS",
+  "source_sha256": "4e1859ac940a1d38e6db41175760cff355c419638e527dceeec7a8333b2a5b53",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Normalize": "befc52496b903ff5e9c7e007cc9165271ba499de98d9178fc9523ce17e6e3449"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.747,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-BorrowBit-strict-direct.log",
+  "olean_sha256": "9ab14eb654f7837f52293f2c7a5c35dc7e34ecf153430c153104ef57fbc8c729"
+}

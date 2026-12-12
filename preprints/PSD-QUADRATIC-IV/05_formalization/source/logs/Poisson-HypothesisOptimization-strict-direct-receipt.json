@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.HypothesisOptimization",
+  "status": "PASS",
+  "source_sha256": "5d04a4be8df2d1b286ed9569bf3dfd11bd56d3ebb930bdd33e0573691c65df20",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.LawCriterion": "b3a64d53bc581992e16dd900b02550eab9679df9b9b34f879a2ee078e89baf95"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.879,
+  "log": "logs/Poisson-HypothesisOptimization-strict-direct.log",
+  "olean_sha256": "4443104b481d7e9c7ac9a4d3129887cb6143c35a4796991cd0efccdde264763a"
+}

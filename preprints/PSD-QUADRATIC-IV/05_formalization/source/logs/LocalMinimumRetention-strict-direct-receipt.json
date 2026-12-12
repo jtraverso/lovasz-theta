@@ -1,0 +1,16 @@
+{
+  "module": "LocalMinimumRetention",
+  "status": "PASS",
+  "source_sha256": "a4e916f6cbf4b58ed363913399de8753531219684379a89002f095ee29b950b2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalMinimumNonnegative": "7d2d206753da440eed277702a4ca8e95681245d6d5a4597a3f85013c76def28a",
+    "LocalClockDegree": "1c3eababf5f410dab568361bef57b1b344cafcfa953d11acfb03868e7365a1a0",
+    "GraphPoweredRetention": "e1e723beb7f10454cc455a79da6bf7147547e25470986c958ce0675a3d9e556f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.819,
+  "log": "logs/LocalMinimumRetention-strict-direct.log",
+  "olean_sha256": "a41e3b0d629a72a16b45b37ce7e9424cdef75b2b2e26f1f92b89d439907c7c3f"
+}

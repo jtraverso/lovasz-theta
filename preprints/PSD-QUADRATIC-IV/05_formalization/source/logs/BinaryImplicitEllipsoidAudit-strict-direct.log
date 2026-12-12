@@ -1,0 +1,84 @@
+UnifiedPSD.BinaryOracleEllipsoidStep.step_computes
+  {sepWord : UnifiedPSD.BinaryOracleEllipsoidStep.Word → UnifiedPSD.BinaryOracleEllipsoidStep.Word}
+  (hsep : OAI.MetricKMedianRecovery.BitMachine.PolyComputes sepWord) :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes (UnifiedPSD.BinaryOracleEllipsoidStep.step sepWord)
+'UnifiedPSD.BinaryOracleEllipsoidStep.step_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryOracleEllipsoidStep.iterate_pack {n : ℕ}
+  (sepWord : UnifiedPSD.BinaryOracleEllipsoidStep.Word → UnifiedPSD.BinaryOracleEllipsoidStep.Word)
+  (ctx : UnifiedPSD.BinaryOracleEllipsoidStep.Word) (C : UnifiedPSD.OracleEllipsoid.Constraints n)
+  (hs : UnifiedPSD.BinaryOracleEllipsoidStep.Represents sepWord ctx C) (D : ℕ)
+  (S : OAI.MetricKMedianRecovery.Ellipsoid.State n) (t : ℕ) :
+  (UnifiedPSD.BinaryOracleEllipsoidStep.step sepWord)^[t] (UnifiedPSD.BinaryOracleEllipsoidStep.pack ctx D S) =
+    UnifiedPSD.BinaryOracleEllipsoidStep.pack ctx D (UnifiedPSD.OracleEllipsoid.iterate D C S t)
+'UnifiedPSD.BinaryOracleEllipsoidStep.iterate_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryOracleEllipsoidIteration.run_computes
+  {sepWord : UnifiedPSD.BinaryOracleEllipsoidStep.Word → UnifiedPSD.BinaryOracleEllipsoidStep.Word}
+  (hs : OAI.MetricKMedianRecovery.BitMachine.PolyComputes sepWord) :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes (UnifiedPSD.BinaryOracleEllipsoidIteration.run sepWord)
+'UnifiedPSD.BinaryOracleEllipsoidIteration.run_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryOracleEllipsoidIteration.run_pack_of_budget
+  (sepWord : UnifiedPSD.BinaryOracleEllipsoidStep.Word → UnifiedPSD.BinaryOracleEllipsoidStep.Word)
+  (ctx : UnifiedPSD.BinaryOracleEllipsoidStep.Word) (n T R : ℕ) (C : UnifiedPSD.OracleEllipsoid.Constraints n)
+  (hs : UnifiedPSD.BinaryOracleEllipsoidStep.Represents sepWord ctx C) (hn : 2 ≤ n) (hR : 1 ≤ R)
+  (hrows : ∀ r ∈ C, ∀ (i : Fin n), OAI.MetricKMedianRecovery.RationalHeight.Height (r.coeff i) T) :
+  UnifiedPSD.BinaryOracleEllipsoidIteration.run sepWord (UnifiedPSD.BinaryOracleEllipsoidIteration.pack ctx n T R) =
+    UnifiedPSD.BinaryOracleEllipsoidStep.pack ctx (OAI.MetricKMedianRecovery.Ellipsoid.gridDenominator n T)
+      (UnifiedPSD.OracleEllipsoid.iterate (OAI.MetricKMedianRecovery.Ellipsoid.gridDenominator n T) C
+        (OAI.MetricKMedianRecovery.Ellipsoid.initialState n ↑R) T)
+'UnifiedPSD.BinaryOracleEllipsoidIteration.run_pack_of_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.BinaryOracleWeakSolve.run_computes
+  {sepWord : UnifiedPSD.BinaryOracleEllipsoidStep.Word → UnifiedPSD.BinaryOracleEllipsoidStep.Word}
+  (hs : OAI.MetricKMedianRecovery.BitMachine.PolyComputes sepWord) :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes (UnifiedPSD.BinaryOracleWeakSolve.run sepWord)
+'UnifiedPSD.BinaryOracleWeakSolve.run_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryOracleWeakSolve.run_matching {n : ℕ}
+  (sepWord : UnifiedPSD.BinaryOracleEllipsoidStep.Word → UnifiedPSD.BinaryOracleEllipsoidStep.Word)
+  (ctx : UnifiedPSD.BinaryOracleEllipsoidStep.Word) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (heven : Even n)
+  (hn : 4 ≤ n)
+  (hs :
+    UnifiedPSD.BinaryOracleEllipsoidStep.Represents sepWord ctx
+      (UnifiedPSD.MatchingOracleEllipsoid.constraints (UnifiedPSD.WeightedPerfectParameters.epsilon w) w K heven ⋯)) :
+  UnifiedPSD.BinaryOracleWeakSolve.run sepWord
+      (UnifiedPSD.BinaryOracleWeakSolve.input ctx (UnifiedPSD.RationalMatchingCoordinates.dimension n)
+        (UnifiedPSD.WeightedPerfectParameters.radiusBits w) (UnifiedPSD.RationalMatchingCoordinates.dimension n)
+        (UnifiedPSD.RationalMatchingCoordinates.dimension n)) =
+    OAI.MetricKMedianRecovery.BitMachine.WordList.Find.optionEncode
+      (Option.map OAI.MetricKMedianRecovery.BitMachine.RationalMatrix.rowEncode
+        (UnifiedPSD.WeightedPerfectDecision.solution w K heven hn))
+'UnifiedPSD.BinaryOracleWeakSolve.run_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryPairCoordinates.run_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryPairCoordinates.run
+'UnifiedPSD.BinaryPairCoordinates.run_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryPairCoordinates.run_ofFn (n : ℕ) :
+  UnifiedPSD.BinaryPairCoordinates.run (List.replicate n true) =
+    OAI.MetricKMedianRecovery.BitMachine.WordList.encode
+      (List.ofFn fun i =>
+        UnifiedPSD.BinaryPairCoordinates.code ((UnifiedPSD.RationalMatchingCoordinates.coordinateEquiv n) i))
+'UnifiedPSD.BinaryPairCoordinates.run_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryPerfectParameters.prepared_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryPerfectParameters.prepared
+'UnifiedPSD.BinaryPerfectParameters.prepared_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryPerfectParameters.prepared_input {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) :
+  UnifiedPSD.BinaryPerfectParameters.prepared (UnifiedPSD.BinaryPerfectParameters.input w K) =
+    UnifiedPSD.BinaryOracleWeakSolve.input
+      (UnifiedPSD.BinaryMatchingContext.code (UnifiedPSD.WeightedPerfectParameters.epsilon w) w K)
+      (UnifiedPSD.RationalMatchingCoordinates.dimension n) (UnifiedPSD.WeightedPerfectParameters.radiusBits w)
+      (UnifiedPSD.RationalMatchingCoordinates.dimension n) (UnifiedPSD.RationalMatchingCoordinates.dimension n)
+'UnifiedPSD.BinaryPerfectParameters.prepared_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryPerfectParameters.run_computes
+  {sepWord : UnifiedPSD.BinaryFiniteBool.Word → UnifiedPSD.BinaryFiniteBool.Word}
+  (hs : OAI.MetricKMedianRecovery.BitMachine.PolyComputes sepWord) :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes (UnifiedPSD.BinaryPerfectParameters.run sepWord)
+'UnifiedPSD.BinaryPerfectParameters.run_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryPerfectParameters.run_input {n : ℕ}
+  (sepWord : UnifiedPSD.BinaryFiniteBool.Word → UnifiedPSD.BinaryFiniteBool.Word) (w : OAI.BinaryMatching.Pair n → ℤ)
+  (K : ℤ) (heven : Even n) (hn : 4 ≤ n)
+  (hs :
+    UnifiedPSD.BinaryOracleEllipsoidStep.Represents sepWord
+      (UnifiedPSD.BinaryMatchingContext.code (UnifiedPSD.WeightedPerfectParameters.epsilon w) w K)
+      (UnifiedPSD.MatchingOracleEllipsoid.constraints (UnifiedPSD.WeightedPerfectParameters.epsilon w) w K heven ⋯)) :
+  UnifiedPSD.BinaryPerfectParameters.run sepWord (UnifiedPSD.BinaryPerfectParameters.input w K) =
+    [UnifiedPSD.WeightedPerfectDecision.decideThreshold w K heven hn]
+'UnifiedPSD.BinaryPerfectParameters.run_input' depends on axioms: [propext, Classical.choice, Quot.sound]

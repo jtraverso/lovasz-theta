@@ -1,0 +1,14 @@
+{
+  "module": "BookPaddedWeights",
+  "status": "PASS",
+  "source_sha256": "127343550c29117efb20e180358e646d46d871ad42aee9815d8023a375e13eab",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPaddedOptimizer": "48a2636b45d1d123f29e8edef368b9926022d9f1c9be8d3c392dcceba80844c7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 25.676,
+  "log": "logs/BookPaddedWeights-strict-direct.log",
+  "olean_sha256": "4c007005693057afd9368516021eb42d3c96f5e9032cc7da8e8ce1e9271fc1a7"
+}

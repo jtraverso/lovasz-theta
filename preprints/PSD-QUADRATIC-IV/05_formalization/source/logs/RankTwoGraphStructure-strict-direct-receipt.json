@@ -1,0 +1,15 @@
+{
+  "module": "RankTwoGraphStructure",
+  "status": "PASS",
+  "source_sha256": "628b7435e96588308c7845f200296ba8f80d752ed4b30b0fe3d23c98b0b02999",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBlockConnectivity": "69bfa382bcb8ace19fcf9ac623271b9ba87dc778aff827f1dc6a7a620825a446",
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.286,
+  "log": "logs/RankTwoGraphStructure-strict-direct.log",
+  "olean_sha256": "614644c6e3464ca8772e4bb695630a081effb2c47c6675698e42efa430da91c9"
+}

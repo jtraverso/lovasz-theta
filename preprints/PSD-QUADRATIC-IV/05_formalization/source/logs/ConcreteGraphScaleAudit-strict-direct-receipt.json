@@ -1,0 +1,15 @@
+{
+  "module": "ConcreteGraphScaleAudit",
+  "status": "PASS",
+  "source_sha256": "8d0f946509018f8855f7c433796ef9b66d18794b751f09ac8521fe744e4552cc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphExecutionScale": "6d14a13cf78aa0ddb988cb94da47c2de2bd5aebc1d1fd1792c6a36082cc8a9c1",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 227.055,
+  "log": "logs/ConcreteGraphScaleAudit-strict-direct.log",
+  "olean_sha256": "bf8ed798e5bb24fbee763cba0f40b35a07823bf739362df9e6eb291164a88b5c"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.ParserSupport",
+  "status": "PASS",
+  "source_sha256": "8e0344d1372ffa7a427a25a66919def13038abea54c1e324441ffeb77c90c70f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RawBitsBridge": "912f4b58ad87bb63729535327a07bda7ab6d9e6f741ec572da473747c116eddd"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.164,
+  "log": "logs/OAI-Computability-MatchingCount-ParserSupport-strict-direct.log",
+  "olean_sha256": "e6d9a85d20365ead6fa42ffb4dd47317a0b08c627e7c56931caa3fe20ddf8cc6"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineBool",
+  "status": "PASS",
+  "source_sha256": "3d2fe1054d5a63e57150ee75332ed385f6b50d78f531e7a7ab1f8236e3e1904f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineFPBasics": "3fec9b74f3138511173a16f9b54198a08d799301feda39ecc6b4af4e9e0350d9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.032,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineBool-strict-direct.log",
+  "olean_sha256": "d2b1c2f3f05eace1b2b9d9e8d1a0dcf82bb89a81dea485f53a0cdf78023157da"
+}

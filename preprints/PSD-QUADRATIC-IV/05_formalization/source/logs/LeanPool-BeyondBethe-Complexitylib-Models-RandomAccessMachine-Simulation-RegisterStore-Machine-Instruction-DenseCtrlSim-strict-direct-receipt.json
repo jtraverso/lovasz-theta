@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseCtrlSim",
+  "status": "PASS",
+  "source_sha256": "694708eae090d8af4708237b2b4322d3f048eb23230e5b4af3b6f4e22bdf9399",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseControl": "84911ddd20fe8b27d098c121df787969b8813d45ca8db12fa01c0cea94d181e8",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseSimDefs": "55a5bfc51fd29625275e50a6b7f20d5bc990cff9339d8934980f8d844bc97987",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Sim.Control": "bcec36f7008573277dc90f2dd0e4a759888ab076364df553c23510055b907f1e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.826,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-Instruction-DenseCtrlSim-strict-direct.log",
+  "olean_sha256": "985b52d05fab2d12bee7d578d311261fe61335fac9422aa26111bf61fabd0852"
+}

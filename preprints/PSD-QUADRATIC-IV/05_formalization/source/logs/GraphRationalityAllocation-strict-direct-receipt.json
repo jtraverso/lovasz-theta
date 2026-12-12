@@ -1,0 +1,14 @@
+{
+  "module": "GraphRationalityAllocation",
+  "status": "PASS",
+  "source_sha256": "188d733473cfbd97a45b4841f0e605a9e28cebc5c7899cc895a56c17e2357740",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphRationalityRestriction": "549d1429b4faf0742dc5c52604d7a5a05a40153c6c3a45716bce37d4cfa3c367"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.021,
+  "log": "logs/GraphRationalityAllocation-strict-direct.log",
+  "olean_sha256": "c61c613ba9d77e9d28b8221d03f8aa250cc4ea7ab1a4447b57a1f7a7f114b370"
+}

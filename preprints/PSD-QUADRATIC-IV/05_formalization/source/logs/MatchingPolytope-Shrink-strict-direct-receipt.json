@@ -1,0 +1,14 @@
+{
+  "module": "MatchingPolytope.Shrink",
+  "status": "PASS",
+  "source_sha256": "64753d7577fb8d4c63cb5429ccf568cb2fdbeb712e73f0885097136372b88594",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.Multigraph": "27807c4e21747719fbfecd16abdfc4ec0ac405970de50d7d159ffc45cb1b35b3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.734,
+  "log": "logs/MatchingPolytope-Shrink-strict-direct.log",
+  "olean_sha256": "7bdb6d6c92b96f29124342be0480992528719098609d460276e4c3947482f306"
+}

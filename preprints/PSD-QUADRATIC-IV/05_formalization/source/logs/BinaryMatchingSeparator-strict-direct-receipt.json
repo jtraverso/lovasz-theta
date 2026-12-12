@@ -1,0 +1,16 @@
+{
+  "module": "BinaryMatchingSeparator",
+  "status": "PASS",
+  "source_sha256": "1df6b2002dff6a29d75c9227c372808f27ef239dc90af945edb35ef023768362",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryMatchingBasicRows": "23f59bd0daa2c5dd025c60d4f94aad7eddcfc5176894110268080da2bc842b1a",
+    "BinaryPairMatrix": "6a8d8687be7667ee479bf25f0c41ba9af168854bc10254d9df318496b7070386",
+    "BinaryRationalOddSeparator": "4acde98ede5d3ad5e5f88518fcd78e0898f846217261e87be90e651421367e5e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 19.087,
+  "log": "logs/BinaryMatchingSeparator-strict-direct.log",
+  "olean_sha256": "d8f55a64721235afd384ae15e617854420bc4e4364e7f4ee6c159db79c9407e4"
+}

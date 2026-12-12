@@ -1,0 +1,15 @@
+{
+  "module": "RationalComputedBlockData",
+  "status": "PASS",
+  "source_sha256": "23a1720d9072917223445c351789da1f32f8a22f9c0b4d9a6bb96432bff11ad4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalScheduledDecomposition": "9cd33800d40268a411c7d9dfb05fbb9e39f74c48ee42be896d1f1e7fb7223515",
+    "RationalBlockAdapter": "5283a7e7cb84f3c9fd06a9300e432cb121b16c0b33639612169d5c4f8003ff04"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.345,
+  "log": "logs/RationalComputedBlockData-strict-direct.log",
+  "olean_sha256": "c36bbb1ce34d212d6faaf5fb7cae382ac552b80ca62a7e2d9e476de45102f56e"
+}

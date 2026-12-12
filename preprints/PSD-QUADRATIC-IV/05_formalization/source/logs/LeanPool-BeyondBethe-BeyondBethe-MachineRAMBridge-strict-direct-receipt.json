@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineRAMBridge",
+  "status": "PASS",
+  "source_sha256": "994c4489e7c0c19ca65f014a1233e0cae88438dbe430af459b98cc6167e6af2c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineFPBasics": "3fec9b74f3138511173a16f9b54198a08d799301feda39ecc6b4af4e9e0350d9",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Containment": "7216a2472383a6319b8a9ddcb9645e2fdc97c0acb0429cd09eee03688347df33"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.274,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineRAMBridge-strict-direct.log",
+  "olean_sha256": "bf27428993484f883d508ec6b80c5371874cbe430fd224035930c799148b6d4a"
+}

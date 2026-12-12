@@ -1,0 +1,16 @@
+{
+  "module": "BookGraphIsomorphism",
+  "status": "PASS",
+  "source_sha256": "ba32b69d01dbbb06a74ebe92fd89580823f879b905ba8302609d7ef60781f137",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookStructure": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5",
+    "BookRationalOracle": "b54f7fc7ca8d99bcf890d658083755936fdaa6a9415050368560efc3ca2c6856",
+    "GraphRationalityEmbedding": "d4f925286a4a7fda3b4ec7628bf5c72210351ac5fdab25046603d1027f447d8b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.521,
+  "log": "logs/BookGraphIsomorphism-strict-direct.log",
+  "olean_sha256": "e70b004b00cc76db6d7b314bfc7dc4374b7ec98714da9e4e85526dbe410133fe"
+}

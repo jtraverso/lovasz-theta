@@ -1,0 +1,16 @@
+{
+  "module": "RationalComputedFlow",
+  "status": "PASS",
+  "source_sha256": "9120fd57e25ff101bddf44e6ce5ec85b28bbc0cc214928ba08d65288727a2252",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOddSeparation": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe",
+    "MaterializedScalingFlow": "573c7c8c813af6662014929c673925b45996ec9da0d05c7fad64724b39e5894b",
+    "LeanPool.MaxFlowMinCut": "3cdcc5ed4b8c45373ae6366ee936cbb0558af16f0604d7088dff25d4e5e9506d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 74.539,
+  "log": "logs/RationalComputedFlow-strict-direct.log",
+  "olean_sha256": "d29a3ee56df10af7863a1499ad9b0f73e67963cdd03ce2f6bc25023f4058617f"
+}

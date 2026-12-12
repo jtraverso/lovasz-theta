@@ -1,0 +1,14 @@
+{
+  "module": "LocalClockProductBound",
+  "status": "PASS",
+  "source_sha256": "ee01c7b24912c99c572d56adde4d48d088ccc457be31244c268a725a2fc0a018",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalClockConditionalQ": "40d84f7b4dd11d5d2c6f0c7f47409820bee4b0cacee701d03a548083252a1a11"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.12,
+  "log": "logs/LocalClockProductBound-strict-direct.log",
+  "olean_sha256": "249ebe69b1334db12bc43976c3a12e9d036ceed7550be36e744140b5e92406ed"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "HouseCycleBranch",
+  "status": "PASS",
+  "source_sha256": "44fdb440cdbe4fb35f5df6abd88ab3ba0d3b05e3415eb086a4a422a6a0f4bc6f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseWeightedObjectives": "61ed18806c33b7184cec465421bcea0cce21f1f7543bdbf28c80428b8f0b1070"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.384,
+  "log": "logs/HouseCycleBranch-strict-direct.log",
+  "olean_sha256": "549a6969c3d3ab1cf7296c04640153fbe395f0b33b6cd287ceb6e903967ac440"
+}

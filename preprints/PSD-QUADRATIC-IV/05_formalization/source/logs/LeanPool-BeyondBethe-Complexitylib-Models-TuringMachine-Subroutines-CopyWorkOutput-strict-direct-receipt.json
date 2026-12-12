@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.CopyWorkOutput",
+  "status": "PASS",
+  "source_sha256": "0066bd7272dad045668626555f0a2efb4a6a259840b4d69b97c8f47590b41b7f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.Internal.CopyWorkOutput": "13a8dd0584eaf102d2d740e4c2e5eb0684115d09911db1c633bedd3215e0c5f5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.532,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-CopyWorkOutput-strict-direct.log",
+  "olean_sha256": "7401612dbc303d81ad2779ccc105b16aa67d4e7f9d1c16776d604c6e450866da"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.Space",
+  "status": "PASS",
+  "source_sha256": "dc0b4510e40138ac37dad8252ba5f42fcfdd1764db961d6a84e1a1971306c2e3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine": "beda1cabfcf9a5dc05f73240cd69b9de8dc7cee6fa3277b6fc670805e42c749b",
+    "LeanPool.BeyondBethe.Complexitylib.Asymptotics": "3c542342fa92a12105899cdff04405b9cefe86704de0ac98eedda8fefe4dca43"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.657,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-Space-strict-direct.log",
+  "olean_sha256": "bc0b53792cb4a6fefec4c6e6f6a2459dcf305fed399f940bdbc3f6bb955a3735"
+}

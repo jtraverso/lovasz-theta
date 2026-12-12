@@ -1,0 +1,15 @@
+{
+  "module": "OptionalMatchingAlgorithm",
+  "status": "PASS",
+  "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OptionalMatchingValue": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7",
+    "WeightedMatchingRecovery": "03b6aaad051f876fdb00a6d6add8e90253f42595f156a0b4e08b0d870479e16b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.775,
+  "log": "logs/OptionalMatchingAlgorithm-strict-direct.log",
+  "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+}

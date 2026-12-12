@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.GeneralMassRay",
+  "status": "PASS",
+  "source_sha256": "dd2d1597f5f71eda59f51a25a4e2c42f388f6f7f79640b0f69407f45dbc084a0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.FinalMinimax": "9b03b39e197d9ba9e3a78eaee35f42e4456f6483d561e5f3084ee5a41c8e731a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.483,
+  "log": "logs/Poisson-GeneralMassRay-strict-direct.log",
+  "olean_sha256": "b147964ec411785fe22fbfeb5c05f2dd9b824436e63d26e613345676e728acec"
+}

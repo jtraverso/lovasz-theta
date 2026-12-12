@@ -1,0 +1,15 @@
+{
+  "module": "RationalComputedLawAudit",
+  "status": "PASS",
+  "source_sha256": "a5a51bff00cd01afd46c69b9ac28360ca56c2e14490d4ce038b8988f5498e5c5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedSharpLaw": "4313cd7bf3285299500bda822e5f471263607170af8d2a09378c364a57862733",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 111.531,
+  "log": "logs/RationalComputedLawAudit-strict-direct.log",
+  "olean_sha256": "9de993eacea9993b847795f4642d3e9fbae2a8b51c56d3b0b890f1a464e43169"
+}

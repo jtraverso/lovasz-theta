@@ -1,0 +1,14 @@
+{
+  "module": "PairCapacityTransport",
+  "status": "PASS",
+  "source_sha256": "50f08e47d23e87e9a892eaac59d745b7df1806cb5d1337998a78b936acfe6ba5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GeneralPairCapacity": "f48a0d81921a4b2d3252204eb939f1210edd11dc4544532bbc80700e4d1124cd"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.059,
+  "log": "logs/PairCapacityTransport-strict-direct.log",
+  "olean_sha256": "d4d5837ef8334f43b6f67b3ecb1bdc7db9e2d1b19912c3a9eb07bafef428968c"
+}

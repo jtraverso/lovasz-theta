@@ -1,0 +1,16 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy.Internal",
+  "status": "PASS",
+  "source_sha256": "222f6baa21059c2a4995cc32cfdc2120687c3b997dd01cc392382c4def886c5e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd": "07e78f79394130cfa73ebe80d24f3cca6d146dd1b873d623e8709b1a211122a2",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryCopy.Defs": "65661659fba9a269aa3c515b86f9d5e9319244cbff874b724cf5c960be8468ed",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork": "8c38766494a74dd59033417e3233c3c4a32922e20018d07b6ed220727d4e9e5d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.737,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-BinaryCopy-Internal-strict-direct.log",
+  "olean_sha256": "ac7f10ac2cb8301e64baa6339e3711463905e090e92dea6780481f68fd795e66"
+}

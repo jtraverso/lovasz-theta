@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.Completion",
+  "status": "PASS",
+  "source_sha256": "f23bde2f7b92d8c88c3370af9d520d00e6515d16f3455c11aa5c9bf6ba0960f8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.Permanent": "29cbba2d6aca235189b37d8fcbfb61d40f6e1b007349073fda42cc9ab53c5bab",
+    "LeanPool.BeyondBethe.BeyondBethe.Slack": "81ca80ccb68ba57c8b70d9f62b1184aeaa5f230df83cf5f93368fd290327b309"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.29,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-Completion-strict-direct.log",
+  "olean_sha256": "48bae9c3651c1fca98aa257dca8f1bed9a68823d224d636ea68a02140db6c4b4"
+}

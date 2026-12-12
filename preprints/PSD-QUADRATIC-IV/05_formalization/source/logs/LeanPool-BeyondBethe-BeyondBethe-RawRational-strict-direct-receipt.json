@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.RawRational",
+  "status": "PASS",
+  "source_sha256": "afdc8ed5b240ac473b0066c5a9ea3165acfdcd5fd5c45c74ce6404013bea7fb6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.BinaryLongDivision": "2ff689f1b590292c1a5e1bed8be09adeef678f0961980b3cf291884d0b2bbb90"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.793,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-RawRational-strict-direct.log",
+  "olean_sha256": "95e59cfa158aa760a24e165ed614a957833f042ec2a9d20d11a5a5a90c174663"
+}

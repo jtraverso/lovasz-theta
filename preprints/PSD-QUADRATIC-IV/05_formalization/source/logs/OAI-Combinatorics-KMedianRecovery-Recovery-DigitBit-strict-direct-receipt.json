@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.DigitBit",
+  "status": "PASS",
+  "source_sha256": "5b7f643fa164852a64f1d812966620f8f4d4f377a1fddf240b1480a94700b236",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack": "9044c9be092e72779e21c55d2ee10d3cca907d52f31cd37b78fd37be25df0caa"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.556,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-DigitBit-strict-direct.log",
+  "olean_sha256": "055a78c19b885b22618f77eab124bf3c451e887a96e2c925f0eb54e1acbcacd5"
+}

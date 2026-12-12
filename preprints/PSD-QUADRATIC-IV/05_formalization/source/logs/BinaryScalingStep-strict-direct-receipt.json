@@ -1,0 +1,16 @@
+{
+  "module": "BinaryScalingStep",
+  "status": "PASS",
+  "source_sha256": "07e4d548e77ab7a90f77ddbb2496d80fa7f92e0f57e6d1346011bc31c51725b8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryFlowWarm": "3930bb938f29800a2d7577f180c0893211dbac32158946f539a435d4366b1c1e",
+    "BinaryScalingLevels": "b734da106ef55374bb8aa435ee507e418e09e1c2008822ccffacfe8985894061",
+    "BinaryScalingArithmetic": "494b671f05335412edecd5c54ed31eaba9717eb256f211fdc0f203ff0b53282c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.155,
+  "log": "logs/BinaryScalingStep-strict-direct.log",
+  "olean_sha256": "5b890234ac3229b80d04a1c09b294754c688159efce1754fb329c56678771ace"
+}

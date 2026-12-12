@@ -1,0 +1,26 @@
+{
+  "module": "AlgorithmContinuationAudit",
+  "status": "PASS",
+  "source_sha256": "67c15c6f8fda34480836239796730ff2ef007d5f1ea95d80fae40c99c47fc9aa",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "WeightedMatchingRecovery": "03b6aaad051f876fdb00a6d6add8e90253f42595f156a0b4e08b0d870479e16b",
+    "RankTwoMatchingOracle": "31121722b5b7bfc4bf1c6bd4b9c2d247a6e2d65a5d178342cad821e64beb942c",
+    "TriangleFreeSelectedReduction": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab",
+    "TriangleFreeFastMessages": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027",
+    "BookStarPruning": "bb5d8f3b9cb7f57240de46e333959299c00d0477d13f3dcc1f1dd790faeeea64",
+    "BookFastMessages": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9",
+    "SelectedValueScale": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e",
+    "GraphFastAllocationDP": "597a442919324895c8ced1d38d4770a9723d0aa498bcd3d4ac811d9060bef2d4",
+    "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e",
+    "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a",
+    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+    "SortedMatchingDoubling": "e61df425fabaaf2917fb61a3f0aec3fd980aea28d09725a2d964ab6f3c86e7d3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 66.624,
+  "log": "logs/AlgorithmContinuationAudit-strict-direct.log",
+  "olean_sha256": "aae595ea34bf5894f5fba1c3fa97de905d9995c5c86d225c49f7e5e3018a5c64"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "ConcreteGraphExecutionScale",
+  "status": "PASS",
+  "source_sha256": "244742cdbb6326df20fcea3bc0cad1706254ec2fe6c803b8249b6c25d1f1e801",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphScale": "ea0d0f3150d1a3c3ae7cf244507dd578571d8b6a61420872294c35123a0cc78b",
+    "ConstructiveAllocationTrace": "3eb7917b2f88115a5bae7694fcc63a6f84f795a4f654ccd03238693474e7eae8"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.133,
+  "log": "logs/ConcreteGraphExecutionScale-strict-direct.log",
+  "olean_sha256": "6d14a13cf78aa0ddb988cb94da47c2de2bd5aebc1d1fd1792c6a36082cc8a9c1"
+}

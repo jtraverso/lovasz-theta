@@ -1,0 +1,15 @@
+{
+  "module": "BinaryScalingMachineAudit",
+  "status": "PASS",
+  "source_sha256": "ec7f9e30ff223a743ebd79b4f5be9c9a99df464d88bf8be009b9842aa7100f31",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryScalingMachine": "60e8dfdc2e2180f446fb812909238dea14d1e7570ad3e6027a75c7486a9e5120",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 14.28,
+  "log": "logs/BinaryScalingMachineAudit-strict-direct.log",
+  "olean_sha256": "c52c4a4a66bfd25f0e3e9636ec32a8cd6b38d711e51f2e85113e35730d6e1b01"
+}

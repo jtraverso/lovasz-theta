@@ -1,0 +1,19 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Iterate",
+  "status": "PASS",
+  "source_sha256": "91357c9463f9468770764fee7d9cd38e548ea87b89ffdd5c164dfaacffa9b97f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.Horner": "60487e44282723a7d4c2b9342893eb6486f1604fe6830b9df3a6664ba2c4f61f",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.InputLen": "4b6e15664b39d0f6d4a2d164919517fc469e10960a1be214c4977f56a9b3451b",
+    "LeanPool.BeyondBethe.Complexitylib.Asymptotics.PolyBound": "9efecb6e0df735171b63bfad93636531cb262e26220b2c7f77c5130d03655f7a",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.IterateLayout": "09089cf2e359c3b77fbb5f2b03973f4d2142d75811cb5c133ee60deddbc895b4",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit": "41640999bc4d74eb25f4f098fcc8d1fdfaeb9f8445a9404b630603d42c6b6cc6",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.NormalForm": "e0fa4eaa39dd67428e75dbdb641017b2804f7c0d09ed6909effb679585942ae7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.108,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Cobham-Internal-Iterate-strict-direct.log",
+  "olean_sha256": "95c6b7d77ed22f96100ae2d60f0147a695b6d0dd725d729a818ed31e49077743"
+}

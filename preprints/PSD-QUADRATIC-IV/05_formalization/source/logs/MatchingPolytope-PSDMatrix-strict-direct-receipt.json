@@ -1,0 +1,14 @@
+{
+  "module": "MatchingPolytope.PSDMatrix",
+  "status": "PASS",
+  "source_sha256": "5c88fe33845a37cfb086e50137c700e52f51345019c3d420bb563b326abe9c61",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.PSDMoments": "9652c0d2d1b1cf06ebcc48f65d1efe3326d0e60c221bb9241a6511da80aeea48"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.956,
+  "log": "logs/MatchingPolytope-PSDMatrix-strict-direct.log",
+  "olean_sha256": "12845d1da8a191fe76f34ea70ca9c610534a3c88419c24d189fdb68de580389e"
+}

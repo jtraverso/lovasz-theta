@@ -1,0 +1,15 @@
+{
+  "module": "BinaryThresholdSearch",
+  "status": "PASS",
+  "source_sha256": "994582c007807ee25f474f30186d3a75458760640351f2035a8f4e39a8f6935c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryFiniteBool": "3652440e11e5cecc8f3591b4ba24f23d68c6b47f460b5ceaded37e7f6ea153dc",
+    "NatThresholdBisection": "a9ff14918a7f44ac4b046393bdee69a0eaca98caf3437c55c6127e664427ef95"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 14.147,
+  "log": "logs/BinaryThresholdSearch-strict-direct.log",
+  "olean_sha256": "d401b0345c040229c62370c8a7e09f4cc6452118527045e7dca3e50e8cbfbc96"
+}

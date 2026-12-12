@@ -1,0 +1,14 @@
+{
+  "module": "ExponentialMinimum",
+  "status": "PASS",
+  "source_sha256": "c2098f3d2bd353462d66b0b1f006cd74b382e96a24dfb8c4b13384cefd9518ca",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ExponentialMoments": "7b2654b0da3968d9cd0af3327789bf5a1473a0c021f3c64548621deeaff5d82f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.658,
+  "log": "logs/ExponentialMinimum-strict-direct.log",
+  "olean_sha256": "ce58bdfb0bf11d895ba3d1808594fb5e7eb48c124442b70f3050300169442345"
+}

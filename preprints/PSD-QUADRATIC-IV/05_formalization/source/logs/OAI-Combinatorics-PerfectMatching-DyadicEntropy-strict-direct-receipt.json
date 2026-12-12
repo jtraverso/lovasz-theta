@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.DyadicEntropy",
+  "status": "PASS",
+  "source_sha256": "95f24c038724a3aad81684f4bb1d1e3efa6ff3a5bbe7c256d10930f54e9ebb77",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.DyadicEnvelope": "fbf67961bd685e7b3c3c90057bc82550e020b225e559c3753d1ac7dbf6658cec",
+    "OAI.Combinatorics.PerfectMatching.Entropy": "75102a440b54fd6b372761c1ea911f2d0222e515fdbef6d87c0b5ce5b0bf911f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.502,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-DyadicEntropy-strict-direct.log",
+  "olean_sha256": "6226b94a152c2971f782210e4830f8cd7c3571d54e6a0acd6f6d76b904a4ab01"
+}

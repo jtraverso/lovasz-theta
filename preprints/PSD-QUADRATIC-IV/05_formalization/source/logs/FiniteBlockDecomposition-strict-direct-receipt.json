@@ -1,0 +1,12 @@
+{
+  "module": "FiniteBlockDecomposition",
+  "status": "PASS",
+  "source_sha256": "93e8745259ec972d392b5cbc0d4b5ce35ff766d6c57d049ba0902f0697140375",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.171,
+  "log": "logs/FiniteBlockDecomposition-strict-direct.log",
+  "olean_sha256": "fb3a7d044bff0d1928947834d996a9ab9c427a547fd55b6474ada64ccd38591e"
+}

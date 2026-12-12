@@ -1,0 +1,16 @@
+{
+  "module": "OAI.Computability.MatchingCount.ParamRoutine",
+  "status": "PASS",
+  "source_sha256": "8397148179959f2281441040e7243a231401d827e5e5f4416f92a418a71b031f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.DenseOracle": "96fde2cd90537a082027399a3a7cb1da3a577ef974ad0878bd54251402a0e7aa",
+    "OAI.Computability.MatchingCount.SumRoutine": "ecd974a039474f569ead22914a25c22dd08995032abe56e0712073a1101bb90a",
+    "OAI.Computability.MatchingCount.SequenceRoutine": "76ccadc767f03a48e828ae163a1e5f0818a5eca864492582cce93cd059b83c15"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.116,
+  "log": "logs/OAI-Computability-MatchingCount-ParamRoutine-strict-direct.log",
+  "olean_sha256": "e793397949796a0d08111f14d53de9335445d843a267b7da1675aa3e252a5c27"
+}

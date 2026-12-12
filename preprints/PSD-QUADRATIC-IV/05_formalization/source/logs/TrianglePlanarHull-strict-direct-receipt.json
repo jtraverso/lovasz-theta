@@ -1,0 +1,14 @@
+{
+  "module": "TrianglePlanarHull",
+  "status": "PASS",
+  "source_sha256": "14343255f15283a3b084f7c2a6e041855a0790f62adfcff66bc757234cd31442",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleElliptope": "34c2d007ccaa65811e33bae4b7d954188fb0f58becab4a572710e464aee416df"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.904,
+  "log": "logs/TrianglePlanarHull-strict-direct.log",
+  "olean_sha256": "6d9342bcbe961570a7f98b3ca35ad911b2d217eea65112dfef61349183b337ff"
+}

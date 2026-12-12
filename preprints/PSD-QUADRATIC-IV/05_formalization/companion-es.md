@@ -1,218 +1,99 @@
-# Companion formal del Paper IV
+# Paper IV — companion formal del Preprint 1.0.1
 
-## Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson
+**Preprint 1.0.1 · 12 de diciembre de 2026.**
 
-**Juan Pablo Traverso Gianini**  
-Investigador independiente, Santiago, Chile  
-[jtraverso@gmail.com](mailto:jtraverso@gmail.com) · [ORCID: 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)  
-Preprint 1.0 · 10 de diciembre de 2026  
-[DOI: 10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Repositorio](https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV)
+**Freeze formal verificado.** La auditoría seleccionada, la exportación completa de declaraciones y el cliente independiente de importación pública pasan sobre las fuentes fijadas. Los recibos siguientes identifican su alcance y sus artefactos exactos.
 
-**Clasificación MSC 2020.** Primarias 05C50, 90C22; secundarias 05C70, 60C05, 68V20.
+Esta edición cubre los enunciados demostrados del manuscrito bilingüe, incluidas las afirmaciones estructurales auxiliares de la Sección 7. La formulación del ortante no negativo en el Lema 2.5 y la demostración mediante flujo y corte del Apéndice D.1 siguen la edición de cierre verificada. El manuscrito público histórico permanece archivado sin modificaciones.
 
-**Palabras clave.** Matrices semidefinidas positivas dispersas; descomposición por bloques; optimización racional; leyes de matchings; cotas de Poisson; verificación formal.
+## Evidencia exacta
 
-## 1. Un principio común de asignación
+La auditoría seleccionada comprueba **625 endpoints con nombre** (**541 teoremas**, **84 definiciones**) en una clausura de dependencias de **1017 módulos Lean locales**. Los **200** endpoints originales conservan sus identidades históricas; los **425** adicionales se registran por separado. Estas cifras describen interfaces con nombre e incluyen material reutilizado. No cuentan teoremas matemáticos nuevos e independientes.
 
-El desarrollo formal construye una asignación finita y demuestra sus dos usos: seleccionar una matriz de correlación soportada para un objetivo cuadrático con signo y componer leyes de matching con marginales exactas y una cota de producto de Poisson. Sus datos son una familia finita de matrices o leyes locales y un presupuesto en cada vértice. La descomposición recursiva que proporciona estos datos a partir de un grafo arbitrario conserva su prueba en el manuscrito.
+El catálogo exhaustivo del kernel contiene **35526 declaraciones**, incluidas **24464 declaraciones de tipo teorema** y **24774 declaraciones cuyo tipo es una proposición**. De estas últimas, **18513** son públicas y **6261** son privadas. El catálogo incluye los tipos completos del kernel, los universos, las dependencias directas, los axiomas transitivos, el módulo de origen y la visibilidad. El alcance de exportación comprende 1129 módulos fuente locales, incluidas las bibliotecas reutilizadas y los auxiliares generados.
 
-Sea $G$ un grafo simple finito sobre $V$, y sean $R^b\in\mathcal R(G)$ matrices de correlación soportadas dadas sobre el conjunto común de vértices, indexadas por un conjunto finito $\mathcal I$: son semidefinidas positivas, tienen diagonal uno y se anulan en las no aristas. Para números no negativos $\alpha_{vb}$ que satisfacen $\sum_b\alpha_{vb}\le1$, se eligen las etiquetas $C_v$ independientemente, con
+Cada prueba comprobada es segura y total. Los axiomas transitivos permitidos son exactamente el subconjunto de `propext`, `Classical.choice` y `Quot.sound` registrado por su recibo. Los análisis de fuentes rechazan `sorry`, `admit` y declaraciones `axiom` añadidas. Los recibos vinculan las fuentes, los objetos compilados, las dependencias directas, el compilador y las versiones fijadas de los paquetes.
 
-$$
-\Pr(C_v=b)=\alpha_{vb},\qquad
-\Pr(C_v=\varnothing)=1-\sum_b\alpha_{vb}.
-$$
+- [Recibo de la auditoría seleccionada](source/audit/FINAL-FREEZE-RECEIPT.json)
+- [Tipos exactos de los endpoints seleccionados](source/audit/FINAL-ENDPOINTS.json)
+- [Recibo de exportación pública del manuscrito](source/audit/MANUSCRIPT-EXPORT-RECEIPT.json)
+- [API completa del manuscrito tras importación pública](source/audit/export/MANUSCRIPT-EXPORTED-API.md)
+- [Procedencia de fuentes y dependencias](source/audit/FINAL-SOURCE-PROVENANCE.json)
+- [Índice completo de pruebas](source/audit/export/THEOREMS.md)
+- [Índice de pruebas legible por máquina](source/audit/export/all-proofs-index.jsonl)
+- [Catálogo completo del kernel: índice de partes verificadas](source/audit/export/catalog-parts.json)
+- [Verificación de la exportación exhaustiva](source/audit/export/EXPORT-VERIFICATION.json)
+- [Cliente independiente de importación pública](source/audit/export/public-client-receipt.json)
+- [Guía de reproducción](source/README.md)
 
-Escribamos $D_b(C)=\operatorname{diag}(\mathbf1_{C_v=b})$ y $D_\varnothing(C)=\operatorname{diag}(\mathbf1_{C_v=\varnothing})$. Cada asignación produce una matriz de correlación soportada concreta
+## Importación pública y exportación completa
 
-$$
-\widehat R^{\,C}=D_\varnothing(C)+\sum_b D_b(C)R^bD_b(C)\in\mathcal R(G).
-$$
+El punto de entrada público es `import PaperIV`. Un cliente Lean independiente importa este módulo y comprueba el tipo exacto del kernel de cada declaración pública cuyo tipo es una proposición en el catálogo. El catálogo también registra las declaraciones privadas, cuya visibilidad original se conserva. La lista completa se obtiene del entorno Lean; no se infiere mediante una búsqueda de las palabras `theorem` o `lemma` en las fuentes.
 
-La semidefinitud positiva se obtiene al aplicar las máscaras diagonales; las etiquetas disjuntas dan diagonal uno y preservan los ceros prescritos. Para $u,v$ distintos, la fuente deduce la esperanza exacta
+El catálogo completo se almacena en partes binarias verificadas. Desde el directorio de cierre, `python3 audit/assemble_export_catalog.py` reconstruye el catálogo comprimido exacto y comprueba su hash.
 
-$$
-\mathbb E\bigl(\widehat R^{\,C}_{uv}\bigr)^2
-=\sum_b\alpha_{ub}\alpha_{vb}(R^b_{uv})^2.
-$$
+El proyecto utiliza el formato tradicional de módulos Lean. Un consumidor debe utilizar el mismo formato al importar `PaperIV`; no debe anteponer el nuevo comando `module`. El exportador y el cliente público son herramientas separadas. Los archivos Lean conservan los términos de prueba; el catálogo proporciona sus interfaces exactas y los metadatos de auditoría.
 
-Por consiguiente, para cualquier vector real de pesos sobre las aristas, alguna asignación tiene objetivo al menos igual al objetivo de este baricentro. Los pesos pueden tener cualquier signo.
+## Interpretación computacional
 
-Las mismas etiquetas componen leyes finitas de matching de Poisson dadas, con marginales locales $m^b_e$. Se muestrean las leyes locales de forma independiente y se conserva una arista de la pieza $b$ precisamente cuando ambos extremos eligieron $b$. Cada resultado es un matching, su marginal es
+`BinaryGraphOptimizer.run` opera sobre una palabra binaria finita que codifica la matriz de adyacencia del grafo y sus pesos racionales con signo. Cuando cada bloque es un libro o es libre de triángulos, `run_correct` identifica el óptimo devuelto, los cuadrados racionales y la asignación factible por bloques. La interfaz `checked` reconoce esa clase antes de devolver una etiqueta de éxito. La matriz de correlación real soportada es un testigo existencial de la conclusión. El programa no reconstruye esa matriz real que realiza las coordenadas.
 
-$$
-\mu_{uv}=\sum_b\alpha_{ub}\alpha_{vb}m^b_{uv},
-$$
+`run_computes` proporciona una implementación concreta en una máquina binaria con cota polinomial, y `run_tm2` la transporta a la clase `Turing.TM2ComputableInPolyTime` de Mathlib. El preprocesamiento, la rutina de libros, el matching ponderado exacto, la asignación y la reconstrucción están todos instanciados. El teorema no recibe un optimizador local, un oráculo de separación, un schedule, una cota numérica de altura ni una matriz real.
 
-y su ley satisface
+Para la clase de bloques del Corolario 5.3, con $r=2$ y una matriz de correlación racional soportada, la construcción efectiva de ley compacta calcula tablas de coeficientes racionales. Recibe entradas matriciales racionales, no un vector arbitrario de entradas al cuadrado. El companion verifica la computabilidad de esta extracción sin acotar su tiempo de ejecución.
 
-$$
-\mathbb E\prod_e(1+a_e\mathbf1_{e\in M})
-\le\exp\left(\sum_e a_e\mu_e\right)\qquad(a_e\ge0).
-$$
+## Optimización matemática y cotas de altura conservadas
 
-Los pesos de probabilidad finitos, la normalización, las marginales, el soporte y la desigualdad de producto se construyen en Lean. Para leyes locales con $m^b_e=\rho_b(R^b_e)^2$, el resultado conjunto para matrices y leyes es `GraphAllocation.supported_common_budget_principle`; las declaraciones separadas son `GraphAllocation.allocatedMatrix_supported`, `GraphAllocation.allocatedMatrix_barycenter`, `GraphAllocation.exists_supported_signed_selection` y `AllocationPrinciple.allocatedPoissonLaw`. Los nombres de declaraciones de este companion llevan el prefijo `UnifiedPSD.`, salvo las exportaciones generadas por Certo.
-
-La aritmética de presupuestos también permite exponentes distintos en piezas distintas. Si $d_{vb}\ge0$, $\sum_b d_{vb}\le1$ y $r_b\ge2$, entonces
+La nueva estimación de escala cuenta los valores locales mediante un centro elegido como padre auxiliar. Mantiene el padre real del programa dinámico y el propio optimizador. Para cada bloque enviado a la rutina de libros, incluido $B_0=K_2$ cuando corresponde, escribamos $\ell_B=|V(B)|-2$ y $e_B=2\ell_B+1$. El presupuesto de candidatos es
 
 $$
-\alpha_{vb}=d_{vb}^{\,r_b/2}\ge0,
-\qquad \sum_b\alpha_{vb}\le1.
+C_B=4\left(1+\ell_B+\binom{\ell_B}{2}\right),
+\qquad 2C_B=e_B^2+7.
 $$
 
-Esto es `AllocationPrinciple.heterogeneous_rpow_budget`. El teorema escalar de presupuestos y la construcción con matrices dadas no suponen las identidades de localidad sobre grafos que ayudan a demostrar.
+Sea $T(G)=m+\sum_B C_B$, donde la suma recorre esos bloques libro y $m=|E(G)|$. La disjunción de los conjuntos de aristas de los bloques da $2T(G)\le m^2+9m$. El denominador común se forma con los pesos de entrada y los valores de las tablas auxiliares de centros. Cada valor local real calculado previamente pertenece a este conjunto, aunque su conjunto de vértices seleccionados pueda utilizar otro padre.
 
-## 2. Construcciones locales de Gram y matching
+Las nuevas interfaces auditadas son `BookValueScale.constants_card_sharp`, `GraphBlockEdgeBudget.book_edges_card`, `ConcreteGraphScale.candidateBudget_double_le`, `denominator_candidate_budget` y `denominator_budget_sharp`. Esta última estimación se transporta a la ejecución real mediante `ConcreteGraphExecutionScale.trace_uniform_denominator_sharp` y `optimize_value_denominator_sharp`. Si cada bloque libro tiene a lo sumo $k$ aristas, `candidateBudget_bounded_books` también da $T(G)\le m+4km$.
 
-Los módulos originales proporcionan las siguientes componentes, todas recompiladas con esta edición. Sus fuentes matemáticas permanecen intactas.
-
-| Componente | Declaración representativa |
-|---|---|
-| Descomposición de Gram unitaria en un vértice de corte | `GramSplit.exists_unit_gram_cut_split` |
-| Selección a partir de un baricentro finito | `DeterministicSelection.exists_linear_objective_ge_barycenter` |
-| Composición finita de Poisson y soporte de matching | `MatchingGenerating.glueFinitePoissonLaw`; `MatchingGenerating.gluedState_matching` |
-| Equivalencia de capacidades de pares en el cuadrado | `PoissonRankTwo.c4_poisson_iff_capacity` |
-| Ley del cuadrado con factor $7/8$ y testigo de Gram óptimo | `C4Gram.c4_gram_seven_eighths_poisson`; `C4Gram.c4_sharp_gram_witness` |
-| Ley del libro con factor $1/3$ para $r\ge2$ real | `BookPoisson.book_power_one_third_poisson` |
-
-Los nuevos módulos de asignación conectan estas construcciones mediante indicadores explícitos de los extremos y la realización matricial de la Sección 1.
-
-## 3. Dos valores escalares irracionales
-
-### El gem
-
-Definamos
+La estimación más precisa del denominador es independiente de las cotas conservadoras de altura del numerador que ya utiliza la implementación binaria. Definamos
 
 $$
-P(\lambda)=2\lambda^4+9\lambda^3+6\lambda^2+4\lambda-8,
-\qquad
-H(\lambda)=2+\lambda-\lambda^2+\frac{2\lambda^3}{(\lambda+2)^2}.
+H_{\mathrm{old}}=64(L+1)(m+32m^2)+m+L.
 $$
 
-Existe exactamente una raíz no negativa de $P$, y toda raíz así satisface
+Para un racional reducido $q$, `BitsBound q h` significa que tanto $|\operatorname{num}(q)|$ como $\operatorname{den}(q)$ son a lo sumo $2^h$. Los enunciados existentes `ConcreteGraphMessageHeight.trace_bits` y `modified_weight_bits` conservan los exponentes $H_{\mathrm{old}}$ y $H_{\mathrm{old}}+2$, respectivamente. Estas cotas de altura siguen sustentando el teorema sobre la máquina binaria, mientras que la nueva estimación controla el denominador común con mayor precisión. Se conservan los tipos y los conjuntos de axiomas de los 606 endpoints históricos.
+
+## Mapa de enunciados
+
+El companion en Lean verifica los enunciados matemáticos demostrados en este artículo, desde las matrices PSD soportadas y los bloques canónicos de un grafo simple finito hasta las conclusiones de localidad, optimización y retención. Incluye la extracción recursiva de bloques, ambas direcciones de los teoremas de localidad, el optimizador racional exacto con una cota polinomial de tiempo binario, los óptimos irracionales sobre grafos, las curvas de retención para potencias y las afirmaciones auxiliares de los ejemplos y apéndices. La Tabla 2 enumera los resultados principales. Los nombres de las declaraciones llevan el prefijo `UnifiedPSD.`.
+
+**Tabla 2. Resultados principales del companion formal.**
+
+| Resultado matemático | Declaración o módulo Lean | Enunciado formal |
+|---|---|---|
+| Asignación y composición | `GraphAllocation`; `MatchingGenerating`; `GraphPoissonAllocation`; `GraphHomogeneousAllocation` | Realización matricial soportada, selección determinista con signo, marginales exactas de matching y cotas de producto y homogéneas para una misma ley finita |
+| Extracción PSD recursiva | `GraphBlockExtraction.exists_block_psd_decomposition`; `exists_block_adapter` | Toda matriz de correlación soportada proporciona sus piezas PSD y presupuestos diagonales sobre los bloques canónicos, incluidos los casos singulares y de presupuesto cero |
+| Localidad de racionalidad | `GraphRationalityInduced.universallyRational_iff_induced_blocks` | Proposición 2.7 para los bloques inducidos reales de cualquier grafo finito |
+| Localidad de retención | `GraphLocalityTheorems.heterogeneous_retention_iff_induced`; `kappa_eq_min_induced_blocks` | Teorema 2.8 con exponentes independientes por bloque y Corolario 2.9 |
+| Oráculo de libros y levantamiento | `BookRationalOracle`; `BookRealOracle`; `BookElliptopeHull`; `BookSemidefiniteLift` | Fórmula exacta de soporte con signo, cuadrados racionales que alcanzan el óptimo, identidad de la envolvente convexa y su levantamiento semidefinido de tamaño cuadrático |
+| Optimización racional global | `BinaryGraphOptimizer.run_correct`; `run_computes`; `run_tm2`; `checked_correct` | Para grafos cuyos bloques son libros o libres de triángulos, el optimizador concreto recibe únicamente el grafo y sus pesos racionales, calcula un óptimo y cuadrados racionales realizables, y tiene tiempo binario polinomial |
+| Frontera cordal y obstrucciones irracionales | `GraphChordalRationality.chordal_four_conditions`; `GraphGemRationality.phi_integer_witness`; `GraphHouse.phi_integer_witness` | Clasificación cordal y óptimos ponderados exactos de los grafos testigo |
+| Capacidades de pares y pruebas duales | `GraphPairCapacity.graph_poisson_iff_pair_capacities`; `PairPackingDual`; `PairDualBinary` | Criterio finito completo, dualidad alcanzada y pruebas binarias y de masa |
+| Curva y umbral del cuadrado | `GraphC4.kappa_square_two`; `C4CurveTheorem`; `C4ThresholdEnclosure` | Factor cuadrático óptimo, curva completa para potencias, todos los regímenes de máximos y recinto racional del umbral de contacto |
+| Familias exactas de bloques | `GraphPentagon`; `GraphK2m`; `RankTwoBlockRetention`; `GraphCliqueArithmetic` | Conclusiones para el pentágono, ancho dos, número de matching dos y bloques completos |
+| Mínimos locales y concentración | `LocalMinimumTheorem`; `LocalMinimumRetention`; `PoissonChernoff` | Ley finita de matching real, marginales exactas, cotas de retención por instancia y desigualdad de concentración enunciada |
+| Umbrales y leyes globales | `GraphFullThreshold`; `GraphClassThresholds`; `GraphCommonBlockTheorem` | Finitud y alcance de los umbrales de retención y leyes homogéneas óptimas sobre la clase ensamblada |
+| Ley compacta efectiva | `RationalComputedSharpLaw.compute_correct` | Para la clase de bloques del Corolario 5.3 y $r=2$, tablas locales racionales calculadas y ley compacta de matching a partir de una matriz de correlación racional soportada |
+| Ejemplos auxiliares y discusión | `SupplementalManuscriptAudit`; `MixedBookSquareAudit`; `TriangleCycleFamilyAudit` | Ejemplos impresos, estructura del wheel, cotas de ínfimos y familia universal de triángulo con ciclo, incluida su consecuencia condicional bajo la Conjetura 7.1 |
+
+Sobre la clase reconocida de grafos con bloques libro o libres de triángulos, el optimizador transporta coordenadas cuadradas racionales y una asignación factible de vértices a bloques. Una matriz PSD real soportada aparece como testigo existencial en su teorema de corrección. La interfaz `checked` verifica la pertenencia a esta clase antes de devolver una etiqueta de éxito. La rutina local de libros se aplica sin cambios a los subgrafos inducidos seleccionados al anular los demás pesos del objetivo, por lo que el mismo argumento cubre pesos negativos. La rutina libre de triángulos es un algoritmo concreto de matching ponderado exacto; no recibe un oráculo de optimización ni de separación.
+
+La prueba aritmética utiliza un entero positivo como denominador común de todos los mensajes del programa dinámico. Si $m$ es el número de aristas y $L$ acota las longitudes binarias de los pesos racionales originales, la construcción formal da
 
 $$
-\frac{13}{20}<\lambda<\frac23,
-\qquad \frac94<H(\lambda)<\frac52,
-\qquad H(\lambda)\notin\mathbb Q.
+0<D\le 2^{64(L+1)T(G)}\le 2^{32(L+1)(m^2+9m)},
+\qquad \operatorname{den}(M)\mid D
 $$
 
-La identidad de eliminación da $Q(H(\lambda))=0$ para
+para cada mensaje intermedio $M$ del programa dinámico. Las cotas de numeradores, pesos modificados, cálculos internos de matching y coordenadas de salida se demuestran por separado. El teorema computacional final acota una máquina de Turing binaria, con todas las rutinas locales y el preprocesamiento del grafo instanciados.
 
-$$
-Q(v)=4v^4+171v^3-1367v^2+3684v-3436.
-$$
-
-Si una raíz de $Q$ fuera racional, cuatro veces su valor sería entero, lo que excluye el intervalo indicado. La cota inferior se deduce directamente de la ecuación de $P$ y del intervalo de la raíz. Las declaraciones principales son `GemPolynomial.gem_polynomial_identity`, `GemPolynomial.gemQ_root_irrational`, `GemPositiveRoot.gemP_existsUnique_nonneg_root`, `GemPositiveRoot.gemP_nonneg_root_value_bracket` y `GemPositiveRoot.gemH_irrational_of_nonneg_root`.
-
-### La casa
-
-Pongamos
-
-$$
-h=\sqrt2,\qquad y=\frac{3h-4}{2},\qquad
-t_*=h-1,\qquad V=20-12h.
-$$
-
-Para $0\le p,q\le1$ y $t\in\mathbb R$, escribamos
-
-$$
-D=p+q+pq,\qquad B=\sqrt{pq(1-p)(1-q)},
-\qquad S(t,p,q)=3-pq-Dt^2+2Bt.
-$$
-
-La nueva prueba usa una sola identidad
-
-$$
-D\bigl(V-S(t,p,q)\bigr)
-=(Dt-B)^2+2q(p-y)^2+2p(q-y)^2.
-$$
-
-Cuando $D>0$, su lado derecho prueba la cota superior. Cuando $D=0$, el dominio obliga a $p=q=0$ y $S=3<V$. El desarrollo formal demuestra que el máximo se alcanza, su irracionalidad y el caso completo de igualdad escalar:
-
-$$
-S(t,p,q)\le V,\qquad
-S(t,p,q)=V\iff(p,q,t)=(y,y,t_*),
-\qquad V\notin\mathbb Q.
-$$
-
-Estos enunciados son `HouseCertificate.house_global_sos`, `HouseCertificate.house_scalar_maximum_from_sos` y `HouseCertificate.house_scalar_equality_iff`, junto con `HouseScalar.houseV_irrational`. El teorema de igualdad se refiere a los tres parámetros escalares.
-
-El módulo intacto `HouseScalar` también comprueba el testigo explícito de cinco vectores del manuscrito: las cinco normas unitarias, las cuatro ortogonalidades de no aristas y el valor del objetivo para $w_{14}=w_{23}=1$, $w_{34}=0$, $w_{12}=-1$, $w_{15}=w_{25}=2$. Las declaraciones son `house_coordinate_unit_norms`, `house_coordinate_nonedges` y `house_coordinate_objective` en ese módulo.
-
-## 4. Certificados del pentágono y de anchura dos
-
-El nuevo módulo `RetentionCertificates` demuestra las desigualdades polinómicas finitas usadas en los argumentos del pentágono y de $K_{2,m}$. Para cuatro coordenadas consecutivas del pentágono $a,b,c,d\ge0$, pongamos
-
-$$
-\begin{aligned}
-x&=1-b-c,&u&=x-a(1-c),&v&=x-d(1-b),\\
-F_4&=x-a(1-2c)-d(1-2b)+2ad.
-\end{aligned}
-$$
-
-Bajo $x,u,v\ge0$, la fuente demuestra $F_4\ge0$ a partir de
-
-$$
-xF_4=uv+acv+bdu+ad(1-3bc),\qquad
-1-3bc\ge\frac14.
-$$
-
-El caso $x=0$ se demuestra por separado y está incluido en `c5_four_edge_nonneg`; ese teorema no supone un denominador positivo.
-
-Para índices cíclicos módulo cinco y $m=\sum_i z_i$, la holgura de soporte completo satisface la identidad
-
-$$
-\begin{aligned}
-F_5&=1-m+2\sum_i z_i z_{i+2}\\
-&=(m-1)^2+\sum_i z_i^2
-+\sum_i(z_i+z_{i+1})\left(\frac12-z_i-z_{i+1}\right).
-\end{aligned}
-$$
-
-Es no negativa cuando $z_i\ge0$ y cada suma de coordenadas adyacentes es a lo sumo $1/2$. Las declaraciones son `c5_full_support_sos` y `c5_full_support_nonneg`. Una expansión exacta de Bernstein separada demuestra el enunciado más fuerte sobre la caja, $F_5\ge0$ siempre que $0\le z_i\le1/2$, en `c5_half_cube_nonneg`.
-
-Para la esquina de tres columnas del argumento de anchura dos, pongamos $A=a+U$ y $B=b+V$. La identidad
-
-$$
-1-A-B+2AB-2ab
-=(1-A)(1-B)+(U-a)b+AV
-$$
-
-da una expresión no negativa bajo las condiciones de coordenadas no negativas y presupuestos de fila $A,B\le1$ y $U\ge a$. El caso simétrico intercambia las dos filas. Estos enunciados son `k2m_three_column_identity` y `k2m_three_column_nonneg`.
-
-## 5. Conexión con los teoremas sobre grafos
-
-El manuscrito proporciona la descomposición PSD recursiva por bloques y la normalización que producen las matrices y los presupuestos locales. A continuación demuestra la localidad de la racionalidad universal y la localidad exacta de la retención de Poisson. Esos enunciados recursivos sobre grafos quedan fuera del desarrollo Lean completado. El algoritmo de optimización racional, el criterio dual general de capacidades de pares, la curva de potencias del cuadrado, la clasificación de casos del pentágono y la esparsificación continua para $K_{2,m}$ también conservan sus pruebas en el manuscrito. La reducción espectral del gem y el acoplamiento diagonal y la reducción a ramas finitas de la casa identifican los óptimos de los grafos a partir de los certificados escalares anteriores.
-
-Así, el nuevo teorema matricial formaliza la realización de una asignación dada, mientras que los argumentos sobre grafos establecen cuándo esos datos representan el problema original. El resultado de igualdad escalar para la casa no afirma la unicidad de su realización de Gram.
-
-## Apéndice. Fuentes y reproducción
-
-El directorio portable `source/` contiene el proyecto Lean completo, incluidos los once módulos matemáticos intactos del snapshot anterior y los nuevos módulos de asignación y certificados. El snapshot se describe en `source/SOURCE-MANIFEST.json`; las declaraciones inspeccionadas y la evidencia de compilación se registran en `source/declaration-manifest.json` y `source/build-receipt.json`. Estos archivos proporcionan los hashes de las fuentes y el alcance exacto de la auditoría sin requerir acceso al repositorio.
-
-| Capa de fuentes | Declaraciones con nombre | Teoremas |
-|---|---:|---:|
-| Módulos matemáticos anteriores | 220 | 163 |
-| Nuevos módulos de asignación y escalares | 36 | 29 |
-| Identidades generadas por Certo | 3 | 3 |
-| Total | **259** | **195** |
-
-El entorno es Lean **4.35.0-rc3** con la revisión de Mathlib **c55e6e786f49471c72fbddbec5415808896aec1e**. Desde el directorio de este companion, se ejecuta
-
-```sh
-cd source
-python3 rebuild_formal.py --lake /path/to/lake --get-cache
-```
-
-El script recompila todos los módulos del proyecto y repite la inspección de declaraciones y axiomas transitivos. El proyecto también puede inspeccionarse directamente en `source/lean/`. La compilación agregada y la auditoría de declaraciones pasaron. La unión de los cierres transitivos de axiomas contiene exactamente los tres axiomas lógicos estándar `propext`, `Classical.choice` y `Quot.sound`; las fuentes incluidas no contienen pruebas admitidas ni axiomas matemáticos propios.
-
-Los nueve certificados exactos de Certo y sus nueve repeticiones de verificación exitosas están en `../03_reproducibility/certo/`. La ejecución usó **Certo 0.40.0**, commit **df0ec25**, esquema de certificado **5**. `CERTO-RECEIPT.json` registra las especificaciones, los comandos, los hashes y los resultados. Con un ejecutable compatible, se reproducen desde ese directorio mediante
-
-```sh
-python3 run_certo.py --certo /path/to/certo
-```
-
-Las tres identidades de ideales generadas también se incluyen como módulos Lean `HouseWeightedSos`, `C5FourEdge` y `C5FullSupport`. Sus desigualdades legibles y condiciones de dominio se demuestran en `HouseCertificate` y `RetentionCertificates`. Los controles simbólicos complementarios tienen registros separados. Ninguno de estos certificados polinómicos sustituye una reducción sobre grafos.
-
-El snapshot histórico de fuentes del commit `e021d9a07d8877775e5d14f44e0266e578368bad` se conserva como referencia de procedencia. Esta edición proporciona un nuevo snapshot portable y evidencia de compilación nueva. El manuscrito y el companion forman el paquete de Preprint 1.0.

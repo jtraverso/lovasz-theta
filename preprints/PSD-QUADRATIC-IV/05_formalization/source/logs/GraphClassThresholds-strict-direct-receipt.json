@@ -1,0 +1,15 @@
+{
+  "module": "GraphClassThresholds",
+  "status": "PASS",
+  "source_sha256": "cf493af79552073635993668ce2694b2d08b59748ef82f2a05e3f7ef35dac28f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphExactFamilyThresholds": "b9700696ee697df5fba681d472b9ffdf6272ee3b9d3f2d5196ced6ef9c5f31c3",
+    "RankTwoBlockRetention": "23387b16c7182c544d186fe4075ca909964eebfc699ecc0fb1a4acf2dabe1f82"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.062,
+  "log": "logs/GraphClassThresholds-strict-direct.log",
+  "olean_sha256": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.GeneralMassOptimum",
+  "status": "PASS",
+  "source_sha256": "e8090ead1fe7d9cd9078e564678e986d7e22780b989ecac5679403e5a8f227a6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.GeneralMassEquivalence": "b79112c25567094317c97c58f6a45af2cdd79e111a5e26572cd07f1dd3d69359",
+    "Poisson.GeneralMassThreshold": "71fa35293ae601f8b028a021757fd45c141c265b2450afa8c11dd9960a738f3e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 32.403,
+  "log": "logs/Poisson-GeneralMassOptimum-strict-direct.log",
+  "olean_sha256": "a3c18a969a589d5a27772fb17c8cb5a3badebda897fef9102b5a4a40401fa2da"
+}

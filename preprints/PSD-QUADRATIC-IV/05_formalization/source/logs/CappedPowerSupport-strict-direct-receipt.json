@@ -1,0 +1,14 @@
+{
+  "module": "CappedPowerSupport",
+  "status": "PASS",
+  "source_sha256": "c3cc3fa7096a3818aed490baec64c0534ff674e0329ea7b5c86a61bbacea0569",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "CappedTwoSupport": "bb8923dd49db8a73630baf09c9a432e1945855f22ba26d03eea05c552b4f3540"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.844,
+  "log": "logs/CappedPowerSupport-strict-direct.log",
+  "olean_sha256": "f91aa400c56c98d66e26f7a4327a58b285a5bce9997701f4cce17243eb0d4545"
+}

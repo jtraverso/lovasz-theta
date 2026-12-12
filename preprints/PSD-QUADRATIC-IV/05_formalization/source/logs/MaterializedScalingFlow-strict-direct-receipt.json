@@ -1,0 +1,16 @@
+{
+  "module": "MaterializedScalingFlow",
+  "status": "PASS",
+  "source_sha256": "36fae2a018788c41925986abfa70e3d6960cfad86f801bb5a7512284cce46a07",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedResidualSearch": "9a2f496b94f60dcc88771dc63e791ba64a4c70bf438f1a22b184b4300534c484",
+    "LeanPool.BeyondBethe.BeyondBethe.MachineRationalCompare": "baae967deed66f1517f10cea21808b7b4402c9aad38ae47071222362d19e569b",
+    "LeanPool.BeyondBethe.BeyondBethe.RawRationalBitBounds": "c50dc03602c24d76cfecc1c66ceab85e53530c25d9ab4d2566c9e1786ee713d1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 11.46,
+  "log": "logs/MaterializedScalingFlow-strict-direct.log",
+  "olean_sha256": "573c7c8c813af6662014929c673925b45996ec9da0d05c7fad64724b39e5894b"
+}

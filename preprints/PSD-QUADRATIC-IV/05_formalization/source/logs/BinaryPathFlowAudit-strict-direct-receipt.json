@@ -1,0 +1,15 @@
+{
+  "module": "BinaryPathFlowAudit",
+  "status": "PASS",
+  "source_sha256": "87df376e402d1ae728ed783116e83b2b8c907b80be8b173fd9787b0f164d2ba0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryPathFlow": "f28b305bb0557966af8aad8da04494eb2ae0b9907204a4e6a8b39f26be3d30bd",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 30.483,
+  "log": "logs/BinaryPathFlowAudit-strict-direct.log",
+  "olean_sha256": "766adc33f9d564e41d667ee847ce77d831696cb1e46e7f0ec86c3cece82c291f"
+}

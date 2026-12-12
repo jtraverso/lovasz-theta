@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Defs",
+  "status": "PASS",
+  "source_sha256": "d3207e74ea84e263a011c0cded8690183ca8a09d03fdfa8bfefc060e93abd645",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine": "beda1cabfcf9a5dc05f73240cd69b9de8dc7cee6fa3277b6fc670805e42c749b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.83,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Defs-strict-direct.log",
+  "olean_sha256": "bc0de235fd3ed43b1bca88e2a3db7bcdbfb8c6446d9b93146603db6940380f0f"
+}

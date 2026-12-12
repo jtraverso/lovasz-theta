@@ -1,0 +1,15 @@
+{
+  "module": "GraphSelectedValue",
+  "status": "PASS",
+  "source_sha256": "2521f3d5cf039b6a97fd90f5ec8307eec04ebbfac3fa754127d083df27cf313d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphRationalityAllocation": "c61c613ba9d77e9d28b8221d03f8aa250cc4ea7ab1a4447b57a1f7a7f114b370",
+    "GraphRationalityInduced": "49c9028e885ca39afa2b5a2ba7908e4ca475ee2dd7aad7ee1772f8d16c59386d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.549,
+  "log": "logs/GraphSelectedValue-strict-direct.log",
+  "olean_sha256": "78183055eb3c01ef0e02739b5576e69efd191beda7d1628bfcfcb3e99f943f4c"
+}

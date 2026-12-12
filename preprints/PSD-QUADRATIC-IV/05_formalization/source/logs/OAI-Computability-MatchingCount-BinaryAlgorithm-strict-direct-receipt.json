@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Computability.MatchingCount.BinaryAlgorithm",
+  "status": "PASS",
+  "source_sha256": "691f06cc0f726cf59a535055766ac345407ecd6fcf619a07386a71ccdaafd901",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.OddMincut": "540e8f8bf4e981796d95b58b7e5930e1cb6f3b25fb711ede22a7e5d4e52235a1",
+    "OAI.Combinatorics.PerfectMatching.Model": "436848b5c33d1366be4e5c3f5fada1312997d63287e171247d895e7869725bd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.277,
+  "log": "logs/OAI-Computability-MatchingCount-BinaryAlgorithm-strict-direct.log",
+  "olean_sha256": "aaf616e41c69865303f5a57e60d24e75c8e45271a1997f4d9e87dba2f32ae113"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "C4PositiveCorrelation",
+  "status": "PASS",
+  "source_sha256": "13db4297ee24cbd626adaaea87cf846832d0bc430844c21f21e12ed534ec878b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphC4": "5820f5db41002ca270746227b4d2ad4044ab848c22f8aa4f81d731a67baa7b87"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 12.061,
+  "log": "logs/C4PositiveCorrelation-strict-direct.log",
+  "olean_sha256": "12120e7653cc350b948f5bb00ec002e9ed24eaa5b8a45af56ab52814ec6bfda1"
+}

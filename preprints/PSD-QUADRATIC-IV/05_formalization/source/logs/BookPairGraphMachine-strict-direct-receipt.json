@@ -1,0 +1,15 @@
+{
+  "module": "BookPairGraphMachine",
+  "status": "PASS",
+  "source_sha256": "65add9b73f879d5e1c7c95dcac377a90edf1bb8174fd555891c654c3022eb734",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairGlobalMachine": "1e3d7dcaf4707e5e189376ac7ef5a7613ad687fdb574e2bdbe51c10bbdf9c13d",
+    "BookRationalOracle": "b54f7fc7ca8d99bcf890d658083755936fdaa6a9415050368560efc3ca2c6856"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.853,
+  "log": "logs/BookPairGraphMachine-strict-direct.log",
+  "olean_sha256": "6532130f26550b2b583901278cacf0b7953aeaf94499b0b0ace8bf9f3a42c7fc"
+}

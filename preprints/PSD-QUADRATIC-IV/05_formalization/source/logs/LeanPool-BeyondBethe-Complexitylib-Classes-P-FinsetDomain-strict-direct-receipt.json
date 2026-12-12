@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.FinsetDomain",
+  "status": "PASS",
+  "source_sha256": "2e97ff40f60760445f1b41f75dcbf3e342975d5508e0904f43f13d36ea4d8de7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.FinsetDomain.Internal": "1727c8d95340c86380ef05a867ba5abc1e7ecb960f5f63cb8d53befa3a53c8b4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.718,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-FinsetDomain-strict-direct.log",
+  "olean_sha256": "985f7e17f7ff8884e63f2edfae79e354b2dee010e147936a8cb3c48c8ba1356d"
+}

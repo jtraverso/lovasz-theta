@@ -1,0 +1,17 @@
+{
+  "module": "BinaryGraphMaskOps",
+  "status": "PASS",
+  "source_sha256": "f437c4ea5cd22cb80b74b4c2e1931bc6f0b9e062738812c6994031a6ff1c5e78",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68",
+    "BinaryWordLists": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91",
+    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+    "OAI.Combinatorics.KMedianRecovery.Branching.CopyComputes": "f023fb0e5717a7726fe340d14bd6f497b867bf5d2b0502ef03ed40d2f8ee4e49"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.526,
+  "log": "logs/BinaryGraphMaskOps-strict-direct.log",
+  "olean_sha256": "40b63cb8905e5dfdb658ede0e29b4431f50f0abf87705d5f26619e28de302111"
+}

@@ -1,0 +1,16 @@
+{
+  "module": "ComputableBlockEnumeration",
+  "status": "PASS",
+  "source_sha256": "93d9acae5692ce106eead462dbf8df4f06bae4f8f166e01e84b42cf5a2a68499",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteBoolTests": "680b0c16b0db73271deecb7487444ba139eca1bc92f45bf8c1b193db42087c5e",
+    "BlockConnectivityFormula": "2ac3de4ea0f157c51ad8749180bed6bea7316952be8ba17e841dd81ffcd0bf94",
+    "FiniteConnectivityAlgorithm": "af595cac36338b990a71a63757de40db4124b8fd197752d6a459c78469534bc9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.878,
+  "log": "logs/ComputableBlockEnumeration-strict-direct.log",
+  "olean_sha256": "10109014f09651f070308a14c62ad97c5f475daf4165d1782c700f72dd8ec19c"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "ComputableBlockSchedule",
+  "status": "PASS",
+  "source_sha256": "4ed12805230ac606ff300993dfea5726dc83416b612220c22581526182cc8291",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ComputableBlockEnumeration": "10109014f09651f070308a14c62ad97c5f475daf4165d1782c700f72dd8ec19c",
+    "BlockAllocationDP": "c79201cea532be289fae1766903a3cb0dade3705ddf33abc55315802dbdd4129"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.031,
+  "log": "logs/ComputableBlockSchedule-strict-direct.log",
+  "olean_sha256": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1"
+}

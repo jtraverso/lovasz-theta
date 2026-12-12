@@ -1,0 +1,17 @@
+{
+  "module": "BinaryOddCallbacks",
+  "status": "PASS",
+  "source_sha256": "24c4110dba07e274fedf8c0129c911bac6942fab60170493912e127b07ba219c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryTerminalCutMachine": "f3869e9e09724a60f1d9058cf5bc9979a86a3101ed325bcac4195a9d571b17d9",
+    "BinaryCutContraction": "d08834d0510331f7887f02cd76ca17ad43d710a8290a879a2280a7966610490d",
+    "BinaryOddRecursion": "a0dfc013b239b46b066c120a5615271b432e0a5aea7733d338fbc48377cc4f1b",
+    "BinaryRecursiveMachine": "4a7a5ad3d099b6d1399467075f9274f4004bd53a83526e26abd96dea33ba1649"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.501,
+  "log": "logs/BinaryOddCallbacks-strict-direct.log",
+  "olean_sha256": "5c6d6115eb4f749c0aa9047460e87389ecd856400cc785492edd618a7e44c8ca"
+}

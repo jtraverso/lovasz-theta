@@ -1,0 +1,16 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.RealVector",
+  "status": "PASS",
+  "source_sha256": "4c0ff2de2e7b44d038414c691512137eaad17d23de985d6c5f1f44ee7dd5c82f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Strictness.NormalizedDual": "314c7411739c1ff7dcb976af30250c985ecd74cae01cab1984e21dbf3671cc91",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.GridFloor": "8badaa722f17d0c6c9f9dee39a44f864ae1ded28c9f5d98ef9da59a12514b7b8"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.164,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-RealVector-strict-direct.log",
+  "olean_sha256": "980e1bdf05806e57a26296a4ef0be130405ea9db9c884e52ee921b5e5f9af932"
+}

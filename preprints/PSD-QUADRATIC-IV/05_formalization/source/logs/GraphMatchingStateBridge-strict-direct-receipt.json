@@ -1,0 +1,14 @@
+{
+  "module": "GraphMatchingStateBridge",
+  "status": "PASS",
+  "source_sha256": "df681edef81d2ba1c291004cbf5e5a28b2acaf3c6f7ab2f2af4e362d327e70a8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphTriangleFreeOracle": "4f506f1e4c3e379738f4a596f342dd691a81bd2517b010eb17e7978140712e0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.894,
+  "log": "logs/GraphMatchingStateBridge-strict-direct.log",
+  "olean_sha256": "9b92dac79eadbc6804853e6bec274c232689a20cf0bb7457920620e440e79dac"
+}

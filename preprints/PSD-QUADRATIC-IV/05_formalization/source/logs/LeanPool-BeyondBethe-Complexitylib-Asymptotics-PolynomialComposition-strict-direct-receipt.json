@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Asymptotics.PolynomialComposition",
+  "status": "PASS",
+  "source_sha256": "337ec8cca2050bd1955eca57fb8a5399e3bd6816bea602f040e5d81e0c92fe23",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Asymptotics": "3c542342fa92a12105899cdff04405b9cefe86704de0ac98eedda8fefe4dca43"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.723,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Asymptotics-PolynomialComposition-strict-direct.log",
+  "olean_sha256": "0e1fa19ca5903b5dd41dbae981fb47d1d4d7e351aa6045d86d4f839bd7e7e010"
+}

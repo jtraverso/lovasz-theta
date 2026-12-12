@@ -1,0 +1,16 @@
+{
+  "module": "GraphSelectedPayload",
+  "status": "PASS",
+  "source_sha256": "e0ee8cf563cf7ec13de4fea740f1307c09b1daa1fefa4dc92c9569a27c7c37c3",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphRationalPayload": "0a23abb6985a2eb297697ef70dd621ada993b3fd6a65aaef5f1b89899659bee8",
+    "ComputableBlockSchedule": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1",
+    "GraphRationalityAllocation": "c61c613ba9d77e9d28b8221d03f8aa250cc4ea7ab1a4447b57a1f7a7f114b370"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.876,
+  "log": "logs/GraphSelectedPayload-strict-direct.log",
+  "olean_sha256": "dbf60b6ae03a2ee0ec4031f807b487ce8c9af7cdc0fcd48f4b9c0f98ef7763c2"
+}

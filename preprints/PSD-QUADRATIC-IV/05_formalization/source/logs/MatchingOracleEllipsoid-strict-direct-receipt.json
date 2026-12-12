@@ -1,0 +1,15 @@
+{
+  "module": "MatchingOracleEllipsoid",
+  "status": "PASS",
+  "source_sha256": "4fc7057eda65c3fda93ce0d3254bb01bd82a13d59880f09cc7435fa2e2e9fd7f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingSeparationRows": "0ab28da5919224185d9986d67380742f92e1902132f7fbed85f32da668b8415d",
+    "OracleEllipsoid": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.597,
+  "log": "logs/MatchingOracleEllipsoid-strict-direct.log",
+  "olean_sha256": "55a8ce8e31560a7cef208452296c5154d2207c362189b418b547f51a967988c9"
+}

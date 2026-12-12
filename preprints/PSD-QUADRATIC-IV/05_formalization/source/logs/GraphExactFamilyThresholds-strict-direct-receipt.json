@@ -1,0 +1,16 @@
+{
+  "module": "GraphExactFamilyThresholds",
+  "status": "PASS",
+  "source_sha256": "91b40b6023e64e992c7bc1691a3913cbefcef53b313699e4f08799aaf430bd3b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPentagon": "b35903b9e6fe444b0fb806ac033bbf8f762129371ac19dede84afd41fcf0398d",
+    "GraphK2m": "e8116ff245dd46458eb8c0b7248f1dbd0c562c1d254c1d9c11c3063787a89411",
+    "GraphFullThreshold": "786cabc6ab50189b0d5ef363020f879bad903a10903514ea5ad49fdef9c1a6bf"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.586,
+  "log": "logs/GraphExactFamilyThresholds-strict-direct.log",
+  "olean_sha256": "b9700696ee697df5fba681d472b9ffdf6272ee3b9d3f2d5196ced6ef9c5f31c3"
+}

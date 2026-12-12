@@ -1,0 +1,15 @@
+{
+  "module": "HouseTriangleBranch",
+  "status": "PASS",
+  "source_sha256": "cd649d7335ad2d35b62b056c6d76b6d0b4396214ed78f20b462c4bcafe3c7651",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseWeightedObjectives": "61ed18806c33b7184cec465421bcea0cce21f1f7543bdbf28c80428b8f0b1070",
+    "BookEdges": "7c6ad986e6830def53c4ac5294be3346c380fab727580f00a4d0a14030dfce53"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.828,
+  "log": "logs/HouseTriangleBranch-strict-direct.log",
+  "olean_sha256": "76fba9cbf93f3c10e677545fc6b1dbd5c4fb0b34f7441dd9631791fd0b85acf1"
+}

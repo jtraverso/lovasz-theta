@@ -1,0 +1,14 @@
+{
+  "module": "TwoCoordinateRational",
+  "status": "PASS",
+  "source_sha256": "21dc8e36120ab544b45f83bf853b23cad5f0adebd15b5f1900ee444e51b0b1a4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleRationalOracle": "8b6b65b1071b2d796b229a52fd35fba403b37122634910bd0a5710b3613d348a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.993,
+  "log": "logs/TwoCoordinateRational-strict-direct.log",
+  "olean_sha256": "02fa6fcf335db45e5b191cea82be248ae509273a70f765436ec5d32ff147177e"
+}

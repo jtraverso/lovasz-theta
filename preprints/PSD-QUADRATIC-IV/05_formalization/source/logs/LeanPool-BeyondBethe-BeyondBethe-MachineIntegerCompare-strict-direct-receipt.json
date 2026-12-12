@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerCompare",
+  "status": "PASS",
+  "source_sha256": "3f13d9db95ffb85fcdaf5a0a577195159f214a0c9ad1f16a593df2552477b33b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineIntegerArithmetic": "2694b3f7079c0dd76ef84c64ac458f83180f37f0edbda5e5c408127fa799b5ab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.216,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineIntegerCompare-strict-direct.log",
+  "olean_sha256": "70e1b2fd635ba12f839f227dbb0df1e5f7000656585d79f6a633d8c4311f1e46"
+}

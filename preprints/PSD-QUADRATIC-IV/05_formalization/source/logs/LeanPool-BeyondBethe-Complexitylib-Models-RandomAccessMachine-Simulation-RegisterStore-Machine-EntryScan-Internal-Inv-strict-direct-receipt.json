@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Internal.Inv",
+  "status": "PASS",
+  "source_sha256": "ee4c3c977740d5ea58f44604d83b4205182d1c808544b282fbb6d4e17821c23f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryScan.Defs": "ed8320bdf2a48569868cbf66d40543f895e9896cf6a43a4f45f1b976bcd0bb13",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ResetBinaryMany": "8835faa28950ee84ed54777b1ee02dde8692305b1d57f0f0fa9d73477efbbc7a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.727,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryScan-Internal-Inv-strict-direct.log",
+  "olean_sha256": "4a458dda0dd85fd061718f59bc818e842505ff1f17149aecab45495e85191b9f"
+}

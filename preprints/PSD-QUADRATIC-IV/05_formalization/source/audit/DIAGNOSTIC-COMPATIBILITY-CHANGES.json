@@ -1,0 +1,41 @@
+{
+  "reason": "Retain successful exploratory API checks under the pinned Mathlib revision; remove obsolete identifiers from diagnostics. No mathematical definition, theorem, or proof changed.",
+  "files": [
+    {
+      "module": "ApiProbe",
+      "kind": "diagnostic #check-only module",
+      "removed_unavailable_queries": [
+        "Fintype.sum_subtype",
+        "Fintype.sum_subtype_eq_sum_filter"
+      ],
+      "original_sha256": "159d632fb56cc22209cbf8efa0824ba9997801adc89718222edc24d168419e09",
+      "current_sha256": "b63d6df542cf60c4f3fb7ef3329ab0fd6ae1e946aed4f0db5b52859d83ca60ae",
+      "mathematical_declarations_changed": false
+    },
+    {
+      "module": "CheckLocalClock",
+      "kind": "diagnostic #check-only module",
+      "removed_unavailable_queries": [
+        "Finset.sup'_eq_max'"
+      ],
+      "original_sha256": "420780feec331bf27d44384391fdbfb9a8d11f02990dcbc937cc789624d98294",
+      "current_sha256": "266f8bc9c25ffb111348039e5f997447f4c97d206b89762e1873fb11978e6fd2",
+      "mathematical_declarations_changed": false
+    },
+    {
+      "module": "CheckRationalComplexity",
+      "kind": "diagnostic #check-only module",
+      "removed_unavailable_queries": [
+        "Int.cast_natAbs",
+        "Int.natAbs_ofNat",
+        "Int.natAbs_le",
+        "Int.natAbs_le_iff_sq_le",
+        "abs_add_le_abs_add_abs",
+        "abs_add"
+      ],
+      "original_sha256": "6b68bef8c5cc1eb54eca3799145307d7ece8c9fb670267b867f1f1296954e241",
+      "current_sha256": "5b76ca9c71eaee66aa568a2a6c087774a152ea31d6f9682bb23196e2b13e9220",
+      "mathematical_declarations_changed": false
+    }
+  ]
+}

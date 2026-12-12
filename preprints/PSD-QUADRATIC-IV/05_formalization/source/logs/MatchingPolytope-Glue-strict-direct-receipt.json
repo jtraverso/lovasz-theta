@@ -1,0 +1,14 @@
+{
+  "module": "MatchingPolytope.Glue",
+  "status": "PASS",
+  "source_sha256": "2a705f03a8da10e0359a237b0aa496bb29ee6e24407bc63137971cf3e9d7f2be",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.Shrink": "7bdb6d6c92b96f29124342be0480992528719098609d460276e4c3947482f306"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.18,
+  "log": "logs/MatchingPolytope-Glue-strict-direct.log",
+  "olean_sha256": "9557791b9c770d53fe9edc6b52f198b6975c3a675f811ef2164f8e222c06e594"
+}

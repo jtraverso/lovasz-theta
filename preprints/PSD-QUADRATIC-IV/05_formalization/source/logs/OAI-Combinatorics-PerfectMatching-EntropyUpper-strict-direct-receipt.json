@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.EntropyUpper",
+  "status": "PASS",
+  "source_sha256": "016d95bd1848d3fb3f323450ba1e4a9ab929b93513e4acee9a941b9262d64182",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.SeparableLower": "0fd9f8ff5e3c283095e9a17bbdabae3427c672c97e336df311eac5fb8eda3d4a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.945,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-EntropyUpper-strict-direct.log",
+  "olean_sha256": "59305fc043b91c85f4f5e1542910254c078b9a5f7442ff38f1f57b59c69bb590"
+}

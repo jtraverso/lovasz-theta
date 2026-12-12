@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.QuadSmulVec",
+  "status": "PASS",
+  "source_sha256": "924ca5879a5fadaf33392e6799af5527157b0df03f87572f2a19ab48afb6cb9b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.CutMatrix": "d0de910735408c16a158f048ef885ea13dc6cebd8ba38db712d983e3ec70ea11"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.746,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-QuadSmulVec-strict-direct.log",
+  "olean_sha256": "695a8fc9236d72e56b59fecbb054898590d019c4d7512e8534f3c09eacd10e41"
+}

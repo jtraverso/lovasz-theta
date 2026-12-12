@@ -1,0 +1,15 @@
+{
+  "module": "BinaryAllocationStep",
+  "status": "PASS",
+  "source_sha256": "eecb027ff1a41730fcda78e1d4fd06b3286063e05eb65d78f9a1e5391f3a02b1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryAllocationReplay": "5dc597789fe08f7ce965320e6102c3ccdf0822a5d52e9f1a9b1b62379871fce1",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.284,
+  "log": "logs/BinaryAllocationStep-strict-direct.log",
+  "olean_sha256": "6a72eecedc4ef27f730f8368b4b7d472dd37b0561d334f76eb0eeb796e6f2094"
+}

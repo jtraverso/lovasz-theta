@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.Region",
+  "status": "PASS",
+  "source_sha256": "714f59caf5709c398ed8e989963c254dfc372124881a001104531210002c3063",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.373,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-Region-strict-direct.log",
+  "olean_sha256": "4faa7b54ec506952a55ab6842f5b2411516caaeba9d0bf6832506811e295c9ad"
+}

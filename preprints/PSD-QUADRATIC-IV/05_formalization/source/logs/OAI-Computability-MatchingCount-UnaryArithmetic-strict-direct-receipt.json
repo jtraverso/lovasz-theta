@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.UnaryArithmetic",
+  "status": "PASS",
+  "source_sha256": "2acce603a1b830832e67bf69b299fdf9315f63c802e84c4552dcdbb60a10204d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.ListRoutine": "ca65c3a412fb5a8c427134fe107048a99c8c5fecde882245d87a05ef9254a058"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.116,
+  "log": "logs/OAI-Computability-MatchingCount-UnaryArithmetic-strict-direct.log",
+  "olean_sha256": "52330508f599973db9bbde0512dedc9b4df65012aff2237ecdefbdf83f54d3a7"
+}

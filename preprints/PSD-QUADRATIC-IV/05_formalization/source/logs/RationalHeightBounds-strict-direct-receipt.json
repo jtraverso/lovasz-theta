@@ -1,0 +1,12 @@
+{
+  "module": "RationalHeightBounds",
+  "status": "PASS",
+  "source_sha256": "31b42aabd3c7309aba421c37405eac60a74e18c7c82d616c85382a1b510ca9e1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.202,
+  "log": "logs/RationalHeightBounds-strict-direct.log",
+  "olean_sha256": "4e53b747cc0e61e72056965430aa66f0d5fcbbfd0e8b6d644c285e544ca491cc"
+}

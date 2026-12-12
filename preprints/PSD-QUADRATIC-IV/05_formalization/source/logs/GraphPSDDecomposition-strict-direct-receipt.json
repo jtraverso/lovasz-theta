@@ -1,0 +1,15 @@
+{
+  "module": "GraphPSDDecomposition",
+  "status": "PASS",
+  "source_sha256": "6cd1fe86464887ea241d041db7d30a899017b3a5063beba6350da1b7c1a0247b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphMatrixCut": "c292cb889441eac8aea219cd1a656ff1c267d2fd3d1a5049049896d0bac25133",
+    "FiniteBlockDecomposition": "fb3a7d044bff0d1928947834d996a9ab9c427a547fd55b6474ada64ccd38591e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.482,
+  "log": "logs/GraphPSDDecomposition-strict-direct.log",
+  "olean_sha256": "d9a01499f289319c3b260c46a29c673e026f7ba1842ae7506c3ccd779397af23"
+}

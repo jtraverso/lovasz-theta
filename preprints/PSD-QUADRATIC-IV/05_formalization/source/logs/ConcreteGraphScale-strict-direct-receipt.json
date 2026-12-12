@@ -1,0 +1,16 @@
+{
+  "module": "ConcreteGraphScale",
+  "status": "PASS",
+  "source_sha256": "910fe8d4e9e30e8c55d09df885b83c35f6d9fa9d35992e88568bf4148c2c8eae",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphOptimizer": "17e59c27286c49c8e06ec9a4b3c08cfbcc9e5ed6d604389ffdd2e39617783bfa",
+    "BookValueScale": "0a5d267d867b8ff953d6d1ff0500f43251f22764089ebc00039fdb69306aa875",
+    "GraphBlockEdgeBudget": "4e92c37390a8411eab152e732efec441ef4d3447feda45e93229f61cd982d33f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.092,
+  "log": "logs/ConcreteGraphScale-strict-direct.log",
+  "olean_sha256": "ea0d0f3150d1a3c3ae7cf244507dd578571d8b6a61420872294c35123a0cc78b"
+}

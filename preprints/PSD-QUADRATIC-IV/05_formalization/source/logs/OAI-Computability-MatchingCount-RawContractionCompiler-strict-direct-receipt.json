@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.RawContractionCompiler",
+  "status": "PASS",
+  "source_sha256": "cf38d24537adfed38a9ca79223a244f5f617122f3ccfe4dbcdfbb23ef009d2b2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RawContraction": "d82720ac651c9dd7d84896d02935a805b6772612dfc13f3a2c32d1bb39e870d6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.932,
+  "log": "logs/OAI-Computability-MatchingCount-RawContractionCompiler-strict-direct.log",
+  "olean_sha256": "bf67860e184c65db429833a564a50d631e316684b91d5d57853294d018eea143"
+}

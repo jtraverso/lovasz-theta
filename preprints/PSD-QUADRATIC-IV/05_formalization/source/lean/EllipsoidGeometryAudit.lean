@@ -1,0 +1,24 @@
+import PaperIVEndpointAuditTools
+import OracleEllipsoid
+import WeightedPerfectGeometry
+
+/-! The geometric and correctness endpoints of the implicit-constraint
+ellipsoid route. No machine-time or binary-complexity assertion is made
+by this audit. The actual rational matching separator is instantiated by
+the separate downstream adapter. -/
+
+set_option pp.fullNames true
+set_option pp.universes true
+
+audit_endpoint UnifiedPSD.OracleEllipsoid.badRow_none
+audit_endpoint UnifiedPSD.OracleEllipsoid.badRow_some
+audit_endpoint UnifiedPSD.OracleEllipsoid.iterate_contains
+audit_endpoint UnifiedPSD.OracleEllipsoid.iterate_block_growth
+audit_endpoint UnifiedPSD.OracleEllipsoid.determinant_budget
+audit_endpoint UnifiedPSD.OracleEllipsoid.weakSolve_sound
+audit_endpoint UnifiedPSD.OracleEllipsoid.weakSolve_complete_diameters
+audit_endpoint UnifiedPSD.WeightedPerfectGeometry.weightBound_pos
+audit_endpoint UnifiedPSD.WeightedPerfectGeometry.score_distance
+audit_endpoint UnifiedPSD.WeightedPerfectGeometry.integer_gap
+audit_endpoint UnifiedPSD.WeightedPerfectGeometry.center_mem
+audit_endpoint UnifiedPSD.WeightedPerfectGeometry.neighborhood_feasible

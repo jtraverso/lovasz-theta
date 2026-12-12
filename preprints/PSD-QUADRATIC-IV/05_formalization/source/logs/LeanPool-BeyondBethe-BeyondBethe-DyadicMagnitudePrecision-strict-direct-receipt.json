@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.DyadicMagnitudePrecision",
+  "status": "PASS",
+  "source_sha256": "7532c741b16e8d1ebc9b36d662f5ddddf277e004f1dc5d7bc624237c6543eb4c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.DyadicRounding": "f147c4a1088bbdff779dc62fbb21a82fd6511b229ba29f774439ac6efd3d99f9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.201,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-DyadicMagnitudePrecision-strict-direct.log",
+  "olean_sha256": "2363f7dc7e3180370023e9b15e292765b26eb5b92b4f1715406df006754341aa"
+}

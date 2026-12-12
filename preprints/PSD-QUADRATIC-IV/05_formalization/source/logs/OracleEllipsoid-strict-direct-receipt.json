@@ -1,0 +1,14 @@
+{
+  "module": "OracleEllipsoid",
+  "status": "PASS",
+  "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.KMedianRecovery.Recovery.InitialState": "3c9ba2bbc63b55bb9f323cd5407eddbbdb7c788a057bf44897c2b173f3102099"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.195,
+  "log": "logs/OracleEllipsoid-strict-direct.log",
+  "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+}

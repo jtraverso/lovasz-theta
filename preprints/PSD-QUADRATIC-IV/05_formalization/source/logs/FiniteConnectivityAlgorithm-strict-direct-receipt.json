@@ -1,0 +1,12 @@
+{
+  "module": "FiniteConnectivityAlgorithm",
+  "status": "PASS",
+  "source_sha256": "7a551fbd1b26262536e022ee3134e055ace06c6e4c6d14010a7922b340d559b8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.038,
+  "log": "logs/FiniteConnectivityAlgorithm-strict-direct.log",
+  "olean_sha256": "af595cac36338b990a71a63757de40db4124b8fd197752d6a459c78469534bc9"
+}

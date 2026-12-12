@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Composition",
+  "status": "PASS",
+  "source_sha256": "baff839fdd97505fd12a0520d9583ef9f800b83f0cd2cb04ada0e34cc7eddf4a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.Composition": "3500868ce22f6c5795286440130e8c0967ef615a4a3a3dbef400e8f013fa055d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.713,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Composition-strict-direct.log",
+  "olean_sha256": "83f3e47fa1b3588ff65dbc6b4a1703ee8c46334ce57f9e225be5476b6c3dacec"
+}

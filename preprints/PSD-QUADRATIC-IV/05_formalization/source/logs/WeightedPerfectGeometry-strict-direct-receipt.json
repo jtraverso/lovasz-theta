@@ -1,0 +1,14 @@
+{
+  "module": "WeightedPerfectGeometry",
+  "status": "PASS",
+  "source_sha256": "f6da894f8dc92ab689a7940b26d9f3c0e409a3a9d9df67d3a4bf4b3090ae0756",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.FeasibilityRepair": "514546e72b521226107f852b90b7ea8d3116f0bf641f1b1ddf23a569b961c587"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.947,
+  "log": "logs/WeightedPerfectGeometry-strict-direct.log",
+  "olean_sha256": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+}

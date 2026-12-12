@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine",
+  "status": "PASS",
+  "source_sha256": "6f3e1b05a48b4561963e481752d8a1bb7421e847e0504622d41fe3e74a1a54d0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.047,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-strict-direct.log",
+  "olean_sha256": "beda1cabfcf9a5dc05f73240cd69b9de8dc7cee6fa3277b6fc670805e42c749b"
+}

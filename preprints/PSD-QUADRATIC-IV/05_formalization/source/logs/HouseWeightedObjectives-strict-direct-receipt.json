@@ -1,0 +1,14 @@
+{
+  "module": "HouseWeightedObjectives",
+  "status": "PASS",
+  "source_sha256": "ef8ee3b84fab608a750598d3febffefbf782a453d6f5173dfe5d26c599bfbf22",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseWeightedCoordinates": "76ea6c8a1c9fce54494c1673867216168d1fc517a957ec747eadb575d0a61af3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.699,
+  "log": "logs/HouseWeightedObjectives-strict-direct.log",
+  "olean_sha256": "61ed18806c33b7184cec465421bcea0cce21f1f7543bdbf28c80428b8f0b1070"
+}

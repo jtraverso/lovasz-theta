@@ -1,0 +1,16 @@
+{
+  "module": "BinaryGlobalAllocationAudit",
+  "status": "PASS",
+  "source_sha256": "cd386c68cb9729639ac6846114373117fa17e616d29f599ed7dc05ff71949e6e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "BinaryGlobalAllocation": "9f09b80e72d6076392664da1c552cc25c845e061c790fb4cfd8b4d014ffd83f0",
+    "BinaryGraphClassRecognition": "a86f326fb7969b2705cf2e84a3b6ca161ded27afa60ee4785d8a3416c0740e9a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 87.093,
+  "log": "logs/BinaryGlobalAllocationAudit-strict-direct.log",
+  "olean_sha256": "44f280ad906ec0a05fdc6d4942eb7bb8fc1b87bff83c07df00fca703495cfaa0"
+}

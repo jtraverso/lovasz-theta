@@ -1,0 +1,15 @@
+{
+  "module": "ScaleOptimizationAudit",
+  "status": "PASS",
+  "source_sha256": "5e9f89760205b63915a94b6355ff5ce0a3de60825bb8bd3eff30273e7be8977c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ConcreteGraphExecutionScale": "6d14a13cf78aa0ddb988cb94da47c2de2bd5aebc1d1fd1792c6a36082cc8a9c1",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.955,
+  "log": "logs/ScaleOptimizationAudit-strict-direct.log",
+  "olean_sha256": "8f92b0c48c9578639c21e78c1536a314f5aa8d9d87b62004d4c88cf86184232e"
+}

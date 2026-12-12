@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.DenseOracle",
+  "status": "PASS",
+  "source_sha256": "e269b3d84dd93d4e1f3f1b7655fd7f276aad97df0f82de25a98d8136657046cb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.BinaryAlgorithm": "aaf616e41c69865303f5a57e60d24e75c8e45271a1997f4d9e87dba2f32ae113"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.979,
+  "log": "logs/OAI-Computability-MatchingCount-DenseOracle-strict-direct.log",
+  "olean_sha256": "96fde2cd90537a082027399a3a7cb1da3a577ef974ad0878bd54251402a0e7aa"
+}

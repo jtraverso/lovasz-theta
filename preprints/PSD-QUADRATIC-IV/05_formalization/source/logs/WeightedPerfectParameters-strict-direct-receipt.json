@@ -1,0 +1,15 @@
+{
+  "module": "WeightedPerfectParameters",
+  "status": "PASS",
+  "source_sha256": "2ae3b5733172c3b6373b6d591392be1fea4dde750b3f2214926355c673f0467c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "WeightedPerfectGeometry": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776",
+    "WeightedPerfectNumerics": "9132aea22c1eea401fdc516f721539c54397c0fe37bf4337bc37c3b68c080576"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.72,
+  "log": "logs/WeightedPerfectParameters-strict-direct.log",
+  "olean_sha256": "aa5c19790cc8b0ea9da85ba246e65588f6fe6c70226d60c8ce7f5930f5b0d698"
+}

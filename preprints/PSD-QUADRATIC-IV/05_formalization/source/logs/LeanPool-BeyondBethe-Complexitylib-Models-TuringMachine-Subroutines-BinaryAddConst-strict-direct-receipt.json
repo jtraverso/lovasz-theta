@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryAddConst",
+  "status": "PASS",
+  "source_sha256": "cd9e731d073581afee28e489bdedd4cfdfc79f06610d8919235def93729078b0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryAddConst.Defs": "93db19012712f7503bd75d31e92057b86e6457b9fca194ae4018e7553e7be62e",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryAddConst.Internal": "8f9da72afd7e78f09056794aa4714360bd7408c74c72f53236bc27ef4a111d09"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.714,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-BinaryAddConst-strict-direct.log",
+  "olean_sha256": "bf86fa9b52ce0ff64289abd21ea0d41b3f110a4909a00c3b1082dfe785d5aca4"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "RationalCompactDescription",
+  "status": "PASS",
+  "source_sha256": "cdf203d4945e7fbc88c817baca1d5c62d41394d9a5c2f141b1f22b1499330678",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalCompactAssembly": "c4f1e3bffedbb2a557d28e1d1a7f3d4dfffa42fa4d737499e0aa1686a94e8d04"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 70.405,
+  "log": "logs/RationalCompactDescription-strict-direct.log",
+  "olean_sha256": "f2b2d5c3fd5ea73c142b83e3085fbc26e7bc19a5c4947060cba1a4c018dd70be"
+}

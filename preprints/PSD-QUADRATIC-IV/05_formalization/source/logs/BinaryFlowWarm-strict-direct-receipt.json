@@ -1,0 +1,15 @@
+{
+  "module": "BinaryFlowWarm",
+  "status": "PASS",
+  "source_sha256": "0afbba4ff1be068873b96473c5aaaa190a65a14739ca9595dd84f6c28b898e6b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryFlowAugment": "1e3a8cbe4dfc0f9d22d755c7cddf34212c7bbe53d61a76e092533e95f26124f1",
+    "MaterializedFlowStorage": "dd1ff72972ac06beafd62f02bc7933e8808ec953e0dbfed8cac97877b7e473ea"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 10.178,
+  "log": "logs/BinaryFlowWarm-strict-direct.log",
+  "olean_sha256": "3930bb938f29800a2d7577f180c0893211dbac32158946f539a435d4366b1c1e"
+}

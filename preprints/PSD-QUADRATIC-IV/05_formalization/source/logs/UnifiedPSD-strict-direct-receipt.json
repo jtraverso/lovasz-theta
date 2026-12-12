@@ -1,0 +1,21 @@
+{
+  "module": "UnifiedPSD",
+  "status": "PASS",
+  "source_sha256": "426a7c6cb47d52e3b83aeecd12f8c32efd412e70381dab122db5e1627a38d5c8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.BlockComposition": "ee0fab88d6fd29c1e1aec5bc4061f15b737417ee2d576548cbddbc1a2ff73e3a",
+    "UnifiedPSD.PoissonRankTwo": "c0fe05c8af797593e5234159c1670bb8e20ce467109c9b4de3ceabc82ef528ef",
+    "UnifiedPSD.MatchingGenerating": "1d65137129803c347c485a6bdf9d2dfde0cf32014ee41562152fafe53b7561ce",
+    "UnifiedPSD.C4Gram": "004b526082f3f68d1c15a3bf02f37fad8b2fcb2e855ba20f02d0d042974db97c",
+    "UnifiedPSD.BookPoisson": "2a110216433ffe673b2ef97d8999725c98414c34173129731d80751a518ea6d5",
+    "UnifiedPSD.DeterministicSelection": "19548943b249e97f9715bc5db2599d3134cdf1d5ca3cb8168967e2fb836fc747",
+    "UnifiedPSD.GramSplit": "fe7aa3ba9e499329093b73ef4f57688c620b1043e80d2af140ff89ae89f31d36",
+    "UnifiedPSD.GemAlgebra": "6233bf4536f5435dfdcca56b782cc3e9c2931655b5d64aa574636ccb808c5875"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.393,
+  "log": "logs/UnifiedPSD-strict-direct.log",
+  "olean_sha256": "cf379c35a259aa2b3345ae56d59f73b72fb8a49bc76fb0cb791af6256df7e925"
+}

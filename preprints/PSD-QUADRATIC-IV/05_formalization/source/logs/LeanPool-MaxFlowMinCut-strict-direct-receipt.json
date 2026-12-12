@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.MaxFlowMinCut",
+  "status": "PASS",
+  "source_sha256": "01a1a45bd9540b6bb5fafaa28fb14ae0417bb4bc04e0679181e991408eefb3a7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.315,
+  "log": "logs/LeanPool-MaxFlowMinCut-strict-direct.log",
+  "olean_sha256": "3cdcc5ed4b8c45373ae6366ee936cbb0558af16f0604d7088dff25d4e5e9506d"
+}

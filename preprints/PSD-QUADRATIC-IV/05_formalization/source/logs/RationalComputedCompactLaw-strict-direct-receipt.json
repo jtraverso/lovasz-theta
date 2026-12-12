@@ -1,0 +1,15 @@
+{
+  "module": "RationalComputedCompactLaw",
+  "status": "PASS",
+  "source_sha256": "84ffcac061f4e53d97aab5a9376aeada239c80bebfa27ac51d3940b3c9b13b5e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedCompactTables": "0bc9b90980108c2894eb7200f736d79b778868cac6d4740423ec075cfa7a4bc3",
+    "RationalCompactAssembly": "c4f1e3bffedbb2a557d28e1d1a7f3d4dfffa42fa4d737499e0aa1686a94e8d04"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 83.437,
+  "log": "logs/RationalComputedCompactLaw-strict-direct.log",
+  "olean_sha256": "d0662150b41215ba65571e0121433f1583132c89042709a93811b7c1b27c6a70"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Encoding.PushWord",
+  "status": "PASS",
+  "source_sha256": "2f3855dd53e8cfd18cead32e2f3b125accfe83b4d7a18be65b55ef48491a82c0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.StepThen": "45204c2c69e13f2ca1b62b4afbdbca5b3cb6f21e0a2fc16eff36592fe48f3f72"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.201,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Encoding-PushWord-strict-direct.log",
+  "olean_sha256": "28ba5abb456417d3be8403e25db735539fd043392e0edf683b06b29151db7750"
+}

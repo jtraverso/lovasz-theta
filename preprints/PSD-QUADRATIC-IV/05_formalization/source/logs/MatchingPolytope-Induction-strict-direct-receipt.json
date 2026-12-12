@@ -1,0 +1,14 @@
+{
+  "module": "MatchingPolytope.Induction",
+  "status": "PASS",
+  "source_sha256": "a3098a65e3d742b2c4dd400cce532051901ba72818bb3efe310e244d43681718",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.Glue": "9557791b9c770d53fe9edc6b52f198b6975c3a675f811ef2164f8e222c06e594"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.822,
+  "log": "logs/MatchingPolytope-Induction-strict-direct.log",
+  "olean_sha256": "bc7e43a110c7918e0afe5bbfd97da147a8efb43d563664c763aed2592871c188"
+}

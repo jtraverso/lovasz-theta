@@ -1,0 +1,15 @@
+{
+  "module": "BookFastMessages",
+  "status": "PASS",
+  "source_sha256": "d91dff449c94175ac66800ca9a41a76d9228cb58fcca99dd9c7ec62d73bf98d7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookStarPruning": "bb5d8f3b9cb7f57240de46e333959299c00d0477d13f3dcc1f1dd790faeeea64",
+    "BookCandidateEnumeration": "9c2db48446319d297bb4271ebf741391ebe4345fe2a0423e109669d79be93817"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.46,
+  "log": "logs/BookFastMessages-strict-direct.log",
+  "olean_sha256": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9"
+}

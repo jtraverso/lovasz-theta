@@ -1,0 +1,14 @@
+{
+  "module": "C4LogCertificate",
+  "status": "PASS",
+  "source_sha256": "229cda31be69c9cbd39d685e08ccaede6dbde20b1d04e51d0fa1893bba16d9ce",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalPowerBounds": "d9679fe062105ebe6c7d7d0152e87c21454a4661792daa22af2646b0585adddc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.27,
+  "log": "logs/C4LogCertificate-strict-direct.log",
+  "olean_sha256": "5924b81115ec8358845ccba82c27801cc4c84c50bc9ba4a42e09daa6e5970b37"
+}

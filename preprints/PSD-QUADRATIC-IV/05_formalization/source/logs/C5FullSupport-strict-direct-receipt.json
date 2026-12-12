@@ -1,0 +1,12 @@
+{
+  "module": "C5FullSupport",
+  "status": "PASS",
+  "source_sha256": "ab5eb467668816285a62478f465796392ffe50d6864e5bb6329b4dae14563211",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.489,
+  "log": "logs/C5FullSupport-strict-direct.log",
+  "olean_sha256": "ded3139fd51a29089061f3978feae3b791d0ec2ec81b2d2a2fea38bdfda4d874"
+}

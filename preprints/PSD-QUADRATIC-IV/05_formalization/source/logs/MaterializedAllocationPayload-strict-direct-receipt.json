@@ -1,0 +1,15 @@
+{
+  "module": "MaterializedAllocationPayload",
+  "status": "PASS",
+  "source_sha256": "dfc2ce4bc6aa516cc7a92f3dadd81d8b249a267374a6c081005bf7b989a540ea",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedAllocationTable": "99530677254f4a8aa350fd076452ab5cd3bba48745aea329572f4073aa648928",
+    "GraphSelectedPayload": "dbf60b6ae03a2ee0ec4031f807b487ce8c9af7cdc0fcd48f4b9c0f98ef7763c2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.991,
+  "log": "logs/MaterializedAllocationPayload-strict-direct.log",
+  "olean_sha256": "e4ba49c751aaad70fcbee1c7fd7520b870fe6fb115b456b66262f2f52c912d8c"
+}

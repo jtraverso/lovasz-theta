@@ -1,0 +1,17 @@
+{
+  "module": "ConcreteGraphOptimizer",
+  "status": "PASS",
+  "source_sha256": "183d0b074b5881fcb7f20bd4f6e8c0bd2ddbc2ec42f576cb0cf8af4e22c48069",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPaddedOptimizer": "48a2636b45d1d123f29e8edef368b9926022d9f1c9be8d3c392dcceba80844c7",
+    "TriangleFreeConcreteOutput": "3cca220d4d008ebdf43df913b8d31a4ef3f44e4512fe7219703d67537e63475f",
+    "ComputedGraphRecovery": "1b0b7a8c9ce4de8655996e9f901fc738e3825cd57ce798ea0551ab1009c69893",
+    "GraphSelectedPayload": "dbf60b6ae03a2ee0ec4031f807b487ce8c9af7cdc0fcd48f4b9c0f98ef7763c2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.864,
+  "log": "logs/ConcreteGraphOptimizer-strict-direct.log",
+  "olean_sha256": "17e59c27286c49c8e06ec9a4b3c08cfbcc9e5ed6d604389ffdd2e39617783bfa"
+}

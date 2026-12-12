@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.StepAlgebra",
+  "status": "PASS",
+  "source_sha256": "9fde57d3099fcbc5c2a9956aa7db5014e31f20bdc865a53265739784555bdffa",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Algebra": "79bb20bbf2d7ecd0d4fe7dcadc4cf2b7d5a2ad8900f1902584df6c85e6919148",
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Cobham.Internal.Encoding": "373573c376f3d00d4acf230f55b19d8fc974ef83d935280806ddec126f9a5631"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.673,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-Cobham-Internal-StepAlgebra-strict-direct.log",
+  "olean_sha256": "a89c4d3ae25d0a08a0e9da24e9e57bbe095e04a1f2f01ab33ae48abedc83e02e"
+}

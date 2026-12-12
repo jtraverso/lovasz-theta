@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.ParameterBounds",
+  "status": "PASS",
+  "source_sha256": "facd143a34ddc2d81ccb97067602df9de43bd02b2a192d86b05767be27800cad",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.SizeBounds": "0f7871ea183d7fd0e284efbd9f7c943e871738a5e443fd47941ca616ef403948"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.894,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-ParameterBounds-strict-direct.log",
+  "olean_sha256": "061374760ea64d26a5c19863ed446e28a53183a829093ce4ea3be458f4096b4a"
+}

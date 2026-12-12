@@ -1,0 +1,14 @@
+{
+  "module": "BookExactExamples",
+  "status": "PASS",
+  "source_sha256": "ece9a7ecbf9b141f7c609a97022fea1c1e0f081be63332aefca8912620edc92f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookOracleEvaluation": "5eaf5685ff65a530d14a6f13f886222f2aad8759076dff11ca15219e10e50f82"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 10.479,
+  "log": "logs/BookExactExamples-strict-direct.log",
+  "olean_sha256": "8207f733b967758d9557adfedb8db85112c2d79f935494c0d4a2010be54984be"
+}

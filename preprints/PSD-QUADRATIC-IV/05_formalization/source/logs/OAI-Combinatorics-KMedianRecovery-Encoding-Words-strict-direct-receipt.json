@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Encoding.Words",
+  "status": "PASS",
+  "source_sha256": "25cb71b32e3c4c3986d641c794fbed188eb9ca4e3c306e7e0b7ad3499dce5086",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.NumAbs": "47855796ba9bc0c479ffb360cbe355d4a72ea870c6feecd1d9291cfe20fa9cd2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.709,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Encoding-Words-strict-direct.log",
+  "olean_sha256": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645"
+}

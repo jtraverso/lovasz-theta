@@ -1,0 +1,14 @@
+{
+  "module": "RationalScheduledExamples",
+  "status": "PASS",
+  "source_sha256": "8ba4aaaba8624e76d55c93bbfc06a553d519dd40636fd796b5ff2a070238384f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalScheduledDecomposition": "9cd33800d40268a411c7d9dfb05fbb9e39f74c48ee42be896d1f1e7fb7223515"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.477,
+  "log": "logs/RationalScheduledExamples-strict-direct.log",
+  "olean_sha256": "58b3d14ce22d38c94297588183109cd909f876b6a7f64dd882155ad8f4327f3f"
+}

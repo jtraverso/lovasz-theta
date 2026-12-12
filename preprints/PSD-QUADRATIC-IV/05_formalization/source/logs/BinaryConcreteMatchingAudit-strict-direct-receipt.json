@@ -1,0 +1,15 @@
+{
+  "module": "BinaryConcreteMatchingAudit",
+  "status": "PASS",
+  "source_sha256": "a07c25b9603ef20185652faf45a0eefb262d52660a56982767bd6c6fb04aac50",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryConcreteMatching": "246b077f38dca1ac78ac7ddc3d62e2f477d016a921169617592b7651193f0100",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.572,
+  "log": "logs/BinaryConcreteMatchingAudit-strict-direct.log",
+  "olean_sha256": "21dace23236da4c866be54c54bf4090a94e00361e264727c2a7a15c43ad52b90"
+}

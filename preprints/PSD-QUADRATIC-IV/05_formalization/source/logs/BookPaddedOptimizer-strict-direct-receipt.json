@@ -1,0 +1,17 @@
+{
+  "module": "BookPaddedOptimizer",
+  "status": "PASS",
+  "source_sha256": "0fe211a04a99cb35e654a5c5f2dc476fdcf918008d871df6d39d5b62d00c3015",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookDirectMatrix": "be3e71b6e2ae5ad1127b97d2cfcf75239364d08e2f3bd9548f39d5c2e582d8a0",
+    "BookStructure": "d36b8bad76db832f70a40f69e66fc8b1fef1bbf86e5cf5384d2a9e06a605edd5",
+    "GraphRationalityExtension": "2d0e5247471acc96011cc1b30540d5ed4f6190411755a59628fc8b8a80c00dff",
+    "GraphSelectedValue": "78183055eb3c01ef0e02739b5576e69efd191beda7d1628bfcfcb3e99f943f4c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.096,
+  "log": "logs/BookPaddedOptimizer-strict-direct.log",
+  "olean_sha256": "48a2636b45d1d123f29e8edef368b9926022d9f1c9be8d3c392dcceba80844c7"
+}

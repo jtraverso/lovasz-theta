@@ -1,0 +1,17 @@
+{
+  "module": "OptimizerPayloadAudit",
+  "status": "PASS",
+  "source_sha256": "4195e9bc3ab6d9624b7fff557d014262be1cd4bd1b27837dd9d7695cfb2db268",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "ConstructiveAllocationDP": "2bd4f0c35e806d79ea48ec1edd86651dfac444b5ac5f130e47ac1f6d8e640587",
+    "GraphRationalPayload": "0a23abb6985a2eb297697ef70dd621ada993b3fd6a65aaef5f1b89899659bee8",
+    "UniformMessageScale": "3f1f2a456eb8cea5df5adf6de83d6a6c547102cfd3e0418c3994ebc561683583"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 58.141,
+  "log": "logs/OptimizerPayloadAudit-strict-direct.log",
+  "olean_sha256": "bf3cfaeec90d13394de7bfd5b9fedaf2cd7654b53c920d5cb6f0a845c11366f5"
+}

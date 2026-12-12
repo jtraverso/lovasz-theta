@@ -1,0 +1,12 @@
+{
+  "module": "FiniteBoolTests",
+  "status": "PASS",
+  "source_sha256": "9d6f05694a2506b2ba3f806c5ff2dc1332f637537e8737a11e5b71b072aa9189",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 0.706,
+  "log": "logs/FiniteBoolTests-strict-direct.log",
+  "olean_sha256": "680b0c16b0db73271deecb7487444ba139eca1bc92f45bf8c1b193db42087c5e"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "HouseScalar",
+  "status": "PASS",
+  "source_sha256": "4a3eae25c06deb31f6bd4887299604ee36c8c61baf8366765fd26f598005bbbb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.GemAlgebra": "6233bf4536f5435dfdcca56b782cc3e9c2931655b5d64aa574636ccb808c5875"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.579,
+  "log": "logs/HouseScalar-strict-direct.log",
+  "olean_sha256": "819f3d65b7518609e75f2f7f7f0cc161de4dda1f2db5dcfaafce3c8fd99b08b1"
+}

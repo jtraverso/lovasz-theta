@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit",
+  "status": "PASS",
+  "source_sha256": "032c71f014fb3ebacff4fa4b3825470388c5412ddbd1ac36a7e3b89178cccf99",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit.Defs": "ed0b05eafbf386e23b4791d9ba955d2c75ddea40f7a1317af9a1bda78896b4cc",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.PairEmit.Internal": "2edc2fb1e4df186b174df94426090c1c6c134350d223cfdd340bb0784cb81b66"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.529,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-PairEmit-strict-direct.log",
+  "olean_sha256": "41640999bc4d74eb25f4f098fcc8d1fdfaeb9f8445a9404b630603d42c6b6cc6"
+}

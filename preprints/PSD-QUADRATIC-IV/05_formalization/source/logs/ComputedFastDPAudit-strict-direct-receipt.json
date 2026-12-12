@@ -1,0 +1,16 @@
+{
+  "module": "ComputedFastDPAudit",
+  "status": "PASS",
+  "source_sha256": "3b23fa96d2f72bc2b9da822138ca1d63289851707442672c3c5f17c49e5fdb1b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "ComputableLocalModel": "a498a7e50dc1c822c34b6b635a488d0de5fca90c2fa82e8863801c1231303b49",
+    "GraphComputedFastDP": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 84.645,
+  "log": "logs/ComputedFastDPAudit-strict-direct.log",
+  "olean_sha256": "fc82cb812c3eff33b3541b99fd5245ec53a458ffe5df8ccb3e25aa2cbb8eee28"
+}

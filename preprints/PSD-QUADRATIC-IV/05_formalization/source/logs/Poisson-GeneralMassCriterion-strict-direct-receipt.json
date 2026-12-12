@@ -1,0 +1,17 @@
+{
+  "module": "Poisson.GeneralMassCriterion",
+  "status": "PASS",
+  "source_sha256": "0d2488c5803201ce73db793db328f24c1a278790f58949c8c0746e1cd38fa38a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.GeneralMassRay": "b147964ec411785fe22fbfeb5c05f2dd9b824436e63d26e613345676e728acec",
+    "Poisson.LawCriterion": "b3a64d53bc581992e16dd900b02550eab9679df9b9b34f879a2ee078e89baf95",
+    "Poisson.PerfectMeans": "811429a00e04b4a7d248ee97c41d7401e0032ee8f86493e1c061432d8ab58fdd",
+    "Poisson.Equipartition": "a5b0e40e0100598f6abeb1ab65c289f0320fda499506ec4deda5cd75816a1153"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.11,
+  "log": "logs/Poisson-GeneralMassCriterion-strict-direct.log",
+  "olean_sha256": "ba1265be23f6b48998929ab41b89154eba6b220ca330946d1e5950f263537303"
+}

@@ -1,0 +1,17 @@
+{
+  "module": "TriangleCycleProperBlocks",
+  "status": "PASS",
+  "source_sha256": "accca8cebcf1d6b7eb4f3b42fa8aaec6b921b865005237f9321a873f30d4ac0a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleCycleConnectivity": "627c4c82a9d30f93ad44d9076fa76f11c1a42c59cc5500f9e510d99b859cc10a",
+    "RankTwoGraphStructure": "614644c6e3464ca8772e4bb695630a081effb2c47c6675698e42efa430da91c9",
+    "GraphBookTriangleDP": "c177eb45ac6cdadb0c01a3f9f1ff8808d49c2c369126f2afd914ba1433effef0",
+    "GraphRationalityInduced": "49c9028e885ca39afa2b5a2ba7908e4ca475ee2dd7aad7ee1772f8d16c59386d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 104.9,
+  "log": "logs/TriangleCycleProperBlocks-strict-direct.log",
+  "olean_sha256": "5068c98deee4e76da794a46db13784461420223b2338916537049bcbdf60c989"
+}

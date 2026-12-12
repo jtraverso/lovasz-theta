@@ -1,0 +1,14 @@
+{
+  "module": "LocalMinimumTheorem",
+  "status": "PASS",
+  "source_sha256": "0d5b98d8522c08d7a1df3d9f182a867621ecff6817ac9a9c919e094917387420",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalMinimumRetention": "a41e3b0d629a72a16b45b37ce7e9424cdef75b2b2e26f1f92b89d439907c7c3f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.573,
+  "log": "logs/LocalMinimumTheorem-strict-direct.log",
+  "olean_sha256": "b9c1c437364d9515921781380bc99266e41df6efaf85d35bc7d48723f695fb0f"
+}

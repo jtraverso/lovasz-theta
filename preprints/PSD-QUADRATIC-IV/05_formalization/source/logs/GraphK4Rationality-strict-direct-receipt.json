@@ -1,0 +1,16 @@
+{
+  "module": "GraphK4Rationality",
+  "status": "PASS",
+  "source_sha256": "1643c1e246fc801b9ee20e2d26e6821b10271c0621088e9e4f5b11c229397d01",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "K4Realization": "833a15d1337c3c7b3bffa533a037b477b8a3a86c305a8f97c452d6cdee9ae1ea",
+    "GraphRationality": "1fcacc1f0ac1aa8634af3e35426ab91d49bad921f12bb7a7f869d9720d0c6b26",
+    "GraphTriangle": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.903,
+  "log": "logs/GraphK4Rationality-strict-direct.log",
+  "olean_sha256": "a57dc91005be5b0746ffe133409121bd526c2c3e2b5e0e10ca6b8aff703425fc"
+}

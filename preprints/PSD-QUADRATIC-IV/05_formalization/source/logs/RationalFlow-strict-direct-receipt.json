@@ -1,0 +1,14 @@
+{
+  "module": "RationalFlow",
+  "status": "PASS",
+  "source_sha256": "d7988c94c71c537dc8d441611ddb2b93d6bcdf986acc2070c838877169b5f4a8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BaranyaiLib.IntegralFlow": "1491e9ce517d0877ffc8d7312a1e01685219bd76404428a99a87e1e2fe3c5cf3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.443,
+  "log": "logs/RationalFlow-strict-direct.log",
+  "olean_sha256": "e9741d456dd5297db5f0144caee79e4185adf578dba0fa1e4f75fe02a9836ac2"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "BlockFastDP",
+  "status": "PASS",
+  "source_sha256": "2206484a896f3b363bdb4beebc8b57d32bb1bf4f6a5fc61b60dad9c4e392efd2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BlockAllocationDP": "c79201cea532be289fae1766903a3cb0dade3705ddf33abc55315802dbdd4129"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.201,
+  "log": "logs/BlockFastDP-strict-direct.log",
+  "olean_sha256": "3c729685469cfdac048c8eccc9fc592bccf218428a5b199b6eb080c124901e66"
+}

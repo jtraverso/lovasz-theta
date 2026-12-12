@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.FoldRoutine",
+  "status": "PASS",
+  "source_sha256": "67745dc7fdf59be3d0847d97ccc6b454531f74af3db3e0c75822c78562067226",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.UnaryArithmetic": "52330508f599973db9bbde0512dedc9b4df65012aff2237ecdefbdf83f54d3a7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.158,
+  "log": "logs/OAI-Computability-MatchingCount-FoldRoutine-strict-direct.log",
+  "olean_sha256": "bd326a353f15d7f8ba1b21e804a6ecfe4b5d0a0bda8b4a25d1b0c0bde3664184"
+}

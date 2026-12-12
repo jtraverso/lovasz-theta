@@ -1,0 +1,16 @@
+{
+  "module": "BinaryGraphMask",
+  "status": "PASS",
+  "source_sha256": "32389a4e8a89902e087cac737692859407e2f44dad953874d83a9d4feb8b30e1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryFiniteBool": "3652440e11e5cecc8f3591b4ba24f23d68c6b47f460b5ceaded37e7f6ea153dc",
+    "GraphResidualConnectivity": "2879d4b29d20f1ca39a0116bb4c0621bb91f6cb622b9cc68e942be42e309e267",
+    "GraphBlockGraphs": "b1517f46c4c1b677abad65924746a025158ec6a2f8482dc1e505dc3232ee589d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.62,
+  "log": "logs/BinaryGraphMask-strict-direct.log",
+  "olean_sha256": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68"
+}

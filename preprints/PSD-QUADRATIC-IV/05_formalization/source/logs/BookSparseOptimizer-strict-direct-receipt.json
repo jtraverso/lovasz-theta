@@ -1,0 +1,14 @@
+{
+  "module": "BookSparseOptimizer",
+  "status": "PASS",
+  "source_sha256": "89644f23d666bc9bfab455f3896b988164ef5f37ce87f39ef30e46d0ab430918",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookRationalOracle": "b54f7fc7ca8d99bcf890d658083755936fdaa6a9415050368560efc3ca2c6856"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.566,
+  "log": "logs/BookSparseOptimizer-strict-direct.log",
+  "olean_sha256": "8e79e00dcf836e84c39f9cad4d511c6fcefc58631e59958a23c7e84018236fde"
+}

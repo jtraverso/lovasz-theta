@@ -1,0 +1,14 @@
+{
+  "module": "RationalPivotTabulated",
+  "status": "PASS",
+  "source_sha256": "d9f781e8ba73bedc10e4276a3ad2d0f6a0b5bf8880f24b7637639577ab7a6bc6",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalEffectiveCut": "547325e3a4164a8b24644c1767de2906d3ef9a1d23909051e63d1ef21fa83213"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.456,
+  "log": "logs/RationalPivotTabulated-strict-direct.log",
+  "olean_sha256": "e5c9c4b55be0100aa34e70327e7dd1a67d3f96363f681f477cb5e11142111ef4"
+}

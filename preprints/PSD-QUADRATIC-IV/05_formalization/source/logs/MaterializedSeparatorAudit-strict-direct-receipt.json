@@ -1,0 +1,16 @@
+{
+  "module": "MaterializedSeparatorAudit",
+  "status": "PASS",
+  "source_sha256": "64e997660351b0fac5c6b327e5cb541e540ef3742d43607d1229e903ca2ef9b1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "MachineResidualScan": "6a7e8461e483c2ea4d3feca5d5c875b7aaea3d4bc019345a5bfb5a534c25c4cb",
+    "MatchingSeparatorComparisonBound": "2f8ffde965f7e0856b811d1c6cf849c2354225b009c62408786c85d67c7cf9f5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 48.661,
+  "log": "logs/MaterializedSeparatorAudit-strict-direct.log",
+  "olean_sha256": "f0eb9a728539d11f58a81fc55563e73de2f7543bdc0d3004308fadfc938977cd"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "AllocationExecutionArithmetic",
+  "status": "PASS",
+  "source_sha256": "039e9e3b12262d41f9d5a34f0e534aa1cc85ba69ab7eade79c220f94c8a413ed",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "AllocationExecutionBounds": "00dc091c5cd6919502dc6289410510790d2edd76fedc895209bdb8a610dbbcf7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.453,
+  "log": "logs/AllocationExecutionArithmetic-strict-direct.log",
+  "olean_sha256": "4e047ff1ec881acbf49091efcee27469d59b42aadebae5ee9c3bbcc0ce60af46"
+}

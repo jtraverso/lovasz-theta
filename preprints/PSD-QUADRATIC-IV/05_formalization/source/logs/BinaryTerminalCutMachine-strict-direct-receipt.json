@@ -1,0 +1,18 @@
+{
+  "module": "BinaryTerminalCutMachine",
+  "status": "PASS",
+  "source_sha256": "20b21ee40eea1f1001784cdf948c5a344c0ec027ad4f7d7fcde6ca67c8012321",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryMinCut": "2a23712cb8c2e44ce55b6ed99896b2d00d9ddee326a9aa9c887c6ea68650efd4",
+    "BinaryCutCapacity": "38e2d4e1ec31b8b12b1774d9cb000d0aaabb9156b76cf1418c527a235184ca51",
+    "BinaryRationalArgmax": "af36dc8d52751c8c9f4ed2f6ee963076126fbcd8e7e968b8cb8498bfe2ddffdd",
+    "BinaryWordLists": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91",
+    "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.606,
+  "log": "logs/BinaryTerminalCutMachine-strict-direct.log",
+  "olean_sha256": "f3869e9e09724a60f1d9058cf5bc9979a86a3101ed325bcac4195a9d571b17d9"
+}

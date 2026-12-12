@@ -1,0 +1,16 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.VectorHeight",
+  "status": "PASS",
+  "source_sha256": "7b3e71453e3f3fc75b16e3062ffb07ed815a9bfb353a37501c8df40289c29067",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Height": "00224362f93f0a1a0134c924f0ff4d59ad80b591c221257a657a766e8eca359a",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Grid": "0ceca2374a5d3c9b518a32ddd74ce52a09aa0cf2f6a81bb51f3a826e383c3642"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.915,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-VectorHeight-strict-direct.log",
+  "olean_sha256": "1b1a5ca5b969e1e926bf2e159f0434c9e59b83a364efb71ee8bb689db01fc03f"
+}

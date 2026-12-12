@@ -1,0 +1,15 @@
+{
+  "module": "BinaryBookPadded",
+  "status": "PASS",
+  "source_sha256": "0fb8f26a9e6784b8c0cd298a8466b70b28d9415f4fd868e52927e67e1c758cac",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryBookPair": "789add488c443623a87f4da7fbd5b0b187826877347551fe6c5363616dfb2505",
+    "BookMaximumRealization": "a93393146e82f9f4944a5cefe5607c66983f079992d5fc3c724b1ee2478091ec"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 17.479,
+  "log": "logs/BinaryBookPadded-strict-direct.log",
+  "olean_sha256": "943822bb10bbd4b1f731cd2ae16d234fa25ccdda21cce011a6637d75d4ca6fab"
+}

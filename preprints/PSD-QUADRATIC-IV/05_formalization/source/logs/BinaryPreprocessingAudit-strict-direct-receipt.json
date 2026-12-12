@@ -1,0 +1,14 @@
+{
+  "module": "BinaryPreprocessingAudit",
+  "status": "PASS",
+  "source_sha256": "f28143dc82678acb049d6eccb00924b4ef8e53ffc6d20b62e46d2e38ed7ab295",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryListSchedule": "9430964afee284c11621c35628896fa40795e4a58e5d96254bba7bfd6643c190"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 10.644,
+  "log": "logs/BinaryPreprocessingAudit-strict-direct.log",
+  "olean_sha256": "a1de55016494cecc762f24aa1bbf4d41c6c8630966a239943cc7c8b6240e15dd"
+}

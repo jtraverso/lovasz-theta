@@ -1,0 +1,14 @@
+{
+  "module": "CheckLocalClock",
+  "status": "PASS",
+  "source_sha256": "266f8bc9c25ffb111348039e5f997447f4c97d206b89762e1873fb11978e6fd2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LocalClockRates": "e8ff7fdba727511dba1aa65b39d0fce7bc97c535757ae822e954fac5358844f2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.087,
+  "log": "logs/CheckLocalClock-strict-direct.log",
+  "olean_sha256": "cf90a710f41953455f9322c5e6d44d4289ac76dd3352b804c9b87f1989be4682"
+}

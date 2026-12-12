@@ -1,0 +1,15 @@
+{
+  "module": "AllocationExecutionBounds",
+  "status": "PASS",
+  "source_sha256": "e37c03f4dbe5df423f8b0226292641f4d1a6dc174a5451bf1b0514e7651e67b5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BlockAllocationDP": "c79201cea532be289fae1766903a3cb0dade3705ddf33abc55315802dbdd4129",
+    "AllocationMessageArithmetic": "33a8d22334cf177aa594529040da935c9992b3f7dfbbd5b900f3d1c75be151b0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.009,
+  "log": "logs/AllocationExecutionBounds-strict-direct.log",
+  "olean_sha256": "00dc091c5cd6919502dc6289410510790d2edd76fedc895209bdb8a610dbbcf7"
+}

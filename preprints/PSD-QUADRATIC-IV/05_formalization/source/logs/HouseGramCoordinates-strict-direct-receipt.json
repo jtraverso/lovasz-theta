@@ -1,0 +1,15 @@
+{
+  "module": "HouseGramCoordinates",
+  "status": "PASS",
+  "source_sha256": "d488796661f9620070e140e2d50e233a3e436bcd0c5aa8cccbc851fe07159d5c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "HouseCoordinateMaximum": "252a6cea42466e6318776395e1233e0e9ab7085ae3691c703e6d88a56c1bc7da",
+    "UnifiedPSD.C4Gram": "004b526082f3f68d1c15a3bf02f37fad8b2fcb2e855ba20f02d0d042974db97c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.631,
+  "log": "logs/HouseGramCoordinates-strict-direct.log",
+  "olean_sha256": "a294754bc5244b2697f0b072a13a203207d27dd6dc30e7a7b3f9695c2c87372a"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "HouseForbiddenObstructions",
+  "status": "PASS",
+  "source_sha256": "05bcef59c2e4c0306c2c7c64664b1f942a4e77462431453d8c72b1456dc89ff1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphHouse": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f",
+    "GraphChordalRationality": "b4765760efaff0ec0f38cb2fcf45a34e7709ac293afc65f3b32fadbf075a90aa"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.131,
+  "log": "logs/HouseForbiddenObstructions-strict-direct.log",
+  "olean_sha256": "8e1e14a13e09645e84cd3c9703c019b3285332b80d500a3e45342d1fe44a72da"
+}

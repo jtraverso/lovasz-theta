@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Asymptotics.PolyBound",
+  "status": "PASS",
+  "source_sha256": "bdd51fbcc9a0b71529e110764a976273c5fd0bafd1bef404aa7eb022ddf9e35e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Asymptotics": "3c542342fa92a12105899cdff04405b9cefe86704de0ac98eedda8fefe4dca43"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.755,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Asymptotics-PolyBound-strict-direct.log",
+  "olean_sha256": "9efecb6e0df735171b63bfad93636531cb262e26220b2c7f77c5130d03655f7a"
+}

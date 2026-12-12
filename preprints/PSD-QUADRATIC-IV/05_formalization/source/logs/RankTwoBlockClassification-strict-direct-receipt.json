@@ -1,0 +1,16 @@
+{
+  "module": "RankTwoBlockClassification",
+  "status": "PASS",
+  "source_sha256": "7aa41fd800cf3aaefcee9aea3a5672abe2e4b5bcc12df451f3c6af6e699d22d2",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RankTwoSquareClassification": "b5449e2090d9efa4bf34ac39b8cd36f7d0991a9daea3b1796e9c9b45e0d809b0",
+    "GraphK2m": "e8116ff245dd46458eb8c0b7248f1dbd0c562c1d254c1d9c11c3063787a89411",
+    "GraphPentagon": "b35903b9e6fe444b0fb806ac033bbf8f762129371ac19dede84afd41fcf0398d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.847,
+  "log": "logs/RankTwoBlockClassification-strict-direct.log",
+  "olean_sha256": "fc2e27ff244a238501ed98e124536c73868fa1763addd63ea6c295b04d90c683"
+}

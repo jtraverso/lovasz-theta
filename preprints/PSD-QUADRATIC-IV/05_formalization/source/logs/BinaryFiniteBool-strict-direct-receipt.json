@@ -1,0 +1,14 @@
+{
+  "module": "BinaryFiniteBool",
+  "status": "PASS",
+  "source_sha256": "799d46b37d2e46637d98334118aa7eece14984122e409f0f0e4c720b54397ff9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.298,
+  "log": "logs/BinaryFiniteBool-strict-direct.log",
+  "olean_sha256": "3652440e11e5cecc8f3591b4ba24f23d68c6b47f460b5ceaded37e7f6ea153dc"
+}

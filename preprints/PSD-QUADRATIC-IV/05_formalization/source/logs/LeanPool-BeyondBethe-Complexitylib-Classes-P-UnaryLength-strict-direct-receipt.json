@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.UnaryLength",
+  "status": "PASS",
+  "source_sha256": "427713b6c9b8413e221f8b1a3b6be74626542cc0bcf7ab24321055ce7a0b6f4c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.UnaryLength.Internal": "53f64251d7dcf311472ccea5f0c76604068755a31f9e33e3dcb5db3c39b15eab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.691,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-UnaryLength-strict-direct.log",
+  "olean_sha256": "15120d6a53138fd99aa35fab94588b591ce13062a31f8cc67b891da06e663e01"
+}

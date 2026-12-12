@@ -1,0 +1,15 @@
+{
+  "module": "AllocationMessageArithmetic",
+  "status": "PASS",
+  "source_sha256": "e69a1db0bca3da4f9dcc17c3f0d8ad16423cc1d142939ab4369207a05ecc6c55",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "AllocationMessages": "35d8fcbde05f40d9b2747c608a917ac07d6237a7203449b60755efa2bf97a579",
+    "CommonDenominatorBounds": "752538751024205024583f935ba3414b3c7d769773533d763cc3bc75e19640a3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.451,
+  "log": "logs/AllocationMessageArithmetic-strict-direct.log",
+  "olean_sha256": "33a8d22334cf177aa594529040da935c9992b3f7dfbbd5b900f3d1c75be151b0"
+}

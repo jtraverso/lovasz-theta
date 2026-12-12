@@ -1,0 +1,16 @@
+{
+  "module": "BinaryBookConnectivityAudit",
+  "status": "PASS",
+  "source_sha256": "82fa699490d6386bd86057068b0c5afe060d686484beb1d6a34d75ec2aa53ea7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "BinaryBookPadded": "943822bb10bbd4b1f731cd2ae16d234fa25ccdda21cce011a6637d75d4ca6fab",
+    "BinaryGraphConnectivity": "154aae67790b1b8f7a39d5b0ff0260c773c6f66165b049ab7cc3b8e9b098f32f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 34.797,
+  "log": "logs/BinaryBookConnectivityAudit-strict-direct.log",
+  "olean_sha256": "245f15caa86bcfe469e1138fec8aadb039337704950f9490da232a98abe18476"
+}

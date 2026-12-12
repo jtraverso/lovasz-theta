@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-12T09:41:50.511368+00:00",
+  "scope": "Sharp candidate and denominator bounds; actual optimizer trace and output transfer",
+  "new_endpoints": 19,
+  "endpoint_kinds": {
+    "theorem": 16,
+    "definition": 3
+  },
+  "local_dependency_modules": 600,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": [],
+  "errors": [],
+  "source_files": {
+    "lean/BookValueScale.lean": {
+      "source_sha256": "0537ab7a8e825e32bc8b6608e32ed3f4d2cd3bc7139355dea7ff94fe16614c3f",
+      "receipt_sha256": "b29acb44ea01962bb17614b24228ea108bd3e7fc6684dc084b8bd367a970992c",
+      "module_receipt": "logs/BookValueScale-strict-direct-receipt.json",
+      "olean_sha256": "0a5d267d867b8ff953d6d1ff0500f43251f22764089ebc00039fdb69306aa875"
+    },
+    "lean/GraphBlockEdgeBudget.lean": {
+      "source_sha256": "1602c629ff612ca88b69f282076c9afe9ceb75df72b219f3ecb8ae4ca2b56aca",
+      "receipt_sha256": "ed5668d145bd92edfd4c8e9334414062e61c069893bf138ff6451c046a0d2483",
+      "module_receipt": "logs/GraphBlockEdgeBudget-strict-direct-receipt.json",
+      "olean_sha256": "4e92c37390a8411eab152e732efec441ef4d3447feda45e93229f61cd982d33f"
+    },
+    "lean/ConcreteGraphScale.lean": {
+      "source_sha256": "910fe8d4e9e30e8c55d09df885b83c35f6d9fa9d35992e88568bf4148c2c8eae",
+      "receipt_sha256": "ea5edef541ec69ee54c4af060a34a6537e7ca9ffd7125b2c7d6fff592fc35f1a",
+      "module_receipt": "logs/ConcreteGraphScale-strict-direct-receipt.json",
+      "olean_sha256": "ea0d0f3150d1a3c3ae7cf244507dd578571d8b6a61420872294c35123a0cc78b"
+    },
+    "lean/ConcreteGraphExecutionScale.lean": {
+      "source_sha256": "244742cdbb6326df20fcea3bc0cad1706254ec2fe6c803b8249b6c25d1f1e801",
+      "receipt_sha256": "888821656792234fa8bf5d8b5bad4a00db31d9585aaa093178892510d4fcafe3",
+      "module_receipt": "logs/ConcreteGraphExecutionScale-strict-direct-receipt.json",
+      "olean_sha256": "6d14a13cf78aa0ddb988cb94da47c2de2bd5aebc1d1fd1792c6a36082cc8a9c1"
+    },
+    "lean/ScaleOptimizationAudit.lean": {
+      "source_sha256": "5e9f89760205b63915a94b6355ff5ce0a3de60825bb8bd3eff30273e7be8977c",
+      "receipt_sha256": "5d0e50221a635441e8ef90d734713ff6d374562ae7997cc7771c175f7e28dd57",
+      "module_receipt": "logs/ScaleOptimizationAudit-strict-direct-receipt.json",
+      "olean_sha256": "8f92b0c48c9578639c21e78c1536a314f5aa8d9d87b62004d4c88cf86184232e"
+    }
+  },
+  "audit_log": "logs/ScaleOptimizationAudit-strict-direct.log",
+  "audit_log_sha256": "ed118d478dc96ed5c18b314c01b1c6ff18ed3191f739144cd9729c9c6ffd29f4",
+  "endpoints_sha256": "3d0d41a3e5518ecb615afbfbfdca4d28f4443c52e0e1688ccc08bf536f42d5ad",
+  "build_log": "audit/OPTIMIZATION-SCALE-BUILD.log",
+  "build_log_sha256": "5c4cfa3abbb8a4a0b506b31b943fac180654435ce4315389f0c4a22bbbd5d31e",
+  "reproduction": "python3 audit/build_selected.py --jobs 2 ScaleOptimizationAudit",
+  "algorithm_modified": false,
+  "previous_numerator_height_bounds_preserved": true,
+  "full_manuscript_and_public_export_gate": "Separate aggregate validation required"
+}

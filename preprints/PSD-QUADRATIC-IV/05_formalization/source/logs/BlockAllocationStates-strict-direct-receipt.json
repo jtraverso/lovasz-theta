@@ -1,0 +1,14 @@
+{
+  "module": "BlockAllocationStates",
+  "status": "PASS",
+  "source_sha256": "af932ff1ee5098b5a159cf194f8bbdd8f4525e7bff2395c52a9dbafcc3db28ac",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "AllocationMessages": "35d8fcbde05f40d9b2747c608a917ac07d6237a7203449b60755efa2bf97a579"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.075,
+  "log": "logs/BlockAllocationStates-strict-direct.log",
+  "olean_sha256": "21c6672917ffe943f831e083af6068ee510dffaaab11ff4a91852a678d7b1388"
+}

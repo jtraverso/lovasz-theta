@@ -1,0 +1,17 @@
+{
+  "module": "BinaryPairCoordinates",
+  "status": "PASS",
+  "source_sha256": "52c0e8b589d0e95ba8a7ee8a7be20c7972d723a273bfd5dc4343d607f276661d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalMatchingCoordinates": "aa4ff5aeb329fd373b99a3ee86d42f95948a1302d9fdb4379de5d984c528a02e",
+    "BinaryWordLists": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91",
+    "BinaryFiniteBool": "3652440e11e5cecc8f3591b4ba24f23d68c6b47f460b5ceaded37e7f6ea153dc",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack7": "7eb9f60ac4f21577ca00b400f0c3cd2c2ebe7839328e939e487120b28738bae9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 13.805,
+  "log": "logs/BinaryPairCoordinates-strict-direct.log",
+  "olean_sha256": "526b7ca15ac2abb511309d04135240c5c8128dd51682c8a909df43e112fe04ba"
+}

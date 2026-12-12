@@ -1,0 +1,16 @@
+{
+  "module": "TriangleFreeFastMessages",
+  "status": "PASS",
+  "source_sha256": "079a85eab703a4a1c944996f3720a5f47a3dec422878bdc4f031ba2d93f6b1d1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleFreeSelectedReduction": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab",
+    "RationalMatchingValues": "8b0bb891312caaa9140ea826323f10746de96007cf49ff0f0b9a859dca4df083",
+    "AllocationMessages": "35d8fcbde05f40d9b2747c608a917ac07d6237a7203449b60755efa2bf97a579"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.957,
+  "log": "logs/TriangleFreeFastMessages-strict-direct.log",
+  "olean_sha256": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027"
+}

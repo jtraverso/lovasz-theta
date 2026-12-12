@@ -1,0 +1,14 @@
+{
+  "module": "BaranyaiLib.IntegralFlow",
+  "status": "PASS",
+  "source_sha256": "c8d5fa6335c65cad3a0f5f555a52ca4fd1fa81abf9df5a637e31c41c2a93ee72",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.MaxFlowMinCut": "3cdcc5ed4b8c45373ae6366ee936cbb0558af16f0604d7088dff25d4e5e9506d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.466,
+  "log": "logs/BaranyaiLib-IntegralFlow-strict-direct.log",
+  "olean_sha256": "1491e9ce517d0877ffc8d7312a1e01685219bd76404428a99a87e1e2fe3c5cf3"
+}

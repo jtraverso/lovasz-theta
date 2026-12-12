@@ -1,0 +1,14 @@
+{
+  "module": "MaterializedFlowStorage",
+  "status": "PASS",
+  "source_sha256": "59b3c37e4e2ae41f167c83a6c912a6047f9adffaa474e305f53032aa35da405b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedOddMincut": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.481,
+  "log": "logs/MaterializedFlowStorage-strict-direct.log",
+  "olean_sha256": "dd1ff72972ac06beafd62f02bc7933e8808ec953e0dbfed8cac97877b7e473ea"
+}

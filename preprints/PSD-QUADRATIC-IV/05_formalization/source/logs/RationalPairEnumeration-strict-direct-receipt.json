@@ -1,0 +1,14 @@
+{
+  "module": "RationalPairEnumeration",
+  "status": "PASS",
+  "source_sha256": "41b5d1c167d65a4d81285e8da80fe606f4253226c313e5eb126e6a243affa57b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairRationalOracle": "e3ae1b438d8677b71e806ec62af4d6a626495c5ca18e766b08ebe44f53fecae4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.702,
+  "log": "logs/RationalPairEnumeration-strict-direct.log",
+  "olean_sha256": "6b763b912cd4d33c198a428e97fe2a8485eaefb795c3ded8dc4127a9651678c5"
+}

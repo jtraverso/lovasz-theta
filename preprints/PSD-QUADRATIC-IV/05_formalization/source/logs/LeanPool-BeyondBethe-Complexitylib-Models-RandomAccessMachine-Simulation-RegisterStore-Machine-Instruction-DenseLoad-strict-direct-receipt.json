@@ -1,0 +1,17 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseLoad",
+  "status": "PASS",
+  "source_sha256": "b16b17127dc6953108faa115abdb4a6f29a963373130525c32aac775ff26895d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.DenseDefs": "58f43257e984ff862265e29f0cdb4a073cc8d39e502f06da99326d4fc5c0e6c9",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Instruction.Load": "316bd9e9bc6a2e6be86412b2fe379e10108ed58496e39ca57c8d5b990a1e2964",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryUpdate.Tagged": "50ad40bfc0856f438d5708a8014431ab0253f9447199102afeac4e5859a1f7f1",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.Lookup.DenseInternal": "8a8ac693366e7f0a6009f4f1043e3961eeefed7ac8b303bc717e5010e72a2f92"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.878,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-Instruction-DenseLoad-strict-direct.log",
+  "olean_sha256": "419077cb4ccdd0030a3a947dccdcf7e92348f9276d24c5d695c7ca628e4bc9fb"
+}

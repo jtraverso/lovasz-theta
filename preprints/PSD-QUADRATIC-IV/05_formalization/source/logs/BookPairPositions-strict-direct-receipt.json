@@ -1,0 +1,14 @@
+{
+  "module": "BookPairPositions",
+  "status": "PASS",
+  "source_sha256": "bf2505a485972ae75848a66399a1b343931e8b5539302ce83a9f9bef94e525f0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPairSelectionCorrectness": "44a36e6e638e16c413aac7a74fca10b7625e240c105c428486f2dc0aee56ec09"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.46,
+  "log": "logs/BookPairPositions-strict-direct.log",
+  "olean_sha256": "e7754929ee9fbcc6d5f44641a043f694451cd1a10dcc028a3eb97073d5338d58"
+}

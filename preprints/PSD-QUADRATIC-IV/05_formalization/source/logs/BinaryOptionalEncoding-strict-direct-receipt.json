@@ -1,0 +1,16 @@
+{
+  "module": "BinaryOptionalEncoding",
+  "status": "PASS",
+  "source_sha256": "c18b4ff626311ef3eef58bac0b568896712d407d88f0e0888f9606b22ba529ed",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryPairCoordinates": "526b7ca15ac2abb511309d04135240c5c8128dd51682c8a909df43e112fe04ba",
+    "OptionalMatchingAlgorithm": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Words": "e1e49cb905408d8ebff2ac7efa9fbbd9afdeaaacbf71174d2ff0daeafe181645"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.231,
+  "log": "logs/BinaryOptionalEncoding-strict-direct.log",
+  "olean_sha256": "561a150b85520d4ee4c62490ed4a9a9b2e5776d1abc5966d52e068001bbf4b5e"
+}

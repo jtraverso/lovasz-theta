@@ -1,0 +1,17 @@
+{
+  "module": "GraphTriangleFreeOracle",
+  "status": "PASS",
+  "source_sha256": "419aa02ffad91fbb741f8c5d8bdae997d16d2203b8b9e2c43dd5cea38a4e5896",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.PSDPowers": "7a47bf9ef6c9c7e1efd2c28d7c6efdf86876dd246802ed8e9d6689eacd02eabe",
+    "GraphRationality": "1fcacc1f0ac1aa8634af3e35426ab91d49bad921f12bb7a7f869d9720d0c6b26",
+    "GraphReciprocal": "2fbbf2bb41281c2d4b25f74c9f771eb9276c9c450de99404d929c7a91800a430",
+    "GraphRationalOptimizer": "a962cc72b4487cdea9cb147aa63e783765eedb950c21d1058d9e059ba9f5a08a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.461,
+  "log": "logs/GraphTriangleFreeOracle-strict-direct.log",
+  "olean_sha256": "4f506f1e4c3e379738f4a596f342dd691a81bd2517b010eb17e7978140712e0f"
+}

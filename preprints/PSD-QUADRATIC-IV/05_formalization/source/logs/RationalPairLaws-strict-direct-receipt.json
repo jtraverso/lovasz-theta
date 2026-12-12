@@ -1,0 +1,17 @@
+{
+  "module": "RationalPairLaws",
+  "status": "PASS",
+  "source_sha256": "bbde048ab7213a12cfbcd2aa1bfe9ae14972f968d821fdb0451dd1c928a92468",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairCapacityCuts": "dfb2a2926b22d53f6a87ba554b0389228e278b4c184a36db29c00e79ca8cc5b1",
+    "PairCapacityTransport": "d4d5837ef8334f43b6f67b3ecb1bdc7db9e2d1b19912c3a9eb07bafef428968c",
+    "GraphPairCapacity": "6e6a8b3631caf1d18eb993111e8c6a72a3054f1adf90d37fe556a5d4b165e5c1",
+    "RationalFlow": "e9741d456dd5297db5f0144caee79e4185adf578dba0fa1e4f75fe02a9836ac2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.881,
+  "log": "logs/RationalPairLaws-strict-direct.log",
+  "olean_sha256": "9178b2b4034dde4a1255932862e5de7467034e3cf97a53c0c1e4c65c3d1e3d2f"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "C4EtaCurve",
+  "status": "PASS",
+  "source_sha256": "011e86bf7a30515596e55f8e5dcadc6a8b95fab16e8378918d8eeb9456b5b0cc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "C4PoweredCurve": "1fb0064e8dc653690368e71bb1a593a5b0863f6253771caa4035282e3c080741"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.636,
+  "log": "logs/C4EtaCurve-strict-direct.log",
+  "olean_sha256": "0936a27a1c0fbc6016f1bc5bbca70b16d5837b691186d7dd039e8150a2502f56"
+}

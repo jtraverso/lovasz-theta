@@ -1,0 +1,14 @@
+{
+  "module": "BinaryPairCuts",
+  "status": "PASS",
+  "source_sha256": "97b8e339098d110ac16124aa5ba54b90d2552d839c0b0eeec0a29ed999294d72",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairCapacityCuts": "dfb2a2926b22d53f6a87ba554b0389228e278b4c184a36db29c00e79ca8cc5b1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.424,
+  "log": "logs/BinaryPairCuts-strict-direct.log",
+  "olean_sha256": "add9bbaf362e8432ed685b192386808e8832b9e9028c313733dfbd1c7f8bd6f5"
+}

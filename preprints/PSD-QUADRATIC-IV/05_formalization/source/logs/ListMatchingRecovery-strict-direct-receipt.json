@@ -1,0 +1,16 @@
+{
+  "module": "ListMatchingRecovery",
+  "status": "PASS",
+  "source_sha256": "2030a301e36602bc05e3f45c1a8c94133b9f657b2fe058f99d93e326540d71eb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "WeightedMatchingRecovery": "03b6aaad051f876fdb00a6d6add8e90253f42595f156a0b4e08b0d870479e16b",
+    "OptionalMatchingAlgorithm": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f",
+    "RationalMatchingCoordinates": "aa4ff5aeb329fd373b99a3ee86d42f95948a1302d9fdb4379de5d984c528a02e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 16.066,
+  "log": "logs/ListMatchingRecovery-strict-direct.log",
+  "olean_sha256": "de4fa377d3091277583769a8be6b0720837a671810d71765eb663c1e9a3a01d4"
+}

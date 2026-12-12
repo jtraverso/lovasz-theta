@@ -1,0 +1,15 @@
+{
+  "module": "BookSemidefiniteLift",
+  "status": "PASS",
+  "source_sha256": "e0f8fde8fb039619ee986698aa499216b0b0ea4b0f85726acea703b34a559626",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookElliptopeHull": "a1c580823639cdbbf4af29b0ca8544f97059ee961dfeaf3323fc9f55763a5eae",
+    "GraphNormalization": "856647c3ba99d7747458ee3472d0f8f3f2ee6d287473bbaef8890d64a4823ab4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.035,
+  "log": "logs/BookSemidefiniteLift-strict-direct.log",
+  "olean_sha256": "f23d5b94ad80260d429164ac352fa932785606cc3720949114e26fdc24f787f0"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Containment",
+  "status": "PASS",
+  "source_sha256": "0ec6ad3ade7ef6820d5df1a4ce681c116192e1a934a7ced78e83cdd1993d4b00",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.TMConfig.Sparse.Containment.Internal": "6a447025715b7f48476025184b52547c2126b9edc7a18533925e23bec22fe1da"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.7,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-TMConfig-Sparse-Containment-strict-direct.log",
+  "olean_sha256": "f80fdc54b7270cfc676322c9614d6bf0e17b43abd7de10023824af98d4f588e7"
+}

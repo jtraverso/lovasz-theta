@@ -1,0 +1,14 @@
+{
+  "module": "GemRealization",
+  "status": "PASS",
+  "source_sha256": "c255ad69b1a0325e19bb7c5f535df4a2ae0eb770e5eba7fb7d8c23ca5671bf37",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GemGramUpper": "f4a53a4604275fb0a8df461084dc6100637aeb1235e36439a743768d1faa864c"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.651,
+  "log": "logs/GemRealization-strict-direct.log",
+  "olean_sha256": "6b52f774f7bc45f1b0cd3f2bf92153990ed13489d7b22b184620edfe8864aed8"
+}

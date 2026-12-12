@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Asymptotics",
+  "status": "PASS",
+  "source_sha256": "cf90aea1a1adb57b82f00ba058a56ccf8505e6b8d6577f2bbac37a18696d6dab",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.314,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Asymptotics-strict-direct.log",
+  "olean_sha256": "3c542342fa92a12105899cdff04405b9cefe86704de0ac98eedda8fefe4dca43"
+}

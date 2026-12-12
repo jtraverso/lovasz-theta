@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.EntryDecode.Defs",
+  "status": "PASS",
+  "source_sha256": "86ab109bcb9c4dc26b15e1e5fae53b006ab4e54616a039e9b600a2542b0af600",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode.Defs": "90fcf48ba0dc96bd429d8b40e5fe9d1a03d5b5561d1b375b72fe850038daf37c",
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Defs": "bc0de235fd3ed43b1bca88e2a3db7bcdbfb8c6446d9b93146603db6940380f0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.636,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-EntryDecode-Defs-strict-direct.log",
+  "olean_sha256": "a5e79628bd921af16d73c1dac4acdf9d815ae667cda8a9b1100f529e93423ff3"
+}

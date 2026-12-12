@@ -1,0 +1,16 @@
+{
+  "module": "TriangleFreeConcreteOutput",
+  "status": "PASS",
+  "source_sha256": "065fb6f364820e0701afe0cc87f543d213f8e085090c311c4097456e6bd5a5be",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "SortedGraphMatching": "f6e2c50a90aba0be01095670ff1c9b602095c7f65c1f45cfe950cd78be5d5453",
+    "GraphMatchingStateBridge": "9b92dac79eadbc6804853e6bec274c232689a20cf0bb7457920620e440e79dac",
+    "TriangleFreeSelectedReduction": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 6.881,
+  "log": "logs/TriangleFreeConcreteOutput-strict-direct.log",
+  "olean_sha256": "3cca220d4d008ebdf43df913b8d31a4ef3f44e4512fe7219703d67537e63475f"
+}

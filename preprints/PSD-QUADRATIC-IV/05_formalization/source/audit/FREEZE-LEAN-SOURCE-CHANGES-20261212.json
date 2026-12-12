@@ -1,0 +1,77 @@
+{
+  "baseline": "Recovered working snapshot at formal-closure-20261210, before this all-source/export gate",
+  "changes": [
+    {
+      "path": "lean/ApiProbe.lean",
+      "change": "modified",
+      "before_sha256": "159d632fb56cc22209cbf8efa0824ba9997801adc89718222edc24d168419e09",
+      "after_sha256": "b63d6df542cf60c4f3fb7ef3329ab0fd6ae1e946aed4f0db5b52859d83ca60ae"
+    },
+    {
+      "path": "lean/CheckLocalClock.lean",
+      "change": "modified",
+      "before_sha256": "420780feec331bf27d44384391fdbfb9a8d11f02990dcbc937cc789624d98294",
+      "after_sha256": "266f8bc9c25ffb111348039e5f997447f4c97d206b89762e1873fb11978e6fd2"
+    },
+    {
+      "path": "lean/CheckRationalComplexity.lean",
+      "change": "modified",
+      "before_sha256": "6b68bef8c5cc1eb54eca3799145307d7ece8c9fb670267b867f1f1296954e241",
+      "after_sha256": "5b76ca9c71eaee66aa568a2a6c087774a152ea31d6f9682bb23196e2b13e9220"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PerfectMatching/Ascent.lean",
+      "change": "modified",
+      "before_sha256": "b506c6b9e34715adebe791c86e1b3bb6be1c3c79ac850735faf2939ba24d242d",
+      "after_sha256": "c367e2633f2ef516b648d7a7aeaec1cecc5227ff257906308ba82306f356b753"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PerfectMatching/DyadicEntropy.lean",
+      "change": "modified",
+      "before_sha256": "7045adb9d8b198a608c6ddee7e3e622c2c8091003c4003727e09892d4e5d48fc",
+      "after_sha256": "95f24c038724a3aad81684f4bb1d1e3efa6ff3a5bbe7c256d10930f54e9ebb77"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PerfectMatching/ObjectivePenalty.lean",
+      "change": "modified",
+      "before_sha256": "883f33e4a0024c1b94bbed0ce8be8ed95117e77d206df2ad486b8a88f0291fd6",
+      "after_sha256": "8a008e573b197f17d0fe7763b2641dc8dc076d62af58551922f536ed150631db"
+    },
+    {
+      "path": "lean/OAI/Combinatorics/PerfectMatching/Violation.lean",
+      "change": "modified",
+      "before_sha256": "689728546264d4cabd70ee1dc156510a031ab9f2ad286eec1bf0a7d514d626ee",
+      "after_sha256": "f8f150e8b172fe5c813f078749ea490dadc339c180f121e3ea000fab2c724c23"
+    },
+    {
+      "path": "lean/OAI/Computability/MatchingCount/ArgRoutine.lean",
+      "change": "modified",
+      "before_sha256": "d8c474ce8347e63f0529a7c5fca26555188487e4180ef95b69e83125bbe7513d",
+      "after_sha256": "3be7f224332bca3165f6907872dbd194bbf5f5e772fa53aea1f264c77d036313"
+    },
+    {
+      "path": "lean/OAI/Computability/MatchingCount/BinaryAlgorithm.lean",
+      "change": "modified",
+      "before_sha256": "5342cc9e1d909e3fdcfe1fe93ec2ca88559e63247eab611735034572845dbe4d",
+      "after_sha256": "691f06cc0f726cf59a535055766ac345407ecd6fcf619a07386a71ccdaafd901"
+    },
+    {
+      "path": "lean/OAI/Computability/MatchingCount/ParamRoutine.lean",
+      "change": "modified",
+      "before_sha256": "fa495ceff365035c9668b58d028ef949eb45c79d1ce4529c07ca4ff96c2929f4",
+      "after_sha256": "8397148179959f2281441040e7243a231401d827e5e5f4416f92a418a71b031f"
+    },
+    {
+      "path": "lean/PaperIV.lean",
+      "change": "modified",
+      "before_sha256": "c6a25d8fedeba7f2428f393a3c570c08e0468ee8f7fe5903a3f82299a92677b1",
+      "after_sha256": "f96a275676a6a4ffcbf9d060046d9f6780d3ebaea89e2550bc7233b602459aa0"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "change": "modified",
+      "before_sha256": "741fead83d90338828722b131f7bfcafe88914a61fc28e8a4963a964f6bd7ec7",
+      "after_sha256": "f8373c4f5f19ac7b5c9cfad9809273bbf34ecb4bfcfa30723f2740370165928b"
+    }
+  ]
+}

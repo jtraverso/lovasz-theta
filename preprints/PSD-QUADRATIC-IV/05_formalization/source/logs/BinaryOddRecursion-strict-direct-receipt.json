@@ -1,0 +1,16 @@
+{
+  "module": "BinaryOddRecursion",
+  "status": "PASS",
+  "source_sha256": "98b31f7f5ece762ccc9210484e8c94736c95ee7a1537ce2b43d2c6e9ee792c05",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryRecursiveInvariant": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a",
+    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+    "MaterializedOddMincut": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 9.685,
+  "log": "logs/BinaryOddRecursion-strict-direct.log",
+  "olean_sha256": "a0dfc013b239b46b066c120a5615271b432e0a5aea7733d338fbc48377cc4f1b"
+}

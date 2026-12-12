@@ -1,0 +1,14 @@
+{
+  "module": "GraphNormalization",
+  "status": "PASS",
+  "source_sha256": "89fa8a89f1706793dfdd0ee40d9532274b4d33559df8927f215483188f369be4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphAllocation": "d9b6518cef8ef072329aa9e81ea9e4ad9ac33c4bad82bfa198af09a70c4f2924"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.346,
+  "log": "logs/GraphNormalization-strict-direct.log",
+  "olean_sha256": "856647c3ba99d7747458ee3472d0f8f3f2ee6d287473bbaef8890d64a4823ab4"
+}

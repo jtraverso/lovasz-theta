@@ -1,0 +1,19 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode.Internal",
+  "status": "PASS",
+  "source_sha256": "f7bf69a934fd08d0d4372b603ce107de3ae617c730f504c59477260aa7c5b395",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.RandomAccessMachine.Simulation.RegisterStore.Machine.WordDecode.Defs": "90fcf48ba0dc96bd429d8b40e5fe9d1a03d5b5561d1b375b72fe850038daf37c",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.ForWorkOnes.Internal": "155fdd18ab3821c54acdce0cdafe6b1aa8a340d11baf16763323f498f04182f2",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinarySucc": "aca6bd4e4cb84311bc519ec5c61d3a7092eca8d88e706fd4f66873bebf1ec4f5",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.Internal": "afc6517152ab1885b880b085d538844e5877a17a4beff6ddf717329d1d2ab8bf",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryFor.Internal.Comparison": "28434c4ce2dadbf155ba04a200542f84764b023659087c13a43797a0dac4c065",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryFor.Internal.Loop": "9586ddde44990f041b97938bacc33a4f2fc647d2c69b2e05ac39ce9d6716d946"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.442,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-RandomAccessMachine-Simulation-RegisterStore-Machine-WordDecode-Internal-strict-direct.log",
+  "olean_sha256": "2d4236d2989f7dd7b6a9448bd3b0448279ebe928cebfb49228553b69e051237f"
+}

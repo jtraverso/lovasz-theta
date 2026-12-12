@@ -1,0 +1,14 @@
+{
+  "module": "TriangleCycleConnectivity",
+  "status": "PASS",
+  "source_sha256": "79d642c1ba0c536963bb0051a18b5e93a6f029ca2f2cca99b756abd80ab51768",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "TriangleCycleFamily": "ab329654a41ea81738b34877a4bdbe69a03abc6f6dfa9d47da664ea905382518"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.291,
+  "log": "logs/TriangleCycleConnectivity-strict-direct.log",
+  "olean_sha256": "627c4c82a9d30f93ad44d9076fa76f11c1a42c59cc5500f9e510d99b859cc10a"
+}

@@ -1,0 +1,28 @@
+UnifiedPSD.BinaryOptionalLift.lift_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryOptionalLift.lift
+'UnifiedPSD.BinaryOptionalLift.lift_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryOptionalLift.lift_context {n : ℕ} (A : Finset (OAI.BinaryMatching.Pair n))
+  (w : OAI.BinaryMatching.Pair n → ℤ) :
+  UnifiedPSD.BinaryOptionalLift.lift (UnifiedPSD.BinaryOptionalEncoding.context A w) =
+    OAI.MetricKMedianRecovery.BitMachine.RationalMatrix.encode
+      (UnifiedPSD.BinaryPerfectParameters.matrix (UnifiedPSD.SortedMatchingDoubling.liftedWeight A w))
+'UnifiedPSD.BinaryOptionalLift.lift_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryConcreteMatchingDecision.perfect_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryConcreteMatchingDecision.perfect
+'UnifiedPSD.BinaryConcreteMatchingDecision.perfect_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryConcreteMatchingDecision.perfect_input {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ)
+  (he : Even n) (hn : 4 ≤ n) :
+  UnifiedPSD.BinaryConcreteMatchingDecision.perfect (UnifiedPSD.BinaryPerfectParameters.input w K) =
+    [UnifiedPSD.WeightedPerfectDecision.decideThreshold w K he hn]
+'UnifiedPSD.BinaryConcreteMatchingDecision.perfect_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryConcreteMatchingDecision.run_computes :
+  OAI.MetricKMedianRecovery.BitMachine.PolyComputes UnifiedPSD.BinaryConcreteMatchingDecision.run
+'UnifiedPSD.BinaryConcreteMatchingDecision.run_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryConcreteMatchingDecision.thresholdContract :
+  UnifiedPSD.BinaryOptionalEncoding.ThresholdContract UnifiedPSD.BinaryConcreteMatchingDecision.run
+'UnifiedPSD.BinaryConcreteMatchingDecision.thresholdContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.BinaryConcreteMatchingDecision.run_correct {n : ℕ} (A : Finset (OAI.BinaryMatching.Pair n))
+  (w : OAI.BinaryMatching.Pair n → ℤ) (k : ℕ) :
+  UnifiedPSD.BinaryConcreteMatchingDecision.run (UnifiedPSD.BinaryOptionalEncoding.thresholdInput A w k) = [true] ↔
+    ∃ M ⊆ A, UnifiedPSD.SortedMatchingDoubling.IsMatching M ∧ ↑k ≤ ∑ e ∈ M, w e
+'UnifiedPSD.BinaryConcreteMatchingDecision.run_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "module": "RationalComputedSharpExamples",
+  "status": "PASS",
+  "source_sha256": "ff8edf98c1635341fc490d8cbf47e22948ead91a015adc10218305daf8135a4e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedSharpLaw": "4313cd7bf3285299500bda822e5f471263607170af8d2a09378c364a57862733"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 10.365,
+  "log": "logs/RationalComputedSharpExamples-strict-direct.log",
+  "olean_sha256": "a9eb2fb03b689b210d97a3f70ec1886968229e466fdd9bb2781f32944dbdba94"
+}

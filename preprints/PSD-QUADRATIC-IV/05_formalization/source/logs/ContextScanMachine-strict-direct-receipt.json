@@ -1,0 +1,14 @@
+{
+  "module": "ContextScanMachine",
+  "status": "PASS",
+  "source_sha256": "68aaf76aa43aaa64b7aab03736d150915113627d79dab48736b86fde1b066df8",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "FiniteScanMachine": "95771e57228d69c622456658d4c48591403d3c031d97bffd24fd407c249314df"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.649,
+  "log": "logs/ContextScanMachine-strict-direct.log",
+  "olean_sha256": "a4e70373549346b085bd0f89ded749eadd7c3d7de572cb05be226d4cc2596a54"
+}

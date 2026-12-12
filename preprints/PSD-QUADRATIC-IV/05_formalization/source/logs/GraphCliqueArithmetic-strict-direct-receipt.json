@@ -1,0 +1,17 @@
+{
+  "module": "GraphCliqueArithmetic",
+  "status": "PASS",
+  "source_sha256": "ac58456e82a5af114479628449304545fb004005ca87d6e2ad24674df4499de7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GeneralMassContact": "84df757e6f4a72f985cdf67489ffeb9cbd57cc52b98e80c7bdeae549911e7444",
+    "GraphCliqueBlocks": "238bb1343ef84d202b40c77c8ca26cf11166b97f7b73b3e4ec9a10a664e9e91d",
+    "GraphSmallCliques": "454749f4fe1b8d37ef6f5a5a4a19c9f4aa80ed104fb51b8e3695ac163b762639",
+    "GraphBookRetention": "60c949769577af8a6221592ede635f7745f6b0928456df78011fba34a2bf970f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 43.994,
+  "log": "logs/GraphCliqueArithmetic-strict-direct.log",
+  "olean_sha256": "bae71587334339bfdaf4452b9eb3c7f9decf0c9169ef988545ca955700999950"
+}

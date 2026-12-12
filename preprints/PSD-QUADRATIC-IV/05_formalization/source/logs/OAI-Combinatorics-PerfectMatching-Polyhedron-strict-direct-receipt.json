@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.Polyhedron",
+  "status": "PASS",
+  "source_sha256": "d4f99c3a3e6c6cf0e9272baf42caae3e8776114cead488efa668f80d9de37fcd",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.898,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-Polyhedron-strict-direct.log",
+  "olean_sha256": "d4aaaee9d24c1cb4aa3ac6e61f3c06223ccb9b7e7ad67a7a6392fd0a5d6853f3"
+}

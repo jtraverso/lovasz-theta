@@ -1,0 +1,15 @@
+{
+  "module": "GemGramScalars",
+  "status": "PASS",
+  "source_sha256": "df087f9eea8e59d1ba2634d1256bddfc7a6378fa9ce5115d278ba3db8120c230",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "K4GramBound": "d265c8ee945d40a35feb9537ae4c192201f1823b1c8cec74631db74dd09f597c",
+    "UnifiedPSD.GemAlgebra": "6233bf4536f5435dfdcca56b782cc3e9c2931655b5d64aa574636ccb808c5875"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.497,
+  "log": "logs/GemGramScalars-strict-direct.log",
+  "olean_sha256": "68a6ab295eef7742221c89dcefe0e993a844cf3100ed1835ce620aac5d895b4e"
+}

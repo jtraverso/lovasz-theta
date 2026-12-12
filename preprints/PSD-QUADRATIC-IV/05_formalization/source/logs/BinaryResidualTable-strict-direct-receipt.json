@@ -1,0 +1,15 @@
+{
+  "module": "BinaryResidualTable",
+  "status": "PASS",
+  "source_sha256": "5eef1842b5731285a3528dd96fad44627820c23a7b51eb2f4149504fd98b2e4a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6",
+    "MaterializedResidualSearch": "9a2f496b94f60dcc88771dc63e791ba64a4c70bf438f1a22b184b4300534c484"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 15.362,
+  "log": "logs/BinaryResidualTable-strict-direct.log",
+  "olean_sha256": "4e9180badffb83a546aefe3221ed71cc407ad431d8c89864cd4da01072af9a91"
+}

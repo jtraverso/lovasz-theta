@@ -1,0 +1,15 @@
+{
+  "module": "GraphHomogeneousBlocks",
+  "status": "PASS",
+  "source_sha256": "7287989664a9e1c5a4d37ce31829b3b73c93ef5fae751a39ba68e5c7547d75b1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphHomogeneousAllocation": "56241fafe69024b9618af6b6035c056cd21eea0b054d6df088ef4431c07f5141",
+    "GraphBlockLocality": "f04f9a95db3c83ded5929c99ea68d3680f3e88f420a5a721954d19bfe72518b6"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.909,
+  "log": "logs/GraphHomogeneousBlocks-strict-direct.log",
+  "olean_sha256": "9eeb8affeb39f0e2f9a31f5389acc890e38160cf541603ae2958293660ef030a"
+}

@@ -1,0 +1,16 @@
+{
+  "module": "BinaryRationalMatching",
+  "status": "PASS",
+  "source_sha256": "e0803ede36af80316401471a67edc3f51c8c1c24f2834f3a71415ed61fdd0377",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOptionalRecovery": "a8deea8453f88d6a4c5f37f5159a1125ff9e67a4f5dc54e5c728fd3973419c21",
+    "BinaryRationalDenominator": "371c5bf3018fd538f085a9d2fac78bd97e1d30275f253e9a0dd6b1f3894ae341",
+    "RationalOptionalMatching": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 22.027,
+  "log": "logs/BinaryRationalMatching-strict-direct.log",
+  "olean_sha256": "29171e814aed4df90d71a576068cf0a7471d7c3e62323b1c647737260e6e2490"
+}

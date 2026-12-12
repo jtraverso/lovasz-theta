@@ -1,0 +1,12 @@
+{
+  "module": "UnifiedPSD.GemAlgebra",
+  "status": "PASS",
+  "source_sha256": "7b235463bd7b518fc5d7baf4918006f2f8498a7187d96301371d8000478e288e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.792,
+  "log": "logs/UnifiedPSD-GemAlgebra-strict-direct.log",
+  "olean_sha256": "6233bf4536f5435dfdcca56b782cc3e9c2931655b5d64aa574636ccb808c5875"
+}

@@ -1,0 +1,12 @@
+import MixedBookSquareExample
+import PaperIVEndpointAuditTools
+
+audit_endpoint UnifiedPSD.MixedBookSquare.blocks_eq
+audit_endpoint UnifiedPSD.MixedBookSquare.bookIso
+audit_endpoint UnifiedPSD.MixedBookSquare.squareIso
+audit_endpoint UnifiedPSD.MixedBookSquare.rationalOptimizers
+audit_endpoint UnifiedPSD.MixedBookSquare.universallyRational
+audit_endpoint UnifiedPSD.MixedBookSquare.block_factors_two
+audit_endpoint UnifiedPSD.MixedBookSquare.product_region
+audit_endpoint UnifiedPSD.MixedBookSquare.retentionRegionTwo_eq
+audit_endpoint UnifiedPSD.MixedBookSquare.uniform_factor

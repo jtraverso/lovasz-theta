@@ -1,0 +1,45 @@
+import PaperIVEndpointAuditTools
+import FiniteBoolTests
+import ComputableBlockEnumeration
+import GraphLocalRecognition
+import GraphBookTriangleDP
+import ComputableBlockSchedule
+import ComputableBookHubs
+import GraphClassAlgorithm
+import ComputableLocalModel
+
+/-!
+# Public preprocessing and graph-DP endpoint audit
+
+Each listed endpoint is checked by Lean's official transitive axiom
+collector and its kernel type is recorded. Generated private declarations
+are reached through actual proof dependencies, rather than enumerated as
+independent targets. The abandoned all-declarations sweep is recorded in
+`audit/BLOCK-MODULE-AUDIT-CANCELLED.json` and is not a PASS.
+-/
+
+set_option pp.fullNames true
+set_option pp.universes true
+
+audit_endpoint UnifiedPSD.FiniteBoolTests.all_eq_true
+audit_endpoint UnifiedPSD.FiniteBoolTests.any_eq_true
+audit_endpoint UnifiedPSD.ComputableBlockEnumeration.computedBlocks_eq
+audit_endpoint UnifiedPSD.ComputableBlockEnumeration.computedBlocks_card_le
+audit_endpoint UnifiedPSD.GraphLocalRecognition.hubTest_eq_true
+audit_endpoint UnifiedPSD.GraphLocalRecognition.bookTest_eq_true
+audit_endpoint UnifiedPSD.GraphLocalRecognition.triangleFreeTest_eq_true
+audit_endpoint UnifiedPSD.GraphLocalRecognition.permittedTest_eq_true
+audit_endpoint UnifiedPSD.ComputableBlockSchedule.computeSchedule
+audit_endpoint UnifiedPSD.ComputableBlockSchedule.computeSchedule_length
+audit_endpoint UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph
+audit_endpoint UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph_length
+audit_endpoint UnifiedPSD.ComputableBookHubs.selectBookHubs
+audit_endpoint UnifiedPSD.ComputableBookHubs.findBookHubs_isSome
+audit_endpoint UnifiedPSD.GraphClassAlgorithm.classTest_eq_true
+audit_endpoint UnifiedPSD.GraphClassAlgorithm.rationalOptimizers_of_test
+audit_endpoint UnifiedPSD.GraphClassAlgorithm.canonicalSchedule
+audit_endpoint UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length
+audit_endpoint UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length_le
+audit_endpoint UnifiedPSD.GraphClassAlgorithm.exact_value_and_backtracking_from_test
+audit_endpoint UnifiedPSD.ComputableLocalModel.selectModel
+audit_endpoint UnifiedPSD.ComputableLocalModel.model_sound

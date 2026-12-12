@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.RawRationalBitBounds",
+  "status": "PASS",
+  "source_sha256": "348cb60c974748e736da321bb3b6efb0e64c586044fc86f8c6584c2a3890987a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.RawRational": "95e59cfa158aa760a24e165ed614a957833f042ec2a9d20d11a5a5a90c174663",
+    "LeanPool.BeyondBethe.BeyondBethe.RationalEncodingBounds": "64f1dfcfe4551398ae364a2d14ac756de67eb7f20d01e46f6b7374c8299fab25"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.748,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-RawRationalBitBounds-strict-direct.log",
+  "olean_sha256": "c50dc03602c24d76cfecc1c66ceab85e53530c25d9ab4d2566c9e1786ee713d1"
+}

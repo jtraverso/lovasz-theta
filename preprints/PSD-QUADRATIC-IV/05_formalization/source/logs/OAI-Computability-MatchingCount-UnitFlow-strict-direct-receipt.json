@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.UnitFlow",
+  "status": "PASS",
+  "source_sha256": "3825c3df2276cc5ce356bb4a05fdc504cbbbf803412603896e712b6e9014d640",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.143,
+  "log": "logs/OAI-Computability-MatchingCount-UnitFlow-strict-direct.log",
+  "olean_sha256": "613f313a957b4132cfca59833aa74988b125af20d9bdf1cb573d65f1ce80e436"
+}

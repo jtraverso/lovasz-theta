@@ -1,0 +1,14 @@
+{
+  "module": "BookOutputTransport",
+  "status": "PASS",
+  "source_sha256": "7672a41ae18482a82613e9702e47bd2731cb6d50fd3a2367c5e4af2aa5af6ece",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BookPaddedOptimizer": "48a2636b45d1d123f29e8edef368b9926022d9f1c9be8d3c392dcceba80844c7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 7.358,
+  "log": "logs/BookOutputTransport-strict-direct.log",
+  "olean_sha256": "611340e0c7442d87c05761edf2a6d31a93cfa30ad1bba5fef61f07f5f2a9369b"
+}

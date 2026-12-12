@@ -1,0 +1,2795 @@
+[
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBlockExtraction",
+    "name": "UnifiedPSD.GraphBlockExtraction.exists_block_psd_decomposition",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) (M : Matrix V V ℝ),\n  M.PosSemidef →\n    UnifiedPSD.GraphPSDDecomposition.GraphSupported G M →\n      ∃ D P,\n        D.PosSemidef ∧\n          (∀ (u v : V), u ≠ v → D u v = 0) ∧\n            (∀ (B : Finset V), (P B).PosSemidef) ∧\n              (∀ (B : Finset V), UnifiedPSD.GraphPSDDecomposition.RowSupported (P B) B) ∧\n                (∀ (B : Finset V), UnifiedPSD.GraphPSDDecomposition.GraphSupported G (P B)) ∧\n                  M = D + ∑ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, P B",
+    "source_sha256": "ac6a991fc24948afe2dae1de853de16bc8fa22ef4a3ee10e4cfceddb2323d40d",
+    "olean_sha256": "87d731c308fdb727bac9f6a20ebcb7dd3e83e721f860b19667151b78d656b191"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBlockExtraction",
+    "name": "UnifiedPSD.GraphBlockExtraction.exists_block_adapter",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) (M : Matrix V V ℝ),\n  UnifiedPSD.GraphAllocation.SupportedCorrelation G M →\n    ∃ D P R,\n      D.PosSemidef ∧\n        (∀ (u v : V), u ≠ v → D u v = 0) ∧\n          (∀ (B : Finset V), (P B).PosSemidef) ∧\n            (∀ (B : Finset V), UnifiedPSD.GraphPSDDecomposition.RowSupported (P B) B) ∧\n              M = D + ∑ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, P B ∧\n                (∀ (B : Finset V), UnifiedPSD.GraphAllocation.SupportedCorrelation G (R B)) ∧\n                  (∀ (B : Finset V) (u v : V), u ≠ v → u ∉ B ∨ v ∉ B → R B u v = 0) ∧\n                    (∀ (v : V), ∑ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, P B v v ≤ 1) ∧\n                      (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n                          ∀ u ∈ B, ∀ v ∈ B, u ≠ v → M u v = √(P B u u) * √(P B v v) * R B u v) ∧\n                        ∀ (r : Finset V → ℝ),\n                          (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 2 ≤ r B) →\n                            (∀ (v : V),\n                                ∑ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, P B v v ^ (r B / 2) ≤\n                                  1) ∧\n                              ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n                                ∀ u ∈ B,\n                                  ∀ v ∈ B,\n                                    u ≠ v → |M u v| ^ r B = P B u u ^ (r B / 2) * P B v v ^ (r B / 2) * |R B u v| ^ r B",
+    "source_sha256": "ac6a991fc24948afe2dae1de853de16bc8fa22ef4a3ee10e4cfceddb2323d40d",
+    "olean_sha256": "87d731c308fdb727bac9f6a20ebcb7dd3e83e721f860b19667151b78d656b191"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphRationalityInduced",
+    "name": "UnifiedPSD.GraphRationalityInduced.universallyRational_iff_induced_blocks",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphRationality.UniversallyRational G ↔\n    ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n      UnifiedPSD.GraphRationality.UniversallyRational (SimpleGraph.induce (↑B) G)",
+    "source_sha256": "79ef1d7a2c5506f0a3681d0bb6ad63d528ab477b52ff26377d0a12a12d056aca",
+    "olean_sha256": "ec12c72bcfd6b8e76f402d0dade5c5fcc649d609710a8acdefc4cbd2c5cda4cb"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphLocalityTheorems",
+    "name": "UnifiedPSD.GraphLocalityTheorems.heterogeneous_retention_iff_induced",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (r t : Finset V → ℝ),\n  (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 2 ≤ r B) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 0 ≤ t B) →\n      (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, t B ≤ 1) →\n        ((∀ (R : Matrix V V ℝ),\n            UnifiedPSD.GraphAllocation.SupportedCorrelation G R →\n              UnifiedPSD.GraphPairCapacity.PoissonAdmissible G (UnifiedPSD.GraphBlockLocality.blockMarginal G r t R)) ↔\n          ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n            t B ≤ UnifiedPSD.GraphPoweredRetention.kappa (SimpleGraph.induce (↑B) G) (r B))",
+    "source_sha256": "767cd240a3e7c04f7564a7f947b47ad6775f1c8c686ef9a9601a4a6dbe572d22",
+    "olean_sha256": "6b3123bd0b0413ca17a35a45a647b7e60bc86d931ee684878e6c0a3dc44c99f2"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphLocalityTheorems",
+    "name": "UnifiedPSD.GraphLocalityTheorems.kappa_eq_min_induced_blocks",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (r : ℝ),\n  2 ≤ r →\n    ∀ (hne : (UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ).Nonempty),\n      UnifiedPSD.GraphPoweredRetention.kappa G r =\n        (UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ).inf' hne fun B =>\n          UnifiedPSD.GraphPoweredRetention.kappa (SimpleGraph.induce (↑B) G) r",
+    "source_sha256": "767cd240a3e7c04f7564a7f947b47ad6775f1c8c686ef9a9601a4a6dbe572d22",
+    "olean_sha256": "6b3123bd0b0413ca17a35a45a647b7e60bc86d931ee684878e6c0a3dc44c99f2"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBlockLocality",
+    "name": "UnifiedPSD.GraphBlockLocality.kappa_eq_one_of_no_blocks",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (r : ℝ),\n  UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ = ∅ → UnifiedPSD.GraphPoweredRetention.kappa G r = 1",
+    "source_sha256": "4a20a5a7103523de55dbb6357ffca342773ec9e687160f224d4120d0e89d632d",
+    "olean_sha256": "aada3f17cfa9a497563bcf5448ba45dadea08737a2c2be0c19fbb2ef760e8438"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookRationalOracle",
+    "name": "UnifiedPSD.BookRationalOracle.rational_graph_maximum",
+    "type": "∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] (w : ↑UnifiedPSD.BookGraphCoordinates.bookGraph.edgeSet → ℚ),\n  ∃ R,\n    UnifiedPSD.GraphAllocation.SupportedCorrelation UnifiedPSD.BookGraphCoordinates.bookGraph R ∧\n      ∃ z q,\n        (∀ (e : ↑UnifiedPSD.BookGraphCoordinates.bookGraph.edgeSet),\n            R (UnifiedPSD.GraphReciprocal.edgeLeft UnifiedPSD.BookGraphCoordinates.bookGraph e)\n                  (UnifiedPSD.GraphReciprocal.edgeRight UnifiedPSD.BookGraphCoordinates.bookGraph e) ^\n                2 =\n              ↑(z e)) ∧\n          UnifiedPSD.GraphRationality.objective UnifiedPSD.BookGraphCoordinates.bookGraph (fun e => ↑(w e)) R = ↑q ∧\n            (UnifiedPSD.GraphRationality.phi UnifiedPSD.BookGraphCoordinates.bookGraph fun e => ↑(w e)) = ↑q",
+    "source_sha256": "47ec5c18d9d5404e4ee34dc5ca7d279df77fe8f181d797e73b02ebbfc60b9f78",
+    "olean_sha256": "9e44dcd9017bc381cf259ff6c4e5be2cd3321e9a5059220930111f86934e0e2e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookOracleEvaluation",
+    "name": "UnifiedPSD.BookOracleEvaluation.support_eq_oracle",
+    "type": "∀ (a b c : ℚ),\n  UnifiedPSD.TriangleRealSupport.support ↑a ↑b ↑c = ↑(UnifiedPSD.RationalOracleBounds.triangleOracle a b c).value",
+    "source_sha256": "9dcc3016e3ee0434ddce38d06f551d8cc6300600adb0bcd692a735d050aeaabe",
+    "olean_sha256": "5eaf5685ff65a530d14a6f13f886222f2aad8759076dff11ca15219e10e50f82"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookOracleEvaluation",
+    "name": "UnifiedPSD.BookOracleEvaluation.pairValue_eq_oracle",
+    "type": "∀ {ι : Type u_1} [inst : Fintype ι] (a b : ι → ℚ) (c : ℚ) (P : UnifiedPSD.BookPairImages.Pair),\n  UnifiedPSD.BookRealOracle.pairValue (fun i => ↑(a i)) (fun i => ↑(b i)) (↑c) P =\n    ↑(UnifiedPSD.PairRationalOracle.pairOracle (UnifiedPSD.BookRationalOracle.liftLeafRat a (↑P).1)\n          (UnifiedPSD.BookRationalOracle.liftLeafRat a (↑P).2) (UnifiedPSD.BookRationalOracle.liftLeafRat b (↑P).1)\n          (UnifiedPSD.BookRationalOracle.liftLeafRat b (↑P).2) c).value",
+    "source_sha256": "9dcc3016e3ee0434ddce38d06f551d8cc6300600adb0bcd692a735d050aeaabe",
+    "olean_sha256": "5eaf5685ff65a530d14a6f13f886222f2aad8759076dff11ca15219e10e50f82"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookRealOracle",
+    "name": "UnifiedPSD.BookRealOracle.real_book_formula",
+    "type": "∀ {ι : Type u_1} [inst : Fintype ι] [LinearOrder ι] (a b : ι → ℝ) (c : ℝ),\n  UnifiedPSD.GraphRationality.phi UnifiedPSD.BookGraphCoordinates.bookGraph\n      (UnifiedPSD.BookRealOracle.graphWeight a b c) =\n    sSup (Set.range (UnifiedPSD.BookRealOracle.pairValue a b c))",
+    "source_sha256": "d56b45ee0970fa4db987be8e1ddccc0656a37390c2d9a75a5291e07162006fd3",
+    "olean_sha256": "41adf0cec931ef9aee58e6f3a09046064ac5d8d6614a152140eb21f34aa4612f"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphChordalRationality",
+    "name": "UnifiedPSD.GraphChordalRationality.chordal_four_conditions",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  G.IsChordal →\n    (UnifiedPSD.GraphRationality.UniversallyRational G ↔ UnifiedPSD.GraphRationalOptimizer.RationalOptimizers G) ∧\n      (UnifiedPSD.GraphRationality.UniversallyRational G ↔ UnifiedPSD.GraphChordalRationality.BookBlocks G) ∧\n        (UnifiedPSD.GraphRationality.UniversallyRational G ↔\n          UnifiedPSD.ChordalForbidden.NoK4 G ∧ UnifiedPSD.ChordalForbidden.NoGem G)",
+    "source_sha256": "0cc3fbb6b978e7f07a708ff0afb995013db83e348b7238d8d8af196b9fec90ec",
+    "olean_sha256": "b4765760efaff0ec0f38cb2fcf45a34e7709ac293afc65f3b32fadbf075a90aa"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphChordalRationality",
+    "name": "UnifiedPSD.GraphChordalRationality.ternary_irrational_of_not_bookBlocks",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} [inst_2 : DecidableRel G.Adj],\n  G.IsChordal →\n    ¬UnifiedPSD.GraphChordalRationality.BookBlocks G → UnifiedPSD.GraphRationalWitness.TernaryIrrationalWitness G",
+    "source_sha256": "0cc3fbb6b978e7f07a708ff0afb995013db83e348b7238d8d8af196b9fec90ec",
+    "olean_sha256": "b4765760efaff0ec0f38cb2fcf45a34e7709ac293afc65f3b32fadbf075a90aa"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphPairCapacity",
+    "name": "UnifiedPSD.GraphPairCapacity.graph_weighted_compatibility_bound",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphPairCapacity.matchingNumber G ≤ 2 →\n    ∀ (b : ↑G.edgeSet → ℝ),\n      (∀ (e : ↑G.edgeSet), 0 ≤ b e) →\n        (∑ e, ∑ f, if UnifiedPSD.GraphPairCapacity.EdgeCompatible G e f then b e * b f else 0) / 2 ≤ (∑ e, b e) ^ 2 / 4",
+    "source_sha256": "63ccdf5a9c605eb9609eb20e86be7d4f79dda1a95291b56aca8065f401296cac",
+    "olean_sha256": "f74c82acfbd641351f09c23aafb7fbfcfbc88fc9a2c295a0232763ae01aea774"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphPairCapacity",
+    "name": "UnifiedPSD.GraphPairCapacity.graph_poisson_iff_pair_capacities",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphPairCapacity.matchingNumber G ≤ 2 →\n    ∀ (z : ↑G.edgeSet → ℝ),\n      (∀ (e : ↑G.edgeSet), 0 ≤ z e) →\n        (UnifiedPSD.GraphPairCapacity.PoissonAdmissible G z ↔\n          Nonempty\n            (UnifiedPSD.GeneralPairCapacity.FeasiblePairMasses (UnifiedPSD.GraphPairCapacity.EdgeCompatible G) z))",
+    "source_sha256": "63ccdf5a9c605eb9609eb20e86be7d4f79dda1a95291b56aca8065f401296cac",
+    "olean_sha256": "f74c82acfbd641351f09c23aafb7fbfcfbc88fc9a2c295a0232763ae01aea774"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RankTwoHomogeneous",
+    "name": "UnifiedPSD.RankTwoHomogeneous.graph_homogeneous_bounds",
+    "type": "∀ {V : Type u_3} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphPairCapacity.matchingNumber G ≤ 2 →\n    ∀ (z : ↑G.edgeSet → ℝ) (law : UnifiedPSD.PoissonRankTwo.FinitePoissonLaw (fun s => ↑s) z) (a : ↑G.edgeSet → ℝ),\n      (∀ (e : ↑G.edgeSet), 0 ≤ a e) →\n        ∀ (j : ℕ),\n          UnifiedPSD.RankTwoHomogeneous.homogeneous (fun s => ↑s) law.weight a j ≤ (∑ e, z e * a e) ^ j / ↑j.factorial",
+    "source_sha256": "f56db570b594ffe8b1109260a35fa933ed15784ff9589d73e5efae68816a63dc",
+    "olean_sha256": "34553a8c6c0dabc2bd5a7857b42a045ba83c2903a562846281ad79ba24a045c9"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphC4",
+    "name": "UnifiedPSD.GraphC4.poisson_iff_seven",
+    "type": "∀ (z : Fin 4 → ℝ),\n  (UnifiedPSD.GraphPairCapacity.PoissonAdmissible UnifiedPSD.GraphC4.square fun e =>\n      z (UnifiedPSD.GraphC4.edgeEquiv.symm e)) ↔\n    Nonempty (UnifiedPSD.PoissonRankTwo.FinitePoissonLaw UnifiedPSD.PoissonRankTwo.c4State z)",
+    "source_sha256": "565f51744a4b8ecc6467817c3d3749cab4ac1753d6c34f0b473d4193b43af3f8",
+    "olean_sha256": "abbf878502b83b433f6c49e6989ff01e0e006cb92704976b38906d7c3012ec51"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphC4",
+    "name": "UnifiedPSD.GraphC4.kappa_square_two",
+    "type": "UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square 2 = 7 / 8",
+    "source_sha256": "565f51744a4b8ecc6467817c3d3749cab4ac1753d6c34f0b473d4193b43af3f8",
+    "olean_sha256": "abbf878502b83b433f6c49e6989ff01e0e006cb92704976b38906d7c3012ec51"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphMatchingPolytopeBridge",
+    "name": "UnifiedPSD.GraphMatchingPolytopeBridge.square_powered_hull",
+    "type": "∀ (r : ℝ),\n  2 ≤ r →\n    (convexHull ℝ) (UnifiedPSD.GraphPoweredRetention.poweredImage UnifiedPSD.GraphC4.square r) =\n      UnifiedPSD.GraphC4Polytope.matchingPolytope",
+    "source_sha256": "6e65f3eacdc3b0822764f970bb5fc55617519175a2f501b5a171213bb75e5bb9",
+    "olean_sha256": "966005241beef59642b9b4a853506660372d3b6226f4f8a2c02e9ed46c8822b1"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphMatchingPolytopeBridge",
+    "name": "UnifiedPSD.GraphMatchingPolytopeBridge.square_convexified_retention",
+    "type": "∀ (r : ℝ),\n  2 ≤ r →\n    UnifiedPSD.GraphRetention.retentionConstant UnifiedPSD.GraphC4.square\n        ((convexHull ℝ) (UnifiedPSD.GraphPoweredRetention.poweredImage UnifiedPSD.GraphC4.square r)) =\n      7 / 8",
+    "source_sha256": "6e65f3eacdc3b0822764f970bb5fc55617519175a2f501b5a171213bb75e5bb9",
+    "olean_sha256": "966005241beef59642b9b4a853506660372d3b6226f4f8a2c02e9ed46c8822b1"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4PoweredCurve",
+    "name": "UnifiedPSD.C4PoweredCurve.kappa_square_eq_two_div_max",
+    "type": "∀ (r : ℝ),\n  2 ≤ r →\n    UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square r =\n      2 / sSup (UnifiedPSD.C4Curve.rayDenom (r / 2) '' Set.Icc 0 (1 / 2))",
+    "source_sha256": "10ef9095e15581fff6fc2e71194a2371a09f6a0af461719009eb2b0151fba613",
+    "olean_sha256": "1fb0064e8dc653690368e71bb1a593a5b0863f6253771caa4035282e3c080741"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4PoweredCurve",
+    "name": "UnifiedPSD.C4PoweredCurve.continuousOn_kappa_square",
+    "type": "ContinuousOn (UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square) (Set.Ici 2)",
+    "source_sha256": "10ef9095e15581fff6fc2e71194a2371a09f6a0af461719009eb2b0151fba613",
+    "olean_sha256": "1fb0064e8dc653690368e71bb1a593a5b0863f6253771caa4035282e3c080741"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4EtaCurve",
+    "name": "UnifiedPSD.C4EtaCurve.kappa_square_eq_min_eta",
+    "type": "∀ (r : ℝ),\n  2 ≤ r →\n    UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square r =\n      sInf (UnifiedPSD.C4Curve.etaObjective (r / 2) '' Set.Icc 0 (1 / 2))",
+    "source_sha256": "011e86bf7a30515596e55f8e5dcadc6a8b95fab16e8378918d8eeb9456b5b0cc",
+    "olean_sha256": "0936a27a1c0fbc6016f1bc5bbca70b16d5837b691186d7dd039e8150a2502f56"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4StrictCurve",
+    "name": "UnifiedPSD.C4StrictCurve.kappa_strict_mono_below_full",
+    "type": "∀ {r s : ℝ},\n  2 ≤ r →\n    r < s →\n      UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square s < 1 →\n        UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square r <\n          UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square s",
+    "source_sha256": "1814e574266051b4e674b96c6b76779d76bec289010d50f6fb090279a6fab944",
+    "olean_sha256": "593670eb26308afc87733f24f9671758a8615f7a08ebb13f7cd10ed0ee3ce55d"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4StrictCurve",
+    "name": "UnifiedPSD.C4StrictCurve.exists_square_threshold",
+    "type": "∃ r₀ ∈ Set.Ioc 2 4,\n  IsLeast (UnifiedPSD.GraphPoweredRetention.fullRetentionExponents UnifiedPSD.GraphC4.square) r₀ ∧\n    StrictMonoOn (UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square) (Set.Icc 2 r₀) ∧\n      (∀ (r : ℝ), r₀ ≤ r → UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square r = 1) ∧\n        ∀ (r : ℝ), 2 ≤ r → r < r₀ → UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square r < 1",
+    "source_sha256": "1814e574266051b4e674b96c6b76779d76bec289010d50f6fb090279a6fab944",
+    "olean_sha256": "593670eb26308afc87733f24f9671758a8615f7a08ebb13f7cd10ed0ee3ce55d"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4ThresholdContact",
+    "name": "UnifiedPSD.C4ThresholdContact.exists_unique_threshold_solution",
+    "type": "∃! p, 1 ≤ p.1 ∧ p.2 ∈ Set.Ioo 0 (1 / 2) ∧ UnifiedPSD.C4ThresholdContact.thresholdEquations p.1 p.2",
+    "source_sha256": "71204594edfde69d295f00c334446e07b3a78a3c5981949965be64fc9634f394",
+    "olean_sha256": "d21c8a0cd50b780e9bd9bffed72e6fa58fe92614f20f1e9eb0b20838cf43c738"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4CurveTheorem",
+    "name": "UnifiedPSD.C4CurveTheorem.unique_maximizer_below_full",
+    "type": "∀ {r : ℝ},\n  2 ≤ r →\n    UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.GraphC4.square r < 1 →\n      ∃ θ ∈ Set.Ioo 0 (1 / 2),\n        ∀ x ∈ Set.Icc 0 (1 / 2),\n          UnifiedPSD.C4Curve.rayDenom (r / 2) x = UnifiedPSD.C4PoweredCurve.maxDenom (r / 2) ↔ x = θ",
+    "source_sha256": "1f209f48129098eb909677de75a2f4f3d7bf1aaa40d9374ce3ef1906e56e56f8",
+    "olean_sha256": "8d18dbbd36e7b11b120231c36dd50c71a7c08193a68bd38c5c7b9405bb462ffe"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4CurveTheorem",
+    "name": "UnifiedPSD.C4CurveTheorem.maximizers_at_threshold",
+    "type": "∀ {r₀ θ₀ : ℝ},\n  2 < r₀ →\n    IsLeast (UnifiedPSD.GraphPoweredRetention.fullRetentionExponents UnifiedPSD.GraphC4.square) r₀ →\n      θ₀ ∈ Set.Ioo 0 (1 / 2) →\n        UnifiedPSD.C4Curve.J (r₀ / 2) 1 θ₀ = 1 →\n          ∀ x ∈ Set.Icc 0 (1 / 2),\n            UnifiedPSD.C4Curve.rayDenom (r₀ / 2) x = UnifiedPSD.C4PoweredCurve.maxDenom (r₀ / 2) ↔ x = 0 ∨ x = θ₀",
+    "source_sha256": "1f209f48129098eb909677de75a2f4f3d7bf1aaa40d9374ce3ef1906e56e56f8",
+    "olean_sha256": "8d18dbbd36e7b11b120231c36dd50c71a7c08193a68bd38c5c7b9405bb462ffe"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4CurveTheorem",
+    "name": "UnifiedPSD.C4CurveTheorem.unique_zero_maximizer_above_threshold",
+    "type": "∀ {r₀ r : ℝ},\n  2 < r₀ →\n    IsLeast (UnifiedPSD.GraphPoweredRetention.fullRetentionExponents UnifiedPSD.GraphC4.square) r₀ →\n      r₀ < r →\n        ∀ x ∈ Set.Icc 0 (1 / 2),\n          UnifiedPSD.C4Curve.rayDenom (r / 2) x = UnifiedPSD.C4PoweredCurve.maxDenom (r / 2) ↔ x = 0",
+    "source_sha256": "1f209f48129098eb909677de75a2f4f3d7bf1aaa40d9374ce3ef1906e56e56f8",
+    "olean_sha256": "8d18dbbd36e7b11b120231c36dd50c71a7c08193a68bd38c5c7b9405bb462ffe"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "C4ThresholdEnclosure",
+    "name": "UnifiedPSD.C4ThresholdEnclosure.exists_enclosed_square_threshold",
+    "type": "∃ r₀,\n  IsLeast (UnifiedPSD.GraphPoweredRetention.fullRetentionExponents UnifiedPSD.GraphC4.square) r₀ ∧\n    2457914286470267 / 1000000000000000 < r₀ ∧ r₀ < 614478571617567 / 250000000000000",
+    "source_sha256": "176ea7b49ca45e6a0c6e84b5a524e027fdba7492634ff470bceb91a35bbfa48e",
+    "olean_sha256": "22bf3315774d8fa67525f650cf472938797e51b02fcc3439cb1e3dde2afa7a1a"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphGemRationality",
+    "name": "UnifiedPSD.GraphGemRationality.phi_integer_witness",
+    "type": "∀ (r : ℝ),\n  0 ≤ r →\n    UnifiedPSD.GemPolynomial.gemP r = 0 →\n      (UnifiedPSD.GraphRationality.phi UnifiedPSD.GraphGemRationality.gem fun e =>\n          ↑(UnifiedPSD.GraphGemRationality.weight e)) =\n        UnifiedPSD.GemAlgebra.gemH r",
+    "source_sha256": "acebfc5655fa5384e29c6907aa92d3f7b83fe8bb1be50f27c9e7906c76375a98",
+    "olean_sha256": "4a528169a3e9c4ba7a47393a2633b308c883a64605aea6487da1cccb16e27034"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphGemRationality",
+    "name": "UnifiedPSD.GraphGemRationality.not_universallyRational",
+    "type": "¬UnifiedPSD.GraphRationality.UniversallyRational UnifiedPSD.GraphGemRationality.gem",
+    "source_sha256": "acebfc5655fa5384e29c6907aa92d3f7b83fe8bb1be50f27c9e7906c76375a98",
+    "olean_sha256": "4a528169a3e9c4ba7a47393a2633b308c883a64605aea6487da1cccb16e27034"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphHouse",
+    "name": "UnifiedPSD.GraphHouse.phi_integer_witness",
+    "type": "(UnifiedPSD.GraphRationality.phi UnifiedPSD.GraphHouse.house fun e => ↑(UnifiedPSD.GraphHouse.weight e)) = 20 - 12 * √2",
+    "source_sha256": "1e0b7326993a6db8470d05f6e3aaad704739002112c2e9431d17284c6dd93e82",
+    "olean_sha256": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphHouse",
+    "name": "UnifiedPSD.GraphHouse.not_universallyRational",
+    "type": "¬UnifiedPSD.GraphRationality.UniversallyRational UnifiedPSD.GraphHouse.house",
+    "source_sha256": "1e0b7326993a6db8470d05f6e3aaad704739002112c2e9431d17284c6dd93e82",
+    "olean_sha256": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphHouseBranches",
+    "name": "UnifiedPSD.GraphHouseBranches.finite_branch_identity",
+    "type": "∀ (w : UnifiedPSD.HouseWeightedObjectives.Weights),\n  UnifiedPSD.HouseWeightedObjectives.value w =\n    max (UnifiedPSD.HouseCycleBranch.cycleMaximum w)\n      (max (UnifiedPSD.HouseTriangleBranch.triangleValue w + max 0 w.d) (UnifiedPSD.HouseSideBranch.sideMaximum w))",
+    "source_sha256": "4dd5284103c4b08d05bfad0c573d137f951fb64427d92ba852590a01dd768784",
+    "olean_sha256": "b9092b9421e5e49dfbf24711dee249680b279f719d51ed0dccc1ac27a3f84a21"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "HouseForbiddenObstructions",
+    "name": "UnifiedPSD.HouseForbiddenObstructions.house_not_chordal",
+    "type": "¬UnifiedPSD.GraphHouse.house.IsChordal",
+    "source_sha256": "05bcef59c2e4c0306c2c7c64664b1f942a4e77462431453d8c72b1456dc89ff1",
+    "olean_sha256": "8e1e14a13e09645e84cd3c9703c019b3285332b80d500a3e45342d1fe44a72da"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "HouseForbiddenObstructions",
+    "name": "UnifiedPSD.HouseForbiddenObstructions.forbidden_exclusions_do_not_imply_rationality",
+    "type": "∃ G,\n  UnifiedPSD.ChordalForbidden.NoK4 G ∧\n    UnifiedPSD.ChordalForbidden.NoGem G ∧ ¬UnifiedPSD.GraphRationality.UniversallyRational G",
+    "source_sha256": "05bcef59c2e4c0306c2c7c64664b1f942a4e77462431453d8c72b1456dc89ff1",
+    "olean_sha256": "8e1e14a13e09645e84cd3c9703c019b3285332b80d500a3e45342d1fe44a72da"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairPackingDual",
+    "name": "UnifiedPSD.PairPackingDual.strong_duality",
+    "type": "∀ {E : Type u_1} [inst : Fintype E] [DecidableEq E] (z : E → ℝ) (c : E → E → ℝ),\n  (∀ (i : E), 0 ≤ z i) →\n    (∀ (i j : E), 0 ≤ c i j) →\n      (∀ (i j : E), c i j = c j i) →\n        UnifiedPSD.PairPackingDual.primalMaximum z c = UnifiedPSD.PairPackingDual.dualMinimum z c ∧\n          (∃ P, UnifiedPSD.PairPackingDual.primalMaximum z c = UnifiedPSD.PairPackingDual.mass P) ∧\n            ∃ u ∈ UnifiedPSD.PairPackingDual.cube,\n              UnifiedPSD.PairPackingDual.dualMinimum z c = UnifiedPSD.PairPackingDual.dualValue z c u",
+    "source_sha256": "db4beb7e0b86bd4e59bb685e0a4a97f60e3eb6e803581c3d7f6a35cb482897f3",
+    "olean_sha256": "62e703281df76cf984ec6cbe50d0176284ceac0c1f8f72ad495664a8c4fa20f7"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairPackingDual",
+    "name": "UnifiedPSD.PairPackingDual.pair_capacity_duality",
+    "type": "∀ {E : Type u_1} [inst : Fintype E] [DecidableEq E] (C : E → E → Prop) [inst_2 : DecidableRel C],\n  (∀ (i j : E), C i j → C j i) →\n    ∀ (z : E → ℝ),\n      (∀ (i : E), 0 ≤ z i) →\n        UnifiedPSD.PairPackingDual.primalMaximum z (UnifiedPSD.PairCapacityCuts.pairCap C z) =\n          sInf\n            ((fun u => ∑ i, z i * u i + ∑ i, ∑ j, if C i j then z i * z j * max 0 (1 - u i - u j) else 0) ''\n              UnifiedPSD.PairPackingDual.cube)",
+    "source_sha256": "db4beb7e0b86bd4e59bb685e0a4a97f60e3eb6e803581c3d7f6a35cb482897f3",
+    "olean_sha256": "62e703281df76cf984ec6cbe50d0176284ceac0c1f8f72ad495664a8c4fa20f7"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairPackingDual",
+    "name": "UnifiedPSD.PairPackingDual.graph_poisson_iff_dual_tests",
+    "type": "∀ {V : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphPairCapacity.matchingNumber G ≤ 2 →\n    ∀ (z : ↑G.edgeSet → ℝ),\n      (∀ (e : ↑G.edgeSet), 0 ≤ z e) →\n        (UnifiedPSD.GraphPairCapacity.PoissonAdmissible G z ↔\n          ∀ u ∈ UnifiedPSD.PairPackingDual.cube,\n            ∑ e, z e - 1 ≤\n              UnifiedPSD.PairPackingDual.dualValue z\n                (UnifiedPSD.PairCapacityCuts.pairCap (UnifiedPSD.GraphPairCapacity.EdgeCompatible G) z) u)",
+    "source_sha256": "db4beb7e0b86bd4e59bb685e0a4a97f60e3eb6e803581c3d7f6a35cb482897f3",
+    "olean_sha256": "62e703281df76cf984ec6cbe50d0176284ceac0c1f8f72ad495664a8c4fa20f7"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairDualBinary",
+    "name": "UnifiedPSD.PairDualBinary.bipartite_iff_binary",
+    "type": "∀ {E : Type u_1} [inst : Fintype E] [inst_1 : DecidableEq E] (C : E → E → Prop) [inst_2 : DecidableRel C],\n  (∀ (i j : E), C i j → C j i) →\n    ∀ (color : E → Bool),\n      (∀ (i j : E), C i j → color i ≠ color j) →\n        ∀ (z : E → ℝ),\n          (∀ (i : E), 0 ≤ z i) →\n            (Nonempty (UnifiedPSD.GeneralPairCapacity.FeasiblePairMasses C z) ↔\n              ∀ (S : Finset E), 0 ≤ UnifiedPSD.BinaryPairCuts.binarySlack C z S)",
+    "source_sha256": "dfb0c1fad79ffd027b0d9223068ffe523bb051b06b42eafb4b084f03a9eac7be",
+    "olean_sha256": "4cad56c3178d1b25aa0770c524dceff2e3773e057abc1f72406e8e99c49c57c5"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairDualBinary",
+    "name": "UnifiedPSD.PairDualBinary.pentagon_iff_binary_and_mass",
+    "type": "∀ (z : Fin 5 → ℝ),\n  (∀ (i : Fin 5), 0 ≤ z i) →\n    (Nonempty (UnifiedPSD.GeneralPairCapacity.FeasiblePairMasses UnifiedPSD.PentagonScalar.Compatible z) ↔\n      (∀ (S : Finset (Fin 5)), 0 ≤ UnifiedPSD.BinaryPairCuts.binarySlack UnifiedPSD.PentagonScalar.Compatible z S) ∧\n        ∑ i, z i ≤ 2)",
+    "source_sha256": "dfb0c1fad79ffd027b0d9223068ffe523bb051b06b42eafb4b084f03a9eac7be",
+    "olean_sha256": "4cad56c3178d1b25aa0770c524dceff2e3773e057abc1f72406e8e99c49c57c5"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphFullThreshold",
+    "name": "UnifiedPSD.GraphFullThreshold.threshold_finite_iff",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphFullThreshold.fullRetentionThreshold G < ⊤ ↔ G.CliqueFree 3",
+    "source_sha256": "5f2286ae5ff2fd6f11f2a6c27a6e6b56166a751689daa262093288d9b5143a31",
+    "olean_sha256": "6b12b4b52e1cec45c3709218a23b5781d80ef9e98f3467ac0c66073ff57b1e8a"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphFullThreshold",
+    "name": "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_attained",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  G.CliqueFree 3 →\n    ∃ r₀ ∈ Set.Icc 2 4,\n      UnifiedPSD.GraphFullThreshold.fullRetentionThreshold G = ENNReal.ofReal r₀ ∧\n        UnifiedPSD.GraphPoweredRetention.fullRetentionExponents G = Set.Ici r₀ ∧\n          UnifiedPSD.GraphPoweredRetention.kappa G r₀ = 1",
+    "source_sha256": "5f2286ae5ff2fd6f11f2a6c27a6e6b56166a751689daa262093288d9b5143a31",
+    "olean_sha256": "6b12b4b52e1cec45c3709218a23b5781d80ef9e98f3467ac0c66073ff57b1e8a"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphFullThreshold",
+    "name": "UnifiedPSD.GraphFullThreshold.triangleFree_threshold_bounds",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  G.CliqueFree 3 →\n    2 ≤ UnifiedPSD.GraphFullThreshold.fullRetentionThreshold G ∧\n      UnifiedPSD.GraphFullThreshold.fullRetentionThreshold G ≤ 4",
+    "source_sha256": "5f2286ae5ff2fd6f11f2a6c27a6e6b56166a751689daa262093288d9b5143a31",
+    "olean_sha256": "6b12b4b52e1cec45c3709218a23b5781d80ef9e98f3467ac0c66073ff57b1e8a"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassThresholds",
+    "name": "UnifiedPSD.GraphClassThresholds.forest_threshold",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  G.IsAcyclic → UnifiedPSD.GraphFullThreshold.fullRetentionThreshold G = 2",
+    "source_sha256": "cf493af79552073635993668ce2694b2d08b59748ef82f2a05e3f7ef35dac28f",
+    "olean_sha256": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassThresholds",
+    "name": "UnifiedPSD.GraphClassThresholds.universal_threshold_attained",
+    "type": "∃ rₚ ∈ Set.Icc 2 4,\n  IsLeast UnifiedPSD.GraphClassThresholds.universalExponents rₚ ∧\n    UnifiedPSD.GraphClassThresholds.universalThreshold = ENNReal.ofReal rₚ ∧\n      UnifiedPSD.GraphClassThresholds.universalExponents = Set.Ici rₚ",
+    "source_sha256": "cf493af79552073635993668ce2694b2d08b59748ef82f2a05e3f7ef35dac28f",
+    "olean_sha256": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassThresholds",
+    "name": "UnifiedPSD.GraphClassThresholds.universal_threshold_bounds",
+    "type": "UnifiedPSD.GraphFullThreshold.fullRetentionThreshold (SimpleGraph.cycleGraph 4) ≤\n    UnifiedPSD.GraphClassThresholds.universalThreshold ∧\n  UnifiedPSD.GraphClassThresholds.universalThreshold ≤ 4",
+    "source_sha256": "cf493af79552073635993668ce2694b2d08b59748ef82f2a05e3f7ef35dac28f",
+    "olean_sha256": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassThresholds",
+    "name": "UnifiedPSD.GraphClassThresholds.universal_threshold_eq_sup",
+    "type": "UnifiedPSD.GraphClassThresholds.universalThreshold =\n  ⨆ n, ⨆ H, ⨆ (_ : H.CliqueFree 3), UnifiedPSD.GraphFullThreshold.fullRetentionThreshold H",
+    "source_sha256": "cf493af79552073635993668ce2694b2d08b59748ef82f2a05e3f7ef35dac28f",
+    "olean_sha256": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "LocalMinimumTheorem",
+    "name": "UnifiedPSD.LocalMinimumTheorem.localMinimumExactLaw",
+    "type": "{V : Type u_1} →\n  [inst : Fintype V] →\n    [inst_1 : DecidableEq V] →\n      (G : SimpleGraph V) →\n        [inst_2 : DecidableRel G.Adj] →\n          (x : ↑G.edgeSet → ℝ) →\n            (∀ (e : ↑G.edgeSet), 0 ≤ x e) →\n              UnifiedPSD.PoissonRankTwo.FinitePoissonLaw (fun s => ↑s)\n                (UnifiedPSD.LocalMinimumTheorem.exactMarginal G x)",
+    "source_sha256": "0d5b98d8522c08d7a1df3d9f182a867621ecff6817ac9a9c919e094917387420",
+    "olean_sha256": "b9c1c437364d9515921781380bc99266e41df6efaf85d35bc7d48723f695fb0f"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "LocalMinimumTheorem",
+    "name": "UnifiedPSD.LocalMinimumTheorem.local_minimum_law_and_instance",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (x : ↑G.edgeSet → ℝ),\n  (∀ (e : ↑G.edgeSet), 0 ≤ x e) →\n    Nonempty\n        (UnifiedPSD.PoissonRankTwo.FinitePoissonLaw (fun s => ↑s) (UnifiedPSD.LocalMinimumTheorem.exactMarginal G x)) ∧\n      (UnifiedPSD.GraphPairCapacity.PoissonAdmissible G fun e =>\n          UnifiedPSD.LocalMinimumRetention.instanceRetention G x * x e) ∧\n        ((∀ (v : V), UnifiedPSD.LocalClockDegree.weightedDegree G x v ≤ 1) →\n          1 / 2 ≤ UnifiedPSD.LocalMinimumRetention.instanceRetention G x ∧\n            ∀ (e : ↑G.edgeSet), x e / (2 - x e) ≤ UnifiedPSD.LocalMinimumTheorem.exactMarginal G x e)",
+    "source_sha256": "0d5b98d8522c08d7a1df3d9f182a867621ecff6817ac9a9c919e094917387420",
+    "olean_sha256": "b9c1c437364d9515921781380bc99266e41df6efaf85d35bc7d48723f695fb0f"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "LocalMinimumRetention",
+    "name": "UnifiedPSD.LocalMinimumRetention.half_le_kappa_triangleFree",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  G.CliqueFree 3 → ∀ (r : ℝ), 2 ≤ r → 1 / 2 ≤ UnifiedPSD.GraphPoweredRetention.kappa G r",
+    "source_sha256": "a4e916f6cbf4b58ed363913399de8753531219684379a89002f095ee29b950b2",
+    "olean_sha256": "a41e3b0d629a72a16b45b37ce7e9424cdef75b2b2e26f1f92b89d439907c7c3f"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphExactFamilyThresholds",
+    "name": "UnifiedPSD.GraphExactFamilyThresholds.pentagon_threshold",
+    "type": "UnifiedPSD.GraphFullThreshold.fullRetentionThreshold (SimpleGraph.cycleGraph 5) = 2",
+    "source_sha256": "91b40b6023e64e992c7bc1691a3913cbefcef53b313699e4f08799aaf430bd3b",
+    "olean_sha256": "b9700696ee697df5fba681d472b9ffdf6272ee3b9d3f2d5196ced6ef9c5f31c3"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphExactFamilyThresholds",
+    "name": "UnifiedPSD.GraphExactFamilyThresholds.width_two_threshold",
+    "type": "∀ (I : Type u_3) [inst : Fintype I] [inst_1 : DecidableEq I] [Nontrivial I],\n  UnifiedPSD.GraphFullThreshold.fullRetentionThreshold (completeBipartiteGraph (Fin 2) I) =\n    UnifiedPSD.GraphFullThreshold.fullRetentionThreshold (SimpleGraph.cycleGraph 4)",
+    "source_sha256": "91b40b6023e64e992c7bc1691a3913cbefcef53b313699e4f08799aaf430bd3b",
+    "olean_sha256": "b9700696ee697df5fba681d472b9ffdf6272ee3b9d3f2d5196ced6ef9c5f31c3"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RankTwoBlockRetention",
+    "name": "UnifiedPSD.RankTwoBlockRetention.block_classification",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, (SimpleGraph.induce (↑B) G).CliqueFree 3) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n        UnifiedPSD.GraphPairCapacity.matchingNumber (SimpleGraph.induce (↑B) G) ≤ 2) →\n      ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n        B.card = 2 ∨\n          Nonempty (SimpleGraph.cycleGraph 5 ≃g SimpleGraph.induce (↑B) G) ∨\n            UnifiedPSD.RankTwoGraphStructure.HasWidthTwoModel (SimpleGraph.induce (↑B) G)",
+    "source_sha256": "11b5c6a44733eb2b7cb9388fcaafe52f2d437319d422ae69a9a3b87144554923",
+    "olean_sha256": "23387b16c7182c544d186fe4075ca909964eebfc699ecc0fb1a4acf2dabe1f82"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RankTwoBlockRetention",
+    "name": "UnifiedPSD.RankTwoBlockRetention.kappa_blocks_matching_two",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, (SimpleGraph.induce (↑B) G).CliqueFree 3) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n        UnifiedPSD.GraphPairCapacity.matchingNumber (SimpleGraph.induce (↑B) G) ≤ 2) →\n      ∀ (r : ℝ),\n        2 ≤ r →\n          UnifiedPSD.GraphPoweredRetention.kappa G r =\n            if\n                ∃ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n                  UnifiedPSD.RankTwoGraphStructure.HasWidthTwoModel (SimpleGraph.induce (↑B) G) then\n              UnifiedPSD.GraphPoweredRetention.kappa (SimpleGraph.cycleGraph 4) r\n            else 1",
+    "source_sha256": "11b5c6a44733eb2b7cb9388fcaafe52f2d437319d422ae69a9a3b87144554923",
+    "olean_sha256": "23387b16c7182c544d186fe4075ca909964eebfc699ecc0fb1a4acf2dabe1f82"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCommonBlockTheorem",
+    "name": "UnifiedPSD.GraphCommonBlockTheorem.rational_squared_optimizers",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G), UnifiedPSD.GraphRationalOptimizer.RationalOptimizers G",
+    "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+    "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCommonBlockTheorem",
+    "name": "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_law_at_sharp_factors",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (r : ℝ),\n  2 ≤ r →\n    ∀ (R : Matrix V V ℝ),\n      UnifiedPSD.GraphAllocation.SupportedCorrelation G R →\n        UnifiedPSD.GraphHomogeneousAllocation.HomogeneousPoissonAdmissible G\n          (UnifiedPSD.GraphBlockLocality.blockMarginal G (fun x => r)\n            (UnifiedPSD.GraphCommonBlockTheorem.localFactor G models r) R)",
+    "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+    "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCommonBlockTheorem",
+    "name": "UnifiedPSD.GraphCommonBlockTheorem.sharp_product_region",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (r : ℝ),\n  2 ≤ r →\n    ∀ (t : Finset V → ℝ),\n      (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 0 ≤ t B) →\n        (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, t B ≤ 1) →\n          ((∀ (R : Matrix V V ℝ),\n              UnifiedPSD.GraphAllocation.SupportedCorrelation G R →\n                UnifiedPSD.GraphPairCapacity.PoissonAdmissible G\n                  (UnifiedPSD.GraphBlockLocality.blockMarginal G (fun x => r) t R)) ↔\n            ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n              t B ≤ UnifiedPSD.GraphCommonBlockTheorem.localFactor G models r B)",
+    "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+    "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCommonBlockTheorem",
+    "name": "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_law",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (r t : Finset V → ℝ),\n  (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 2 ≤ r B) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 0 ≤ t B) →\n      (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n          t B ≤ UnifiedPSD.GraphCommonBlockTheorem.localFactor G models (r B) B) →\n        ∀ (R : Matrix V V ℝ),\n          UnifiedPSD.GraphAllocation.SupportedCorrelation G R →\n            UnifiedPSD.GraphHomogeneousAllocation.HomogeneousPoissonAdmissible G\n              (UnifiedPSD.GraphBlockLocality.blockMarginal G r t R)",
+    "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+    "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCommonBlockTheorem",
+    "name": "UnifiedPSD.GraphCommonBlockTheorem.heterogeneous_homogeneous_region",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (r t : Finset V → ℝ),\n  (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 2 ≤ r B) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 0 ≤ t B) →\n      (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, t B ≤ 1) →\n        ((∀ (R : Matrix V V ℝ),\n            UnifiedPSD.GraphAllocation.SupportedCorrelation G R →\n              UnifiedPSD.GraphHomogeneousAllocation.HomogeneousPoissonAdmissible G\n                (UnifiedPSD.GraphBlockLocality.blockMarginal G r t R)) ↔\n          ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n            t B ≤ UnifiedPSD.GraphCommonBlockTheorem.localFactor G models (r B) B)",
+    "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+    "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCommonBlockTheorem",
+    "name": "UnifiedPSD.GraphCommonBlockTheorem.homogeneous_product_region",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (r : ℝ),\n  2 ≤ r →\n    ∀ (t : Finset V → ℝ),\n      (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, 0 ≤ t B) →\n        (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, t B ≤ 1) →\n          ((∀ (R : Matrix V V ℝ),\n              UnifiedPSD.GraphAllocation.SupportedCorrelation G R →\n                UnifiedPSD.GraphHomogeneousAllocation.HomogeneousPoissonAdmissible G\n                  (UnifiedPSD.GraphBlockLocality.blockMarginal G (fun x => r) t R)) ↔\n            ∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n              t B ≤ UnifiedPSD.GraphCommonBlockTheorem.localFactor G models r B)",
+    "source_sha256": "57efdec737995e3122821cc1227787d252c3535f013dbaba839b803f42fd3454",
+    "olean_sha256": "b91d748b384b1c120f44888fc7aed7b63348482284a95b310defac348575a65e"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBookRetention",
+    "name": "UnifiedPSD.GraphBookRetention.kappa_book",
+    "type": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (r : ℝ),\n  2 ≤ r → ∀ [Nonempty ι], UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.BookGraphCoordinates.bookGraph r = 1 / 3",
+    "source_sha256": "10df22c789adea9faa16fbf41b9977888ef8603184631b06b4e7309b7d7205e7",
+    "olean_sha256": "4923c1b18f1d704a6e7f3f95517926ab0b6a85ae67d0aa643e6275af8d05842b"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphBookRetention",
+    "name": "UnifiedPSD.GraphBookRetention.kappa_book_no_leaves",
+    "type": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (r : ℝ),\n  0 ≤ r → ∀ [IsEmpty ι], UnifiedPSD.GraphPoweredRetention.kappa UnifiedPSD.BookGraphCoordinates.bookGraph r = 1",
+    "source_sha256": "10df22c789adea9faa16fbf41b9977888ef8603184631b06b4e7309b7d7205e7",
+    "olean_sha256": "4923c1b18f1d704a6e7f3f95517926ab0b6a85ae67d0aa643e6275af8d05842b"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphPentagon",
+    "name": "UnifiedPSD.GraphPentagon.kappa_cycleGraph_five",
+    "type": "∀ (r : ℝ), 2 ≤ r → UnifiedPSD.GraphPoweredRetention.kappa (SimpleGraph.cycleGraph 5) r = 1",
+    "source_sha256": "119aadcd8936f0b613f6451cd36768cd4e37d69f751967d3cb89d10b8e176e6a",
+    "olean_sha256": "ea255b50c07afae97697dfca88acc0e35a3a50cd0b16ef66cc3592e7b7628765"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphK2m",
+    "name": "UnifiedPSD.GraphK2m.kappa_completeBipartite_fin_two",
+    "type": "∀ (I : Type u_1) [inst : Fintype I] [inst_1 : DecidableEq I] [Nontrivial I] (r : ℝ),\n  2 ≤ r →\n    UnifiedPSD.GraphPoweredRetention.kappa (completeBipartiteGraph (Fin 2) I) r =\n      UnifiedPSD.GraphPoweredRetention.kappa (SimpleGraph.cycleGraph 4) r",
+    "source_sha256": "b579bd493d56b6892d69151e11dadca2c32cc867fcb32ccec207975123e1e8b0",
+    "olean_sha256": "1437527791ef42ff5d2888c849218cb5c0adee03d195e832fc6c528588a5bcbe"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphEvenClique",
+    "name": "UnifiedPSD.GraphEvenClique.kappa_even",
+    "type": "∀ (s : ℕ) (hs : 2 ≤ s) (r : ℝ),\n  0 ≤ r → UnifiedPSD.GraphPoweredRetention.kappa ⊤ r = UnifiedPSD.GraphEvenClique.theta s hs / (↑s * (2 * ↑s - 1))",
+    "source_sha256": "588d2453a38d6d8a06a64f6fffde0dcae5fc11a61ab2623e1cdb8606d8d614e2",
+    "olean_sha256": "85d03ce939453ae2fddc3e522e36751589f4e736ffe0ce508c4caadc553e3030"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphOddClique",
+    "name": "UnifiedPSD.GraphOddClique.kappa_odd",
+    "type": "∀ (s : ℕ), 2 ≤ s → ∀ (r : ℝ), 0 ≤ r → UnifiedPSD.GraphPoweredRetention.kappa ⊤ r = 1 / (2 * ↑s - 1)",
+    "source_sha256": "ea7c79c1da9c0c41051f26f991b8716ab9a34213a55b2b01ddb3bcb278307e62",
+    "olean_sha256": "dec6ceba3bba09e17f20ab3b5792b78af21f8a690e1029f801834ab1e6afd987"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphSmallCliques",
+    "name": "UnifiedPSD.GraphSmallCliques.kappa_K4",
+    "type": "∀ (r : ℝ), 0 ≤ r → UnifiedPSD.GraphPoweredRetention.kappa ⊤ r = (3 - √3) / 6",
+    "source_sha256": "806cdcf5081863d01e287b609e9123263663408d4f1122a1e6f55aed345210cf",
+    "olean_sha256": "3c7f44cc022648cdc241a62fc82ca6189b240d5776f88a2b8b43f7b7800f3cec"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphSmallCliques",
+    "name": "UnifiedPSD.GraphSmallCliques.kappa_K5",
+    "type": "∀ (r : ℝ), 0 ≤ r → UnifiedPSD.GraphPoweredRetention.kappa ⊤ r = 1 / 5",
+    "source_sha256": "806cdcf5081863d01e287b609e9123263663408d4f1122a1e6f55aed345210cf",
+    "olean_sha256": "3c7f44cc022648cdc241a62fc82ca6189b240d5776f88a2b8b43f7b7800f3cec"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCliqueArithmetic",
+    "name": "UnifiedPSD.GraphCliqueArithmetic.kappa_transcendental_iff",
+    "type": "∀ (n : ℕ), 2 ≤ n → ∀ (r : ℝ), 0 ≤ r → (Transcendental ℚ (UnifiedPSD.GraphPoweredRetention.kappa ⊤ r) ↔ 6 ≤ n ∧ Even n)",
+    "source_sha256": "ac58456e82a5af114479628449304545fb004005ca87d6e2ad24674df4499de7",
+    "olean_sha256": "1331762d192efdb9a7eb922ee18066c154db27b108df8fcbc6763be8ca487524"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCliqueArithmetic",
+    "name": "UnifiedPSD.GraphCliqueArithmetic.clique_blocks_transcendental_iff",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  (∃ u v, G.Adj u v) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, G.IsClique ↑B) →\n      ∀ (r : ℝ),\n        2 ≤ r →\n          (Transcendental ℚ (UnifiedPSD.GraphPoweredRetention.kappa G r) ↔\n            6 ≤ UnifiedPSD.GraphCliqueBlocks.largestBlockOrder G ∧\n              Even (UnifiedPSD.GraphCliqueBlocks.largestBlockOrder G))",
+    "source_sha256": "ac58456e82a5af114479628449304545fb004005ca87d6e2ad24674df4499de7",
+    "olean_sha256": "1331762d192efdb9a7eb922ee18066c154db27b108df8fcbc6763be8ca487524"
+  },
+  {
+    "audit": "PaperIVMathematicalAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphCliqueBlocks",
+    "name": "UnifiedPSD.GraphCliqueBlocks.kappa_eq_largest_clique",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  (∃ u v, G.Adj u v) →\n    (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ, G.IsClique ↑B) →\n      ∀ (r : ℝ), 2 ≤ r → UnifiedPSD.GraphPoweredRetention.kappa G r = UnifiedPSD.GraphPoweredRetention.kappa ⊤ r",
+    "source_sha256": "17d9de0fd298a9192a3e17973a58779f947c4ecf35e3b281f95e2bc6f4046d58",
+    "olean_sha256": "d32558acbe8935a697c2471de942b688d16279c4ceb9ba05dab711b6fd91bae4"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "FiniteBoolTests",
+    "name": "UnifiedPSD.FiniteBoolTests.all_eq_true",
+    "type": "∀ {α : Type u_1} (S : Finset.{u_1} α) (p : α → Bool),\n  Eq.{1} (UnifiedPSD.FiniteBoolTests.all.{u_1} S p) Bool.true ↔\n    ∀ (a : α), Membership.mem.{u_1, u_1} S a → Eq.{1} (p a) Bool.true",
+    "source_sha256": "9d6f05694a2506b2ba3f806c5ff2dc1332f637537e8737a11e5b71b072aa9189",
+    "olean_sha256": "680b0c16b0db73271deecb7487444ba139eca1bc92f45bf8c1b193db42087c5e"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "FiniteBoolTests",
+    "name": "UnifiedPSD.FiniteBoolTests.any_eq_true",
+    "type": "∀ {α : Type u_1} (S : Finset.{u_1} α) (p : α → Bool),\n  Eq.{1} (UnifiedPSD.FiniteBoolTests.any.{u_1} S p) Bool.true ↔\n    ∃ a, Membership.mem.{u_1, u_1} S a ∧ Eq.{1} (p a) Bool.true",
+    "source_sha256": "9d6f05694a2506b2ba3f806c5ff2dc1332f637537e8737a11e5b71b072aa9189",
+    "olean_sha256": "680b0c16b0db73271deecb7487444ba139eca1bc92f45bf8c1b193db42087c5e"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ComputableBlockEnumeration",
+    "name": "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_eq",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (S : Finset.{u_1} V),\n  Eq.{u_1 + 1} (UnifiedPSD.ComputableBlockEnumeration.computedBlocks.{u_1} G S)\n    (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G S)",
+    "source_sha256": "93d9acae5692ce106eead462dbf8df4f06bae4f8f166e01e84b42cf5a2a68499",
+    "olean_sha256": "10109014f09651f070308a14c62ad97c5f475daf4165d1782c700f72dd8ec19c"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ComputableBlockEnumeration",
+    "name": "UnifiedPSD.ComputableBlockEnumeration.computedBlocks_card_le",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (S : Finset.{u_1} V),\n  LE.le.{0} (Finset.card.{u_1} (UnifiedPSD.ComputableBlockEnumeration.computedBlocks.{u_1} G S))\n    (HPow.hPow.{0, 0, 0} (Finset.card.{u_1} S) 2)",
+    "source_sha256": "93d9acae5692ce106eead462dbf8df4f06bae4f8f166e01e84b42cf5a2a68499",
+    "olean_sha256": "10109014f09651f070308a14c62ad97c5f475daf4165d1782c700f72dd8ec19c"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphLocalRecognition",
+    "name": "UnifiedPSD.GraphLocalRecognition.hubTest_eq_true",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (B : Finset.{u_1} V) (a b : V),\n  Eq.{1} (UnifiedPSD.GraphLocalRecognition.hubTest.{u_1} G B a b) Bool.true ↔\n    UnifiedPSD.ChordalBookStructure.BookOn.{u_1} G B a b",
+    "source_sha256": "f5e820fe8594aedd265d69f1ce546368735546c24a02f12dcdacec1a5ae4335b",
+    "olean_sha256": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphLocalRecognition",
+    "name": "UnifiedPSD.GraphLocalRecognition.bookTest_eq_true",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (B : Finset.{u_1} V),\n  Eq.{1} (UnifiedPSD.GraphLocalRecognition.bookTest.{u_1} G B) Bool.true ↔\n    ∃ a b, UnifiedPSD.ChordalBookStructure.BookOn.{u_1} G B a b",
+    "source_sha256": "f5e820fe8594aedd265d69f1ce546368735546c24a02f12dcdacec1a5ae4335b",
+    "olean_sha256": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphLocalRecognition",
+    "name": "UnifiedPSD.GraphLocalRecognition.triangleFreeTest_eq_true",
+    "type": "∀ {V : Type u_1} [DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (B : Finset.{u_1} V),\n  Eq.{1} (UnifiedPSD.GraphLocalRecognition.triangleFreeTest.{u_1} G B) Bool.true ↔\n    SimpleGraph.CliqueFree.{u_1} (UnifiedPSD.GraphBlockGraphs.blockGraph.{u_1} G B) 3",
+    "source_sha256": "f5e820fe8594aedd265d69f1ce546368735546c24a02f12dcdacec1a5ae4335b",
+    "olean_sha256": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphLocalRecognition",
+    "name": "UnifiedPSD.GraphLocalRecognition.permittedTest_eq_true",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (B : Finset.{u_1} V),\n  Eq.{1} (UnifiedPSD.GraphLocalRecognition.permittedTest.{u_1} G B) Bool.true ↔\n    (∃ a b, UnifiedPSD.ChordalBookStructure.BookOn.{u_1} G B a b) ∨\n      SimpleGraph.CliqueFree.{u_1} (UnifiedPSD.GraphBlockGraphs.blockGraph.{u_1} G B) 3",
+    "source_sha256": "f5e820fe8594aedd265d69f1ce546368735546c24a02f12dcdacec1a5ae4335b",
+    "olean_sha256": "55ee3e37bb3ea5a392959573a4ba4e140ee39e9aef907a0f5b5a5e291dfb9287"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "ComputableBlockSchedule",
+    "name": "UnifiedPSD.ComputableBlockSchedule.computeSchedule",
+    "type": "{V : Type u_1} →\n  [inst : LinearOrder.{u_1} V] →\n    {G : SimpleGraph.{u_1} V} →\n      {S : Finset.{u_1} V} →\n        (A : Finset.{u_1} (Finset.{u_1} V)) →\n          A ⊆ UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G S → UnifiedPSD.BlockAllocationDP.Schedule.{u_1} A",
+    "source_sha256": "4ed12805230ac606ff300993dfea5726dc83416b612220c22581526182cc8291",
+    "olean_sha256": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ComputableBlockSchedule",
+    "name": "UnifiedPSD.ComputableBlockSchedule.computeSchedule_length",
+    "type": "∀ {V : Type u_1} [inst : LinearOrder.{u_1} V] {G : SimpleGraph.{u_1} V} {S : Finset.{u_1} V}\n  (A : Finset.{u_1} (Finset.{u_1} V)) (hA : A ⊆ UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G S),\n  Eq.{1}\n    (UnifiedPSD.BlockAllocationDP.Schedule.length.{u_1} (UnifiedPSD.ComputableBlockSchedule.computeSchedule.{u_1} A hA))\n    (Finset.card.{u_1} A)",
+    "source_sha256": "4ed12805230ac606ff300993dfea5726dc83416b612220c22581526182cc8291",
+    "olean_sha256": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "ComputableBlockSchedule",
+    "name": "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph",
+    "type": "{V : Type u_1} →\n  [inst : LinearOrder.{u_1} V] →\n    (G : SimpleGraph.{u_1} V) →\n      [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n        (S : Finset.{u_1} V) →\n          UnifiedPSD.BlockAllocationDP.Schedule.{u_1} (UnifiedPSD.ComputableBlockEnumeration.computedBlocks.{u_1} G S)",
+    "source_sha256": "4ed12805230ac606ff300993dfea5726dc83416b612220c22581526182cc8291",
+    "olean_sha256": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ComputableBlockSchedule",
+    "name": "UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph_length",
+    "type": "∀ {V : Type u_1} [inst : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (S : Finset.{u_1} V),\n  Eq.{1}\n    (UnifiedPSD.BlockAllocationDP.Schedule.length.{u_1}\n      (UnifiedPSD.ComputableBlockSchedule.scheduleFromGraph.{u_1} G S))\n    (Finset.card.{u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G S))",
+    "source_sha256": "4ed12805230ac606ff300993dfea5726dc83416b612220c22581526182cc8291",
+    "olean_sha256": "d860aba30a08473a0964da9319b42a60895926c62672baa6dabfb5053f9689b1"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "ComputableBookHubs",
+    "name": "UnifiedPSD.ComputableBookHubs.selectBookHubs",
+    "type": "{V : Type u_1} →\n  [inst : LinearOrder.{u_1} V] →\n    (G : SimpleGraph.{u_1} V) →\n      [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n        (B : Finset.{u_1} V) →\n          Eq.{1} (UnifiedPSD.GraphLocalRecognition.bookTest.{u_1} G B) Bool.true →\n            Subtype.{u_1 + 1} fun p => UnifiedPSD.ChordalBookStructure.BookOn.{u_1} G B p.1 p.2",
+    "source_sha256": "5de6e622e538afbcf9e216a9d676f3f72f6905276de507abc9c2416d870b9d9b",
+    "olean_sha256": "2957788196341f23803da0113caeac5a19ba50614ded773208b15d1cbfd27de1"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ComputableBookHubs",
+    "name": "UnifiedPSD.ComputableBookHubs.findBookHubs_isSome",
+    "type": "∀ {V : Type u_1} [inst : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (B : Finset.{u_1} V),\n  Eq.{1} (Option.isSome.{u_1} (UnifiedPSD.ComputableBookHubs.findBookHubs.{u_1} G B))\n    (UnifiedPSD.GraphLocalRecognition.bookTest.{u_1} G B)",
+    "source_sha256": "5de6e622e538afbcf9e216a9d676f3f72f6905276de507abc9c2416d870b9d9b",
+    "olean_sha256": "2957788196341f23803da0113caeac5a19ba50614ded773208b15d1cbfd27de1"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassAlgorithm",
+    "name": "UnifiedPSD.GraphClassAlgorithm.classTest_eq_true",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)],\n  Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true ↔\n    UnifiedPSD.GraphBookTriangleDP.BookOrTriangleFreeBlocks.{u_1} G",
+    "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+    "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassAlgorithm",
+    "name": "UnifiedPSD.GraphClassAlgorithm.rationalOptimizers_of_test",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : DecidableEq.{u_1 + 1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)],\n  Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true →\n    UnifiedPSD.GraphRationalOptimizer.RationalOptimizers.{u_1} G",
+    "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+    "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "GraphClassAlgorithm",
+    "name": "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule",
+    "type": "{V : Type u_1} →\n  [inst : Fintype.{u_1} V] →\n    [inst_1 : LinearOrder.{u_1} V] →\n      (G : SimpleGraph.{u_1} V) →\n        [DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n          UnifiedPSD.BlockAllocationDP.Schedule.{u_1}\n            (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1})",
+    "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+    "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassAlgorithm",
+    "name": "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)],\n  Eq.{1} (UnifiedPSD.BlockAllocationDP.Schedule.length.{u_1} (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G))\n    (Finset.card.{u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}))",
+    "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+    "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassAlgorithm",
+    "name": "UnifiedPSD.GraphClassAlgorithm.canonicalSchedule_length_le",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)],\n  LE.le.{0}\n    (UnifiedPSD.BlockAllocationDP.Schedule.length.{u_1} (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G))\n    (HPow.hPow.{0, 0, 0} (Fintype.card.{u_1} V) 2)",
+    "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+    "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphClassAlgorithm",
+    "name": "UnifiedPSD.GraphClassAlgorithm.exact_value_and_backtracking_from_test",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)],\n  Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true →\n    ∀ (w : ↑(SimpleGraph.edgeSet.{u_1} G) → ℚ),\n      ∃ localValue,\n        (∀ (B : Finset.{u_1} V),\n            Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n              ∀ S ⊆ B,\n                Eq.{1} (↑(localValue B S)) (UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) S)) ∧\n          ∃ s,\n            UnifiedPSD.BlockAllocationStates.Feasible.{u_1}\n                (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) s ∧\n              Eq.{1} (∑ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}, localValue B (s B))\n                  (UnifiedPSD.BlockAllocationDP.run.{u_1} (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G)\n                    localValue (fun x => 0) fun x => 0) ∧\n                ∃ R,\n                  UnifiedPSD.GraphAllocation.SupportedCorrelation.{u_1} G R ∧\n                    UnifiedPSD.GraphRationalOptimizer.RationalSquares.{u_1} R ∧\n                      Eq.{1} (UnifiedPSD.GraphRationality.objective.{u_1} G (fun e => ↑(w e)) R)\n                          (∑ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1},\n                            UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) (s B)) ∧\n                        Eq.{1} (UnifiedPSD.GraphRationality.objective.{u_1} G (fun e => ↑(w e)) R)\n                            ↑(UnifiedPSD.BlockAllocationDP.run.{u_1}\n                                (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G) localValue (fun x => 0)\n                                fun x => 0) ∧\n                          Eq.{1} (UnifiedPSD.GraphRationality.phi.{u_1} G fun e => ↑(w e))\n                            ↑(UnifiedPSD.BlockAllocationDP.run.{u_1}\n                                (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G) localValue (fun x => 0)\n                                fun x => 0)",
+    "source_sha256": "035b495e81565cc278c5cf1774eaf57b50b7e1847beac2558ebc6abe6d3df2f6",
+    "olean_sha256": "3a09545583ea5aecff7d8c5f73076109e1ab8dcd98a06830e2c7fd008e5ac006"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "ComputableLocalModel",
+    "name": "UnifiedPSD.ComputableLocalModel.selectModel",
+    "type": "{V : Type u_1} →\n  [inst : LinearOrder.{u_1} V] →\n    (G : SimpleGraph.{u_1} V) →\n      [inst_1 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n        (B : Finset.{u_1} V) →\n          Eq.{1} (UnifiedPSD.GraphLocalRecognition.permittedTest.{u_1} G B) Bool.true →\n            UnifiedPSD.ComputableLocalModel.Model.{u_1} G B",
+    "source_sha256": "a3cfb73541c1ca9eab893246dc3cfb29ede17c487d3e2d7e7f80cf199ea99f07",
+    "olean_sha256": "a498a7e50dc1c822c34b6b635a488d0de5fca90c2fa82e8863801c1231303b49"
+  },
+  {
+    "audit": "BlockAlgorithmAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "ComputableLocalModel",
+    "name": "UnifiedPSD.ComputableLocalModel.model_sound",
+    "type": "∀ {V : Type u_1} (G : SimpleGraph.{u_1} V) (B : Finset.{u_1} V)\n  (model : UnifiedPSD.ComputableLocalModel.Model.{u_1} G B),\n  (∃ a b, UnifiedPSD.ChordalBookStructure.BookOn.{u_1} G B a b) ∨\n    SimpleGraph.CliqueFree.{u_1} (UnifiedPSD.GraphBlockGraphs.blockGraph.{u_1} G B) 3",
+    "source_sha256": "a3cfb73541c1ca9eab893246dc3cfb29ede17c487d3e2d7e7f80cf199ea99f07",
+    "olean_sha256": "a498a7e50dc1c822c34b6b635a488d0de5fca90c2fa82e8863801c1231303b49"
+  },
+  {
+    "audit": "RationalCompactAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalCompactDescription",
+    "name": "UnifiedPSD.RationalCompactDescription.exists_description",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (M : Matrix V V ℝ),\n  UnifiedPSD.GraphAllocation.SupportedCorrelation G M →\n    UnifiedPSD.RationalMatrixEntries.RationalEntries M →\n      ∃ q,\n        UnifiedPSD.RationalCompactDescription.IsDescription G models M q ∧\n          Fintype.card (UnifiedPSD.RationalCompactSamples.ParameterIndex G) ≤\n            Fintype.card V * (Fintype.card ↑G.edgeSet + 1) +\n              Fintype.card ↑G.edgeSet * (Fintype.card ↑G.edgeSet ^ 2 + 2 * Fintype.card ↑G.edgeSet)",
+    "source_sha256": "cdf203d4945e7fbc88c817baca1d5c62d41394d9a5c2f141b1f22b1499330678",
+    "olean_sha256": "f2b2d5c3fd5ea73c142b83e3085fbc26e7bc19a5c4947060cba1a4c018dd70be"
+  },
+  {
+    "audit": "RationalCompactAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalCompactAssembly",
+    "name": "UnifiedPSD.RationalCompactAssembly.exists_rational_matching_law",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (models : UnifiedPSD.GraphCommonBlockTheorem.Models G) (M : Matrix V V ℝ),\n  UnifiedPSD.GraphAllocation.SupportedCorrelation G M →\n    UnifiedPSD.RationalMatrixEntries.RationalEntries M →\n      ∃ law,\n        (∀ (s : UnifiedPSD.GraphPairCapacity.MatchingState G), ∃ q, law.weight s = ↑q) ∧\n          ∀ (a : ↑G.edgeSet → ℝ),\n            (∀ (e : ↑G.edgeSet), 0 ≤ a e) →\n              ∀ (k : ℕ),\n                UnifiedPSD.RankTwoHomogeneous.homogeneous (fun s => ↑s) law.weight a k ≤\n                  (∑ e, UnifiedPSD.RationalRankTwoRecipe.sharpMarginal G models M e * a e) ^ k / ↑k.factorial",
+    "source_sha256": "d1d904125dc38872f92f14d63ec0167e209df828413463d606b5dc14c79dd7a0",
+    "olean_sha256": "c4f1e3bffedbb2a557d28e1d1a7f3d4dfffa42fa4d737499e0aa1686a94e8d04"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedMatchingRecovery",
+    "name": "UnifiedPSD.WeightedMatchingRecovery.recover_correct",
+    "type": "∀ {E : Type u_1} [inst : LinearOrder E] (C : E → E → Prop) [inst_1 : DecidableRel C],\n  (∀ (e f : E), C e f → C f e) →\n    ∀ (w : E → ℚ) (value : Finset E → ℚ),\n      UnifiedPSD.WeightedMatchingRecovery.ValueOracle C w value →\n        ∀ (A : Finset E),\n          UnifiedPSD.WeightedMatchingRecovery.Feasible C A (UnifiedPSD.WeightedMatchingRecovery.recover C value A).1 ∧\n            UnifiedPSD.WeightedMatchingRecovery.score w (UnifiedPSD.WeightedMatchingRecovery.recover C value A).1 =\n                value A ∧\n              (UnifiedPSD.WeightedMatchingRecovery.recover C value A).2 ≤ 2 * A.card",
+    "source_sha256": "0370b10aadc551468afa700f32b913982e94dff79d6b3425edfbf14d277340ba",
+    "olean_sha256": "03b6aaad051f876fdb00a6d6add8e90253f42595f156a0b4e08b0d870479e16b"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RankTwoMatchingOracle",
+    "name": "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_eq",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  UnifiedPSD.GraphPairCapacity.matchingNumber G ≤ 2 →\n    ∀ (w : ↑G.edgeSet → ℚ) (S : Finset V),\n      UnifiedPSD.RankTwoMatchingOracle.smallMaximum G w S = UnifiedPSD.MatchingStateReduction.matchingOptimum G w S",
+    "source_sha256": "371d84b2aa535c603f428d1a81583c1ea0ef60552e1d46d275dbb52b5c03a32c",
+    "olean_sha256": "31121722b5b7bfc4bf1c6bd4b9c2d247a6e2d65a5d178342cad821e64beb942c"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RankTwoMatchingOracle",
+    "name": "UnifiedPSD.RankTwoMatchingOracle.smallMaximum_attained",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℚ) (S : Finset V),\n  ∃ c ∈ UnifiedPSD.RankTwoMatchingOracle.codesOn G S,\n    UnifiedPSD.RankTwoMatchingOracle.smallMaximum G w S =\n      UnifiedPSD.MatchingStateReduction.matchingValue G w (UnifiedPSD.RankTwoMatchingOracle.codeState G c)",
+    "source_sha256": "371d84b2aa535c603f428d1a81583c1ea0ef60552e1d46d275dbb52b5c03a32c",
+    "olean_sha256": "31121722b5b7bfc4bf1c6bd4b9c2d247a6e2d65a5d178342cad821e64beb942c"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RankTwoMatchingOracle",
+    "name": "UnifiedPSD.RankTwoMatchingOracle.code_count",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],\n  Fintype.card (UnifiedPSD.RankTwoMatchingOracle.Code G) = 1 + Fintype.card ↑G.edgeSet + Fintype.card ↑G.edgeSet ^ 2",
+    "source_sha256": "371d84b2aa535c603f428d1a81583c1ea0ef60552e1d46d275dbb52b5c03a32c",
+    "olean_sha256": "31121722b5b7bfc4bf1c6bd4b9c2d247a6e2d65a5d178342cad821e64beb942c"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "TriangleFreeSelectedReduction",
+    "name": "UnifiedPSD.TriangleFreeSelectedReduction.phi_eq_matchingOptimum",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  G.CliqueFree 3 →\n    ∀ (w : ↑G.edgeSet → ℝ),\n      UnifiedPSD.GraphRationality.phi G w = UnifiedPSD.MatchingStateReduction.matchingOptimum G w Finset.univ",
+    "source_sha256": "0f89bfc46b8db247189fab110c3bb98a67a0e3c9b38ec8aee1ceeda3feb2f39f",
+    "olean_sha256": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "TriangleFreeSelectedReduction",
+    "name": "UnifiedPSD.TriangleFreeSelectedReduction.selectedPSDOptimum_eq_modifiedMatching",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],\n  G.CliqueFree 3 →\n    ∀ (w : ↑G.edgeSet → ℝ) (Δ : V → ℝ) (B : Finset V) (p : V) (hp : p ∈ B) (t : Bool),\n      (∀ v ∈ B, Δ v ≤ 0) →\n        Δ p = 0 →\n          ((UnifiedPSD.MatchingStateReduction.selectedSets B p t).sup' ⋯ fun S =>\n              UnifiedPSD.GraphSelectedValue.selectedValue G w S + ∑ v ∈ S ∩ B.erase p, Δ v) =\n            UnifiedPSD.MatchingStateReduction.matchingOptimum G (UnifiedPSD.MatchingStateReduction.modifiedWeight G w Δ)\n              (UnifiedPSD.MatchingStateReduction.stateDomain B p t)",
+    "source_sha256": "0f89bfc46b8db247189fab110c3bb98a67a0e3c9b38ec8aee1ceeda3feb2f39f",
+    "olean_sha256": "0cb7fa6b35bfe9667184f265c6e5f953b3e98c99f7fb7f3cd092988a375280ab"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "TriangleFreeFastMessages",
+    "name": "UnifiedPSD.TriangleFreeFastMessages.matchingBlockMessage_eq",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℚ) {B : Finset V},\n  (UnifiedPSD.GraphBlockGraphs.blockGraph G B).CliqueFree 3 →\n    ∀ (p : V) (hp : p ∈ B) (t : Bool) (localValue : Finset V → ℚ) (F0 F1 : V → ℚ),\n      (∀ S ⊆ B, ↑(localValue S) = UnifiedPSD.GraphSelectedValue.selectedValue G (fun e => ↑(w e)) S) →\n        (∀ (v : V), F1 v ≤ F0 v) →\n          UnifiedPSD.TriangleFreeFastMessages.matchingBlockMessage G w B p t F0 F1 =\n            UnifiedPSD.AllocationMessages.blockMessage B p hp t localValue F0 F1",
+    "source_sha256": "079a85eab703a4a1c944996f3720a5f47a3dec422878bdc4f031ba2d93f6b1d1",
+    "olean_sha256": "4938f2a5a12461d963c84ce3c468d99e23c11ed415fbc0a438bcf523d73b7027"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookStarPruning",
+    "name": "UnifiedPSD.BookStarPruning.book_state_candidate_complete",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℝ) {a b p : V} {B S : Finset V} {t : Bool},\n  UnifiedPSD.ChordalBookStructure.BookOn G B a b →\n    S ⊆ B →\n      decide (p ∈ S) = t →\n        ∃ T ∈ UnifiedPSD.BookStateCandidates.candidates a b (B \\ {a, b}) p t,\n          T ⊆ S ∧ UnifiedPSD.GraphSelectedValue.selectedValue G w T = UnifiedPSD.GraphSelectedValue.selectedValue G w S",
+    "source_sha256": "37ae846ca072b80fc20c6ea06349a099ff376aac976a0b232e185e510d774562",
+    "olean_sha256": "bb5d8f3b9cb7f57240de46e333959299c00d0477d13f3dcc1f1dd790faeeea64"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookFastMessages",
+    "name": "UnifiedPSD.BookFastMessages.fastBlockMessage_eq",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℝ) {a b p : V} {B : Finset V},\n  UnifiedPSD.ChordalBookStructure.BookOn G B a b →\n    ∀ (hp : p ∈ B) (t : Bool) (localValue : Finset V → ℚ) (F0 F1 : V → ℚ),\n      (∀ S ⊆ B, ↑(localValue S) = UnifiedPSD.GraphSelectedValue.selectedValue G w S) →\n        (∀ (v : V), F1 v ≤ F0 v) →\n          UnifiedPSD.BookFastMessages.fastBlockMessage a b B p t localValue F0 F1 =\n            UnifiedPSD.AllocationMessages.blockMessage B p hp t localValue F0 F1",
+    "source_sha256": "d91dff449c94175ac66800ca9a41a76d9228cb58fcca99dd9c7ec62d73bf98d7",
+    "olean_sha256": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookFastMessages",
+    "name": "UnifiedPSD.BookFastMessages.fastBlockMessage_attained",
+    "type": "∀ {V : Type u_1} [inst : DecidableEq V] [inst_1 : Fintype V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℝ) {a b p : V} {B : Finset V},\n  UnifiedPSD.ChordalBookStructure.BookOn G B a b →\n    ∀ (hp : p ∈ B) (t : Bool) (localValue : Finset V → ℚ) (F0 F1 : V → ℚ),\n      (∀ S ⊆ B, ↑(localValue S) = UnifiedPSD.GraphSelectedValue.selectedValue G w S) →\n        (∀ (v : V), F1 v ≤ F0 v) →\n          ∃ T ∈ UnifiedPSD.BookStateCandidates.candidates a b (B \\ {a, b}) p t,\n            T.card ≤ 5 ∧\n              T ∈ UnifiedPSD.AllocationMessages.blockStates B p t ∧\n                UnifiedPSD.AllocationMessages.blockMessage B p hp t localValue F0 F1 =\n                  localValue T + ∑ v ∈ B.erase p, if v ∈ T then F1 v else F0 v",
+    "source_sha256": "d91dff449c94175ac66800ca9a41a76d9228cb58fcca99dd9c7ec62d73bf98d7",
+    "olean_sha256": "a3af171ca70820a7d7a5f0ad5e4d20bcb54e25dc5fd111953071169e6d5446f9"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "SelectedValueScale",
+    "name": "UnifiedPSD.SelectedValueScale.selected_book_commonDenominator",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℝ) {B : Finset V} {a b p : V},\n  UnifiedPSD.ChordalBookStructure.BookOn G B a b →\n    ∀ (localValue : Finset V → ℚ),\n      (∀ S ⊆ B, ↑(localValue S) = UnifiedPSD.GraphSelectedValue.selectedValue G w S) →\n        ∀ S ⊆ B,\n          UnifiedPSD.CommonDenominatorBounds.ScaledIntegral\n            (UnifiedPSD.CommonDenominatorBounds.commonDenominator\n              (UnifiedPSD.SelectedValueScale.bookConstants a b p B localValue))\n            (localValue S)",
+    "source_sha256": "1dfd4f80d9aa786a3ad5b3d696edb0e9d4e576dcc345b8a1b685dd9cd7d4d3fc",
+    "olean_sha256": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "SelectedValueScale",
+    "name": "UnifiedPSD.SelectedValueScale.selected_triangleFree_scaled",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] (D : ℕ)\n  (w : ↑G.edgeSet → ℚ),\n  (∀ (e : ↑G.edgeSet), UnifiedPSD.CommonDenominatorBounds.ScaledIntegral D (w e)) →\n    ∀ {S : Finset V},\n      (UnifiedPSD.GraphBlockGraphs.blockGraph G S).CliqueFree 3 →\n        ∀ (q : ℚ),\n          ↑q = UnifiedPSD.GraphSelectedValue.selectedValue G (fun e => ↑(w e)) S →\n            UnifiedPSD.CommonDenominatorBounds.ScaledIntegral D q",
+    "source_sha256": "1dfd4f80d9aa786a3ad5b3d696edb0e9d4e576dcc345b8a1b685dd9cd7d4d3fc",
+    "olean_sha256": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphFastAllocationDP",
+    "name": "UnifiedPSD.GraphFastAllocationDP.phi_eq_runFast",
+    "type": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj]\n  (w : ↑G.edgeSet → ℚ)\n  (schedule : UnifiedPSD.BlockAllocationDP.Schedule (UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ))\n  (localValue : Finset V → Finset V → ℚ),\n  (∀ B ∈ UnifiedPSD.FiniteBlockDecomposition.blocks G Finset.univ,\n      ∀ S ⊆ B, ↑(localValue B S) = UnifiedPSD.GraphSelectedValue.selectedValue G (fun e => ↑(w e)) S) →\n    ∀ (model : (B : UnifiedPSD.GraphBlockGraphs.BlockIndex G) → UnifiedPSD.GraphFastAllocationDP.LocalModel G ↑B),\n      (UnifiedPSD.GraphRationality.phi G fun e => ↑(w e)) =\n        ↑(UnifiedPSD.GraphFastAllocationDP.runFast G w schedule localValue model)",
+    "source_sha256": "6cf13adc0aef98bb7d51d4b42ae8c74664a2c6a5e4b510be6571a60800d1a9ef",
+    "olean_sha256": "597a442919324895c8ced1d38d4770a9723d0aa498bcd3d4ac811d9060bef2d4"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryCapacityScaling",
+    "name": "UnifiedPSD.BinaryCapacityScaling.maxFlow_correct",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℕ) (a z : Fin n),\n  a ≠ z →\n    OAI.BinaryMatching.UnitFlow.Feasible c a z (UnifiedPSD.BinaryCapacityScaling.maxFlow c a z) ∧\n      OAI.BinaryMatching.ResidualSearch.search\n          (OAI.BinaryMatching.UnitMincut.residual c (UnifiedPSD.BinaryCapacityScaling.maxFlow c a z)) a n z =\n        none",
+    "source_sha256": "89a53546b633818856b8bee4d8d5b52d170b2995a2861b1b6da4900c9ea8a2c4",
+    "olean_sha256": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryCapacityScaling",
+    "name": "UnifiedPSD.BinaryCapacityScaling.minCut_correct",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℕ) (a z : Fin n),\n  a ≠ z →\n    a ∈ UnifiedPSD.BinaryCapacityScaling.minCut c a z ∧\n      z ∉ UnifiedPSD.BinaryCapacityScaling.minCut c a z ∧\n        ↑(OAI.BinaryMatching.UnitFlow.cutCapacity c (UnifiedPSD.BinaryCapacityScaling.minCut c a z)) =\n            OAI.BinaryMatching.UnitFlow.divergence (UnifiedPSD.BinaryCapacityScaling.maxFlow c a z) a ∧\n          ∀ (S : Finset (Fin n)),\n            a ∈ S →\n              z ∉ S →\n                OAI.BinaryMatching.UnitFlow.cutCapacity c (UnifiedPSD.BinaryCapacityScaling.minCut c a z) ≤\n                  OAI.BinaryMatching.UnitFlow.cutCapacity c S",
+    "source_sha256": "89a53546b633818856b8bee4d8d5b52d170b2995a2861b1b6da4900c9ea8a2c4",
+    "olean_sha256": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext"
+    ],
+    "kind": "theorem",
+    "module": "BinaryCapacityScaling",
+    "name": "UnifiedPSD.BinaryCapacityScaling.countedFlow_fst",
+    "type": "∀ {n : ℕ} (k : ℕ) (c : Fin n → Fin n → ℕ) (a z : Fin n),\n  (UnifiedPSD.BinaryCapacityScaling.countedFlow k c a z).1 = UnifiedPSD.BinaryCapacityScaling.flow k c a z",
+    "source_sha256": "89a53546b633818856b8bee4d8d5b52d170b2995a2861b1b6da4900c9ea8a2c4",
+    "olean_sha256": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext"
+    ],
+    "kind": "theorem",
+    "module": "BinaryCapacityScaling",
+    "name": "UnifiedPSD.BinaryCapacityScaling.countedFlow_calls",
+    "type": "∀ {n : ℕ} (k : ℕ) (c : Fin n → Fin n → ℕ) (a z : Fin n),\n  (UnifiedPSD.BinaryCapacityScaling.countedFlow k c a z).2 = k * n * n",
+    "source_sha256": "89a53546b633818856b8bee4d8d5b52d170b2995a2861b1b6da4900c9ea8a2c4",
+    "olean_sha256": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryTerminalMincut",
+    "name": "UnifiedPSD.BinaryTerminalMincut.terminalCut_correct",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℕ) (U : Finset (Fin n)),\n  2 ≤ U.card →\n    OAI.BinaryMatching.TerminalMincut.Separates U (UnifiedPSD.BinaryTerminalMincut.terminalCut c U) ∧\n      ∀ (T : Finset (Fin n)),\n        OAI.BinaryMatching.TerminalMincut.Separates U T →\n          OAI.BinaryMatching.UnitFlow.cutCapacity c (UnifiedPSD.BinaryTerminalMincut.terminalCut c U) ≤\n            OAI.BinaryMatching.UnitFlow.cutCapacity c T",
+    "source_sha256": "b943c78a8c977966dbd9812e4aee81e79bb70772a21be7e07d2c812dd47572f6",
+    "olean_sha256": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryTerminalMincut",
+    "name": "UnifiedPSD.BinaryTerminalMincut.pairCuts_length_le",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℕ) (U : Finset (Fin n)), (UnifiedPSD.BinaryTerminalMincut.pairCuts c U).length ≤ n * n",
+    "source_sha256": "b943c78a8c977966dbd9812e4aee81e79bb70772a21be7e07d2c812dd47572f6",
+    "olean_sha256": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryOddMincut",
+    "name": "UnifiedPSD.BinaryOddMincut.oddCut_correct",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℕ),\n  (∀ (i j : Fin n), c i j = c j i) →\n    ∀ (U : Finset (Fin n)),\n      Even U.card →\n        2 ≤ U.card →\n          OAI.BinaryMatching.OddCutParity.OddSide U (UnifiedPSD.BinaryOddMincut.oddCut c U) ∧\n            ∀ (S : Finset (Fin n)),\n              OAI.BinaryMatching.OddCutParity.OddSide U S →\n                OAI.BinaryMatching.UnitFlow.cutCapacity c (UnifiedPSD.BinaryOddMincut.oddCut c U) ≤\n                  OAI.BinaryMatching.UnitFlow.cutCapacity c S",
+    "source_sha256": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522",
+    "olean_sha256": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryOddMincut",
+    "name": "UnifiedPSD.BinaryOddMincut.countedRecurse_fst",
+    "type": "∀ {n : ℕ} (fuel : ℕ) (c : Fin n → Fin n → ℕ) (U : Finset (Fin n)),\n  (UnifiedPSD.BinaryOddMincut.countedRecurse fuel c U).1 = UnifiedPSD.BinaryOddMincut.recurse fuel c U",
+    "source_sha256": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522",
+    "olean_sha256": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BinaryOddMincut",
+    "name": "UnifiedPSD.BinaryOddMincut.countedRecurse_calls",
+    "type": "∀ {n : ℕ} (fuel : ℕ) (c : Fin n → Fin n → ℕ) (U : Finset (Fin n)),\n  Even U.card → 2 ≤ U.card → U.card ≤ fuel → (UnifiedPSD.BinaryOddMincut.countedRecurse fuel c U).2 ≤ U.card - 1",
+    "source_sha256": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522",
+    "olean_sha256": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+  },
+  {
+    "audit": "AlgorithmContinuationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "SortedMatchingDoubling",
+    "name": "UnifiedPSD.SortedMatchingDoubling.threshold_iff",
+    "type": "∀ {n : ℕ} (A : Finset (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ),\n  (∃ M ⊆ A, UnifiedPSD.SortedMatchingDoubling.IsMatching M ∧ K ≤ ∑ e ∈ M, w e) ↔\n    ∃ M, K ≤ ∑ e ∈ ↑M, UnifiedPSD.SortedMatchingDoubling.liftedWeight A w e",
+    "source_sha256": "673e4c0ae3e7093184e84f490524ba009582109c2ae313a7dd27b02cf7592bd7",
+    "olean_sha256": "e61df425fabaaf2917fb61a3f0aec3fd980aea28d09725a2d964ab6f3c86e7d3"
+  },
+  {
+    "audit": "RationalOddSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOddSeparation",
+    "name": "UnifiedPSD.RationalOddSeparation.minimumOddCut_correct",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℚ),\n  (∀ (i j : Fin n), 0 ≤ c i j) →\n    (∀ (i j : Fin n), c i j = c j i) →\n      ∀ (U : Finset (Fin n)),\n        Even U.card →\n          2 ≤ U.card →\n            OAI.BinaryMatching.OddCutParity.OddSide U (UnifiedPSD.RationalOddSeparation.minimumOddCut c U) ∧\n              ∀ (S : Finset (Fin n)),\n                OAI.BinaryMatching.OddCutParity.OddSide U S →\n                  UnifiedPSD.RationalOddSeparation.cutValue c (UnifiedPSD.RationalOddSeparation.minimumOddCut c U) ≤\n                    UnifiedPSD.RationalOddSeparation.cutValue c S",
+    "source_sha256": "ede0bc76f8a5f983a990128676e2a8c9173d7228b318e007b943ee12377e6fe5",
+    "olean_sha256": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe"
+  },
+  {
+    "audit": "RationalOddSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOddSeparation",
+    "name": "UnifiedPSD.RationalOddSeparation.separate_none_iff",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℚ),\n  (∀ (i j : Fin n), 0 ≤ c i j) →\n    (∀ (i j : Fin n), c i j = c j i) →\n      ∀ (U : Finset (Fin n)),\n        Even U.card →\n          2 ≤ U.card →\n            ∀ (threshold : ℚ),\n              UnifiedPSD.RationalOddSeparation.separate c U threshold = none ↔\n                ∀ (S : Finset (Fin n)),\n                  OAI.BinaryMatching.OddCutParity.OddSide U S →\n                    threshold ≤ UnifiedPSD.RationalOddSeparation.cutValue c S",
+    "source_sha256": "ede0bc76f8a5f983a990128676e2a8c9173d7228b318e007b943ee12377e6fe5",
+    "olean_sha256": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe"
+  },
+  {
+    "audit": "RationalOddSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOddSeparation",
+    "name": "UnifiedPSD.RationalOddSeparation.separate_some_spec",
+    "type": "∀ {n : ℕ} (c : Fin n → Fin n → ℚ),\n  (∀ (i j : Fin n), 0 ≤ c i j) →\n    (∀ (i j : Fin n), c i j = c j i) →\n      ∀ (U : Finset (Fin n)),\n        Even U.card →\n          2 ≤ U.card →\n            ∀ (threshold : ℚ) (S : Finset (Fin n)),\n              UnifiedPSD.RationalOddSeparation.separate c U threshold = some S →\n                OAI.BinaryMatching.OddCutParity.OddSide U S ∧ UnifiedPSD.RationalOddSeparation.cutValue c S < threshold",
+    "source_sha256": "ede0bc76f8a5f983a990128676e2a8c9173d7228b318e007b943ee12377e6fe5",
+    "olean_sha256": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe"
+  },
+  {
+    "audit": "BookPairMachineAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOracleMachine",
+    "name": "UnifiedPSD.RationalOracleMachine.pairProgram_realized",
+    "type": "∀ (a₁ a₂ b₁ b₂ c : ℚ),\n  ∃ w,\n    UnifiedPSD.RationalOracleMachine.pairProgram\n        (UnifiedPSD.RationalExpressionMachine.environmentCode fun i =>\n          BeyondBethe.rawRatOfRat (![a₁, a₂, b₁, b₂, c] i)) =\n      BeyondBethe.binaryListCode BeyondBethe.rationalEntryBinaryCode [w.u₁sq, w.u₂sq, w.v₁sq, w.v₂sq, w.dotsq, w.value]",
+    "source_sha256": "f2463ce2bee3e6300d59289ea7b85e0e0d12b04232c236583104855079106c27",
+    "olean_sha256": "8b86ce8ad8ad5303fabca311f911c803f25f6680cac1fb525dbfd6b3fd123912"
+  },
+  {
+    "audit": "BookPairMachineAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookPairGlobalMachine",
+    "name": "UnifiedPSD.BookPairGlobalMachine.bookProgram_polytime_realized",
+    "type": "UnifiedPSD.BookPairBinaryMachine.bookProgram ∈ Complexity.FP ∧\n  ∀ (c : ℚ) (qs : List UnifiedPSD.BookPairBinaryMachine.Coeff),\n    2 ≤ qs.length →\n      ∃ p i j w,\n        UnifiedPSD.BookPairBinaryMachine.bookProgram\n              (Complexity.pair (BeyondBethe.rationalEntryBinaryCode c)\n                (UnifiedPSD.BookPairBinaryMachine.coeffListCode qs)) =\n            UnifiedPSD.BookPairBinaryMachine.recordCode p.first p.second p.data ∧\n          i < j ∧\n            ↑i = qs.length - p.first.length ∧\n              ↑j = qs.length - p.second.length ∧\n                w.uSquares = UnifiedPSD.RationalDiagonalMaximum.rationalPairLift i j p.data.u₁sq p.data.u₂sq ∧\n                  w.vSquares = UnifiedPSD.RationalDiagonalMaximum.rationalPairLift i j p.data.v₁sq p.data.v₂sq ∧\n                    w.couplingSquare = p.data.dotsq ∧ w.value = p.data.value",
+    "source_sha256": "bfa60cd0bd6b0090c9d3b60ff2974707ec6f85e0c952152cdef7fe121eef0487",
+    "olean_sha256": "1e3d7dcaf4707e5e189376ac7ef5a7613ad687fdb574e2bdbe51c10bbdf9c13d"
+  },
+  {
+    "audit": "BookPairMachineAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookPairMachineCorrectness",
+    "name": "UnifiedPSD.BookPairMachineCorrectness.bookProgram_attains_padded",
+    "type": "∀ (c : ℚ) (qs : List UnifiedPSD.BookPairBinaryMachine.Coeff),\n  ∃ p,\n    UnifiedPSD.BookPairBinaryMachine.bookProgram\n          (Complexity.pair (BeyondBethe.rationalEntryBinaryCode c)\n            (UnifiedPSD.BookPairBinaryMachine.coeffListCode (qs ++ [(0, 0), (0, 0)]))) =\n        UnifiedPSD.BookPairBinaryMachine.recordCode p.first p.second p.data ∧\n      p ∈ UnifiedPSD.BookPairSelectionCorrectness.candidates c (qs ++ [(0, 0), (0, 0)]) ∧\n        ∀ q ∈ UnifiedPSD.BookPairSelectionCorrectness.candidates c (qs ++ [(0, 0), (0, 0)]), q.data.value ≤ p.data.value",
+    "source_sha256": "e14d84e5a4852c262e8a4b324b55e2abbccb8cae48a6e6b17d300e8264704694",
+    "olean_sha256": "36b6cb94540cadfc61021540769920454997a557aec4e768d713ab37767a5560"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.evaluateWith",
+    "type": "{V : Type u_1} →\n  [inst : Fintype.{u_1} V] →\n    [inst_1 : LinearOrder.{u_1} V] →\n      (G : SimpleGraph.{u_1} V) →\n        [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n          Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true →\n            (Finset.{u_1} V → Finset.{u_1} V → ℚ) →\n              UnifiedPSD.BlockFastDP.Evaluator.{u_1} V → UnifiedPSD.BlockFastDP.Evaluator.{u_1} V",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.runWithComputed",
+    "type": "{V : Type u_1} →\n  [inst : Fintype.{u_1} V] →\n    [inst_1 : LinearOrder.{u_1} V] →\n      (G : SimpleGraph.{u_1} V) →\n        [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n          Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true →\n            (Finset.{u_1} V → Finset.{u_1} V → ℚ) → UnifiedPSD.BlockFastDP.Evaluator.{u_1} V → ℚ",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.checkedRun",
+    "type": "{V : Type u_1} →\n  [Fintype.{u_1} V] →\n    [inst : LinearOrder.{u_1} V] →\n      (G : SimpleGraph.{u_1} V) →\n        [DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] →\n          (Finset.{u_1} V → Finset.{u_1} V → ℚ) → UnifiedPSD.BlockFastDP.Evaluator.{u_1} V → Option.{0} ℚ",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.checkedRun_of_test",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)]\n  (hG : Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true)\n  (localValue : Finset.{u_1} V → Finset.{u_1} V → ℚ) (triangleMessage : UnifiedPSD.BlockFastDP.Evaluator.{u_1} V),\n  Eq.{1} (UnifiedPSD.GraphComputedFastDP.checkedRun.{u_1} G localValue triangleMessage)\n    (Option.some.{0} (UnifiedPSD.GraphComputedFastDP.runWithComputed.{u_1} G hG localValue triangleMessage))",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.checkedRun_isSome",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)]\n  (localValue : Finset.{u_1} V → Finset.{u_1} V → ℚ) (triangleMessage : UnifiedPSD.BlockFastDP.Evaluator.{u_1} V),\n  Eq.{1} (Option.isSome.{0} (UnifiedPSD.GraphComputedFastDP.checkedRun.{u_1} G localValue triangleMessage))\n    (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G)",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.evaluateWith_correct",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (w : ↑(SimpleGraph.edgeSet.{u_1} G) → ℚ)\n  (hG : Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true)\n  (localValue : Finset.{u_1} V → Finset.{u_1} V → ℚ),\n  (∀ (B : Finset.{u_1} V),\n      Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n        ∀ S ⊆ B, Eq.{1} (↑(localValue B S)) (UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) S)) →\n    ∀ (triangleMessage : UnifiedPSD.BlockFastDP.Evaluator.{u_1} V),\n      (∀ (B : Finset.{u_1} V),\n          Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n            SimpleGraph.CliqueFree.{u_1} (UnifiedPSD.GraphBlockGraphs.blockGraph.{u_1} G B) 3 →\n              ∀ (p : V) (hp : Membership.mem.{u_1, u_1} B p) (t : Bool) (F0 F1 : V → ℚ),\n                (∀ (v : V), LE.le.{0} (F1 v) (F0 v)) →\n                  Eq.{1} (triangleMessage B p hp t F0 F1)\n                    (UnifiedPSD.AllocationMessages.blockMessage.{u_1} B p hp t (localValue B) F0 F1)) →\n        ∀ {B : Finset.{u_1} V},\n          Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n            ∀ (p : V) (hp : Membership.mem.{u_1, u_1} B p) (t : Bool) (F0 F1 : V → ℚ),\n              (∀ (v : V), LE.le.{0} (F1 v) (F0 v)) →\n                Eq.{1}\n                  (UnifiedPSD.GraphComputedFastDP.evaluateWith.{u_1} G hG localValue triangleMessage B p hp t F0 F1)\n                  (UnifiedPSD.AllocationMessages.blockMessage.{u_1} B p hp t (localValue B) F0 F1)",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.runWithComputed_eq_run",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (w : ↑(SimpleGraph.edgeSet.{u_1} G) → ℚ)\n  (hG : Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true)\n  (localValue : Finset.{u_1} V → Finset.{u_1} V → ℚ),\n  (∀ (B : Finset.{u_1} V),\n      Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n        ∀ S ⊆ B, Eq.{1} (↑(localValue B S)) (UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) S)) →\n    ∀ (triangleMessage : UnifiedPSD.BlockFastDP.Evaluator.{u_1} V),\n      (∀ (B : Finset.{u_1} V),\n          Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n            SimpleGraph.CliqueFree.{u_1} (UnifiedPSD.GraphBlockGraphs.blockGraph.{u_1} G B) 3 →\n              ∀ (p : V) (hp : Membership.mem.{u_1, u_1} B p) (t : Bool) (F0 F1 : V → ℚ),\n                (∀ (v : V), LE.le.{0} (F1 v) (F0 v)) →\n                  Eq.{1} (triangleMessage B p hp t F0 F1)\n                    (UnifiedPSD.AllocationMessages.blockMessage.{u_1} B p hp t (localValue B) F0 F1)) →\n        Eq.{1} (UnifiedPSD.GraphComputedFastDP.runWithComputed.{u_1} G hG localValue triangleMessage)\n          (UnifiedPSD.BlockAllocationDP.run.{u_1} (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G) localValue\n            (fun x => 0) fun x => 0)",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.computed_query_count",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)],\n  LE.le.{0} (UnifiedPSD.BlockFastDP.queryCount.{u_1} (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G))\n    (HMul.hMul.{0, 0, 0} 2 (Fintype.card.{u_1} ↑(SimpleGraph.edgeSet.{u_1} G)))",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.exactRun_eq_run",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (w : ↑(SimpleGraph.edgeSet.{u_1} G) → ℚ)\n  (hG : Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true)\n  (localValue : Finset.{u_1} V → Finset.{u_1} V → ℚ),\n  (∀ (B : Finset.{u_1} V),\n      Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n        ∀ S ⊆ B, Eq.{1} (↑(localValue B S)) (UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) S)) →\n    Eq.{1} (UnifiedPSD.GraphComputedFastDP.exactRun.{u_1} G w hG localValue)\n      (UnifiedPSD.BlockAllocationDP.run.{u_1} (UnifiedPSD.GraphClassAlgorithm.canonicalSchedule.{u_1} G) localValue\n        (fun x => 0) fun x => 0)",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.phi_eq_exactRun",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (w : ↑(SimpleGraph.edgeSet.{u_1} G) → ℚ)\n  (hG : Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true)\n  (localValue : Finset.{u_1} V → Finset.{u_1} V → ℚ),\n  (∀ (B : Finset.{u_1} V),\n      Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n        ∀ S ⊆ B, Eq.{1} (↑(localValue B S)) (UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) S)) →\n    Eq.{1} (UnifiedPSD.GraphRationality.phi.{u_1} G fun e => ↑(w e))\n      ↑(UnifiedPSD.GraphComputedFastDP.exactRun.{u_1} G w hG localValue)",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "ComputedFastDPAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "GraphComputedFastDP",
+    "name": "UnifiedPSD.GraphComputedFastDP.exists_exact_optimum",
+    "type": "∀ {V : Type u_1} [inst : Fintype.{u_1} V] [inst_1 : LinearOrder.{u_1} V] (G : SimpleGraph.{u_1} V)\n  [inst_2 : DecidableRel.{u_1 + 1, u_1 + 1} (SimpleGraph.Adj.{u_1} G)] (w : ↑(SimpleGraph.edgeSet.{u_1} G) → ℚ)\n  (hG : Eq.{1} (UnifiedPSD.GraphClassAlgorithm.classTest.{u_1} G) Bool.true),\n  ∃ localValue,\n    (∀ (B : Finset.{u_1} V),\n        Membership.mem.{u_1, u_1} (UnifiedPSD.FiniteBlockDecomposition.blocks.{u_1} G Finset.univ.{u_1}) B →\n          ∀ S ⊆ B,\n            Eq.{1} (↑(localValue B S)) (UnifiedPSD.GraphSelectedValue.selectedValue.{u_1} G (fun e => ↑(w e)) S)) ∧\n      ∃ R,\n        UnifiedPSD.GraphAllocation.SupportedCorrelation.{u_1} G R ∧\n          UnifiedPSD.GraphRationalOptimizer.RationalSquares.{u_1} R ∧\n            Eq.{1} (UnifiedPSD.GraphRationality.objective.{u_1} G (fun e => ↑(w e)) R)\n                ↑(UnifiedPSD.GraphComputedFastDP.exactRun.{u_1} G w hG localValue) ∧\n              Eq.{1} (UnifiedPSD.GraphRationality.phi.{u_1} G fun e => ↑(w e))\n                ↑(UnifiedPSD.GraphComputedFastDP.exactRun.{u_1} G w hG localValue)",
+    "source_sha256": "436e7fcc4aaedbd953ce8bb287ae7aa33ae9d1f88383248ad8fed47f7080c869",
+    "olean_sha256": "f4c39004a5dc0726ba048c0263c15241b9c25f751a3eeb791c73caee7e760e52"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairMatrixBridge",
+    "name": "UnifiedPSD.PairMatrixBridge.oddSeparator_none_iff",
+    "type": "∀ {n : ℕ} (x : OAI.BinaryMatching.Pair n → ℚ),\n  (∀ (e : OAI.BinaryMatching.Pair n), 0 ≤ x e) →\n    Even n →\n      2 ≤ n →\n        ∀ (threshold : ℚ),\n          UnifiedPSD.PairMatrixBridge.oddSeparator x threshold = none ↔\n            ∀ (S : Finset (Fin n)), Odd S.card → threshold ≤ UnifiedPSD.PairMatrixBridge.cut x S",
+    "source_sha256": "065a7135edc4e907490696f7d3f6827dc7b1abdd24ca47c75272c66065d524c3",
+    "olean_sha256": "37b33e954dba2b6d957e7856833f23bf5787d163b72bfe587b929d1c8db13eff"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "PairMatrixBridge",
+    "name": "UnifiedPSD.PairMatrixBridge.oddSeparator_some_spec",
+    "type": "∀ {n : ℕ} (x : OAI.BinaryMatching.Pair n → ℚ),\n  (∀ (e : OAI.BinaryMatching.Pair n), 0 ≤ x e) →\n    Even n →\n      2 ≤ n →\n        ∀ (threshold : ℚ) (S : Finset (Fin n)),\n          UnifiedPSD.PairMatrixBridge.oddSeparator x threshold = some S →\n            Odd S.card ∧ UnifiedPSD.PairMatrixBridge.cut x S < threshold",
+    "source_sha256": "065a7135edc4e907490696f7d3f6827dc7b1abdd24ca47c75272c66065d524c3",
+    "olean_sha256": "37b33e954dba2b6d957e7856833f23bf5787d163b72bfe587b929d1c8db13eff"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalMatchingSeparation",
+    "name": "UnifiedPSD.RationalMatchingSeparation.separate_none_iff",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (x : OAI.BinaryMatching.Pair n → ℚ),\n  Even n →\n    2 ≤ n →\n      (UnifiedPSD.RationalMatchingSeparation.separate ε w K x = none ↔\n        UnifiedPSD.RationalMatchingSeparation.Feasible ε w K x)",
+    "source_sha256": "aa0951711c31a05bfc45c1f19369b9af29d90046677c9cadeb9b5b7ace04263f",
+    "olean_sha256": "fbf7aa65487b66179330863f96336ab2e263c965a9e9dc43511fe1e8c8583c19"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalMatchingSeparation",
+    "name": "UnifiedPSD.RationalMatchingSeparation.separate_some_row",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (x : OAI.BinaryMatching.Pair n → ℚ),\n  Even n →\n    2 ≤ n →\n      ∀ (r : UnifiedPSD.RationalMatchingSeparation.Constraint n),\n        UnifiedPSD.RationalMatchingSeparation.separate ε w K x = some r →\n          UnifiedPSD.RationalMatchingSeparation.Admissible r ∧\n            UnifiedPSD.RationalMatchingSeparation.bound ε K r <\n              ∑ e, UnifiedPSD.RationalMatchingSeparation.coefficients w r e * x e",
+    "source_sha256": "aa0951711c31a05bfc45c1f19369b9af29d90046677c9cadeb9b5b7ace04263f",
+    "olean_sha256": "fbf7aa65487b66179330863f96336ab2e263c965a9e9dc43511fe1e8c8583c19"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "RationalMatchingCoordinates",
+    "name": "UnifiedPSD.RationalMatchingCoordinates.coordinateEquiv",
+    "type": "(n : ℕ) → Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) ≃ OAI.BinaryMatching.Pair n",
+    "source_sha256": "17ec1dcb546575f378588f378ab6a345d006512f993b30a059114bd8e8bf6808",
+    "olean_sha256": "aa4ff5aeb329fd373b99a3ee86d42f95948a1302d9fdb4379de5d984c528a02e"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalMatchingCoordinates",
+    "name": "UnifiedPSD.RationalMatchingCoordinates.dimension_eq_choose",
+    "type": "∀ (n : ℕ), UnifiedPSD.RationalMatchingCoordinates.dimension n = n.choose 2",
+    "source_sha256": "17ec1dcb546575f378588f378ab6a345d006512f993b30a059114bd8e8bf6808",
+    "olean_sha256": "aa4ff5aeb329fd373b99a3ee86d42f95948a1302d9fdb4379de5d984c528a02e"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "MatchingSeparationRows",
+    "name": "UnifiedPSD.MatchingSeparationRows.feasible_iff_rows",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ)\n  (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℚ),\n  UnifiedPSD.RationalMatchingSeparation.Feasible ε w K (UnifiedPSD.RationalMatchingCoordinates.decode v) ↔\n    ∀ r ∈ UnifiedPSD.MatchingSeparationRows.valid ε w K, r.Holds v",
+    "source_sha256": "6f42bd994e7688ae036c4ce07315b1a52fe11cf040dd6863ea9ae2065571fc55",
+    "olean_sha256": "0ab28da5919224185d9986d67380742f92e1902132f7fbed85f32da668b8415d"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "MatchingSeparationRows",
+    "name": "UnifiedPSD.MatchingSeparationRows.separate_none_iff",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ),\n  Even n →\n    2 ≤ n →\n      ∀ (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℚ),\n        UnifiedPSD.MatchingSeparationRows.separate ε w K v = none ↔\n          ∀ r ∈ UnifiedPSD.MatchingSeparationRows.valid ε w K, r.Holds v",
+    "source_sha256": "6f42bd994e7688ae036c4ce07315b1a52fe11cf040dd6863ea9ae2065571fc55",
+    "olean_sha256": "0ab28da5919224185d9986d67380742f92e1902132f7fbed85f32da668b8415d"
+  },
+  {
+    "audit": "MatchingSeparationAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "MatchingSeparationRows",
+    "name": "UnifiedPSD.MatchingSeparationRows.separate_some_spec",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ),\n  Even n →\n    2 ≤ n →\n      ∀ (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℚ)\n        (r :\n          OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row (UnifiedPSD.RationalMatchingCoordinates.dimension n)),\n        UnifiedPSD.MatchingSeparationRows.separate ε w K v = some r →\n          r ∈ UnifiedPSD.MatchingSeparationRows.valid ε w K ∧ r.bound < r.value v",
+    "source_sha256": "6f42bd994e7688ae036c4ce07315b1a52fe11cf040dd6863ea9ae2065571fc55",
+    "olean_sha256": "0ab28da5919224185d9986d67380742f92e1902132f7fbed85f32da668b8415d"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.badRow_none",
+    "type": "∀ {n : ℕ} (rows : UnifiedPSD.OracleEllipsoid.Constraints n) (c : Fin n → ℚ),\n  Eq.{1} (UnifiedPSD.OracleEllipsoid.badRow rows c) Option.none.{0} ↔\n    ∀ (r : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n), Membership.mem.{0, 0} rows r → r.Holds c",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.badRow_some",
+    "type": "∀ {n : ℕ} (rows : UnifiedPSD.OracleEllipsoid.Constraints n) (c : Fin n → ℚ)\n  (r : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n  Eq.{1} (UnifiedPSD.OracleEllipsoid.badRow rows c) (Option.some.{0} r) →\n    Membership.mem.{0, 0} rows r ∧ LT.lt.{0} r.bound (r.value c)",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.iterate_contains",
+    "type": "∀ {n : ℕ} (D : ℕ),\n  LT.lt.{0} 0 D →\n    ∀ (rows : UnifiedPSD.OracleEllipsoid.Constraints n) (S : OAI.MetricKMedianRecovery.Ellipsoid.State n),\n      LE.le.{0} 2 n →\n        Matrix.PosDef.{0, 0} (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0} S.shape) →\n          ∀ (x : Fin n → ℝ),\n            (∀ (q : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n                Membership.mem.{0, 0} rows q → q.RealHolds x) →\n              LE.le.{0}\n                  (OAI.MetricKMedianRecovery.Ellipsoid.quad.{0}\n                    (Inv.inv.{0} (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0} S.shape))\n                    (HSub.hSub.{0, 0, 0} x (OAI.MetricKMedianRecovery.Ellipsoid.realVector.{0} S.center)))\n                  1 →\n                ∀ (t : ℕ),\n                  LE.le.{0}\n                    (OAI.MetricKMedianRecovery.Ellipsoid.quad.{0}\n                      (Inv.inv.{0}\n                        (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0}\n                          (UnifiedPSD.OracleEllipsoid.iterate D rows S t).shape))\n                      (HSub.hSub.{0, 0, 0} x\n                        (OAI.MetricKMedianRecovery.Ellipsoid.realVector.{0}\n                          (UnifiedPSD.OracleEllipsoid.iterate D rows S t).center)))\n                    1",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.iterate_block_growth",
+    "type": "∀ {n : ℕ} (rows : UnifiedPSD.OracleEllipsoid.Constraints n) (S : OAI.MetricKMedianRecovery.Ellipsoid.State n),\n  LE.le.{0} 2 n →\n    Matrix.PosDef.{0, 0} (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0} S.shape) →\n      Matrix.PosSemidef.{0, 0} (HSub.hSub.{0, 0, 0} (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0} S.shape) 1) →\n        ∀ (L : ℕ),\n          (¬∀ (r : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n                Membership.mem.{0, 0} rows r →\n                  r.Holds\n                    (UnifiedPSD.OracleEllipsoid.iterate\n                        (OAI.MetricKMedianRecovery.Ellipsoid.gridDenominator n\n                          (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 n) L))\n                        rows S (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 n) L)).center) →\n            ∀ (x : Fin n → ℝ),\n              (∀ (r : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n                  Membership.mem.{0, 0} rows r → r.RealHolds x) →\n                LE.le.{0}\n                  (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} 2 L)\n                    (Matrix.det.{0, 0} (Inv.inv.{0} (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0} S.shape))))\n                  (Matrix.det.{0, 0}\n                    (Inv.inv.{0}\n                      (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0}\n                        (UnifiedPSD.OracleEllipsoid.iterate\n                            (OAI.MetricKMedianRecovery.Ellipsoid.gridDenominator n\n                              (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 n) L))\n                            rows S (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 n) L)).shape)))",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.determinant_budget",
+    "type": "∀ (n p s : ℕ) (R r : ℝ),\n  LT.lt.{0} 0 R →\n    LT.lt.{0} 0 r →\n      LE.le.{0} R (HPow.hPow.{0, 0, 0} 2 s) →\n        LE.le.{0} (HDiv.hDiv.{0, 0, 0} 1 r) (HPow.hPow.{0, 0, 0} 2 p) →\n          LT.lt.{0}\n            (HMul.hMul.{0, 0, 0} (↑n.factorial)\n              (HPow.hPow.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} 1 (HPow.hPow.{0, 0, 0} r 2)) n))\n            (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} 2 (UnifiedPSD.OracleEllipsoid.iterationBlocks n p s))\n              (HPow.hPow.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} 1 (HPow.hPow.{0, 0, 0} R 2)) n))",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.weakSolve_sound",
+    "type": "∀ {n : ℕ} (rows : UnifiedPSD.OracleEllipsoid.Constraints n) (R : ℚ) (p s : ℕ) (c : Fin n → ℚ),\n  Eq.{1} (UnifiedPSD.OracleEllipsoid.weakSolve rows R p s) (Option.some.{0} c) →\n    ∀ (r : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n), Membership.mem.{0, 0} rows r → r.Holds c",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OracleEllipsoid",
+    "name": "UnifiedPSD.OracleEllipsoid.weakSolve_complete_diameters",
+    "type": "∀ {n : ℕ} (rows : UnifiedPSD.OracleEllipsoid.Constraints n),\n  LE.le.{0} 2 n →\n    ∀ (R : ℚ),\n      LE.le.{0} 1 R →\n        ∀ (p s : ℕ) (r : ℝ),\n          LT.lt.{0} 0 r →\n            LE.le.{0} (↑R) (HPow.hPow.{0, 0, 0} 2 s) →\n              LE.le.{0} (HDiv.hDiv.{0, 0, 0} 1 r) (HPow.hPow.{0, 0, 0} 2 p) →\n                ∀ (x : Fin n → ℝ),\n                  (∀ (q : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n                      Membership.mem.{0, 0} rows q → q.RealHolds x) →\n                    (∀ (i : Fin n),\n                        (∀ (q : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n                            Membership.mem.{0, 0} rows q →\n                              q.RealHolds (HAdd.hAdd.{0, 0, 0} x (HSMul.hSMul.{0, 0, 0} r (Pi.single.{0, 0} i 1)))) ∧\n                          ∀ (q : OAI.MetricKMedianRecovery.RationalLinearFeasibility.Row n),\n                            Membership.mem.{0, 0} rows q →\n                              q.RealHolds\n                                (HAdd.hAdd.{0, 0, 0} x\n                                  (HSMul.hSMul.{0, 0, 0} (Neg.neg.{0} r) (Pi.single.{0, 0} i 1)))) →\n                      (∀ (i : Fin n),\n                          LE.le.{0}\n                              (OAI.MetricKMedianRecovery.Ellipsoid.quad.{0}\n                                (Inv.inv.{0}\n                                  (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0}\n                                    (OAI.MetricKMedianRecovery.Ellipsoid.initialState n R).shape))\n                                (HSub.hSub.{0, 0, 0}\n                                  (HAdd.hAdd.{0, 0, 0} x (HSMul.hSMul.{0, 0, 0} r (Pi.single.{0, 0} i 1)))\n                                  (OAI.MetricKMedianRecovery.Ellipsoid.realVector.{0}\n                                    (OAI.MetricKMedianRecovery.Ellipsoid.initialState n R).center)))\n                              1 ∧\n                            LE.le.{0}\n                              (OAI.MetricKMedianRecovery.Ellipsoid.quad.{0}\n                                (Inv.inv.{0}\n                                  (OAI.MetricKMedianRecovery.Ellipsoid.realMatrix.{0}\n                                    (OAI.MetricKMedianRecovery.Ellipsoid.initialState n R).shape))\n                                (HSub.hSub.{0, 0, 0}\n                                  (HAdd.hAdd.{0, 0, 0} x (HSMul.hSMul.{0, 0, 0} (Neg.neg.{0} r) (Pi.single.{0, 0} i 1)))\n                                  (OAI.MetricKMedianRecovery.Ellipsoid.realVector.{0}\n                                    (OAI.MetricKMedianRecovery.Ellipsoid.initialState n R).center)))\n                              1) →\n                        ∃ c, Eq.{1} (UnifiedPSD.OracleEllipsoid.weakSolve rows R p s) (Option.some.{0} c)",
+    "source_sha256": "f4099779a06db8b33e833819e273177d08d6dfa5654d6d89a7717fc37a5bc905",
+    "olean_sha256": "7b8d9a396810cb6357fac4537a82886df4c32e05833965fe739e1eacfcdffe6f"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectGeometry",
+    "name": "UnifiedPSD.WeightedPerfectGeometry.weightBound_pos",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ), LT.lt.{0} 0 (UnifiedPSD.WeightedPerfectGeometry.weightBound w)",
+    "source_sha256": "f6da894f8dc92ab689a7940b26d9f3c0e409a3a9d9df67d3a4bf4b3090ae0756",
+    "olean_sha256": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectGeometry",
+    "name": "UnifiedPSD.WeightedPerfectGeometry.score_distance",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ) (x y : OAI.BinaryMatching.Pair n → ℝ) (d : ℝ),\n  (∀ (e : OAI.BinaryMatching.Pair n), LE.le.{0} (abs.{0} (HSub.hSub.{0, 0, 0} (x e) (y e))) d) →\n    LE.le.{0}\n      (abs.{0}\n        (HSub.hSub.{0, 0, 0} (UnifiedPSD.WeightedPerfectGeometry.score w x)\n          (UnifiedPSD.WeightedPerfectGeometry.score w y)))\n      (HMul.hMul.{0, 0, 0} d (UnifiedPSD.WeightedPerfectGeometry.weightMass w))",
+    "source_sha256": "f6da894f8dc92ab689a7940b26d9f3c0e409a3a9d9df67d3a4bf4b3090ae0756",
+    "olean_sha256": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectGeometry",
+    "name": "UnifiedPSD.WeightedPerfectGeometry.integer_gap",
+    "type": "∀ {n : ℕ},\n  LE.le.{0} 4 n →\n    Even.{0} n →\n      ∀ (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (ε : ℝ),\n        LE.le.{0} 0 ε →\n          LE.le.{0}\n              (HMul.hMul.{0, 0, 0}\n                (HMul.hMul.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} 2 (HMul.hMul.{0, 0, 0} 10 (HPow.hPow.{0, 0, 0} (↑n) 2))) ε)\n                (UnifiedPSD.WeightedPerfectGeometry.weightMass w))\n              (1 / 4) →\n            ∀ (x : OAI.BinaryMatching.Pair n → ℝ),\n              UnifiedPSD.WeightedPerfectGeometry.RelaxedFeasible w K ε x →\n                ∃ M, LE.le.{0} K (UnifiedPSD.WeightedPerfectGeometry.matchingScore w M)",
+    "source_sha256": "f6da894f8dc92ab689a7940b26d9f3c0e409a3a9d9df67d3a4bf4b3090ae0756",
+    "olean_sha256": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectGeometry",
+    "name": "UnifiedPSD.WeightedPerfectGeometry.center_mem",
+    "type": "∀ {n : ℕ},\n  LE.le.{0} 4 n →\n    Even.{0} n →\n      ∀ (M : OAI.MatchingEntropy.LooplessGraph.Matching.{0, 0} (OAI.BinaryMatching.completeGraph n)) (ε : ℝ),\n        LE.le.{0} 0 ε →\n          LE.le.{0} ε 1 →\n            Membership.mem.{0, 0}\n              (OAI.MatchingEntropy.LooplessGraph.polytope.{0, 0} (OAI.BinaryMatching.completeGraph n))\n              (UnifiedPSD.WeightedPerfectGeometry.center M ε)",
+    "source_sha256": "f6da894f8dc92ab689a7940b26d9f3c0e409a3a9d9df67d3a4bf4b3090ae0756",
+    "olean_sha256": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+  },
+  {
+    "audit": "EllipsoidGeometryAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectGeometry",
+    "name": "UnifiedPSD.WeightedPerfectGeometry.neighborhood_feasible",
+    "type": "∀ {n : ℕ},\n  LE.le.{0} 4 n →\n    Even.{0} n →\n      ∀ (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ)\n        (M : OAI.MatchingEntropy.LooplessGraph.Matching.{0, 0} (OAI.BinaryMatching.completeGraph n)),\n        LE.le.{0} K (UnifiedPSD.WeightedPerfectGeometry.matchingScore w M) →\n          ∀ (ε ρ : ℝ),\n            LT.lt.{0} 0 ε →\n              LE.le.{0} ε 1 →\n                LE.le.{0} 0 ρ →\n                  LE.le.{0} ρ (HDiv.hDiv.{0, 0, 0} ε (HMul.hMul.{0, 0, 0} 2 ↑n)) →\n                    LE.le.{0} (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (↑n) 2) ρ) ε →\n                      LE.le.{0}\n                          (HMul.hMul.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} ε ρ)\n                            (UnifiedPSD.WeightedPerfectGeometry.weightMass w))\n                          (1 / 4) →\n                        ∀ (x : OAI.BinaryMatching.Pair n → ℝ),\n                          (∀ (e : OAI.BinaryMatching.Pair n),\n                              LE.le.{0}\n                                (abs.{0} (HSub.hSub.{0, 0, 0} (x e) (UnifiedPSD.WeightedPerfectGeometry.center M ε e)))\n                                ρ) →\n                            UnifiedPSD.WeightedPerfectGeometry.RelaxedFeasible w K ε x",
+    "source_sha256": "f6da894f8dc92ab689a7940b26d9f3c0e409a3a9d9df67d3a4bf4b3090ae0756",
+    "olean_sha256": "1018c780d419d16d877e8dafc4e1d50445bc0563d995e0e97559449e5eedd776"
+  },
+  {
+    "audit": "WeightedPerfectParametersAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectParameters",
+    "name": "UnifiedPSD.WeightedPerfectParameters.parameter_bounds",
+    "type": "∀ {n : ℕ},\n  4 ≤ n →\n    ∀ (w : OAI.BinaryMatching.Pair n → ℤ),\n      0 < ↑(UnifiedPSD.WeightedPerfectParameters.epsilon w) ∧\n        ↑(UnifiedPSD.WeightedPerfectParameters.epsilon w) ≤ 1 ∧\n          (2 + 10 * ↑n ^ 2) * ↑(UnifiedPSD.WeightedPerfectParameters.epsilon w) *\n                UnifiedPSD.WeightedPerfectGeometry.weightMass w ≤\n              1 / 4 ∧\n            0 < ↑(UnifiedPSD.WeightedPerfectParameters.rho w) ∧\n              ↑(UnifiedPSD.WeightedPerfectParameters.rho w) ≤\n                  ↑(UnifiedPSD.WeightedPerfectParameters.epsilon w) / (2 * ↑n) ∧\n                ↑n ^ 2 * ↑(UnifiedPSD.WeightedPerfectParameters.rho w) ≤\n                    ↑(UnifiedPSD.WeightedPerfectParameters.epsilon w) ∧\n                  (↑(UnifiedPSD.WeightedPerfectParameters.epsilon w) + ↑(UnifiedPSD.WeightedPerfectParameters.rho w)) *\n                        UnifiedPSD.WeightedPerfectGeometry.weightMass w ≤\n                      1 / 4 ∧\n                    (↑(UnifiedPSD.WeightedPerfectParameters.rho w))⁻¹ =\n                        ↑(UnifiedPSD.WeightedPerfectParameters.inverseRadiusBound w) ∧\n                      (↑(UnifiedPSD.WeightedPerfectParameters.rho w))⁻¹ ≤\n                        2 ^ UnifiedPSD.WeightedPerfectParameters.radiusBits w",
+    "source_sha256": "2ae3b5733172c3b6373b6d591392be1fea4dde750b3f2214926355c673f0467c",
+    "olean_sha256": "aa5c19790cc8b0ea9da85ba246e65588f6fe6c70226d60c8ce7f5930f5b0d698"
+  },
+  {
+    "audit": "WeightedPerfectParametersAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectParameters",
+    "name": "UnifiedPSD.WeightedPerfectParameters.relaxedFeasible_iff_matching",
+    "type": "∀ {n : ℕ},\n  4 ≤ n →\n    Even n →\n      ∀ (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ),\n        (∃ x,\n            UnifiedPSD.WeightedPerfectGeometry.RelaxedFeasible w K (↑(UnifiedPSD.WeightedPerfectParameters.epsilon w))\n              x) ↔\n          ∃ M, K ≤ UnifiedPSD.WeightedPerfectGeometry.matchingScore w M",
+    "source_sha256": "2ae3b5733172c3b6373b6d591392be1fea4dde750b3f2214926355c673f0467c",
+    "olean_sha256": "aa5c19790cc8b0ea9da85ba246e65588f6fe6c70226d60c8ce7f5930f5b0d698"
+  },
+  {
+    "audit": "WeightedPerfectParametersAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectParameters",
+    "name": "UnifiedPSD.WeightedPerfectParameters.matching_has_feasible_cube",
+    "type": "∀ {n : ℕ},\n  4 ≤ n →\n    Even n →\n      ∀ (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ),\n        (∃ M, K ≤ UnifiedPSD.WeightedPerfectGeometry.matchingScore w M) →\n          ∃ y,\n            ∀ (x : OAI.BinaryMatching.Pair n → ℝ),\n              (∀ (e : OAI.BinaryMatching.Pair n), |x e - y e| ≤ ↑(UnifiedPSD.WeightedPerfectParameters.rho w)) →\n                UnifiedPSD.WeightedPerfectGeometry.RelaxedFeasible w K\n                  (↑(UnifiedPSD.WeightedPerfectParameters.epsilon w)) x",
+    "source_sha256": "2ae3b5733172c3b6373b6d591392be1fea4dde750b3f2214926355c673f0467c",
+    "olean_sha256": "aa5c19790cc8b0ea9da85ba246e65588f6fe6c70226d60c8ce7f5930f5b0d698"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "MatchingOracleEllipsoid",
+    "name": "UnifiedPSD.MatchingOracleEllipsoid.solve_sound",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (heven : Even n) (hn : 2 ≤ n) (R : ℚ) (p s : ℕ)\n  (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℚ),\n  UnifiedPSD.MatchingOracleEllipsoid.solve ε w K heven hn R p s = some v →\n    UnifiedPSD.RationalMatchingSeparation.Feasible ε w K (UnifiedPSD.RationalMatchingCoordinates.decode v)",
+    "source_sha256": "4fc7057eda65c3fda93ce0d3254bb01bd82a13d59880f09cc7435fa2e2e9fd7f",
+    "olean_sha256": "55a8ce8e31560a7cef208452296c5154d2207c362189b418b547f51a967988c9"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "MatchingGeometryRows",
+    "name": "UnifiedPSD.MatchingGeometryRows.relaxedFeasible_iff_rows",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ)\n  (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℝ),\n  UnifiedPSD.WeightedPerfectGeometry.RelaxedFeasible w K (↑ε) (UnifiedPSD.RationalMatchingCoordinates.decode v) ↔\n    ∀ r ∈ UnifiedPSD.MatchingSeparationRows.valid ε w K, r.RealHolds v",
+    "source_sha256": "78b2733f31456c55973e7a20e6b10fb10b628acdea12c2948f78be6769a191fb",
+    "olean_sha256": "5243e049c4ff07a5defbdf4c1796580e24b1b797e8ec7d46748d9ddde364dda1"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "MatchingGeometryRows",
+    "name": "UnifiedPSD.MatchingGeometryRows.rational_feasible_cast",
+    "type": "∀ {n : ℕ} (ε : ℚ) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ)\n  (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℚ),\n  (∀ r ∈ UnifiedPSD.MatchingSeparationRows.valid ε w K, r.Holds v) →\n    UnifiedPSD.WeightedPerfectGeometry.RelaxedFeasible w K (↑ε)\n      (UnifiedPSD.RationalMatchingCoordinates.decode fun i => ↑(v i))",
+    "source_sha256": "78b2733f31456c55973e7a20e6b10fb10b628acdea12c2948f78be6769a191fb",
+    "olean_sha256": "5243e049c4ff07a5defbdf4c1796580e24b1b797e8ec7d46748d9ddde364dda1"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectDecision",
+    "name": "UnifiedPSD.WeightedPerfectDecision.solution_sound",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (heven : Even n) (hn : 4 ≤ n)\n  (v : Fin (UnifiedPSD.RationalMatchingCoordinates.dimension n) → ℚ),\n  UnifiedPSD.WeightedPerfectDecision.solution w K heven hn = some v →\n    ∃ M, K ≤ UnifiedPSD.WeightedPerfectGeometry.matchingScore w M",
+    "source_sha256": "67f12e96262871f66b76f56a3442028f01e0365923fd211119c8a52d57c871fd",
+    "olean_sha256": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectDecision",
+    "name": "UnifiedPSD.WeightedPerfectDecision.solution_complete",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (heven : Even n) (hn : 4 ≤ n),\n  (∃ M, K ≤ UnifiedPSD.WeightedPerfectGeometry.matchingScore w M) →\n    ∃ v, UnifiedPSD.WeightedPerfectDecision.solution w K heven hn = some v",
+    "source_sha256": "67f12e96262871f66b76f56a3442028f01e0365923fd211119c8a52d57c871fd",
+    "olean_sha256": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectDecision",
+    "name": "UnifiedPSD.WeightedPerfectDecision.decideThreshold_correct",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ) (heven : Even n) (hn : 4 ≤ n),\n  UnifiedPSD.WeightedPerfectDecision.decideThreshold w K heven hn = true ↔\n    ∃ M, K ≤ UnifiedPSD.WeightedPerfectGeometry.matchingScore w M",
+    "source_sha256": "67f12e96262871f66b76f56a3442028f01e0365923fd211119c8a52d57c871fd",
+    "olean_sha256": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497"
+  },
+  {
+    "audit": "WeightedPerfectDecisionAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "WeightedPerfectDecision",
+    "name": "UnifiedPSD.WeightedPerfectDecision.iteration_budget",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ),\n  UnifiedPSD.OracleEllipsoid.iterationBudget (UnifiedPSD.RationalMatchingCoordinates.dimension n)\n      (UnifiedPSD.WeightedPerfectParameters.radiusBits w) (UnifiedPSD.RationalMatchingCoordinates.dimension n) =\n    2 * UnifiedPSD.RationalMatchingCoordinates.dimension n *\n      (UnifiedPSD.RationalMatchingCoordinates.dimension n * UnifiedPSD.RationalMatchingCoordinates.dimension n +\n          2 * UnifiedPSD.RationalMatchingCoordinates.dimension n *\n            (UnifiedPSD.WeightedPerfectParameters.radiusBits w + UnifiedPSD.RationalMatchingCoordinates.dimension n) +\n        1)",
+    "source_sha256": "67f12e96262871f66b76f56a3442028f01e0365923fd211119c8a52d57c871fd",
+    "olean_sha256": "2c6e2705c19d1f65128ad68ebc674d3a044b0a260621d74d9dba55e30d7b5497"
+  },
+  {
+    "audit": "BookPairGraphMachineAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookPairGraphMachine",
+    "name": "UnifiedPSD.BookPairGraphMachine.bookProgram_graph_polytime",
+    "type": "UnifiedPSD.BookPairBinaryMachine.bookProgram ∈ Complexity.FP ∧\n  ∀ (m : ℕ) (a b : Fin m → ℚ) (c : ℚ),\n    ∃ p i j,\n      UnifiedPSD.BookPairBinaryMachine.bookProgram\n            (Complexity.pair (BeyondBethe.rationalEntryBinaryCode c)\n              (UnifiedPSD.BookPairBinaryMachine.coeffListCode (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b))) =\n          UnifiedPSD.BookPairBinaryMachine.recordCode p.first p.second p.data ∧\n        i < j ∧\n          ↑i = (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b).length - p.first.length ∧\n            ↑j = (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b).length - p.second.length ∧\n              UnifiedPSD.BookPairGraphMachine.RealizesBookOutput a b c\n                (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b)\n                (UnifiedPSD.BookPairGraphMachine.encodedEquiv a b) i j p",
+    "source_sha256": "65add9b73f879d5e1c7c95dcac377a90edf1bb8174fd555891c654c3022eb734",
+    "olean_sha256": "6532130f26550b2b583901278cacf0b7953aeaf94499b0b0ace8bf9f3a42c7fc"
+  },
+  {
+    "audit": "BookPairInputMachineAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "BookPairInputMachine",
+    "name": "UnifiedPSD.BookPairInputMachine.leafProgram_graph_polytime",
+    "type": "UnifiedPSD.BookPairInputMachine.leafProgram ∈ Complexity.FP ∧\n  ∀ (m : ℕ) (a b : Fin m → ℚ) (c : ℚ),\n    ∃ p i j,\n      UnifiedPSD.BookPairInputMachine.leafProgram\n            (Complexity.pair (BeyondBethe.rationalEntryBinaryCode c)\n              (UnifiedPSD.BookPairBinaryMachine.coeffListCode (UnifiedPSD.BookPairInputMachine.leafCoefficients a b))) =\n          UnifiedPSD.BookPairBinaryMachine.recordCode p.first p.second p.data ∧\n        i < j ∧\n          ↑i = (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b).length - p.first.length ∧\n            ↑j = (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b).length - p.second.length ∧\n              UnifiedPSD.BookPairGraphMachine.RealizesBookOutput a b c\n                (UnifiedPSD.BookPairGraphMachine.bookCoefficients a b)\n                (UnifiedPSD.BookPairGraphMachine.encodedEquiv a b) i j p",
+    "source_sha256": "4750a09bfbda0d9232140976348bf5f80f96430a7cb77ee9d75944b0d74b9aeb",
+    "olean_sha256": "d7bddab2fddcb9f65097d37cf331cbb76379ff321d4e552b6a52d052e69ee88a"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "NatThresholdBisection",
+    "name": "UnifiedPSD.NatThresholdBisection.search",
+    "type": "(ℕ → Bool) → ℕ → ℕ → Prod.{0, 0} ℕ ℕ",
+    "source_sha256": "ff5406ce42d246a64be9dac15ea5cb116a2ff078c6e6ef9ce38a9a21cabcad0f",
+    "olean_sha256": "a9ff14918a7f44ac4b046393bdee69a0eaca98caf3437c55c6127e664427ef95"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "NatThresholdBisection",
+    "name": "UnifiedPSD.NatThresholdBisection.search_boundary",
+    "type": "∀ (test : ℕ → Bool) (lo hi : ℕ),\n  LT.lt.{0} lo hi →\n    Eq.{1} (test lo) Bool.true →\n      Eq.{1} (test hi) Bool.false →\n        LE.le.{0} lo (UnifiedPSD.NatThresholdBisection.search test lo hi).1 ∧\n          LT.lt.{0} (UnifiedPSD.NatThresholdBisection.search test lo hi).1 hi ∧\n            Eq.{1} (test (UnifiedPSD.NatThresholdBisection.search test lo hi).1) Bool.true ∧\n              Eq.{1} (test (HAdd.hAdd.{0, 0, 0} (UnifiedPSD.NatThresholdBisection.search test lo hi).1 1)) Bool.false",
+    "source_sha256": "ff5406ce42d246a64be9dac15ea5cb116a2ff078c6e6ef9ce38a9a21cabcad0f",
+    "olean_sha256": "a9ff14918a7f44ac4b046393bdee69a0eaca98caf3437c55c6127e664427ef95"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "NatThresholdBisection",
+    "name": "UnifiedPSD.NatThresholdBisection.search_queries",
+    "type": "∀ (test : ℕ → Bool) (lo hi : ℕ),\n  LE.le.{0} (UnifiedPSD.NatThresholdBisection.search test lo hi).2 (Nat.clog 2 (HSub.hSub.{0, 0, 0} hi lo))",
+    "source_sha256": "ff5406ce42d246a64be9dac15ea5cb116a2ff078c6e6ef9ce38a9a21cabcad0f",
+    "olean_sha256": "a9ff14918a7f44ac4b046393bdee69a0eaca98caf3437c55c6127e664427ef95"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "NatThresholdBisection",
+    "name": "UnifiedPSD.NatThresholdBisection.search_threshold",
+    "type": "∀ (test : ℕ → Bool) (lo hi : ℕ),\n  LT.lt.{0} lo hi →\n    Eq.{1} (test lo) Bool.true →\n      Eq.{1} (test hi) Bool.false →\n        (∀ (a b : ℕ), LE.le.{0} a b → Eq.{1} (test b) Bool.true → Eq.{1} (test a) Bool.true) →\n          ∀ (k : ℕ), Eq.{1} (test k) Bool.true ↔ LE.le.{0} k (UnifiedPSD.NatThresholdBisection.search test lo hi).1",
+    "source_sha256": "ff5406ce42d246a64be9dac15ea5cb116a2ff078c6e6ef9ce38a9a21cabcad0f",
+    "olean_sha256": "a9ff14918a7f44ac4b046393bdee69a0eaca98caf3437c55c6127e664427ef95"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.decideThreshold",
+    "type": "{n : ℕ} → Finset.{0} (OAI.BinaryMatching.Pair n) → (OAI.BinaryMatching.Pair n → ℤ) → ℤ → Bool",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.decideThreshold_correct",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ) (K : ℤ),\n  Eq.{1} (UnifiedPSD.OptionalMatchingValue.decideThreshold A w K) Bool.true ↔\n    ∃ M ⊆ A, UnifiedPSD.SortedMatchingDoubling.IsMatching M ∧ LE.le.{0} K (∑ e ∈ M, w e)",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.score_le_weightMass",
+    "type": "∀ {n : ℕ} (A M : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n  M ⊆ A → LE.le.{0} (∑ e ∈ M, w e) ↑(UnifiedPSD.OptionalMatchingValue.weightMass A w)",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.valueWithCount",
+    "type": "{n : ℕ} → Finset.{0} (OAI.BinaryMatching.Pair n) → (OAI.BinaryMatching.Pair n → ℤ) → Prod.{0, 0} ℕ ℕ",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.value_correct",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n  (∃ M ⊆ A,\n      UnifiedPSD.SortedMatchingDoubling.IsMatching M ∧\n        Eq.{1} (∑ e ∈ M, w e) ↑(UnifiedPSD.OptionalMatchingValue.value A w)) ∧\n    ∀ M ⊆ A,\n      UnifiedPSD.SortedMatchingDoubling.IsMatching M →\n        LE.le.{0} (∑ e ∈ M, w e) ↑(UnifiedPSD.OptionalMatchingValue.value A w)",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.value_queries",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n  LE.le.{0} (UnifiedPSD.OptionalMatchingValue.valueWithCount A w).2\n    (Nat.clog 2 (HAdd.hAdd.{0, 0, 0} (UnifiedPSD.OptionalMatchingValue.weightMass A w) 1))",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingValue",
+    "name": "UnifiedPSD.OptionalMatchingValue.value_small",
+    "type": "∀ {n : ℕ},\n  LT.lt.{0} n 2 →\n    ∀ (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n      Eq.{1} (UnifiedPSD.OptionalMatchingValue.value A w) 0",
+    "source_sha256": "e2aeaa0e3664ba00e49396c697b4c3bb1164044ac2680c985685a03784cecdd1",
+    "olean_sha256": "78cbbd3e435375edf2e0c20da096937df78f5af89c28c47ded16bc889b88e9a7"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.matching_iff_pairwise",
+    "type": "∀ {n : ℕ} (M : Finset.{0} (OAI.BinaryMatching.Pair n)),\n  UnifiedPSD.SortedMatchingDoubling.IsMatching M ↔ Set.Pairwise.{0} (↑M) UnifiedPSD.OptionalMatchingAlgorithm.Compatible",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.rationalValue_correct",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℤ),\n  UnifiedPSD.WeightedMatchingRecovery.ValueOracle.{0} UnifiedPSD.OptionalMatchingAlgorithm.Compatible (fun e => ↑(w e))\n    (UnifiedPSD.OptionalMatchingAlgorithm.rationalValue w)",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover",
+    "type": "{n : ℕ} →\n  Finset.{0} (OAI.BinaryMatching.Pair n) →\n    (OAI.BinaryMatching.Pair n → ℤ) → Prod.{0, 0} (Finset.{0} (OAI.BinaryMatching.Pair n)) ℕ",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover_correct",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n  (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).1 ⊆ A ∧\n    UnifiedPSD.SortedMatchingDoubling.IsMatching (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).1 ∧\n      Eq.{1} (∑ e ∈ (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).1, w e)\n          ↑(UnifiedPSD.OptionalMatchingValue.value A w) ∧\n        LE.le.{0} (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).2 (HMul.hMul.{0, 0, 0} 2 (Finset.card.{0} A))",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover_optimal",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n  (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).1 ⊆ A ∧\n    UnifiedPSD.SortedMatchingDoubling.IsMatching (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).1 ∧\n      (∀ M ⊆ A,\n          UnifiedPSD.SortedMatchingDoubling.IsMatching M →\n            LE.le.{0} (∑ e ∈ M, w e) (∑ e ∈ (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).1, w e)) ∧\n        LE.le.{0} (UnifiedPSD.OptionalMatchingAlgorithm.recover A w).2 (HMul.hMul.{0, 0, 0} 2 (Finset.card.{0} A))",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.recover_small",
+    "type": "∀ {n : ℕ},\n  LT.lt.{0} n 2 →\n    ∀ (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n      Eq.{1} (UnifiedPSD.OptionalMatchingAlgorithm.recover A w) (Prod.mk.{0, 0} EmptyCollection.emptyCollection.{0} 0)",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "OptionalMatchingAlgorithm",
+    "name": "UnifiedPSD.OptionalMatchingAlgorithm.subproblem_queries",
+    "type": "∀ {n : ℕ} (A B : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℤ),\n  B ⊆ A →\n    LE.le.{0} (UnifiedPSD.OptionalMatchingValue.valueWithCount B w).2\n      (Nat.clog 2 (HAdd.hAdd.{0, 0, 0} (UnifiedPSD.OptionalMatchingValue.weightMass A w) 1))",
+    "source_sha256": "0ff9205e08ce2149fdad940e5f5d279256f5d64349a9256ff718404936073650",
+    "olean_sha256": "d082364f0efb889796d6419bece9408617e502cb9602148f9999688f3f93ca8f"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.denominator_pos",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  LT.lt.{0} 0 (UnifiedPSD.RationalOptionalMatching.denominator A w)",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.integerWeight_eq",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ)\n  {e : OAI.BinaryMatching.Pair n},\n  Membership.mem.{0, 0} A e →\n    Eq.{1} (↑(UnifiedPSD.RationalOptionalMatching.integerWeight A w e))\n      (HMul.hMul.{0, 0, 0} (↑(UnifiedPSD.RationalOptionalMatching.denominator A w)) (w e))",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.score_scaled",
+    "type": "∀ {n : ℕ} (A M : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  M ⊆ A →\n    Eq.{1} (↑(∑ e ∈ M, UnifiedPSD.RationalOptionalMatching.integerWeight A w e))\n      (HMul.hMul.{0, 0, 0} (↑(UnifiedPSD.RationalOptionalMatching.denominator A w)) (∑ e ∈ M, w e))",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.valueWithCount",
+    "type": "{n : ℕ} → Finset.{0} (OAI.BinaryMatching.Pair n) → (OAI.BinaryMatching.Pair n → ℚ) → Prod.{0, 0} ℚ ℕ",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.value_correct",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  (∃ M ⊆ A,\n      UnifiedPSD.SortedMatchingDoubling.IsMatching M ∧\n        Eq.{1} (∑ e ∈ M, w e) (UnifiedPSD.RationalOptionalMatching.value A w)) ∧\n    ∀ M ⊆ A,\n      UnifiedPSD.SortedMatchingDoubling.IsMatching M →\n        LE.le.{0} (∑ e ∈ M, w e) (UnifiedPSD.RationalOptionalMatching.value A w)",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.value_queries",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  LE.le.{0} (UnifiedPSD.RationalOptionalMatching.valueWithCount A w).2\n    (Nat.clog 2\n      (HAdd.hAdd.{0, 0, 0}\n        (UnifiedPSD.OptionalMatchingValue.weightMass A (UnifiedPSD.RationalOptionalMatching.integerWeight A w)) 1))",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "definition",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.recover",
+    "type": "{n : ℕ} →\n  Finset.{0} (OAI.BinaryMatching.Pair n) →\n    (OAI.BinaryMatching.Pair n → ℚ) → Prod.{0, 0} (Finset.{0} (OAI.BinaryMatching.Pair n)) ℕ",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.recover_correct",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  (UnifiedPSD.RationalOptionalMatching.recover A w).1 ⊆ A ∧\n    UnifiedPSD.SortedMatchingDoubling.IsMatching (UnifiedPSD.RationalOptionalMatching.recover A w).1 ∧\n      Eq.{1} (∑ e ∈ (UnifiedPSD.RationalOptionalMatching.recover A w).1, w e)\n          (UnifiedPSD.RationalOptionalMatching.value A w) ∧\n        LE.le.{0} (UnifiedPSD.RationalOptionalMatching.recover A w).2 (HMul.hMul.{0, 0, 0} 2 (Finset.card.{0} A))",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.recover_optimal",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  (UnifiedPSD.RationalOptionalMatching.recover A w).1 ⊆ A ∧\n    UnifiedPSD.SortedMatchingDoubling.IsMatching (UnifiedPSD.RationalOptionalMatching.recover A w).1 ∧\n      (∀ M ⊆ A,\n          UnifiedPSD.SortedMatchingDoubling.IsMatching M →\n            LE.le.{0} (∑ e ∈ M, w e) (∑ e ∈ (UnifiedPSD.RationalOptionalMatching.recover A w).1, w e)) ∧\n        LE.le.{0} (UnifiedPSD.RationalOptionalMatching.recover A w).2 (HMul.hMul.{0, 0, 0} 2 (Finset.card.{0} A))",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.recover_small",
+    "type": "∀ {n : ℕ},\n  LT.lt.{0} n 2 →\n    ∀ (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n      Eq.{1} (UnifiedPSD.RationalOptionalMatching.recover A w) (Prod.mk.{0, 0} EmptyCollection.emptyCollection.{0} 0)",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.reconstruction_subproblem_queries",
+    "type": "∀ {n : ℕ} (A B : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ),\n  B ⊆ A →\n    LE.le.{0}\n      (UnifiedPSD.OptionalMatchingValue.valueWithCount B (UnifiedPSD.RationalOptionalMatching.integerWeight A w)).2\n      (Nat.clog 2\n        (HAdd.hAdd.{0, 0, 0}\n          (UnifiedPSD.OptionalMatchingValue.weightMass A (UnifiedPSD.RationalOptionalMatching.integerWeight A w)) 1))",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.denominator_binary_length",
+    "type": "∀ {n : ℕ} (A : Finset.{0} (OAI.BinaryMatching.Pair n)) (w : OAI.BinaryMatching.Pair n → ℚ) (L : ℕ),\n  (∀ (e : OAI.BinaryMatching.Pair n), Membership.mem.{0, 0} A e → UnifiedPSD.RationalHeightBounds.BitsBound (w e) L) →\n    LE.le.{0} (UnifiedPSD.RationalOptionalMatching.denominator A w).size\n      (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (Finset.card.{0} A) L) 1)",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  },
+  {
+    "audit": "OptionalMatchingAudit",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kind": "theorem",
+    "module": "RationalOptionalMatching",
+    "name": "UnifiedPSD.RationalOptionalMatching.valueOracle",
+    "type": "∀ {n : ℕ} (w : OAI.BinaryMatching.Pair n → ℚ),\n  UnifiedPSD.WeightedMatchingRecovery.ValueOracle.{0} UnifiedPSD.OptionalMatchingAlgorithm.Compatible w fun A =>\n    UnifiedPSD.RationalOptionalMatching.value A w",
+    "source_sha256": "daa21443a2e3b0f625248704060ddcdabf6067b3887d234dc79d3406a7563edc",
+    "olean_sha256": "5b5910f49cc74eebc274a81302987437bfea9ceb983997effa928f1b6f55799b"
+  }
+]

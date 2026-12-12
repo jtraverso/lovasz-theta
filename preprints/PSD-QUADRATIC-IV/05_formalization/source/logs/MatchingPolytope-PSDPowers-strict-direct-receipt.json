@@ -1,0 +1,14 @@
+{
+  "module": "MatchingPolytope.PSDPowers",
+  "status": "PASS",
+  "source_sha256": "5f20244a9ec6584b7d86dd77e820fbcbd5445e7e656ad025d28030dc4c882793",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MatchingPolytope.PSDConsequences": "eedbfc23856ca3dab5c29eabefead2f502c7cbc6ae2e88b8ac809aa931537c92"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.806,
+  "log": "logs/MatchingPolytope-PSDPowers-strict-direct.log",
+  "olean_sha256": "7a47bf9ef6c9c7e1efd2c28d7c6efdf86876dd246802ed8e9d6689eacd02eabe"
+}

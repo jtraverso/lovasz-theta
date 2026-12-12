@@ -1,0 +1,14 @@
+{
+  "module": "PoissonChernoff",
+  "status": "PASS",
+  "source_sha256": "39e30eebb6812a24e148f877442bf16f9839f031049eb6cb1a7d8e503cf9b91c",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RankTwoHomogeneous": "2d81ebf0a77e92102115ec612a32a0b74ce222707a50691717593638a1d3d9fa"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.196,
+  "log": "logs/PoissonChernoff-strict-direct.log",
+  "olean_sha256": "7c15ac9152dce4d8f33aa64f92d7e8e6d00fc66b081152d82165dd2344e77fd6"
+}

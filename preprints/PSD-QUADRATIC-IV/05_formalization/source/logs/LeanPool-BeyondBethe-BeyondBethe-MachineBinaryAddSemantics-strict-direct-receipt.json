@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryAddSemantics",
+  "status": "PASS",
+  "source_sha256": "eee33965d493111da0bedf91331739e06c64ed1739c9369b7cdb649204929cd4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.MachineBinaryAdd": "a654e379c71e009bd0cacef21a41835e22cf59db8b3bdcd6b7e4d74bd154aa89",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleAdd": "07e78f79394130cfa73ebe80d24f3cca6d146dd1b873d623e8709b1a211122a2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.179,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MachineBinaryAddSemantics-strict-direct.log",
+  "olean_sha256": "f015c73bc9ea34ed1dbee70c01a4950cfe38410eddb2cd150a92f7ddcefab591"
+}

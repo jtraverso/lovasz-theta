@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Classes.P.NormalForm",
+  "status": "PASS",
+  "source_sha256": "f50cf9cbd22937f8a5a34d906cddaf12c5774109abe73fde5e5903da66dd85ba",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Classes.P.Internal.NormalForm": "0db49b79cb893fac3aa17c547bd441b42ac21fba9e33cd2eaaaf2ed081b53dd1"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.642,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Classes-P-NormalForm-strict-direct.log",
+  "olean_sha256": "e0fa4eaa39dd67428e75dbdb641017b2804f7c0d09ed6909effb679585942ae7"
+}

@@ -1,0 +1,19 @@
+Finset.le_sup'.{u_2, u_3} {α : Type u_2} {β : Type u_3} [SemilatticeSup α] {s : Finset β} (f : β → α) {b : β}
+  (h : b ∈ s) : f b ≤ s.sup' ⋯ f
+Finset.sup'_le.{u_2, u_3} {α : Type u_2} {β : Type u_3} [SemilatticeSup α] {s : Finset β} (H : s.Nonempty) (f : β → α)
+  {a : α} : (∀ b ∈ s, f b ≤ a) → s.sup' H f ≤ a
+Finset.sup'_mem.{u_2, u_6} {α : Type u_2} [SemilatticeSup α] (s : Set α) (w : ∀ x ∈ s, ∀ y ∈ s, x ⊔ y ∈ s)
+  {ι : Type u_6} (t : Finset ι) (H : t.Nonempty) (p : ι → α) (h : ∀ i ∈ t, p i ∈ s) : t.sup' H p ∈ s
+one_div_le_one_div_of_le.{u_1} {α : Type u_1} [Semifield α] [PartialOrder α] [PosMulReflectLT α] {a b : α} (ha : 0 < a)
+  (h : a ≤ b) : 1 / b ≤ 1 / a
+one_div_le_one_div_of_le.{u_1} {α : Type u_1} [Semifield α] [PartialOrder α] [PosMulReflectLT α] {a b : α} (ha : 0 < a)
+  (h : a ≤ b) : 1 / b ≤ 1 / a
+one_div_le_one_div_of_le.{u_1} {α : Type u_1} [Semifield α] [PartialOrder α] [PosMulReflectLT α] {a b : α} (ha : 0 < a)
+  (h : a ≤ b) : 1 / b ≤ 1 / a
+inv_le_inv₀.{u_3} {G₀ : Type u_3} [GroupWithZero G₀] [PartialOrder G₀] [PosMulReflectLT G₀] [MulPosReflectLT G₀]
+  {a b : G₀} (ha : 0 < a) (hb : 0 < b) : a⁻¹ ≤ b⁻¹ ↔ b ≤ a
+inv_le_inv₀.{u_3} {G₀ : Type u_3} [GroupWithZero G₀] [PartialOrder G₀] [PosMulReflectLT G₀] [MulPosReflectLT G₀]
+  {a b : G₀} (ha : 0 < a) (hb : 0 < b) : a⁻¹ ≤ b⁻¹ ↔ b ≤ a
+Real.rpow_le_rpow_of_exponent_ge {x y z : ℝ} (hx0 : 0 < x) (hx1 : x ≤ 1) (hyz : z ≤ y) : x ^ y ≤ x ^ z
+min_le_iff.{u_1} {α : Type u_1} [LinearOrder α] {a b c : α} : min a b ≤ c ↔ a ≤ c ∨ b ≤ c
+le_min.{u_1} {α : Type u_1} [LinearOrder α] {a b c : α} (h₁ : c ≤ a) (h₂ : c ≤ b) : c ≤ min a b

@@ -1,0 +1,12 @@
+{
+  "module": "TriangleScalar",
+  "status": "PASS",
+  "source_sha256": "410c6d3ce6e77a40b8668a572e1bd43b57171dcfa45bb5d9f58bd5a1d3a8c111",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 1.275,
+  "log": "logs/TriangleScalar-strict-direct.log",
+  "olean_sha256": "486b13b133d09088d104268cb6473b456a40ca3cdf7e017e4f4ba143d77afd99"
+}

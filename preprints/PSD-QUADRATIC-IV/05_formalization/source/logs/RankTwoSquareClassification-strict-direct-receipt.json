@@ -1,0 +1,14 @@
+{
+  "module": "RankTwoSquareClassification",
+  "status": "PASS",
+  "source_sha256": "42b96b1c2edb9455da67dca878e367244f741108615f384c2ef42a69f270be53",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RankTwoCycleClassification": "94c14d37d7d83e2d0692360f8024811fb1d9d5ce346247402f6cd4edf11c7845"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.385,
+  "log": "logs/RankTwoSquareClassification-strict-direct.log",
+  "olean_sha256": "b5449e2090d9efa4bf34ac39b8cd36f7d0991a9daea3b1796e9c9b45e0d809b0"
+}

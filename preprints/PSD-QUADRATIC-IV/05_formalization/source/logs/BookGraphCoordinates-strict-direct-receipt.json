@@ -1,0 +1,16 @@
+{
+  "module": "BookGraphCoordinates",
+  "status": "PASS",
+  "source_sha256": "5d217541193911ba9d5b2316266177db672fd51ebdc13b810f5f7cace123e36d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphGramCut": "66fe46af0e401c3749925e2d65d2fdb934d3696cddb647300740e3e57e21c223",
+    "GraphAllocation": "d9b6518cef8ef072329aa9e81ea9e4ad9ac33c4bad82bfa198af09a70c4f2924",
+    "DiagonalCouplingMaximum": "e3e1fe0c406bb32f3b8d309ff259897f09873f67b25fa737cb163d07dfb25a04"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.337,
+  "log": "logs/BookGraphCoordinates-strict-direct.log",
+  "olean_sha256": "4ab4cd6e9a8cc3314e56f4b8857987c64ca043e1ed0d54d9d3050ec159d0978c"
+}

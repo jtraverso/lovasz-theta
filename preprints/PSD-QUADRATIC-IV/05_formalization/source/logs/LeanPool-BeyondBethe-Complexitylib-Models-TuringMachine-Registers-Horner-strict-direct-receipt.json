@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.Horner",
+  "status": "PASS",
+  "source_sha256": "9d834e8e8b3f3cf66dddacb913a6da85f09a91c52ebd38d021282e7dc5f02e24",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.EmitSeq": "78fddd463833c84e99b78b09c866d6992711c5c15429a6b44a20b1505e790be8",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Registers.Arith": "b751a58c04e47ab530e0d6618392c002911864c4d9c686c99b0becea360105f2"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.23,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Registers-Horner-strict-direct.log",
+  "olean_sha256": "60487e44282723a7d4c2b9342893eb6486f1604fe6830b9df3a6664ba2c4f61f"
+}

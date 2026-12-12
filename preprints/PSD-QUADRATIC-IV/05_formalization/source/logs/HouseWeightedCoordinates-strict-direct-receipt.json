@@ -1,0 +1,14 @@
+{
+  "module": "HouseWeightedCoordinates",
+  "status": "PASS",
+  "source_sha256": "cf74462637ed1aceaea9059e276bcb090f9ec7648c54b0d4796f2fb965a7fabe",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphHouse": "b4ea9af0c3dfdadac408fd6de09fdb211c46bd02293b021eb5527833e4c3789f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 4.688,
+  "log": "logs/HouseWeightedCoordinates-strict-direct.log",
+  "olean_sha256": "76ea6c8a1c9fce54494c1673867216168d1fc517a957ec747eadb575d0a61af3"
+}

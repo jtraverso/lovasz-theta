@@ -1,0 +1,15 @@
+{
+  "module": "PairDualBinary",
+  "status": "PASS",
+  "source_sha256": "dfb0c1fad79ffd027b0d9223068ffe523bb051b06b42eafb4b084f03a9eac7be",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairPackingDual": "62e703281df76cf984ec6cbe50d0176284ceac0c1f8f72ad495664a8c4fa20f7",
+    "PentagonLaw": "e0e4c97516fa01eb8512ef9f9f5b0da06906e0b04fb5321822757e287813f133"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.254,
+  "log": "logs/PairDualBinary-strict-direct.log",
+  "olean_sha256": "4cad56c3178d1b25aa0770c524dceff2e3773e057abc1f72406e8e99c49c57c5"
+}

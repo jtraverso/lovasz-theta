@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.OracleBounds",
+  "status": "PASS",
+  "source_sha256": "f7942cb4c6e5cee0b4d8447db0e79bcec0cd7f6395bbb69280a36b4a5fc271bc",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.RecursiveEval": "803c2f4dbb946e9a99cce6ee89c54bfd37c0dc125656a6b4a6ab3356c752f37f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.097,
+  "log": "logs/OAI-Computability-MatchingCount-OracleBounds-strict-direct.log",
+  "olean_sha256": "e330925bb92248ee037f5b7cf3bb752f0fa822a1e417b6a9cde7954251a2c2df"
+}

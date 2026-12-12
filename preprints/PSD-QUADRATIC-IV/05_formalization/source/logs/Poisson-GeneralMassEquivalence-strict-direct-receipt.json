@@ -1,0 +1,15 @@
+{
+  "module": "Poisson.GeneralMassEquivalence",
+  "status": "PASS",
+  "source_sha256": "75f4ee3f48691637277f366349e0371fb55799af136f7c23dc667e6f1eb6b42d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.GeneralMassCriterion": "ba1265be23f6b48998929ab41b89154eba6b220ca330946d1e5950f263537303",
+    "Poisson.GeneralMassLaw": "b6245817b5a5588079838b5919e6bbb69def2ac7fd430e583a00763ae62e5131"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.656,
+  "log": "logs/Poisson-GeneralMassEquivalence-strict-direct.log",
+  "olean_sha256": "b79112c25567094317c97c58f6a45af2cdd79e111a5e26572cd07f1dd3d69359"
+}

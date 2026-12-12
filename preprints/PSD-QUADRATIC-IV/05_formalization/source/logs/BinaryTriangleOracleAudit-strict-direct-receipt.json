@@ -1,0 +1,15 @@
+{
+  "module": "BinaryTriangleOracleAudit",
+  "status": "PASS",
+  "source_sha256": "1d1b02f973fb8a5c9d4620054a1c896abcf285bc8242b6c9ba1a3d339d86117a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryTriangleOracle": "2cebd729526c4e1e95753077eeb3a2cd882d7cb711ed7da6bbac2f9b9a728f67",
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 125.61,
+  "log": "logs/BinaryTriangleOracleAudit-strict-direct.log",
+  "olean_sha256": "bf284740c1097961f4d1c9f6bd1b254206d5da2ad49dc6333feebf5607fbc468"
+}

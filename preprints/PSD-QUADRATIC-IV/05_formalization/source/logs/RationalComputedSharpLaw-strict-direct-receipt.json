@@ -1,0 +1,15 @@
+{
+  "module": "RationalComputedSharpLaw",
+  "status": "PASS",
+  "source_sha256": "fa73e5a54cfac5ca1c382dd0a79baf3a2605a7580ba4963a06084e648f5d83bb",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalComputedCompactLaw": "d0662150b41215ba65571e0121433f1583132c89042709a93811b7c1b27c6a70",
+    "ComputableSharpBlockFactor": "ef7613fa615b2f010150eed4ad44028567cf77e776bc9b28bda63bfea911e4da"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 57.08,
+  "log": "logs/RationalComputedSharpLaw-strict-direct.log",
+  "olean_sha256": "4313cd7bf3285299500bda822e5f471263607170af8d2a09378c364a57862733"
+}

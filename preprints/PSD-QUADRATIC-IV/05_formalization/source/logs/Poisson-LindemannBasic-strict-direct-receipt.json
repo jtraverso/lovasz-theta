@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.LindemannBasic",
+  "status": "PASS",
+  "source_sha256": "6d1da8617c21a2ac980c44c2e8b8bf4eb3bc12828ccaf5015fc7ced0360a03f9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.LindemannAlgebraic": "a0565334e4d532306b463f02b3b42451bff81e15dd39a21a0d3130369116dadc"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.646,
+  "log": "logs/Poisson-LindemannBasic-strict-direct.log",
+  "olean_sha256": "a77a6d0e157ca6092f6e48711e22d31662ee4c95cead9749f018d62ce91c67ef"
+}

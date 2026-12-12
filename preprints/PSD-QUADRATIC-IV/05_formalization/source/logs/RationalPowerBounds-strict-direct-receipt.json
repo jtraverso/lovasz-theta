@@ -1,0 +1,12 @@
+{
+  "module": "RationalPowerBounds",
+  "status": "PASS",
+  "source_sha256": "28e9c22b94e683de20e8b5ff05634e48738c23e2194c7402fc974d4df39e2ff4",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 2.387,
+  "log": "logs/RationalPowerBounds-strict-direct.log",
+  "olean_sha256": "d9679fe062105ebe6c7d7d0152e87c21454a4661792daa22af2646b0585adddc"
+}

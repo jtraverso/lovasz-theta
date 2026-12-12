@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.FiniteStack",
+  "status": "PASS",
+  "source_sha256": "7ed9e0103d195fdfc742fc5bb0c0af7d7c34d3798c689930cd24d239698ba3d1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.Model": "436848b5c33d1366be4e5c3f5fada1312997d63287e171247d895e7869725bd5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 18.49,
+  "log": "logs/OAI-Computability-MatchingCount-FiniteStack-strict-direct.log",
+  "olean_sha256": "34006a151add930a6eaa154eda756423a3686e1ecb1cf3b263ef52ef8d0be7c4"
+}

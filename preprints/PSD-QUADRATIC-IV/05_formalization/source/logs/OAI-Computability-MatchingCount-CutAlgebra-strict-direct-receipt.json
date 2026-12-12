@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.CutAlgebra",
+  "status": "PASS",
+  "source_sha256": "7d4eb37e7436296ee8feec7ebc312f3105cb8c5fc45c073b5fee9bd64923c456",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.UnitFlow": "613f313a957b4132cfca59833aa74988b125af20d9bdf1cb573d65f1ce80e436"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.133,
+  "log": "logs/OAI-Computability-MatchingCount-CutAlgebra-strict-direct.log",
+  "olean_sha256": "eb51eca7caf072749328e3436f3db407ceccda4f531ccfb02869fe3408c60666"
+}

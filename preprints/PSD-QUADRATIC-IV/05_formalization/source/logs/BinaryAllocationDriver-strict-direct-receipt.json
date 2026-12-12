@@ -1,0 +1,14 @@
+{
+  "module": "BinaryAllocationDriver",
+  "status": "PASS",
+  "source_sha256": "622b3afc0d54ee252e9f17d7cef443538c11af289e51d046fb065f2a8564417e",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryAllocationForward": "a8ffafdb31dad8dff2f36bf1fe573d50859881371de629912990762e8d2c47b3"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 81.119,
+  "log": "logs/BinaryAllocationDriver-strict-direct.log",
+  "olean_sha256": "0d5a65f7c2d9d5818391e52a30e9e2aa474a62726cec6c779760684d64f8f1ed"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Internal.Out",
+  "status": "PASS",
+  "source_sha256": "b8ae6829036431bf2a9d3566f14d0ea8e3b371dcdb998652253a98bb7eb0f259",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.BinaryRippleSub.Defs": "664b5f6364ff6f827ccb28d634ba308e3d7948fa67eeabb65f124538d12306b0",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Subroutines.ClearWork.Internal": "4ffa1ad956bb42d3577b8fc9f54f90d39bdee2f5c74f5d154401f4898a37fe8a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.61,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Subroutines-BinaryRippleSub-Internal-Out-strict-direct.log",
+  "olean_sha256": "544229165dd2c40d3e518b2792e4a5a778024a3f2f55b087f43f1b208dff77d7"
+}

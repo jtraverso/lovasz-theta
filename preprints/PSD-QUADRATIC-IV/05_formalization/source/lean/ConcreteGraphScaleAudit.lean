@@ -1,0 +1,18 @@
+import ConcreteGraphExecutionScale
+import PaperIVEndpointAuditTools
+
+/-! Exact public bounds for the instantiated finite graph optimizer.
+This audit supplements the fixed historical declaration inventory. -/
+
+audit_endpoint UnifiedPSD.BookValueScale.padded_value_bits
+audit_endpoint UnifiedPSD.BookValueScale.value_mem_constants
+audit_endpoint UnifiedPSD.BookValueScale.constants_card_square
+audit_endpoint UnifiedPSD.GraphBlockEdgeBudget.book_vertices_card_le_twice_edges
+audit_endpoint UnifiedPSD.GraphBlockEdgeBudget.sum_card_block_edges
+audit_endpoint UnifiedPSD.ConcreteGraphScale.localValue_scaled
+audit_endpoint UnifiedPSD.ConcreteGraphScale.constants_card
+audit_endpoint UnifiedPSD.ConcreteGraphScale.denominator_budget
+audit_endpoint UnifiedPSD.ConstructiveAllocationTrace.trace_eq
+audit_endpoint UnifiedPSD.ConcreteGraphExecutionScale.trace_uniform_denominator
+audit_endpoint UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator
+audit_endpoint UnifiedPSD.ConcreteGraphExecutionScale.trace_length_le

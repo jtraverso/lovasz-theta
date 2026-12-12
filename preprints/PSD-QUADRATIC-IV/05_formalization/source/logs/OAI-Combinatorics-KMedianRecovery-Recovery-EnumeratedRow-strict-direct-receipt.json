@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.KMedianRecovery.Recovery.EnumeratedRow",
+  "status": "PASS",
+  "source_sha256": "952c560a3569a238fe3455d77cce4fe6657aec408a9c0832fe5526b0336c9202",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d",
+    "OAI.Combinatorics.KMedianRecovery.Geometry.Nearest": "e11f7c4a15f29f270f7621044b0f8a8cb51c0762a9bf9788c472b69a28672b43"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.914,
+  "log": "logs/OAI-Combinatorics-KMedianRecovery-Recovery-EnumeratedRow-strict-direct.log",
+  "olean_sha256": "d5758aee7c95e8f439a70126cb47ddea4143b5cd2ebfdb9630315e107be03558"
+}

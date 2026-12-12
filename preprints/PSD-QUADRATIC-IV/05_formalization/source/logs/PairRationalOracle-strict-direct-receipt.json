@@ -1,0 +1,15 @@
+{
+  "module": "PairRationalOracle",
+  "status": "PASS",
+  "source_sha256": "0f737ba5a75a4dc9f5c175aa46e783eeeae74e6056d4919c72a4cccf3baff88f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalOracleRealization": "40a681afafa93a8152f6adbd4b00aa393e0e64d2dbb9e27c58de3bcd99fb6ce9",
+    "TwoCoordinateRational": "02fa6fcf335db45e5b191cea82be248ae509273a70f765436ec5d32ff147177e"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.444,
+  "log": "logs/PairRationalOracle-strict-direct.log",
+  "olean_sha256": "e3ae1b438d8677b71e806ec62af4d6a626495c5ca18e766b08ebe44f53fecae4"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.Ascent",
+  "status": "PASS",
+  "source_sha256": "c367e2633f2ef516b648d7a7aeaec1cecc5227ff257906308ba82306f356b753",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.ObjectivePenalty": "909332a943b54d7270ab8e2da460169ccf3db7e82bd0af20ccfd10d029d05784",
+    "OAI.Combinatorics.PerfectMatching.Entropy": "75102a440b54fd6b372761c1ea911f2d0222e515fdbef6d87c0b5ce5b0bf911f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.327,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-Ascent-strict-direct.log",
+  "olean_sha256": "ce5136097ed494518073f94fd92a0a2a189b24891c529c64c6e7d05868a27b2d"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "PentagonPSD",
+  "status": "PASS",
+  "source_sha256": "8c35b5d2e2323bd04248a5e0d4ffc8c9c2fe2a72af4772494618c629ffbdb201",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PentagonScalar": "d08c5e4d8a917a01180105f317190c2673a6e2d88e25998d2b2bd43e297e6e50",
+    "GraphReciprocal": "2fbbf2bb41281c2d4b25f74c9f771eb9276c9c450de99404d929c7a91800a430"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.252,
+  "log": "logs/PentagonPSD-strict-direct.log",
+  "olean_sha256": "116d83540dd36643039f907096bb0ec6e5b14f8b2f7be8dcc593c99d7a785786"
+}

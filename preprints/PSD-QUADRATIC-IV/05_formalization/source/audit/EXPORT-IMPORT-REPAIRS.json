@@ -1,0 +1,6 @@
+[
+  "lean/OAI/Combinatorics/KMedianRecovery/Recovery/Pack9.lean",
+  "lean/OAI/Combinatorics/KMedianRecovery/Recovery/BoundOp.lean",
+  "lean/OAI/Combinatorics/KMedianRecovery/Recovery/BoundedMinimizingExtreme.lean",
+  "lean/OAI/Combinatorics/KMedianRecovery/Recovery/BoundRow.lean"
+]

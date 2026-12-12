@@ -1,0 +1,14 @@
+{
+  "module": "ReadTwoReal",
+  "status": "PASS",
+  "source_sha256": "0fd7de6552a2eeb8c88f393efbf8fbfd98467c55acbbf2251c046fcd98042cb1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "ReadTwoHolder": "464b9485c3ffaf07bb4c225a663876f15e2c9bc4b137d47832574e02dfd19ac7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.559,
+  "log": "logs/ReadTwoReal-strict-direct.log",
+  "olean_sha256": "47d8b3ca5e444f7241dc3bf54ff93cf45a1880bae6f33f6fdd5f6c4ba61251b0"
+}

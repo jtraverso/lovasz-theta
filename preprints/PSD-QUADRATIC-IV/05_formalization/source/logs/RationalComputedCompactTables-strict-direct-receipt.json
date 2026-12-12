@@ -1,0 +1,16 @@
+{
+  "module": "RationalComputedCompactTables",
+  "status": "PASS",
+  "source_sha256": "dbbee1415cecd5e1e1790a44c7d0da06d2f209fc5c8627020b2c7b53ea882bc7",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "RationalGraphPairProgram": "dd1c6335d4c7eb48631629172aa7195330a6a7458dc3cdde64a1685bdd0220ac",
+    "RationalComputedBlockData": "c36bbb1ce34d212d6faaf5fb7cae382ac552b80ca62a7e2d9e476de45102f56e",
+    "RationalRankTwoRecipe": "c58a4b7641479a1c9e6920aa0661c518a0e5841fde96495f68f1cd23e09ba5d5"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 123.265,
+  "log": "logs/RationalComputedCompactTables-strict-direct.log",
+  "olean_sha256": "0bc9b90980108c2894eb7200f736d79b778868cac6d4740423ec075cfa7a4bc3"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "MachineResidualScan",
+  "status": "PASS",
+  "source_sha256": "415aaf0cece58047ef6f4b2064973e90e5ea8b08416af8c758e5545a38181e02",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "MaterializedScalingFlow": "573c7c8c813af6662014929c673925b45996ec9da0d05c7fad64724b39e5894b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 54.773,
+  "log": "logs/MachineResidualScan-strict-direct.log",
+  "olean_sha256": "6a7e8461e483c2ea4d3feca5d5c875b7aaea3d4bc019345a5bfb5a534c25c4cb"
+}

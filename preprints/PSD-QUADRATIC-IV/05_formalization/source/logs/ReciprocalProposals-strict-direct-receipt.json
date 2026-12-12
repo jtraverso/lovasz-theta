@@ -1,0 +1,14 @@
+{
+  "module": "ReciprocalProposals",
+  "status": "PASS",
+  "source_sha256": "9a2a0b40c286069e679a6219d4903cf38894fac3ca3e7900a737b66d56b31dc9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "AllocationPrinciple": "d715d24eb9997c0fe9c1a0c5d69b8ee8192bac31edcdb8ecbc6d64c8fc9c54b8"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.213,
+  "log": "logs/ReciprocalProposals-strict-direct.log",
+  "olean_sha256": "fc628939bfee5a7085a0c6269a617a75ed71c50ff9f43d50860e0491a526d4d0"
+}

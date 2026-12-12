@@ -1,0 +1,14 @@
+{
+  "module": "LeanPool.BeyondBethe.BeyondBethe.MatrixPerturbation",
+  "status": "PASS",
+  "source_sha256": "3458299b71deabd98f31f08bff282db313b749fc31a2bf08b59b982a679501e1",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.BeyondBethe.DyadicRounding": "f147c4a1088bbdff779dc62fbb21a82fd6511b229ba29f774439ac6efd3d99f9"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.425,
+  "log": "logs/LeanPool-BeyondBethe-BeyondBethe-MatrixPerturbation-strict-direct.log",
+  "olean_sha256": "675a7aae986275f952f1f8c9f59eb2b079c1d5e229b275e8f91637e0592e52cd"
+}

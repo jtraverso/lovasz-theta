@@ -1,0 +1,14 @@
+{
+  "module": "BookPairSelectionCorrectness",
+  "status": "PASS",
+  "source_sha256": "960607673449c086268a8e9f66c2f55d26f632e7ff6a6e86d1f0a7b352eca37d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PairRationalOracle": "e3ae1b438d8677b71e806ec62af4d6a626495c5ca18e766b08ebe44f53fecae4"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.591,
+  "log": "logs/BookPairSelectionCorrectness-strict-direct.log",
+  "olean_sha256": "44a36e6e638e16c413aac7a74fca10b7625e240c105c428486f2dc0aee56ec09"
+}

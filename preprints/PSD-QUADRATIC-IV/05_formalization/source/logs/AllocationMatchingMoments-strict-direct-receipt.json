@@ -1,0 +1,14 @@
+{
+  "module": "AllocationMatchingMoments",
+  "status": "PASS",
+  "source_sha256": "32c9b7dc3ca1f0969107834353aa2e2d937e3f92723fefa17a52fa86279990d5",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphPoissonAllocation": "badbe6dc550f0638672f6f906d71d4327c42711a9ff516dd82a6adf6114ecd5d"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 21.015,
+  "log": "logs/AllocationMatchingMoments-strict-direct.log",
+  "olean_sha256": "2ac5d216ad57ef1d5d7007db0a8e1ab93507f2bd1ac94fa737b90144e68d0a0e"
+}

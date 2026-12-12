@@ -1,0 +1,18 @@
+{
+  "module": "BinaryBookLocalAudit",
+  "status": "PASS",
+  "source_sha256": "5466629c4dcfab225dc405e068ab0325dff30c36b6bd1d815bfb9505801f3c59",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "PaperIVEndpointAuditTools": "c1ccb4beb8b87da8c6cb9205672f18c7055424bd8a6eb14e45960ab984cbda0f",
+    "BinaryBookSelection": "0e5272f290e1e56b56ba6ab8cf74c1ee70e13182a07062397e998ea0703b0f0d",
+    "BinaryBookOutput": "587df07567fca74ba1cbc14d20129f94b953664e1b4811e95ce0197cffa684b6",
+    "BinaryRationalDenominator": "371c5bf3018fd538f085a9d2fac78bd97e1d30275f253e9a0dd6b1f3894ae341",
+    "BinaryBookHubs": "518d8d363d2afea4d1f36488e53b6993b20e4954c0ccea0f752dd1b6179244c0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 124.895,
+  "log": "logs/BinaryBookLocalAudit-strict-direct.log",
+  "olean_sha256": "68db2c84d92ac13f7ffc76085825f4af64b2c5c4b0bc3912c5083c53226c6388"
+}

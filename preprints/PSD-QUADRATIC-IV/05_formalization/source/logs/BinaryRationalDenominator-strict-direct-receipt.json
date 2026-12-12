@@ -1,0 +1,16 @@
+{
+  "module": "BinaryRationalDenominator",
+  "status": "PASS",
+  "source_sha256": "9e0a9eaebdefd5c50d0d4f9057416bae0435bd2ecbf9f497a7f7e1ae62f220e0",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryWordDedup": "4e42e32b5d8bf85e566eb310ec82ea1596d8ddce21ed3a0afbc6fde4d3d8cfb7",
+    "CommonDenominatorBounds": "752538751024205024583f935ba3414b3c7d769773533d763cc3bc75e19640a3",
+    "OAI.Combinatorics.KMedianRecovery.Encoding.Encode3": "3c5d2641d418a7e86ae244a687d44214605e256cf2c8d483859901996f66bb0b"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 18.027,
+  "log": "logs/BinaryRationalDenominator-strict-direct.log",
+  "olean_sha256": "371c5bf3018fd538f085a9d2fac78bd97e1d30275f253e9a0dd6b1f3894ae341"
+}

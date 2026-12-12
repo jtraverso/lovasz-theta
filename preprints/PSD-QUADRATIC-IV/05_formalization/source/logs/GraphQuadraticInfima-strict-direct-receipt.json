@@ -1,0 +1,15 @@
+{
+  "module": "GraphQuadraticInfima",
+  "status": "PASS",
+  "source_sha256": "8e483ed4a2ce691d663736b7b660b554c38957a0bd77768132409b700e5f248b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphClassThresholds": "0f4ae7e6266041f513a62115b7134a174a6ed87cd76d3468ec5cb69dc50ff95d",
+    "LocalMinimumRetention": "a41e3b0d629a72a16b45b37ce7e9424cdef75b2b2e26f1f92b89d439907c7c3f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 22.85,
+  "log": "logs/GraphQuadraticInfima-strict-direct.log",
+  "olean_sha256": "65988507b763d7f0f4c7b9b006a3bf9124c0ccb8b969fa1dd27abdf3d19f0552"
+}

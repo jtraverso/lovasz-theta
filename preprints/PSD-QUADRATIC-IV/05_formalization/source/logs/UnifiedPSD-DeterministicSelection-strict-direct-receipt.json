@@ -1,0 +1,14 @@
+{
+  "module": "UnifiedPSD.DeterministicSelection",
+  "status": "PASS",
+  "source_sha256": "ea9428e35a28ef5305f75f0083ec0973c8a893d790f0c5bfc20dfae10f9e8745",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.BlockComposition": "ee0fab88d6fd29c1e1aec5bc4061f15b737417ee2d576548cbddbc1a2ff73e3a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.145,
+  "log": "logs/UnifiedPSD-DeterministicSelection-strict-direct.log",
+  "olean_sha256": "19548943b249e97f9715bc5db2599d3134cdf1d5ca3cb8168967e2fb836fc747"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.GuardRoutine",
+  "status": "PASS",
+  "source_sha256": "78dfdb64b368f4c8cd2852c99d36c27661f68e57fc36863ba22c3d7c93ccb80f",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Computability.MatchingCount.ScaledState": "a5db5b900b38f0d8aaf1ce9f8f34d7c384327bd54d265f100c2d3b9fb41320c7"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.829,
+  "log": "logs/OAI-Computability-MatchingCount-GuardRoutine-strict-direct.log",
+  "olean_sha256": "76c2874cd9a9a39afcb5d4868d165ff3517f354e1308b30c7d883ec4a12c9d13"
+}

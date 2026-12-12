@@ -1,0 +1,14 @@
+{
+  "module": "GemPolynomial",
+  "status": "PASS",
+  "source_sha256": "f2036300f80c1ae419b843b538203d8968c6e6e1df5035eb609cf8d3cac90c56",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "UnifiedPSD.GemAlgebra": "6233bf4536f5435dfdcca56b782cc3e9c2931655b5d64aa574636ccb808c5875"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 1.9,
+  "log": "logs/GemPolynomial-strict-direct.log",
+  "olean_sha256": "7606157d1f2caea925d7f90d3ca22ade9251e2a65ade8bf0633ca5ec85661b8f"
+}

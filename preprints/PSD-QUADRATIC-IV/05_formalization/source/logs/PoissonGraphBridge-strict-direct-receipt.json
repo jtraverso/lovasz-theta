@@ -1,0 +1,16 @@
+{
+  "module": "PoissonGraphBridge",
+  "status": "PASS",
+  "source_sha256": "7310cadee2afce21ef5cae3d3ccce5908565aedc866b6cbd293d4aa48b5d4fc9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "GraphCliqueRetention": "6ccd3259a07df7c1b974a84be3224b28b97dae1dd4f8ec27eb9fc00a3688305a",
+    "Poisson.GeneralMassOptimum": "a3c18a969a589d5a27772fb17c8cb5a3badebda897fef9102b5a4a40401fa2da",
+    "Poisson.Odd": "899f0ff86e81f6d2d3ebed7e2fc751a7f78903c6cdb403850359c63878b3e49f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 65.254,
+  "log": "logs/PoissonGraphBridge-strict-direct.log",
+  "olean_sha256": "3e77979269174ef22f55e0d43dc6c53ff10f274cd6dd3cd28501919391560e98"
+}

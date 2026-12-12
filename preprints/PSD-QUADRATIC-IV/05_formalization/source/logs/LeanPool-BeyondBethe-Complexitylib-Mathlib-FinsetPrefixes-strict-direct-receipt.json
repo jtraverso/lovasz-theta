@@ -1,0 +1,12 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Mathlib.FinsetPrefixes",
+  "status": "PASS",
+  "source_sha256": "582a83c55231a5aee2ca46e300c710803e631dc6fbd0852055ea51aae6433c6d",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 0.551,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Mathlib-FinsetPrefixes-strict-direct.log",
+  "olean_sha256": "4b61aac68a6b07dc2dac62836426e0d1285f8a2821a586c4993fa6dbb4e1b46e"
+}

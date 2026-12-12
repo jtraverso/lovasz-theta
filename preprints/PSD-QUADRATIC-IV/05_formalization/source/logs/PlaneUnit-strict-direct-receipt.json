@@ -1,0 +1,12 @@
+{
+  "module": "PlaneUnit",
+  "status": "PASS",
+  "source_sha256": "3945a3d6e202547dac4d5c1e0d01f8f11f52ae142111d4f0aad5044be708ce53",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 3.741,
+  "log": "logs/PlaneUnit-strict-direct.log",
+  "olean_sha256": "a3c6c86444d1ab534ab5d7b3c5b96c9722be92dfc9c6300d0166337617958e27"
+}

@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Combinatorics.PerfectMatching.Optimizer",
+  "status": "PASS",
+  "source_sha256": "bbda03d3203091c65025bc1f73580d0a7ff66998fb13663128b4e6be86d18b44",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.Entropy": "75102a440b54fd6b372761c1ea911f2d0222e515fdbef6d87c0b5ce5b0bf911f"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.558,
+  "log": "logs/OAI-Combinatorics-PerfectMatching-Optimizer-strict-direct.log",
+  "olean_sha256": "027893c64155db2ad37cf0a161a55b07319f16b7697dc1c8ff8884de88cdb4c9"
+}

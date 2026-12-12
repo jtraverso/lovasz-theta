@@ -1,0 +1,21 @@
+{
+  "module": "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal",
+  "status": "PASS",
+  "source_sha256": "5f4b300a66d31efc246ed08c39ea2c58ee93ad01c93977f826f2e01f6529364b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Complement": "b8a32bec0bcbfb561379666b4b6d0918ee004574df81e9625c74fea4cb193e9d",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Seq": "4c6d5299a76dcc1d115f4d0b1e007dfcc40988e3fb9a6951da11d50766f7534b",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.If": "19f0356ad6059e60f59c23118227aafc86a2c40b105c0de298dcc9d22a883068",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Loop": "b6b1029285305cbb2056b36cf4ea84d189724587f46ce5c99bd1ad73e35ad0be",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Retarget": "f38a31e3730f5eb9a2426e42e0431133ecc162fe0fe237d839cd1338fac52ae0",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Scanner": "e50ca08a6a3a80aed62a365acb0c39afe07714b1442ebb9abd0e3c43b5207a2d",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Generic": "a94d79f5698e07d6890d4fc217b52b4607a0d2772a485df45887b98bd1668836",
+    "LeanPool.BeyondBethe.Complexitylib.Models.TuringMachine.Combinators.Internal.Union": "bf0e2a2962fe0abc470d47c90409e42d992bf2355c893faa6640674fb1d3f7cb"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.494,
+  "log": "logs/LeanPool-BeyondBethe-Complexitylib-Models-TuringMachine-Combinators-Internal-strict-direct.log",
+  "olean_sha256": "c025e6a7a861ca3cd1ca1f1242119817e6f7f443a86781bda7b4fe13940e0939"
+}

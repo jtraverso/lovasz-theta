@@ -1,0 +1,16 @@
+{
+  "module": "BinaryOracleWeakSolve",
+  "status": "PASS",
+  "source_sha256": "247dc8c50f7797d02ba41d636758d2c17756905f1ceb40c58f8273bf9353556a",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "BinaryOracleEllipsoidIteration": "e5d002ea8d96eb6823eca470a70579f797ebb1538005f0898a970264ad7113a9",
+    "MatchingEllipsoidHeight": "63e8db37d62e4acef94a325503036ad5301e655f48f93b950d69afff0495d9ba",
+    "OAI.Combinatorics.KMedianRecovery.Recovery.Pack8": "365a8df3a7bf9192f6a82ec60973cccc7375de6577c2518c44f44529964db7b0"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 5.6,
+  "log": "logs/BinaryOracleWeakSolve-strict-direct.log",
+  "olean_sha256": "861d187cc4b33b02ab75f696ee3649c35821c0b6e03e1b14e57ecd7c7b160f93"
+}

@@ -1,0 +1,12 @@
+{
+  "module": "Poisson.BlockLaw",
+  "status": "PASS",
+  "source_sha256": "ee2710b759a113cc633c72dc4b82a05aa43af2c3d5cf0814dc6c38733892e89b",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {},
+  "exit_code": 0,
+  "elapsed_seconds": 4.771,
+  "log": "logs/Poisson-BlockLaw-strict-direct.log",
+  "olean_sha256": "ab6f7a9ce9f9d670de2c29e5ae9311c8b2b40e5a4a7bba1e4b9f479c0417959b"
+}

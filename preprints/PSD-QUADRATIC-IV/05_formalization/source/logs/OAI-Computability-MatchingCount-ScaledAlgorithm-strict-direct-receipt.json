@@ -1,0 +1,14 @@
+{
+  "module": "OAI.Computability.MatchingCount.ScaledAlgorithm",
+  "status": "PASS",
+  "source_sha256": "24e584513247b3af3dfc6c42d06c651ec5ea9d83611d0d2706891875a8336e19",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "OAI.Combinatorics.PerfectMatching.ParameterBounds": "061374760ea64d26a5c19863ed446e28a53183a829093ce4ea3be458f4096b4a"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2.512,
+  "log": "logs/OAI-Computability-MatchingCount-ScaledAlgorithm-strict-direct.log",
+  "olean_sha256": "d8fa7f903e062d4364201fa1cab9d299cb6f0476ac9451d8a7b7048fa930212b"
+}

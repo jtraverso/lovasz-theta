@@ -1,0 +1,14 @@
+{
+  "module": "Poisson.FinalMinimax",
+  "status": "PASS",
+  "source_sha256": "0fe74af1e1e217ff5fa1c09ed3d4bdbe659aea35f0d255e129495e8d4f4b4db9",
+  "source_unchanged_during_check": true,
+  "local_dependencies_unchanged_during_check": true,
+  "local_dependency_olean_sha256": {
+    "Poisson.SharpObstruction": "ef7e711a7b81323aee1bda64a78c231c5bb199ac470d72dd1d23b81b9b9a7642"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 3.356,
+  "log": "logs/Poisson-FinalMinimax-strict-direct.log",
+  "olean_sha256": "9b03b39e197d9ba9e3a78eaee35f42e4456f6483d561e5f3084ee5a41c8e731a"
+}
