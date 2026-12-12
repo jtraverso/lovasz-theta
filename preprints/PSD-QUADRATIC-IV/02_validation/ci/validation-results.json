@@ -1,0 +1,169 @@
+{
+  "status": "PASS_BOUNDED_LOCAL_VALIDATION",
+  "project_compilation_performed": false,
+  "full_reproduction_pass_claimed": false,
+  "publication_executed": false,
+  "workflow_dispatched": false,
+  "checks": [
+    {
+      "check": "Python syntax",
+      "status": "PASS",
+      "files": [
+        "03_reproducibility/rebuild_formal.py",
+        ".github/scripts/prepare-paper-iv-assets.py",
+        ".github/scripts/publish-paper-iv-release.py"
+      ]
+    },
+    {
+      "check": "Workflow triggers, guard, permissions, original action pins and Bash syntax",
+      "status": "PASS",
+      "triggers": [
+        "push",
+        "pull_request",
+        "workflow_dispatch"
+      ],
+      "publication_condition": "github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.verify.result == 'success'",
+      "shell_blocks": 6
+    },
+    {
+      "check": "Isolated --prepare-only with the real compiler and nine pinned dependencies",
+      "status": "PASS",
+      "receipt": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/ci-staging/validation/prepared/preparation-receipt.json",
+      "local_fixture_modules": 1,
+      "dependency_count": 9,
+      "source_unchanged": true,
+      "project_compilation_performed": false,
+      "pass_receipt_created": false
+    },
+    {
+      "check": "Altered frozen source rejected",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "Unmanifested source rejected",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "Wrong Lean pin rejected",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "Output inside frozen package rejected",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "All-source enumeration includes the formerly uncovered audit tooling",
+      "status": "PASS",
+      "observed_modules": 1136,
+      "includes": "PaperIVAuditTools"
+    },
+    {
+      "check": "Exact ZIP member bytes and seven release assets accepted",
+      "status": "PASS",
+      "files": [
+        "SHA256SUMS",
+        "companion-en.pdf",
+        "companion-es.pdf",
+        "paper-iv-preprint-1.0.1-en.pdf",
+        "paper-iv-preprint-1.0.1-es.pdf",
+        "psd-quadratic-paper-iv-v1.0.1.zip",
+        "psd-quadratic-paper-iv-v1.0.1.zip.sha256"
+      ],
+      "stdout": "Verified all 5 ZIP members and staged 7 release files."
+    },
+    {
+      "check": "Same-size changed ZIP member rejected despite a valid outer ZIP checksum",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "Extra ZIP member rejected",
+      "status": "PASS",
+      "exit_code": 1
+    },
+    {
+      "check": "Publisher refuses dispatch, pull requests and pushes outside main",
+      "status": "PASS",
+      "remote_api_calls": 0,
+      "publications": 0
+    },
+    {
+      "check": "Final wrapper with explicit export-tool build and all-source/final check gates",
+      "status": "PASS",
+      "method": "Python/YAML/shell syntax, script check-mode inspection, and repeated real-toolchain preparation only",
+      "receipt": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/ci-staging/validation/prepared-final/preparation-receipt.json",
+      "project_compilation_performed": false
+    }
+  ],
+  "deliverable_hashes": {
+    "03_reproducibility/rebuild_formal.py": "9f98639cd57441ef7a4a638c95202d6df216f48dd29584c256b94fc5331e860e",
+    ".github/scripts/prepare-paper-iv-assets.py": "13e18cec2d7eb470d7e478f3a9ed6c3d4ac62e02efa7c0441bd3997345e61ad1",
+    ".github/scripts/publish-paper-iv-release.py": "5a812237930118c4fe076cd9858a130a8d98c252d98565c39bfe2ddab44b5ad7",
+    ".github/workflows/paper-iv-release.yml": "4b95d20496c661c998f72d434f56e8b7d717625a7a77a269d70276438d078021"
+  },
+  "reviewed_gate_sources": {
+    "build_selected.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/build_selected.py",
+      "sha256": "aae0a98878bd04144e0898a519ac1fb15345dec7b544bdee63db8557b2b10763"
+    },
+    "export_run.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/export_run.py",
+      "sha256": "3d322e2f8a93f407fa66682954a93736bcdc1ec248b351b1a6e16f04252ccdd7"
+    },
+    "verify_all_sources.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/verify_all_sources.py",
+      "sha256": "19f876b9b97d5220b362c837ca8bbda5c7d7cd39f75cc52c1c0097caa178b476"
+    },
+    "verify_final_freeze.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/verify_final_freeze.py",
+      "sha256": "971f2fbde88cd6ec041a89def05cd6d372d8930681742d5cc8d4cd6cc5bb49d0"
+    },
+    "verify_optimization_compatibility.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/verify_optimization_compatibility.py",
+      "sha256": "eb6162eff94630b3b19be24638fa9f2399513a51eea745708fe28b7cf09c2c8c"
+    },
+    "export_verify.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/export_verify.py",
+      "sha256": "b3f6abceca906bd70dd806cf36fa988ac09adc563861e21fb27498712b405917"
+    },
+    "prepare_catalog_parts.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/prepare_catalog_parts.py",
+      "sha256": "ed4690befed75fa985dc5f9a55a2b950ed2565da02f23b2a038c300f7e6ca5f0"
+    },
+    "verify_export_closure.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/verify_export_closure.py",
+      "sha256": "98c9a5f108f9cd9ffca35081af97dfd1ac0cc3591d258af693fb9990a81e52cb"
+    },
+    "verify_manuscript_exports.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/verify_manuscript_exports.py",
+      "sha256": "3ff89e42e5a1f72be7b638b329f36b9609e76c9d225024a33be0e2838fb998a1"
+    },
+    "final_gate_state.py": {
+      "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/audit/final_gate_state.py",
+      "sha256": "409491b309b60ac724b010e62f17e6f7a0f6e5fb1c4a630ff47ba583af8a6a35"
+    }
+  },
+  "required_execution_order": [
+    "['audit/build_selected.py', '--jobs', str(args.jobs), *modules]",
+    "['audit/export_run.py', 'build']",
+    "['audit/verify_all_sources.py']",
+    "['audit/verify_final_freeze.py']",
+    "['audit/verify_optimization_compatibility.py']",
+    "['audit/export_run.py', 'export']",
+    "['audit/export_verify.py']",
+    "['audit/export_run.py', 'client']",
+    "['audit/prepare_catalog_parts.py']",
+    "['audit/verify_export_closure.py']",
+    "['audit/verify_manuscript_exports.py']",
+    "['audit/verify_all_sources.py', '--check']",
+    "['audit/verify_optimization_compatibility.py', '--check']",
+    "['audit/verify_export_closure.py', '--check']",
+    "['audit/verify_manuscript_exports.py', '--check']"
+  ],
+  "compiler_commit": "470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e"
+}

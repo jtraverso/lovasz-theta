@@ -1,0 +1,331 @@
+{
+  "status": "PASS",
+  "edition": "1.0.1",
+  "proved_entries": 38,
+  "open_entries": 1,
+  "baseline_statement_bodies_preserved": true,
+  "method": "Independent delta review; exact preservation of printed statement bodies; preserved baseline interface types and public client verification",
+  "counts_are_not_distinct_result_counts": true,
+  "inputs": {
+    "01_manuscript/paper-iv-preprint-1.0.1-en.md": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+    "02_validation/semantic-baseline/formal-closure-en.md": "7347d6829869030968ac8f865cbcef19738a0681712b4ddb2375924751e7b5f8",
+    "02_validation/semantic-baseline/FINAL-MANUSCRIPT-COVERAGE-20261211.md": "82012334d28bc50828f7206638a8e67fae10564a5d60d191999a76d2468a0f69",
+    "02_validation/SEMANTIC-DELTA-REVIEW.md": "490b90cc0be836b6bb5531094242efb5a7da4c677948315c8e431f783cdd5a34",
+    "05_formalization/source/audit/OPTIMIZATION-COMPATIBILITY.json": "c336de368df434fdd7410ed11fbcd7dfe042a6038ad6bbd54893f263540dbdd1",
+    "05_formalization/source/audit/MANUSCRIPT-EXPORT-RECEIPT.json": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961"
+  },
+  "statements": [
+    {
+      "id": "A",
+      "heading": "Main Theorem A (two block locality statements; Proposition 2.7 and Theorem 2.8).",
+      "body": "**Main Theorem A (two block locality statements; Proposition 2.7 and Theorem 2.8).** A graph is universally rational if and only if all its blocks are universally rational. For arbitrary real exponents $r_B\\ge2$, the universally admissible block retention factors are exactly\n\n$$\n\\prod_{B\\in\\mathcal B(G)}[0,\\kappa_{r_B}(B)].\n$$\n\nIn particular, $\\kappa_r(G)=\\min_B\\kappa_r(B)$ for a common exponent $r\\ge2$, with value one for an edgeless graph. The rationality equivalence is a consequence of the block-assignment identity from Paper III [3], recorded here together with its proof. The matching assertion uses the same vertex budgets and the product expansion of the allocation law.",
+      "body_normalized_sha256": "4a41cc5f994084065b74233149a4ddc2be5c910a2cc37bbed29b177ed9fb60d4",
+      "open": false,
+      "coverage_reference": "| Teorema principal A | `GraphRationalityInduced.universallyRational_iff_induced_blocks`; `GraphLocalityTheorems.heterogeneous_retention_iff_induced`; `GraphLocalityTheorems.kappa_eq_min_induced_blocks` | Son las Proposiciones 2.7, Teorema 2.8 y Corolario 2.9 sobre los bloques canónicos reales. Auditoría matemática histórica de 72. |"
+    },
+    {
+      "id": "B",
+      "heading": "Main Theorem B (rational optimization and its boundary; Theorems 3.4–3.5 and Proposition 3.6).",
+      "body": "**Main Theorem B (rational optimization and its boundary; Theorems 3.4–3.5 and Proposition 3.6).** If every block is a book or triangle-free, every rational quadratic objective can be optimized in polynomial time with a rational optimal squared-coordinate vector. For a chordal graph, universal rationality is equivalent to every block being a book, or equivalently to the absence of induced $K_4$ and gems. Beyond chordal graphs, the house has an integer-weight objective with exact optimum $20-12\\sqrt2$ despite containing neither obstruction.",
+      "body_normalized_sha256": "4a6cdd3cf0a213100ba3370faa8f42b6eb6e66e5430669ad0811244bff44a2c4",
+      "open": false,
+      "coverage_reference": "| Teorema principal B | `GraphChordalRationality.chordal_four_conditions`; `GraphHouse.phi_integer_witness`; cierre algorítmico de Teorema 3.4 descrito abajo | La existencia matemática, la clasificación y la obstrucción irracional se distinguen del tiempo binario del algoritmo global. |"
+    },
+    {
+      "id": "C",
+      "heading": "Main Theorem C (exact local laws and finite thresholds; Theorems 4.6–4.7 and Propositions 4.8 and 5.1).",
+      "body": "**Main Theorem C (exact local laws and finite thresholds; Theorems 4.6–4.7 and Propositions 4.8 and 5.1).** The square has sharp quadratic retention factor $7/8$. For every $r\\ge2$,\n\n$$\n\\kappa_r(C_4)=\\min_{0\\le y\\le1/2}\n\\left[(1-2y+2y^2)^{2/r}+y^{2/r}\\right]^{r/2}.\n$$\n\nThis factor increases strictly until a unique full-retention threshold $r_0\\approx2.458$. The pentagon has factor one for every $r\\ge2$, and each $K_{2,m}$ with $m\\ge2$ has the square's curve. More generally, a graph has a finite full-retention threshold if and only if it is triangle-free; that threshold is at most four and is the maximum of its block thresholds.\n\nSection 2 gives the allocation construction and both locality statements. Section 3 supplies the rational block oracle and the irrational obstructions. Sections 4 and 5 determine local matching laws and assemble their global consequences. Corollary 5.3 illustrates the two uses on the same graph class, and Table 1 records the local inputs. The formal companion and the remaining questions follow in Sections 6 and 7.",
+      "body_normalized_sha256": "badaa4d58a4448c09321248d2258589587b0bc66f0e1af8fb07f99e917c934e8",
+      "open": false,
+      "coverage_reference": "| Teorema principal C | `GraphC4.kappa_square_two`; `C4PoweredCurve.kappa_square_eq_two_div_max`; `C4CurveTheorem.*`; `GraphPentagon.kappa_cycleGraph_five`; `GraphK2m.kappa_completeBipartite_fin_two`; `GraphFullThreshold.threshold_finite_iff` | Factor del cuadrado, curva y umbral, familias exactas y criterio de finitud. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "2.1",
+      "heading": "Lemma 2.1 (allocation moments).",
+      "body": "**Lemma 2.1 (allocation moments).** The first moment is\n\n$$\n\\mathbb E K_{eB}=\\alpha_{uB}\\alpha_{vB}.\n$$\n\nIf $F$ is a matching and $\\phi(e)$ chooses an available block for each $e\\in F$, then\n\n$$\n\\mathbb E\\prod_{e\\in F}K_{e,\\phi(e)}\n=\\prod_{e=uv\\in F}\\alpha_{u,\\phi(e)}\\alpha_{v,\\phi(e)}.\\tag{2.1}\n$$",
+      "body_normalized_sha256": "f0fa5282065e45d2bb54d6a6b24fc823d8096fe530fd9abf1446e4f73db3165d",
+      "open": false,
+      "coverage_reference": "| Lema 2.1 | `lean/AllocationPrinciple.lean`: `endpoint_indicator_moment`; `lean/AllocationMatchingMoments.lean`: `graph_matching_endpoint_moment` | Primer momento y producto exacto de indicadores para un matching real. La disjunción de recursos se deduce del matching, no se introduce como supuesto de momentos. Suplemento. |"
+    },
+    {
+      "id": "2.2",
+      "heading": "Theorem 2.2 (categorical composition).",
+      "body": "**Theorem 2.2 (categorical composition).** The output is a matching, satisfies (1.1), and has exact marginals\n\n$$\nz_{uv}=\\sum_{B\\ni uv}\\alpha_{uB}\\alpha_{vB}m^B_{uv}.\\tag{2.2}\n$$",
+      "body_normalized_sha256": "ea899501471ede06c1d7e0616b5b04c19f9738d54e91e3eefa43c0fad05165e5",
+      "open": false,
+      "coverage_reference": "| Teorema 2.2 | `lean/UnifiedPSD/MatchingGenerating.lean`: `glueFinitePoissonLaw`, `gluedState_matching`; `lean/GraphPoissonAllocation.lean`: `poissonAdmissible_allocate` | La ley construida está normalizada, tiene los marginales exactos y satisface todos los tests de producto; sus resultados son matchings reales. Suplemento. |"
+    },
+    {
+      "id": "2.3",
+      "heading": "Corollary 2.3 (homogeneous composition).",
+      "body": "**Corollary 2.3 (homogeneous composition).** If every local law satisfies (2.3), then so does the output of Theorem 2.2.",
+      "body_normalized_sha256": "c11b3c2bcc462398ddf862c650ecdba84ba7c29886686b558bf2f56d71556b02",
+      "open": false,
+      "coverage_reference": "| Corolario 2.3 | `lean/MatchingHomogeneous.lean`: `allocatedPoissonLaw_homogeneous`; `lean/GraphHomogeneousAllocation.lean`: `homogeneousAdmissible_allocate` | Todos los grados homogéneos se prueban para la misma ley compuesta utilizada en el teorema anterior. No se elige una ley distinta para cada grado. Suplemento. |"
+    },
+    {
+      "id": "2.4",
+      "heading": "Example 2.4 (the admissible marginal set need not be convex).",
+      "body": "**Example 2.4 (the admissible marginal set need not be convex).** Label the edges of a four-cycle cyclically by $0,1,2,3$. Each deterministic perfect matching is Poisson-admissible: for its incidence vector $x$,\n\n$$\n\\prod_{e:x_e=1}(1+a_e)\\le \\exp\\!\\left(\\sum_e x_ea_e\\right)\n\\qquad(a\\ge0).\n$$\n\nNevertheless, the convex combination\n\n$$\nz=\\tfrac34(1,0,1,0)+\\tfrac14(0,1,0,1)\n =(\\tfrac34,\\tfrac14,\\tfrac34,\\tfrac14)\n$$\n\nis not Poisson-admissible. Any matching law with these marginals has expected size two. Since every matching of the four-cycle has size at most two, the law must be supported on its two perfect matchings, with masses $3/4$ and $1/4$. Set $a_1=a_3=4t$ and $a_0=a_2=0$, where $t\\ge0$. The claimed product bound would give\n\n$$\n1+2t+4t^2\\le e^{2t}.\n$$\n\nSubtracting $1+2t$, dividing by $t^2$, and letting $t\\downarrow0$ would give $4\\le2$, a contradiction. Thus no law with this marginal vector can satisfy the product bound. This establishes nonconvexity of the set of admissible marginal vectors, as well as failure of the displayed mixture. Categorical composition is therefore a distinct closure operation.",
+      "body_normalized_sha256": "67b60df4e0cb9f988567ba12c195d01f64441f1c9330d4305800133e55eae352",
+      "open": false,
+      "coverage_reference": "| Ejemplo 2.4 | `lean/GraphC4Nonconvex.lean`: `first_perfect_admissible`, `second_perfect_admissible`, `mixture_identity`, `mixture_not_admissible`, `poissonAdmissible_not_convex` | Se comprueba el vector literal `(3/4,1/4,3/4,1/4)` y la no convexidad de los marginales del grafo C₄. Suplemento. |"
+    },
+    {
+      "id": "2.5",
+      "heading": "Lemma 2.5 (closure, thinning, and attained retention).",
+      "body": "**Lemma 2.5 (closure, thinning, and attained retention).** For every finite simple graph $G$, the set $\\mathcal P(G)$ is compact and downward closed within the nonnegative orthant in the coordinatewise order. Restriction of a Poisson matching law to any edge subgraph preserves its product bound and its marginals on the retained edges. For every $r>0$,\n\n$$\n\\mathcal A_r(G)=[0,\\kappa_r(G)].\n$$\n\nIf $G$ is edgeless, then $\\kappa_r(G)=1$.",
+      "body_normalized_sha256": "bec5a908cb90d9930258404ef1d36e31c090eab227756da408a480f5d0e5245b",
+      "open": false,
+      "coverage_reference": "| Lema 2.5 | `GraphPoissonTopology.isCompact_poissonAdmissible`; `GraphPoissonThinning.poissonAdmissible_downward`; `EdgeLawTransport.restrictGraphLaw`; `GraphPoweredRetention.powered_retentionFactors_eq_Icc`, `edgeless_kappa_eq_one` | Compactitud, thinning con `0 ≤ y ≤ z`, restricción a cualquier subgrafo de aristas, intervalo cerrado con extremo alcanzado y convención para grafos sin aristas. La edición de cierre precisa el ortante no negativo, conforme a la prueba y al enunciado Lean; el original histórico permanece archivado. Suplemento. |"
+    },
+    {
+      "id": "2.6",
+      "heading": "Lemma 2.6 (PSD splitting and the heterogeneous exponent adapter).",
+      "body": "**Lemma 2.6 (PSD splitting and the heterogeneous exponent adapter).** Let $G$ be a finite simple graph, let $R\\in\\mathcal R(G)$, and let $\\mathcal B(G)$ be its graph-theoretic blocks containing an edge. Each edge belongs to exactly one of these blocks. There are PSD matrices $M^B$, each supported on $B$, and a nonnegative diagonal matrix $D$, such that\n\n$$\nR=D+\\sum_{B\\in\\mathcal B(G)}\\operatorname{embed}_B M^B,\n\\qquad\nd_{vB}:=(M^B)_{vv}\\ge0,\n\\qquad\n\\sum_{B\\ni v}d_{vB}\\le1.\n\\tag{2.5}\n$$\n\nFor each block there is a supported correlation matrix $R^B\\in\\mathcal R(B)$ with\n\n$$\nR_{uv}=\\sqrt{d_{uB}d_{vB}}\\,R^B_{uv}\n\\qquad(uv\\in E(B)).\n$$\n\nGiven any real exponents $r_B\\ge2$, set $\\alpha_{vB}=d_{vB}^{r_B/2}$ for $v\\in V(B)$, and set $\\alpha_{vB}=0$ otherwise. Then\n\n$$\n\\sum_B\\alpha_{vB}\\le1,\n\\qquad\n|R_{uv}|^{r_B}\n =\\alpha_{uB}\\alpha_{vB}|R^B_{uv}|^{r_B}\n\\qquad(uv\\in E(B)).\n\\tag{2.6}\n$$",
+      "body_normalized_sha256": "62d0ede648a474d31dd8345d3e69641ccb1ce1a6605cdd6f18dc2818ea94e740",
+      "open": false,
+      "coverage_reference": "| Lema 2.6 | `lean/GraphBlockExtraction.lean`: `exists_block_psd_decomposition`, `exists_block_adapter`; bases `GraphPSDDecomposition`, `GraphNormalization`, `AllocationPrinciple.heterogeneous_rpow_budget` | Una matriz arbitraria suministra su descomposición PSD, resto diagonal no negativo, tratamiento de filas de presupuesto cero y adaptación de exponentes heterogéneos. Los bloques no son una descomposición proporcionada por el usuario. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "2.7",
+      "heading": "Proposition 2.7 (locality of universal rationality).",
+      "body": "**Proposition 2.7 (locality of universal rationality).** A finite simple graph $G$ is universally rational if and only if every block $B\\in\\mathcal B(G)$ is universally rational.",
+      "body_normalized_sha256": "763ffa661353cf55588e818de1d98ed7274eaebcb1985b6cacb1f0981dec61b3",
+      "open": false,
+      "coverage_reference": "| Proposición 2.7 | `lean/GraphRationalityInduced.lean`: `universallyRational_iff_induced_blocks` | Equivalencia para racionalidad universal en todos los bloques inducidos, no sólo para una clase previamente admitida. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "2.8",
+      "heading": "Theorem 2.8 (exact blockwise retention region).",
+      "body": "**Theorem 2.8 (exact blockwise retention region).** Let $G$ be any finite simple graph, and let $\\mathcal B(G)$ be its graph-theoretic blocks containing an edge. Each edge of $G$ belongs to exactly one of these blocks. Assign a real exponent $r_B\\ge2$ to every block $B\\in\\mathcal B(G)$. The set of factor vectors $t=(t_B)_{B\\in\\mathcal B(G)}\\in[0,1]^{\\mathcal B(G)}$ for which, for every $R\\in\\mathcal R(G)$, the target\n\n$$\nz_{uv}=t_B|R_{uv}|^{r_B}\n\\qquad(uv\\in E(B))\n$$\n\nis Poisson-admissible is exactly\n\n$$\n\\prod_{B\\in\\mathcal B(G)}[0,\\kappa_{r_B}(B)].\n\\tag{2.8}\n$$",
+      "body_normalized_sha256": "72f629dda1c4affe468aac9497af8dd2d0e79519e51f3aa4fe7fd2da0cc654eb",
+      "open": false,
+      "coverage_reference": "| Teorema 2.8 | `lean/GraphLocalityTheorems.lean`: `heterogeneous_retention_iff_induced` | Producto exacto de intervalos para exponentes reales independientes `r_B ≥ 2`, con necesidad y suficiencia. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "2.9",
+      "heading": "Corollary 2.9 (exact locality of the uniform constant).",
+      "body": "**Corollary 2.9 (exact locality of the uniform constant).** For every finite simple graph $G$ and every real $r\\ge2$,\n\n$$\n\\ \\kappa_r(G)=\\min_{B\\in\\mathcal B(G)}\\kappa_r(B)\\ ,\n\\tag{2.9}\n$$\n\nwhere the minimum over the empty family is defined to be one.",
+      "body_normalized_sha256": "61252e0d449a26925ff7d45e1f245d6dea55ab0245d876a66ea7c3b624911930",
+      "open": false,
+      "coverage_reference": "| Corolario 2.9 | `GraphLocalityTheorems.kappa_eq_min_induced_blocks`; `GraphBlockLocality.kappa_eq_one_of_no_blocks` | Mínimo de los factores de los bloques y valor uno cuando no hay bloques con aristas. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "3.1",
+      "heading": "Lemma 3.1 (two-coordinate support).",
+      "body": "**Lemma 3.1 (two-coordinate support).** Let $n\\ge1$, let $D_a=\\operatorname{diag}(a_1,\\ldots,a_n)$ and $D_b=\\operatorname{diag}(b_1,\\ldots,b_n)$ be real diagonal matrices, and let $c\\in\\mathbb R$. The maximum\n\n$$\n\\Psi(D_a,D_b,c)=\\max_{\\|u\\|=\\|v\\|=1}\n\\bigl(u^TD_a u+v^TD_b v+c(u^Tv)^2\\bigr)\\tag{3.1}\n$$\n\nhas a maximizing pair for which $|\\operatorname{supp}u\\cup\\operatorname{supp}v|\\le2$.",
+      "body_normalized_sha256": "afee87d762a57ea264386270642889e5027879adc59116a600c1730b1b64ea38",
+      "open": false,
+      "coverage_reference": "| Lema 3.1 | `lean/DiagonalCouplingMaximum.lean`: `exists_two_coordinate_matrix_maximum` | Especialización `d_i = 1` del teorema más general del Apéndice C.1. Incluye dimensión uno, signos arbitrarios y soporte conjunto de cardinal a lo sumo dos. Suplemento. |"
+    },
+    {
+      "id": "3.2",
+      "heading": "Proposition 3.2 (rational book oracle and reconstruction).",
+      "body": "**Proposition 3.2 (rational book oracle and reconstruction).** Extend $a,b$ by two zero entries. For every $m\\ge0$ and every real choice of coefficients,\n\n$$\n\\Phi_{B_m}(a,b,c)\n=\\max_{1\\le i<j\\le m+2}\n\\frac{a_i+a_j+b_i+b_j+c+h(a_i-a_j,b_i-b_j,c)}2.\\tag{3.3}\n$$\n\nFor rational input, the value and a maximizing vector in $\\mathcal Q_2(B_m)\\cap\\mathbb Q^{E(B_m)}$ are computable using $\\binom{m+2}{2}$ fixed-size rational oracle calls and polynomial bit time.",
+      "body_normalized_sha256": "da8d35cd09734758598be93a1e1ec120118528f98e74bae09a56ff4acf28dbe4",
+      "open": false,
+      "coverage_reference": "| Proposición 3.2 | `BookRealOracle.real_book_formula`; `BookRationalOracle.rational_graph_maximum`; `BookOracleEvaluation.support_eq_oracle`, `pairValue_eq_oracle`; auditorías `BookPairMachineAudit`, `BookPairGraphMachineAudit`, `BookPairInputMachineAudit` | Fórmula para todos los coeficientes reales; para datos racionales, valor y cuadrados racionales realizables por una misma matriz, incluidos ceros y el libro sin hojas. La complejidad binaria local tiene una máquina formal y un transporte al grafo. La implementación directa nueva se audita por separado en `ConcreteOptimizerAudit`. |"
+    },
+    {
+      "id": "3.3",
+      "heading": "Proposition 3.3 (affine elliptope hull and semidefinite lift).",
+      "body": "**Proposition 3.3 (affine elliptope hull and semidefinite lift).** The quadratic convexified image of a book is\n\n$$\n\\mathcal H_2(B_m)\n=\\operatorname{conv}\\left(\n\\bigcup_{1\\le i<j\\le m+2}L_{ij}(\\mathcal E_3)\n\\right).\\tag{3.6}\n$$\n\nIt has an explicit semidefinite lift with $\\binom{m+2}{2}$ positive semidefinite blocks of order three and $O(m^2)$ scalar variables as $m\\to\\infty$.",
+      "body_normalized_sha256": "4250902e2694f2955057b77a750881701567eadb3b9e4621aea2939dd62bdd6c",
+      "open": false,
+      "coverage_reference": "| Proposición 3.3 | `lean/BookElliptopeHull.lean`: `convexImage_eq_elliptope_hull`, `number_of_pairs`; `lean/BookSemidefiniteLift.lean`: `convexImage_iff_lift`, `scalar_variable_count`, `scalar_variable_quadratic_bound` | Igualdad con la envolvente convexa de las imágenes afines del eliptope real; un bloque PSD de orden tres por par; pesos cero incluidos; `10 * choose(m+2,2)` variables en la representación de nueve entradas y un peso, con cota cuadrática. Suplemento. |"
+    },
+    {
+      "id": "3.4",
+      "heading": "Theorem 3.4 (exact rational optimization by blocks).",
+      "body": "**Theorem 3.4 (exact rational optimization by blocks).** Suppose every block of a finite simple graph $G$ is a book or a triangle-free graph. For every rational edge-weight vector $w$, one can compute $\\Phi_G(w)$ and a maximizing vector in $\\mathcal Q_2(G)\\cap\\mathbb Q^{E(G)}$ exactly in time polynomial in the binary encoding of $G$ and $w$.",
+      "body_normalized_sha256": "652ad7856a40ad99e2ff1d508f23bcce716fb7f46cf18e3d34c9096eb56e499a",
+      "open": false,
+      "coverage_reference": "| Teorema 3.4 | `ConcreteGraphOptimizer.optimize_correct`; `BinaryGraphOptimizer.run_computes`, `run_tm2`, `run_correct`, `recognize_correct`, `checked_computes`, `checked_correct` | **CLOSED, PASS estricto del punto de entrada y sus seis endpoints.** El programa calcula reconocimiento, schedule, oráculos locales, selección, replay y ensamblaje sin parámetros de oráculo. Devuelve valor, selección factible y cuadrados racionales con un testigo PSD sólo en corrección. `run_tm2` prueba tiempo polinomial de una máquina binaria efectiva. Véase §3 y los recibos actuales. |"
+    },
+    {
+      "id": "3.5",
+      "heading": "Theorem 3.5 (universal rationality on chordal graphs).",
+      "body": "**Theorem 3.5 (universal rationality on chordal graphs).** For a finite chordal graph $G$, the following are equivalent:\n\n1. $\\Phi_G(w)$ is rational for every rational weight vector $w$.\n2. For every rational $w$, an optimum belongs to $\\mathcal Q_2(G)\\cap\\mathbb Q^{E(G)}$.\n3. Every block of $G$ is a book.\n4. $G$ has no induced $K_4$ and no induced gem $K_1\\vee P_4$.\n\nWhen these conditions hold, Theorem 3.4 computes the value and an optimal squared-coordinate vector in polynomial time. When they fail, weights in $\\{-1,0,1\\}$ already give an irrational value.",
+      "body_normalized_sha256": "31066e2e87ee3fd85961250b17ffa9f294c9033e3d62eb7eb329edaa036ba74d",
+      "open": false,
+      "coverage_reference": "| Teorema 3.5 | `lean/GraphChordalRationality.lean`: `chordal_four_conditions`, `ternary_irrational_of_not_bookBlocks` | Las cuatro condiciones usan la noción ordinaria de grafo cordal y los bloques reales; el fallo produce un testigo con pesos en `{−1,0,1}`. La frase algorítmica hereda el gate del Teorema 3.4. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "3.6",
+      "heading": "Proposition 3.6 (irrationality of the house).",
+      "body": "**Proposition 3.6 (irrationality of the house).** Let $H$ have cycle $1$–$2$–$3$–$4$–$1$ and roof vertex $5$ adjacent to $1$ and $2$. For the integer weights\n\n$$\nw_{14}=w_{23}=1,\\qquad w_{34}=0,\\qquad\nw_{12}=-1,\\qquad w_{15}=w_{25}=2,\n$$\n\nthe exact optimum is\n\n$$\n\\Phi_H(w)=20-12\\sqrt2>3.\n\\tag{3.13}\n$$\n\nIn particular, the house is not universally rational.",
+      "body_normalized_sha256": "b0eb335de0bf937d645309bbc573513b834cb8b23304bb9df77a2ce9b97fbd43",
+      "open": false,
+      "coverage_reference": "| Proposición 3.6 | `GraphHouse.phi_integer_witness`, `not_universallyRational`; `HouseForbiddenObstructions.house_noK4`, `house_noGem`, `house_not_chordal`, `forbidden_exclusions_do_not_imply_rationality` | Grafo casa literal, pesos enteros publicados y valor `20 − 12√2`; las exclusiones de subgrafos inducidos corresponden al mismo grafo del objetivo. Auditoría matemática histórica, con helpers transitivos. |"
+    },
+    {
+      "id": "4.1",
+      "heading": "Proposition 4.1 (exact book constants).",
+      "body": "**Proposition 4.1 (exact book constants).** For every real $r\\ge2$, $\\kappa_r(B_m)=1/3$ when $m\\ge1$, and $\\kappa_r(K_2)=1$.",
+      "body_normalized_sha256": "e7531eb05aa784185b5e39187aee1e3b04e02948da8a8ca27aa9269a3b2a6b53",
+      "open": false,
+      "coverage_reference": "| Proposición 4.1 | `GraphBookRetention.kappa_book`, `kappa_book_no_leaves`, `kappa_K2` | Libro con al menos una hoja: 1/3 para todo `r ≥ 2`; puente: uno, con los casos de cardinales explícitos. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.2",
+      "heading": "Lemma 4.2 (the weighted compatibility inequality).",
+      "body": "**Lemma 4.2 (the weighted compatibility inequality).** If $\\nu(G)\\le2$, then, for all nonnegative numbers $b_e$,\n\n$$\n\\sum_{\\{e,f\\}\\in\\mathcal D(G)}b_eb_f\n\\le\\frac14\\left(\\sum_{e\\in E(G)}b_e\\right)^2.\n\\tag{4.1}\n$$",
+      "body_normalized_sha256": "9f7ce91dd20ea0b93743661314c6cf138eeaf5e6d5f2c77028de4c0a93bb0b9e",
+      "open": false,
+      "coverage_reference": "| Lema 4.2 | `lean/GraphPairCapacity.lean`: `graph_weighted_compatibility_bound` | La compatibilidad se define como disjunción de aristas reales; el factor dos del uso interno de pares ordenados se traduce al sumatorio del manuscrito. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.3",
+      "heading": "Theorem 4.3 (exact pair-capacity criterion).",
+      "body": "**Theorem 4.3 (exact pair-capacity criterion).** Let $G$ be a finite simple graph with $\\nu(G)\\le2$, and let $z\\in\\mathbb R_{\\ge0}^{E(G)}$. Then $z$ is Poisson-admissible if and only if there are numbers $q_{ef}$, indexed by $\\{e,f\\}\\in\\mathcal D(G)$, satisfying\n\n$$\n\\begin{aligned}\n0\\le q_{ef}&\\le2z_ez_f\n&& (\\{e,f\\}\\in\\mathcal D(G)),\\\\\n\\sum_{f:\\{e,f\\}\\in\\mathcal D(G)}q_{ef}&\\le z_e\n&& (e\\in E(G)),\\\\\n\\sum_{\\{e,f\\}\\in\\mathcal D(G)}q_{ef}&\\ge\\sum_{e\\in E(G)}z_e-1.\n\\end{aligned}\n\\tag{4.2}\n$$\n\nFor fixed $z$, this is a finite linear feasibility problem. It applies to arbitrary nonnegative marginal data; the data need not come from a PSD matrix or a preexisting matching law.",
+      "body_normalized_sha256": "6d5bb8894bc25de1787c7c664cd48daa0208d6639f8d254691605416327dddcc",
+      "open": false,
+      "coverage_reference": "| Teorema 4.3 | `lean/GraphPairCapacity.lean`: `graph_poisson_iff_pair_capacities` | Ambas direcciones del criterio finito para número de matching ≤ 2, normalización y marginales, incluidos los casos vacíos y marginales cero. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.4",
+      "heading": "Corollary 4.4 (rational laws and homogeneous bounds).",
+      "body": "**Corollary 4.4 (rational laws and homogeneous bounds).** Under the hypotheses of Theorem 4.3:\n\n1. If $z$ is rational and Poisson-admissible, it has a matching law whose mass at every matching is rational. Such a law can be obtained from a rational solution of (4.2), using (4.3).\n2. Every Poisson matching law with marginals $z$ satisfies the homogeneous bounds (2.3).",
+      "body_normalized_sha256": "4ddd6b291a0380d475955212b5d2f4c624e58fdc04ae7ddae9468d6e7b00a440",
+      "open": false,
+      "coverage_reference": "| Corolario 4.4 | `RationalPairLaws.graph_exists_rational_law`; `RankTwoHomogeneous.graph_homogeneous_bounds`; construcción posterior `RationalComputedPairLaws.computed_pair_law` | Existencia de masas racionales y desigualdades homogéneas para toda ley Poisson sobre matchings de tamaño ≤ 2. La construcción numérica racional posterior evita usar sólo una existencia de LP. Suplemento y auditoría nueva de ley computada. |"
+    },
+    {
+      "id": "4.5",
+      "heading": "Corollary 4.5 (the four-cycle capacity criterion).",
+      "body": "**Corollary 4.5 (the four-cycle capacity criterion).** For the cyclic edge labeling $0,1,2,3$ and any $z\\ge0$,\n\n$$\nz\\in\\mathcal P(C_4)\n\\quad\\Longleftrightarrow\\quad\n\\min(z_0,z_2,2z_0z_2)\n+\\min(z_1,z_3,2z_1z_3)\n\\ge\\sum_{i=0}^3z_i-1.\n\\tag{4.4}\n$$",
+      "body_normalized_sha256": "1782b5f4f2940369bbefb0ed7a04cc7d0f2ca0bb3da3ff51ef8491c809a03d9a",
+      "open": false,
+      "coverage_reference": "| Corolario 4.5 | `GraphC4.poisson_iff_seven`; `PoissonRankTwo.c4_poisson_iff_capacity` | Correspondencia exacta entre los siete estados y todos los matchings reales de C₄. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.6",
+      "heading": "Theorem 4.6 (sharp retention on the square).",
+      "body": "**Theorem 4.6 (sharp retention on the square).** Every point $x$ of the matching polytope of $C_4$ has $(7/8)x$ Poisson-admissible. No larger uniform factor works. The obstruction is realized by a supported Gram matrix, so the same sharp constant holds on $\\mathcal Q_2(C_4)$.",
+      "body_normalized_sha256": "7335229fcfc1471afbfdcf1e2303c91e643e19965aadabf145dd656813a8a9e3",
+      "open": false,
+      "coverage_reference": "| Teorema 4.6 | `GraphC4.kappa_square_two`; `GraphMatchingPolytopeBridge.square_powered_hull`, `square_convexified_retention`; `C4Gram.c4_sharp_gram_witness` | Retención 7/8 para el politopo y para la imagen PSD sin convexificar; el extremo superior usa un testigo Gram real. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.7",
+      "heading": "Theorem 4.7 (the exact powered retention curve of the square).",
+      "body": "**Theorem 4.7 (the exact powered retention curve of the square).** For\n$r\\ge2$, put $\\rho=r/2$ and, for $0\\le\\theta\\le1/2$, write\n$U_\\rho(\\theta)=(1-\\theta)^\\rho$ and\n$V_\\rho(\\theta)=\\theta^\\rho$. Then\n\n$$\n\\kappa_r(C_4)=\n\\frac{2}{\\displaystyle\\max_{0\\le\\theta\\le1/2}\n\\left[U_\\rho(\\theta)+2V_\\rho(\\theta)+\n\\sqrt{U_\\rho(\\theta)^2+4U_\\rho(\\theta)V_\\rho(\\theta)-4V_\\rho(\\theta)^2}\\right]}.\n\\tag{4.6}\n$$\n\nEquivalently,\n\n$$\n\\kappa_r(C_4)=\\min_{0\\le\\eta\\le1/2}\n\\left[(1-2\\eta+2\\eta^2)^{2/r}+\\eta^{2/r}\\right]^{r/2}.\n\\tag{4.7}\n$$\n\nThere is a unique threshold $r_0=2\\rho_0>2$ for full retention. The pair\n$(\\rho_0,\\theta_0)$ is the unique solution with $\\rho_0\\ge1$ and\n$0<\\theta_0<1/2$ of\n\n$$\n\\begin{aligned}\n(1-\\theta_0)^{\\rho_0}+2\\theta_0^{\\rho_0}-2\\theta_0^{2\\rho_0}&=1,\\\\\n(1-\\theta_0)^{\\rho_0-1}\n&=2\\theta_0^{\\rho_0-1}(1-2\\theta_0^{\\rho_0}).\n\\end{aligned}\n\\tag{4.8}\n$$\n\nThe function $r\\mapsto\\kappa_r(C_4)$ is continuous, increases strictly\nfrom $7/8$ to $1$ on $[2,r_0]$, and equals $1$ for every $r\\ge r_0$.\nFor $2\\le r<r_0$, the maximum in (4.6) has a unique interior maximizer.\nAt $r=r_0$, its maximizers are exactly $0$ and $\\theta_0$; for $r>r_0$,\nonly $0$ maximizes it. Appendix B gives the arithmetic enclosure\n$2.457914286470267<r_0<2.457914286470268$.",
+      "body_normalized_sha256": "e30c13784dccf4ec5d135bfaae40c8d16eba8404cb9ff95422a1aa507f2b8792",
+      "open": false,
+      "coverage_reference": "| Teorema 4.7 | `C4PoweredCurve.kappa_square_eq_two_div_max`, `continuousOn_kappa_square`; `C4EtaCurve.kappa_square_eq_min_eta`; `C4StrictCurve.kappa_strict_mono_below_full`; `C4ThresholdContact.exists_unique_threshold_solution`; `C4CurveTheorem.unique_maximizer_below_full`, `maximizers_at_threshold`, `unique_zero_maximizer_above_threshold`; `C4ThresholdEnclosure.exists_enclosed_square_threshold` | Fórmulas equivalentes, continuidad, crecimiento estricto, único umbral de contacto, todos los regímenes de maximizadores y recinto racional estricto. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.8",
+      "heading": "Proposition 4.8 (pentagon and width-two curves).",
+      "body": "**Proposition 4.8 (pentagon and width-two curves).** For every real $r\\ge2$,\n\n$$\n\\kappa_r(C_5)=1,\\qquad\n\\kappa_r(K_{2,m})=\\kappa_r(C_4)\\quad(m\\ge2).\n\\tag{4.14}\n$$\n\nConsequently, $r_{\\mathrm{full}}(C_5)=2$ and $r_{\\mathrm{full}}(K_{2,m})=r_0(C_4)$ for $m\\ge2$.",
+      "body_normalized_sha256": "ba2bcc14761b0b6aaa8476851810a9cb033e7084168a8b5ddb760b72e2a641ee",
+      "open": false,
+      "coverage_reference": "| Proposición 4.8 | `GraphPentagon.kappa_cycleGraph_five`; `GraphK2m.kappa_completeBipartite_fin_two` | C₅ tiene factor uno para todo `r ≥ 2`; K₂,ₘ con `m ≥ 2` tiene la curva completa del cuadrado. Se parte de matrices soportadas arbitrarias, no de datos escalares ofrecidos por el usuario. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.9",
+      "heading": "Corollary 4.9 (triangle-free blocks of matching number at most two).",
+      "body": "**Corollary 4.9 (triangle-free blocks of matching number at most two).** Suppose every block $B$ of $G$ is triangle-free and has $\\nu(B)\\le2$. Then, for $r\\ge2$,\n\n$$\n\\kappa_r(G)=\n\\begin{cases}\n\\kappa_r(C_4),&\\text{if some block is }K_{2,m}\\text{ with }m\\ge2,\\\\\n1,&\\text{otherwise}.\n\\end{cases}\n\\tag{4.15}\n$$",
+      "body_normalized_sha256": "4653994d24f83454fe9f4d3fe7891472e3b029bac306828190a9e54efa0d7b5d",
+      "open": false,
+      "coverage_reference": "| Corolario 4.9 | `RankTwoBlockRetention.block_classification`, `kappa_blocks_matching_two` | La clasificación entrega isomorfismos reales de los bloques con aristas, C₅ o K₂,ₘ; la constante global se obtiene por localidad. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "4.10",
+      "heading": "Corollary 4.10 (Chernoff bound).",
+      "body": "**Corollary 4.10 (Chernoff bound).** Suppose a matching law satisfies (1.1). For $0\\le c_e\\le1$, put $X=\\sum_e c_e\\mathbf1_{e\\in M}$ and $\\mu=\\mathbb EX=\\sum_e c_ez_e$. Then\n\n$$\n\\mathbb E e^{\\lambda X}\\le\\exp\\bigl((e^\\lambda-1)\\mu\\bigr)\n\\qquad(\\lambda\\ge0).\\tag{4.16}\n$$\n\nFor $\\mu>0$ and $\\delta\\ge0$,\n\n$$\n\\Pr\\{X\\ge(1+\\delta)\\mu\\}\n\\le\\left(\\frac{e^\\delta}{(1+\\delta)^{1+\\delta}}\\right)^\\mu.\n$$",
+      "body_normalized_sha256": "ea1f2d25faa2f1947aca3d5943307624a095ace9239b5821001c66826d9beea8",
+      "open": false,
+      "coverage_reference": "| Corolario 4.10 | `lean/PoissonChernoff.lean`: `weighted_exponential_bound`, `upper_tail_chernoff`, `zero_mean_score` | La MGF y la cola impresas se prueban para la ley finita real; no se supone independencia de aristas. Incluye λ = 0, δ = 0, pesos cero y el caso de media cero. Suplemento. |"
+    },
+    {
+      "id": "5.1",
+      "heading": "Proposition 5.1 (finite threshold and exact locality).",
+      "body": "**Proposition 5.1 (finite threshold and exact locality).** A finite simple graph has a finite full-retention threshold if and only if it is triangle-free. In that case,\n\n$$\n2\\le r_{\\mathrm{full}}(G)\\le4,\n\\qquad\n\\kappa_r(G)=1\\quad(r\\ge r_{\\mathrm{full}}(G)),\n\\tag{5.2}\n$$\n\nand\n\n$$\nr_{\\mathrm{full}}(G)\n=\\max_{B\\in\\mathcal B(G)}r_{\\mathrm{full}}(B),\n\\tag{5.3}\n$$\n\nwhere the maximum over no blocks is two.",
+      "body_normalized_sha256": "19db5a289ff17833b5852c31e03b375b35b43defbcfdf438942d513188614ac3",
+      "open": false,
+      "coverage_reference": "| Proposición 5.1 | `GraphFullThreshold.threshold_finite_iff`, `triangleFree_threshold_attained`, `triangleFree_threshold_bounds`; `GraphThresholdLocality.threshold_eq_max_induced_blocks` | Criterio exacto de finitud, intervalo superior cerrado alcanzado y rango [2,4]; igualdad con el máximo de los umbrales de bloques y convención vacía dos. Auditoría histórica y suplemento para la igualdad de umbrales. |"
+    },
+    {
+      "id": "5.2",
+      "heading": "Proposition 5.2 (local-minimum law and instance retention).",
+      "body": "**Proposition 5.2 (local-minimum law and instance retention).** Let $G$ be a finite simple graph and let $x\\in\\mathbb R_{\\ge0}^{E(G)}$ be arbitrary. Put $d_x(v)=\\sum_{e\\ni v}x_e$. Give every positive-rate edge an independent exponential clock of rate $x_e$, and let $M_0$ contain precisely the edges whose clocks precede all conflicting clocks. Then $M_0$ is a Poisson matching law with exact marginals\n\n$$\n\\lambda_{uv}=d_x(u)+d_x(v)-x_{uv},\n\\qquad\np_e=\\begin{cases}x_e/\\lambda_e,&x_e>0,\\\\0,&x_e=0.\\end{cases}\n\\tag{5.4}\n$$\n\nEvery vector $0\\le z\\le p$ is therefore Poisson-admissible. If $x\\ne0$, define $\\Lambda(x)=\\max_{e:x_e>0}\\lambda_e$ and\n\n$$\n\\tau(x)=\\min\\{1,\\Lambda(x)^{-1}\\};\n\\qquad \\tau(0)=1.\n\\tag{5.5}\n$$\n\nThen $\\tau(x)x$ is Poisson-admissible. If $d_x(v)\\le1$ for every vertex, then\n$p_e\\ge x_e/(2-x_e)$ and $\\tau(x)\\ge1/2$. Consequently,\n$\\kappa_r(G)\\ge1/2$ for every triangle-free $G$ and every $r\\ge2$.",
+      "body_normalized_sha256": "6dc30c0f28bd6febfec581727eb14914c43b147da173d6ce692afb0b202d9279",
+      "open": false,
+      "coverage_reference": "| Proposición 5.2 | `LocalMinimumTheorem.localMinimumExactLaw`, `local_minimum_law_and_instance`; `LocalMinimumRetention.half_le_kappa_triangleFree`; `LocalMinimumAxiomAudit` | Ley de relojes exponenciales reales, tasas cero, marginales literales, desigualdad read-two, compresión a estados finitos, thinning y factor de instancia, más la cota universal 1/2. Auditoría matemática histórica y auditoría específica de axiomas. |"
+    },
+    {
+      "id": "5.3",
+      "heading": "Corollary 5.3 (optimization and retention by blocks).",
+      "body": "**Corollary 5.3 (optimization and retention by blocks).** Suppose every block of $G$ is a book, a pentagon, or a complete bipartite graph $K_{2,m}$ with $m\\ge2$. Then:\n\n1. For every rational weight vector $w$, the value $\\Phi_G(w)$ and an optimal vector in $\\mathcal Q_2(G)\\cap\\mathbb Q^{E(G)}$ are computable exactly in polynomial time.\n2. For every $R\\in\\mathcal R(G)$ and every real $r\\ge2$, (1.1) can be realized with\n   $$z_e=\\rho_B(r)|R_e|^r\\quad(e\\in E(B)),$$\n   where, simultaneously,\n   $$\n   \\rho_B(r)=\\begin{cases}\n   1,&B=K_2\\text{ or }C_5,\\\\\n   \\kappa_r(C_4),&B=K_{2,m},\\ m\\ge2,\\\\\n   1/3,&B=B_m,\\ m\\ge1.\n   \\end{cases}\\tag{5.6}\n   $$\n3. Each factor in (5.6) is best possible uniformly over matrices supported on its block. The full set of universally admissible factors constant on each block is the product of the corresponding closed intervals $[0,\\rho_B(r)]$.\n\nThe resulting global law also satisfies (2.3). At $r=2$, the factor on every $K_{2,m}$ is $7/8$.",
+      "body_normalized_sha256": "3330bc1637f612617814dd11ce962dc461bf372dfa0434a8d91a7be430655560",
+      "open": false,
+      "coverage_reference": "| Corolario 5.3 | `GraphCommonBlockTheorem.rational_squared_optimizers`, `homogeneous_law_at_sharp_factors`, `sharp_product_region`, `heterogeneous_homogeneous_law`, `heterogeneous_homogeneous_region`, `homogeneous_product_region`; `RationalComputedSharpLaw.compute_correct` | Existencia y factores exactos en libros/C₅/K₂,ₘ; misma ley para todos los grados; región producto. El párrafo de descripción racional efectiva se respalda ahora por un programa de descomposición, flujo y tablas racionales, sin enumerar matchings globales. La optimización binaria usa el gate de 3.4. |"
+    },
+    {
+      "id": "5.4",
+      "heading": "Corollary 5.4 (complete-graph constants).",
+      "body": "**Corollary 5.4 (complete-graph constants).** The constants below are independent of the exponent $r>0$. For $s\\ge2$,\n\n$$\n\\kappa_r(K_{2s-1})=\\frac1{2s-1},\n\\qquad\n\\kappa_r(K_{2s})=\\frac{\\theta_s}{s(2s-1)},\n\\tag{5.7}\n$$\n\nwhere $\\theta_s$ is the optimal expected matching size with Poisson comparison and common perfect-test means determined in [12, Theorems 3.1–3.2]. In particular,\n\n$$\n\\kappa_r(K_4)=\\frac{3-\\sqrt3}{6},\n\\qquad\n\\kappa_r(K_5)=\\frac15.\n\\tag{5.8}\n$$\n\nFor even orders at least six, these constants are transcendental by [12, Theorem 3.2]. The bridge has $\\kappa_r(K_2)=1$.",
+      "body_normalized_sha256": "e7184f05f4af23032100fc9eb9aed331e5d13466d504df4ddcbabc616a6933a9",
+      "open": false,
+      "coverage_reference": "| Corolario 5.4 | `GraphEvenClique.kappa_even`; `GraphOddClique.kappa_odd`; `GraphSmallCliques.kappa_K4`, `kappa_K5`; `GraphCliqueArithmetic.kappa_transcendental_iff` | Constantes del clique con la serie Poisson efectiva del desarrollo, casos K₄/K₅, independencia del exponente positivo y clasificación trascendental para órdenes pares ≥ 6. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "5.5",
+      "heading": "Corollary 5.5 (clique-block graphs).",
+      "body": "**Corollary 5.5 (clique-block graphs).** Suppose every block of $G$ is a clique and $G$ has an edge. Let $\\omega$ be the largest block order. For every $r\\ge2$,\n\n$$\n\\kappa_r(G)=\\min_{B\\in\\mathcal B(G)}\\kappa_r(K_{|B|})\n=\\kappa_r(K_\\omega).\n\\tag{5.9}\n$$\n\nThus the constant is $1$ for $\\omega=2$, is $1/\\omega$ for odd $\\omega$, is $(3-\\sqrt3)/6$ for $\\omega=4$, and is transcendental for even $\\omega\\ge6$. An edgeless graph has constant one.",
+      "body_normalized_sha256": "0c12b9f9a55d1df35c261b841908da5a5a3ed84c2aaac03b3c690399440973fa",
+      "open": false,
+      "coverage_reference": "| Corolario 5.5 | `GraphCliqueBlocks.kappa_eq_largest_clique`; `GraphCliqueArithmetic.clique_blocks_transcendental_iff`; `GraphPoweredRetention.edgeless_kappa_eq_one` | Mayor orden entre bloques clique, clasificación aritmética y caso sin aristas. Auditoría matemática histórica y endpoint vacío en suplemento. |"
+    },
+    {
+      "id": "7.1",
+      "heading": "Conjecture 7.1.",
+      "body": "**Conjecture 7.1.** A graph is universally rational if and only if each block is a book or triangle-free.\n\nThe house supports the necessity asserted in Conjecture 7.1 but does not establish it. The five-vertex wheel $W_4:=K_1\\vee C_4$ is a further test: it is one nonchordal block with triangles, is not a book, and has no induced $K_4$, gem, or house. Universal rationality of $W_4$ would refute Conjecture 7.1; an irrational optimum would provide another obstruction.\n\nA related family consists of a triangle and a chordless cycle $C_k$, $k\\ge4$, sharing exactly one edge. The case $k=4$ is the house. Under Conjecture 7.1, these graphs would form an infinite family of minimal forbidden induced subgraphs: each is a two-connected graph with a triangle that is not a book, whereas every proper induced subgraph has only triangle-free blocks and possibly one triangle. The cases $k\\ge5$ therefore offer a systematic extension of the house calculation.",
+      "body_normalized_sha256": "eb3113b839c289044bb869a94a996bbbb327232425b46bf8c0cabd00a0a878d2",
+      "open": true,
+      "coverage_reference": "| §7: Conjetura 7.1, racionalidad de W₄, valores exactos de las ínfimas y umbral universal óptimo | Son preguntas abiertas impresas. No se añaden axiomas ni endpoints que las den por demostradas. Sí se exige verificar los hechos auxiliares y las implicaciones condicionales que el texto afirma. |"
+    },
+    {
+      "id": "A.1",
+      "heading": "Proposition A.1 (exact gem optimum).",
+      "body": "**Proposition A.1 (exact gem optimum).** Define\n\n$$\nH(\\lambda)=2+\\lambda-\\lambda^2+\\frac{2\\lambda^3}{(\\lambda+2)^2},\n\\qquad P(\\lambda)=2\\lambda^4+9\\lambda^3+6\\lambda^2+4\\lambda-8.\n\\tag{A.1}\n$$\n\nThen $\\Phi=H(\\lambda_*)$, where $\\lambda_*$ is the unique positive root of $P$. Moreover $9/4<\\Phi<5/2$, and $\\Phi$ is irrational.",
+      "body_normalized_sha256": "3ba4580117035f6ac8692a92de54479f6bf87ed6234d28570be49459284a926d",
+      "open": false,
+      "coverage_reference": "| Proposición A.1 | `GraphGemRationality.phi_integer_witness`, `not_universallyRational`; bases `GemGramUpper`, `GemRealization`, `GemRootMaximum.root_global_maximum` | Objetivo entero en el gem real, cota para cualquier realización Gram y testigo de igualdad. No se parte de un sistema escalar supuesto equivalente. Auditoría matemática histórica y suplemento para el extremo escalar. |"
+    },
+    {
+      "id": "A.2",
+      "heading": "Corollary A.2 (the positive-root scalar endpoint).",
+      "body": "**Corollary A.2 (the positive-root scalar endpoint).** The polynomial $P$ has exactly one nonnegative root. Every such root $\\lambda$ satisfies\n\n$$\n\\frac{13}{20}<\\lambda<\\frac23,\n\\qquad \\frac94<H(\\lambda)<\\frac52,\n\\qquad H(\\lambda)\\notin\\mathbb Q.\n$$",
+      "body_normalized_sha256": "56ba9d048b32771a243f31e13cc716d42fd32c773ecc23781482bdb3203d174a",
+      "open": false,
+      "coverage_reference": "| Corolario A.2 | `GemPositiveRoot.gemP_existsUnique_nonneg_root`, `gemP_nonneg_root_bracket`, `gemP_nonneg_root_value_bracket`, `gemH_irrational_of_nonneg_root` | Única raíz no negativa, recinto `13/20 < λ < 2/3`, `9/4 < H(λ) < 5/2` e irracionalidad. Suplemento. |"
+    },
+    {
+      "id": "B.1",
+      "heading": "Proposition B.1 (certified threshold enclosure).",
+      "body": "**Proposition B.1 (certified threshold enclosure).** The full-retention\nthreshold of the four-cycle satisfies\n\n$$\n2.457914286470267<r_0<2.457914286470268.\n\\tag{B.1}\n$$",
+      "body_normalized_sha256": "527da482edc21f6ab049e2c152ebed90a61fb9332dc7d6efa0deb8f94ea432f5",
+      "open": false,
+      "coverage_reference": "| Proposición B.1 | `C4ThresholdEnclosure.exists_enclosed_square_threshold` | Recinto estricto `2.457914286470267 < r₀ < 2.457914286470268`, certificado por aritmética racional y series controladas, no por una aproximación de punto flotante. Auditoría matemática histórica. |"
+    },
+    {
+      "id": "C.1",
+      "heading": "Lemma C.1 (diagonal-coupling support).",
+      "body": "**Lemma C.1 (diagonal-coupling support).** Let $D_a,D_b,D_0$ be real diagonal matrices of the same positive order, and let $c\\in\\mathbb R$. The maximum\n\n$$\n\\max_{\\|u\\|=\\|v\\|=1}\n\\left(u^TD_a u+v^TD_b v+c(u^TD_0v)^2\\right)\n\\tag{C.1}\n$$\n\nhas a maximizing pair whose combined coordinate support has size at most two.",
+      "body_normalized_sha256": "0441c938439a88b5c2e30e669624f9ae9902aa3ddd87c12819537df60d1419f3",
+      "open": false,
+      "coverage_reference": "| Lema C.1 | `DiagonalCouplingMaximum.exists_two_coordinate_matrix_maximum` | Diagonal D₀ arbitraria, signos arbitrarios y dimensión positiva; máximo global alcanzado con soporte conjunto ≤ 2. Suplemento. |"
+    },
+    {
+      "id": "C.2",
+      "heading": "Proposition C.2 (finite-branch identity).",
+      "body": "**Proposition C.2 (finite-branch identity).** For every real weight vector,\n\n$$\n\\Phi_{\\mathrm{house}}(w)=\n\\max\\left\\{M_{C_4}(a,b,c,d),\\;\nT(\\alpha,\\beta,c)+\\max(0,d),\\;\n\\max_{0\\le t,p,q\\le1}S_w(t,p,q)\\right\\}.\n\\tag{C.4}\n$$",
+      "body_normalized_sha256": "472aa4deda9cf3de316e24ffe8831160f914036f53242bb02df6090c135d1559",
+      "open": false,
+      "coverage_reference": "| Proposición C.2 | `GraphHouseBranches.finite_branch_identity` | Identidad literal de tres ramas para cualquier vector real de los seis pesos de la casa, con la frontera paralela incluida. Auditoría matemática histórica. |"
+    }
+  ]
+}

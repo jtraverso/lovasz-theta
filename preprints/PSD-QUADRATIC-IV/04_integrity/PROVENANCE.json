@@ -1,76 +1,43 @@
 {
-  "edition": "Paper IV Preprint 1.0 — final audited publication package",
-  "date": "2026-12-10",
+  "schema": "paper-iv-release-provenance-v1",
+  "version": "1.0.1",
+  "edition_date": "2026-12-12",
   "repository": "jtraverso/lovasz-theta",
-  "branch": "main",
-  "base_commit": "f0902fa31f29138f1a987f6a084b5801ded8ec7d",
-  "draft_0_4_commit": "fc146adbb68fd869492135d86f0cd8d6299ba9aa",
-  "formal_freeze_commit": "e021d9a07d8877775e5d14f44e0266e578368bad",
-  "new_independent_kernel_replay": false,
-  "retention_addendum_source": {
-    "name": "PSD-IV-retention-C5-K2m.md",
-    "created_at": "2026-12-09T20:25:54.824038Z",
-    "sha256": "d4edc45a5f73d6e05ba8c1004ffc4169cdb622150ba0a00d06a147e3de0aed68"
-  },
-  "new_graph_proofs_in_text": [
-    "Universal rationality locality as a consequence of Paper III block assignment",
-    "Recursive graph adapter and exact block retention",
-    "House graph-to-scalar reduction",
-    "Pentagon and K2m graph-to-capacity reductions"
+  "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "source_anchor_tree": "f102c208935744f20ed65ef38f10b056a19f5324",
+  "source_anchor_parent": "7ae469a93a9990c6697fcb7516320654beb049ec",
+  "source_manifest_sha256": "ae64c51bbcba3ad057f67ee58f4a76a62380a33999ecd49095f858280dcc8dc0",
+  "lean_toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "lean_commit": "470d5ce1400764999581fd26d5d72b00d990b0f4",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "selected_endpoints": 625,
+  "selected_theorems": 541,
+  "selected_definitions": 84,
+  "previous_completed_interfaces": 606,
+  "additional_interfaces": 19,
+  "local_lean_sources": 1136,
+  "kernel_declarations": 35526,
+  "public_proof_client": 18513,
+  "standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
   ],
-  "public_manuscript_deposit": false,
-  "paper_iv_doi": "10.5281/zenodo.25058093",
-  "historical_formal_archive_sha256": "5ba5ab7ef64e727e27370347034762e65cdd522e77f268ed2edae15ff3dc9218",
-  "historical_freeze_unchanged": true,
-  "inherited_mathematical_sources_unchanged": 11,
-  "current_formal_archive_sha256": "ff3b9acf03822c4f304e95cb9bf736cd6e79de5aeee31d6ef851ae8036cf157d",
-  "current_formal_archive_entries": 37,
-  "fresh_portable_source_build": "RECORDED_PASS",
-  "lean_declarations": 259,
-  "lean_theorems": 195,
-  "certo_certificates_verified": 9,
-  "certo_exports_compiled": 3,
-  "global_graph_locality_formalized": false,
-  "historical_private_source": {
-    "repository_name": "jtraverso/combinatorics-graph-theory-papers",
-    "branch": "research/psd-iv-unified-20261209",
-    "reviewed_commit": "f0902fa31f29138f1a987f6a084b5801ded8ec7d",
-    "earlier_review_base_commit": "75b6065d2de7208e5a26888a8d2135201875f102",
-    "access_required_for_package": false
+  "previous_public_edition": {
+    "version": "1.0",
+    "tag": "paper-iv-v1.0",
+    "formal_scope": "Partial; retained as historical publication"
   },
-  "public_repository_path": "preprints/PSD-QUADRATIC-IV",
-  "public_distribution_path": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.zip",
-  "public_distribution_root": "psd-quadratic-paper-iv-v1.0",
-  "public_repository_publication": "release_ready; actual commit/tag in separate release receipt",
-  "paper_iv_doi_state": "RESERVED",
-  "paper_iv_doi_registered": false,
-  "zenodo_record_id": 25058093,
-  "zenodo_reservation_receipt": "02_validation/ZENODO-DOI-RESERVATION.json",
-  "zenodo_publication_authorized": false,
-  "lean_compilation_this_final_check": false,
-  "lean_compilation_evidence": "RECORDED_PASS: unchanged source-bound clean build and portable audit",
-  "final_formal_integrity": "PASS",
-  "final_formal_baseline_files_verified": 101,
-  "final_certo_replay": "PASS",
-  "fresh_ci_lean_build": "pending before public tag or release",
-  "mathematical_review": {
-    "gem_and_chordal": "CERT",
-    "square_analytic_threshold": "CERT",
-    "arbitrary_rate_local_minimum": "CERT",
-    "complete_graph_and_clique_blocks": "CERT",
-    "gem_exact_checks": 32,
-    "c4_rational_certificate_replayed": true,
-    "house_exact_checks_replayed": 21
+  "recovered_completed_baseline": {
+    "commit": "233c05b73ec9a1133dd8772bc888ac7ec5dc1032",
+    "reviewed_private_checkpoint": "b3fa3fc19292e6a5616a8f196705796f89b3dbfd",
+    "manuscript_baseline_location": "02_validation/semantic-baseline"
   },
-  "documents": {
-    "english_manuscript_pages": 48,
-    "spanish_manuscript_pages": 50,
-    "manuscript_math_expressions_per_language": 1482,
-    "manuscript_numbered_equations": 84,
-    "formal_companion_pages_per_language": 5,
-    "formal_companion_math_expressions_per_language": 66,
-    "figures": 2,
-    "tables": 2
-  },
-  "publication_state": "release_ready; actual commit/tag in separate release receipt"
+  "publication_policy": "Branch freeze for author review. Merge to main and official release await explicit author approval and successful verifying workflow.",
+  "doi_status": "Reserved and not publicly registered in the recorded 2026-12-12 checks; no active DOI asserted.",
+  "formal_archive": {
+    "path": "05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+    "bytes": 13402112,
+    "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362"
+  }
 }

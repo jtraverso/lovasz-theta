@@ -1,0 +1,109 @@
+{
+  "status": "PASS_BOUNDED_TRANSPORT_VALIDATION",
+  "checks": [
+    {
+      "check": "Python syntax",
+      "status": "PASS"
+    },
+    {
+      "check": "Byte-exact reconstruction and idempotence without changing existing files",
+      "status": "PASS"
+    },
+    {
+      "check": "corrupt-second-part",
+      "status": "PASS"
+    },
+    {
+      "check": "existing-ZIPs-do-not-mask-corrupt-parts",
+      "status": "PASS"
+    },
+    {
+      "check": "missing-second-part",
+      "status": "PASS"
+    },
+    {
+      "check": "final-hash",
+      "status": "PASS"
+    },
+    {
+      "check": "boolean-size",
+      "status": "PASS"
+    },
+    {
+      "check": "traversal",
+      "status": "PASS"
+    },
+    {
+      "check": "absolute",
+      "status": "PASS"
+    },
+    {
+      "check": "noncanonical",
+      "status": "PASS"
+    },
+    {
+      "check": "symlink-manifest",
+      "status": "PASS"
+    },
+    {
+      "check": "symlink-part",
+      "status": "PASS"
+    },
+    {
+      "check": "symlink-internal",
+      "status": "PASS"
+    },
+    {
+      "check": "symlink-external",
+      "status": "PASS"
+    },
+    {
+      "check": "Conflicting existing ZIP is never replaced",
+      "status": "PASS"
+    },
+    {
+      "check": "Atomic no-replace installation handles concurrent conflict and cleans temporaries",
+      "status": "PASS"
+    },
+    {
+      "check": "Automatic materialization; eight assets; SHA256SUMS covers the other seven",
+      "status": "PASS"
+    },
+    {
+      "check": "Changed formal ZIP asset rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "PR, dispatch and non-main publication rejected before external commands",
+      "status": "PASS"
+    },
+    {
+      "check": "Workflow syntax, early materialization, transport triggers and publication guards",
+      "status": "PASS"
+    },
+    {
+      "check": "Both repository-root command aliases",
+      "status": "PASS"
+    }
+  ],
+  "production_archive_hashes_in_this_receipt": false,
+  "fixture_content": "Synthetic ZIP and PDF bytes only",
+  "lean_build_performed": false,
+  "publication_performed": false,
+  "network_or_github_calls": 0,
+  "file_sha256": {
+    ".github/scripts/materialize-paper-iv-archives.py": "c9d5266507e6fc733a154ab50076da3209af0ae031873ae9a637b4ba1c9c3a4c",
+    ".github/scripts/prepare-paper-iv-assets.py": "b36c324bc0cd8334cfde0498cbb22e15e735a24e033a5ed7a24233efcde71b5f",
+    ".github/scripts/publish-paper-iv-release.py": "5248044796a977f87dc891a2fd4570553d8fbd944957aa19c42b82b77397f62b",
+    ".github/workflows/paper-iv-release.yml": "5135b23b92fdeb4a35e5452cd9f2a06c9b23e9dc09f9209c26026e1abb6744a5",
+    "validation/test_transport.py": "0d40a4b1c75b4b03e3f9ddca2078105057ddf1dcefa83f648950b5a31f945a46"
+  },
+  "test_log_sha256": "addb44269cfdb8dc3493a95fd144f1d93da1f335253ee1606ecc398c1484eb30",
+  "checks_passed": 21,
+  "file_hash_path_base": "Reviewed transport-ci-staging directory; integration scripts retain these relative paths in the repository.",
+  "independent_materializer_review": {
+    "status": "NO_CONCRETE_BLOCKER",
+    "sha256": "c9d5266507e6fc733a154ab50076da3209af0ae031873ae9a637b4ba1c9c3a4c",
+    "scope": "Read-only review of path containment, validation and atomic no-replace installation."
+  }
+}

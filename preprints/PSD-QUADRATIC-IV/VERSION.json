@@ -1,0 +1,17 @@
+{
+  "schema": "paper-iv-release-v1",
+  "series": "Positive semidefinite completion and graph optimization",
+  "paper": "IV",
+  "version": "1.0.1",
+  "edition_date": "2026-12-12",
+  "tag": "paper-iv-v1.0.1",
+  "previous_version": "1.0",
+  "previous_tag": "paper-iv-v1.0",
+  "repository": "https://github.com/jtraverso/lovasz-theta",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "formal_toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "doi": "10.5281/zenodo.25058093"
+}

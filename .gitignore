@@ -3,3 +3,7 @@
 .env.*
 *.olean
 *.ilean
+
+# Reconstructed from verified archive parts; full files are release assets.
+/distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip
+/preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip

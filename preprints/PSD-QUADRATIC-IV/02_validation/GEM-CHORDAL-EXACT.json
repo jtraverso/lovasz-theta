@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "scope": "Exact algebra checks; not a Lean build or an all-order graph proof",
-  "manuscript_sha256": "0de3fc87c433693656af2e3ee3646232f4d109c6be0b85d9c0a93bea5d249897",
+  "manuscript_sha256": "1771b1d829b801b4abf2c61a7464a629799c54fa7ba6287314bb6b15c04dfc25",
   "section_sha256": {
     "Theorem3.5": "a93f88c3ef19574455b07baaabcbfb81593a969a0e8660666a2aa373de3b281f",
     "AppendixA": "5dcc24f48bd6e6478ab50b00c66b06fc1c1c0a6659ae1b08a540fa219b59ae4d"

@@ -1,0 +1,21 @@
+{
+  "document_presentation": "FINAL_PUBLIC_EDITION",
+  "paper_iv": {
+    "version": "1.0.1",
+    "doi": "10.5281/zenodo.25058093",
+    "url": "https://doi.org/10.5281/zenodo.25058093",
+    "github_tag": "paper-iv-v1.0.1",
+    "github_release_url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
+    "record_action": "Use existing reserved record for this edition; activation is a separate approved publication step"
+  },
+  "poisson_reference_12": {
+    "version": "1.0",
+    "doi": "10.5281/zenodo.24954502",
+    "url": "https://doi.org/10.5281/zenodo.24954502",
+    "public_github_release": "https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0",
+    "record_action": "Activate existing reserved identifier; GitHub v1.0 is already public"
+  },
+  "registered_doi_assertion": false,
+  "publications_performed": false,
+  "operational_observations": "dependencies/DOI-HTTP-CHECKS.json"
+}

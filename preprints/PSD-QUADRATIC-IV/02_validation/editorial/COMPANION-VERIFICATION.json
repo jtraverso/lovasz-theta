@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "values": {
+    "SELECTED_ENDPOINTS": 625,
+    "SELECTED_THEOREMS": 541,
+    "SELECTED_DEFINITIONS": 84,
+    "LOCAL_MODULES": 1017,
+    "ADDITIONAL_ENDPOINTS": 425,
+    "CATALOG_DECLARATIONS": 35526,
+    "CATALOG_THEOREMS": 24464,
+    "CATALOG_PROOFS": 24774,
+    "PUBLIC_PROOFS": 18513,
+    "PRIVATE_PROOFS": 6261,
+    "EXPORT_SCOPE_MODULES": 1129
+  },
+  "source_receipts": {
+    "selected": {
+      "path": "audit/FINAL-FREEZE-RECEIPT.json",
+      "sha256": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e"
+    },
+    "catalog": {
+      "path": "audit/export/EXPORT-VERIFICATION.json",
+      "sha256": "fef28cad35dd2aec69782221cd9bbdb2d2ce5e36084ac2076ca51b64b0d0310d"
+    },
+    "client": {
+      "path": "audit/export/public-client-receipt.json",
+      "sha256": "7edb6f30c78b79e6d6ce968baa0799f0babf78c0bdb0d0761dd09d38bbe06c3d"
+    },
+    "kernel": {
+      "path": "audit/export/kernel-export-receipt.json",
+      "sha256": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b"
+    },
+    "manuscript": {
+      "path": "audit/MANUSCRIPT-EXPORT-RECEIPT.json",
+      "sha256": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961"
+    }
+  },
+  "outputs": [
+    {
+      "language": "en",
+      "source": "source-baseline/companion-en.md",
+      "source_sha256": "881a270e698866bb401d6e77b3c8cf3ea6a53ed7ff7075ecd2fa5d03c0f6df99",
+      "output": "05_formalization/companion-en.md",
+      "output_sha256": "515c585a9733d77218ca3c33f940098f688b91a82f3dff5ce6b0a2b5c3e3a2db",
+      "mathematical_tokens_unchanged": true
+    },
+    {
+      "language": "es",
+      "source": "source-baseline/companion-es.md",
+      "source_sha256": "9780051dc593b2bd7f434b42ae29ff1d2ada41ce68bf4fe64acf09fa69123ab4",
+      "output": "05_formalization/companion-es.md",
+      "output_sha256": "927e56a7a161899e803cee174ffbc4fa4ef1cd2e808cb2a9f2295bdae27bfeff",
+      "mathematical_tokens_unchanged": true
+    }
+  ],
+  "script_sha256": "8e0c273aa4223d7aba34749b9d380756c537452aad1135225a3d2ff38bc7b4cc"
+}

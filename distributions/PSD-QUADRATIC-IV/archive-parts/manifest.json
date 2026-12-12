@@ -1,0 +1,64 @@
+{
+  "schema": "paper-iv-archive-parts-v1",
+  "artifacts": [
+    {
+      "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+      "bytes": 37637437,
+      "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+      "git_blob_sha": "6f9e5100f898f9569535d13d166ca897a5575ce4",
+      "parts": [
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part001",
+          "bytes": 8388608,
+          "sha256": "aac3d2c695506c1d4e6b3395a310db7a265ae326a9ca5c8a5b988a59899576bb",
+          "git_blob_sha": "6dc797a627d094bd1b9ce6a557d74b887525b51b"
+        },
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part002",
+          "bytes": 8388608,
+          "sha256": "4ce88e57f786e6fd7cd5316b656fd2a4f9a9495fc1a656b137b657239ff3d2ec",
+          "git_blob_sha": "3b295313e9c3beaf8981757554360adf6077bcb2"
+        },
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part003",
+          "bytes": 8388608,
+          "sha256": "1f0a689e8c046d8973cbde9a04f58a7b3791511fccb8c94e4a4fca0cb41079ad",
+          "git_blob_sha": "a50e12aa51ebac6b9120170a1ad857983658a451"
+        },
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part004",
+          "bytes": 8388608,
+          "sha256": "a1d04b0df61bfd1cd9942145a9733d4082715639dd77d4b4725bfb52f44bb84e",
+          "git_blob_sha": "284538ab1f9e68a1776f70103744b1f1d2053697"
+        },
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part005",
+          "bytes": 4083005,
+          "sha256": "4398bb7d88767272343943d3a397cc2452969b41e09bb4cc8fe4e5aa303927bd",
+          "git_blob_sha": "5c8e7864711c016b9495f51ff357adfa2dbe737d"
+        }
+      ]
+    },
+    {
+      "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+      "bytes": 13402112,
+      "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362",
+      "git_blob_sha": "7bb0ec424608b3a81dc3943f86a34aa8efa5bdcb",
+      "parts": [
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-iv-formal-preprint-1.0.1.zip.part001",
+          "bytes": 8388608,
+          "sha256": "144e55d03d841d9156ba6f45b9587a7b6ef9af492a0fc6fb9e6e33a93a239870",
+          "git_blob_sha": "0729697a53701a1d5466eaccfeb0642ebf67477e"
+        },
+        {
+          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-iv-formal-preprint-1.0.1.zip.part002",
+          "bytes": 5013504,
+          "sha256": "4947453bc48d112cf90a0ad6039242cf71d8bb85a136e1bc2dd8725e12fadba4",
+          "git_blob_sha": "060b67fda0a03740a6e10061d71f79e28dabd9b3"
+        }
+      ]
+    }
+  ],
+  "note": "Transport only. Reassembly preserves the exact frozen release ZIP bytes."
+}

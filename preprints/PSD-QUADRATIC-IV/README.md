@@ -1,88 +1,122 @@
-# Paper IV — Preprint 1.0
+# Paper IV — Preprint 1.0.1
 
-**Preprint 1.0 · December 10, 2026**
+**Preprint 1.0.1 · December 12, 2026**
+
+**DOI:** [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Versioned release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1)
 
 Juan Pablo Traverso Gianini
 
 *Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws*
 
-This edition organizes the paper around one explicit vertex allocation and its two uses: signed quadratic selection and composition of Poisson matching laws. It includes the final bilingual manuscripts, exact certificates, the preserved compiled formal companion, and the completed mathematical and editorial review. The version remains **Preprint 1.0**.
+This edition completes the graph-level Lean formalization, sharpens the common-denominator bound for the concrete rational optimizer, and incorporates the final bilingual editorial review. The frozen source, public interface, manuscript correspondence, exact certificates, and integrity evidence are supplied together.
 
-**DOI reserved by Zenodo:** `10.5281/zenodo.25058093`. This is the official reserved identifier; registration and activation await publication of the Zenodo record. The [reservation receipt](02_validation/ZENODO-DOI-RESERVATION.json) records that distinction. Public repository publication and the fresh CI build are tracked separately from the reserved deposit.
+## Read and review
 
-The public repository destination is [jtraverso/lovasz-theta](https://github.com/jtraverso/lovasz-theta), under `preprints/PSD-QUADRATIC-IV/`. The complete distribution is `distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.zip`, with top-level directory `psd-quadratic-paper-iv-v1.0`.
+- [English manuscript (PDF)](01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [Markdown](01_manuscript/paper-iv-preprint-1.0.1-en.md)
+- [Spanish manuscript (PDF)](01_manuscript/paper-iv-preprint-1.0.1-es.pdf) · [Markdown](01_manuscript/paper-iv-preprint-1.0.1-es.md)
+- [English formal companion](05_formalization/companion-en.pdf) · [Spanish formal companion](05_formalization/companion-es.pdf)
+- [Manuscript statement correspondence](02_validation/MANUSCRIPT-COVERAGE.md)
+- [Public manuscript API: all 625 interfaces](05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md)
+- [Complete proof catalog and visibility](05_formalization/source/audit/export/THEOREMS.md)
+- [Internal release audit](02_validation/AUDIT.md) · [Independent semantic review](02_validation/SEMANTIC-DELTA-REVIEW.md)
+- [Release notes](RELEASE_NOTES.md) · [Response to final observations](RESPONSE-TO-REVIEW.md)
 
-## Reading the paper
+Download the [complete distribution](https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip) or the [standalone formal-source archive](https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-iv-formal-preprint-1.0.1.zip) from the versioned release. The complete distribution has top-level directory `psd-quadratic-paper-iv-v1.0.1` and contains both manuscripts, companions, sources, and verification evidence. The previous [Preprint 1.0 release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0) remains the historical record of that edition.
 
-- [English manuscript](01_manuscript/paper-iv-preprint-1.0-en.pdf)
-- [English manuscript in Markdown](01_manuscript/paper-iv-preprint-1.0-en.md)
-- [Spanish manuscript](01_manuscript/paper-iv-preprint-1.0-es.pdf)
-- [English formal companion](05_formalization/companion-en.pdf)
-- [Spanish formal companion](05_formalization/companion-es.pdf)
-- [Response to this review round, in Spanish](RESPONSE-TO-REVIEW.md)
-- [Internal audit](02_validation/AUDIT.md)
-- [Formal compilation and scope audit](02_validation/FORMAL-AUDIT.md)
-- [Final source-integrity and Certo gate](02_validation/FORMAL-FINAL-REVIEW.md)
-- [Gem and chordal classification review](02_validation/GEM-CHORDAL-REVIEW.md)
-- [Square, local-minimum law and clique-constant review](02_validation/RETENTION-ANALYTIC-REVIEW.md)
+## Mathematical changes
 
-Each manuscript and companion is also supplied in Markdown and TeX. The English and Spanish manuscripts have 48 and 50 pages respectively, with 1,482 identical mathematical expressions in the same order, 84 numbered equations, two figures and two tables. The figures are included in vector PDF and SVG. The mathematical sources and evidence required for the stated checks are included; no private repository access is needed.
+The graph-locality results start from arbitrary supported PSD matrices and the canonical blocks of the input graph. The rational optimizer receives the graph and signed rational weights, performs the local book and exact weighted-matching computations, and returns rational squared coordinates with a feasible block assignment. The correctness theorem supplies a realizing real PSD matrix. Its binary Turing-machine implementation has a proved polynomial running-time bound.
 
-## Mathematical structure
-
-Section 2 presents categorical allocation, the PSD block budgets, and two locality statements. Proposition 2.7 shows that universal rationality is equivalent to universal rationality of every block, as a consequence of the block-assignment identity of Paper III. Theorem 2.8 gives the exact product of admissible retention intervals for arbitrary block exponents at least two. For a common exponent, the graph's optimal factor is the minimum of its block factors.
-
-Section 3 develops the rational block oracle and the irrational obstructions. The house has the exact integer-weight optimum $20-12\sqrt2$. Appendix C supplies its complete graph reduction and attaining representation. The scalar upper bound now follows from one weighted sum-of-squares identity, which also determines the unique maximizing scalar parameters.
-
-Sections 4 and 5 develop the local laws and their global consequences. Proposition 4.8 gives
+For a book with ell_B leaves and e_B = 2 ell_B + 1 edges, the auxiliary value count is
 
 $$
-\kappa_r(C_5)=1,\qquad
-\kappa_r(K_{2,m})=\kappa_r(C_4)
-\qquad(r\ge2,\ m\ge2).
+C_B=4\left(1+\ell_B+\binom{\ell_B}{2}\right),\qquad 2C_B=e_B^2+7.
 $$
 
-Appendix D contains the capacity-dual argument and all cases, with shorter exact inequalities for the pentagon. Corollary 5.3 applies both optimization and retention to graphs assembled from books, pentagons, and width-two complete bipartite blocks. The rational optimization assertion is quadratic; the retention assertion covers every real exponent at least two. The universal triangle-free threshold remains open between the square threshold and four.
+With m graph edges and T(G) = m + sum_B C_B, the new estimates are
 
-## Formal scope and exact certificates
+$$
+2T(G)\le m^2+9m,\qquad
+0<D\le 2^{64(L+1)T(G)}\le 2^{32(L+1)(m^2+9m)}.
+$$
 
-The current portable source is [05_formalization/source/](05_formalization/source/). Its preserved clean aggregate build and portable reproduction both passed. The final check binds those receipts and logs to the unchanged sources by hashes. The audit contains **259 named declarations, including 195 theorems**: 220 inherited declarations, 36 declarations in added author modules, and three direct Certo exports. The eleven inherited mathematical source files are unchanged. The exact transitive axiom union is `propext`, `Classical.choice`, and `Quot.sound`. The final integrity check is distinguished from a new compiler run; the public CI workflow supplies the separate fresh-build gate before tagging.
+Every dynamic-programming message and the returned optimal value has reduced denominator dividing D. If all book blocks have at most k edges, T(G) <= m + 4km. Theorem 3.4 explains the masked-weight identity and identifies the Lean endpoint for the explicit oracle constant 64.
 
-The new matrix allocation theorem constructs a supported PSD correlation matrix for every assignment, proves its squared-coordinate barycenter, and combines signed selection with a finite Poisson matching law. Its inputs are supplied local matrices, budgets, and local laws. The recursive graph decomposition and the two complete graph-locality theorems retain their manuscript proofs. The house and retention modules certify the stated scalar identities and inequalities, including their boundary cases; they do not replace the global graph reductions.
+The existing numerical height bounds continue to support the binary running-time proof. The sharper denominator estimate is not a claim of an implementation runtime speedup. The separate rational compact-law extraction is verified computable, without a running-time bound.
 
-[03_reproducibility/certo/](03_reproducibility/certo/) contains nine exact Certo certificates. All nine were replayed successfully in a new isolated copy for the final gate. The three generated ideal identities are included and covered by the preserved Lean build. Supplementary exact checks include the 32 gem/obstruction checks, the explicit house witness and the rational square-threshold enclosure.
+## Formal verification
 
-[psd-iv-formal-preprint-1.0.zip](05_formalization/psd-iv-formal-preprint-1.0.zip) packages the current portable formal source. This snapshot is byte-identical to the reviewed `f0902fa` baseline. The earlier freeze `e021d9a` remains historical provenance. Both are identified explicitly in the integrity records.
+| Gate | Frozen result |
+|---|---|
+| Every local Lean source | 1,136 strict compilation receipts |
+| Selected manuscript interfaces | 625: 541 theorems and 84 definitions |
+| Previous completed baseline | All 606 interfaces preserved; 19 added |
+| Public manuscript import | 625 of 625 accessible through `import PaperIV` |
+| Complete local kernel census | 35,526 declarations in 1,129 classified modules |
+| Exhaustive public proof client | 18,513 public proposition-valued declarations |
+| Transitive axiom union | `propext`, `Classical.choice`, `Quot.sound` |
 
-## Reproduction
+The selected dependency closure contains 1,017 local modules; the public root closure contains 1,079. The census includes 24,464 declarations of theorem kind and 24,774 proposition-valued declarations. Support libraries, generated declarations, and private helpers are included in the census counts. They are not counts of new manuscript results. All 6,261 private proof helpers are documented with their original visibility. All public proofs and all selected manuscript interfaces have independent public-import checks.
 
-Run these commands from the package root to check the delivered mathematical certificates and package:
+The semantic inventory covers 38 proved printed entries, including three introductory summaries and one numbered example, plus the explicitly open Conjecture 7.1. The full correspondence also covers unnumbered examples, tables, appendices, and auxiliary structural assertions. The declaration census and compilation gates are separate from that semantic review.
 
-```sh
-python3 03_reproducibility/verify_house_witness.py
-python3 03_reproducibility/verify_gem_chordal.py \
-  --manuscript 01_manuscript/paper-iv-preprint-1.0-en.md
-python3 03_reproducibility/verify_c4_power_curve.py
-python3 03_reproducibility/verify_certo.py --certo /path/to/certo
+## Public dependencies and identifiers
+
+Reference [12] points to the already public [Poisson v1.0 release](https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0) and its PDF. The Paper IV source supplies the general contact and transcendence proofs used by Corollaries 5.4 and 5.5. The [dependency audit](02_validation/dependencies/DEPENDENCY-AUDIT.md) records the publication and formal-source checks.
+
+The versioned citation identifiers are [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) for this edition and [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502) for the cited Poisson preprint. The immutable source anchor and the distribution hashes are recorded in `04_integrity/PROVENANCE.json`.
+
+## Verify the delivered package
+
+The release ZIP contains the complete package. In a Git checkout, reconstruct the archives first by running the following command from the repository root:
+
+```bash
+python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .
+```
+
+The repository stores the archives in bounded binary parts with individual and aggregate SHA-256 checksums. The helper reconstructs the exact release bytes and rejects conflicting files. See the [archive transport record](02_validation/ARCHIVE-TRANSPORT.md).
+
+Run from the preprint package root:
+
+```bash
 python3 03_reproducibility/verify_package.py
 ```
 
-The house checker requires SymPy. The Certo replay requires a compatible installed Certo CLI; the delivered run used version 0.40.0. The document-parity part of package verification requires Pandoc. These checks validate the distributed evidence without regenerating the documents.
+This validates frozen bytes, source and compiler-receipt bindings, complete catalog reconstruction, public interfaces, semantic-review inputs, bilingual mathematical parity, and the recorded exact-certificate evidence. It requires Python 3 and Pandoc. It does not rerun Lean.
 
-To rebuild the formal project with the pinned Lean 4.35.0-rc3 toolchain, run
+The supplementary exact checks can be repeated with:
 
-```sh
-python3 05_formalization/source/rebuild_formal.py \
-  --lake /path/to/lake --get-cache
+```bash
+python3 03_reproducibility/verify_house_witness.py
+python3 03_reproducibility/verify_gem_chordal.py --manuscript 01_manuscript/paper-iv-preprint-1.0.1-en.md
+python3 03_reproducibility/verify_c4_power_curve.py
+python3 03_reproducibility/verify_certo.py --certo /path/to/certo
 ```
 
-The helper verifies the source and dependency pins, builds every project module, and repeats the declaration and axiom audit. The source README explains the dependency cache and output records. This is a Lean compilation and audit, without a new native or alternative-kernel replay.
+The house checker requires SymPy. The delivered Certo replay used version 0.40.0 and passed all nine certificates. Its three generated Lean identities match the compiled source byte for byte.
 
-Document and archive regeneration use
+## Rebuild Lean and the public clients
 
-```sh
-python3 03_reproducibility/build_documents.py
-python3 03_reproducibility/make_review_archive.py --output ../output
+Install the pinned Lean `4.35.0-rc3` toolchain, then run:
+
+```bash
+python3 03_reproducibility/rebuild_formal.py --output-dir /path/to/new-build --get-cache
 ```
 
-Document builds require Pandoc and a complete XeLaTeX installation, or Tectonic with its dependencies available. Figure regeneration requires Matplotlib and mpmath. Regeneration can change PDF metadata or logs; verify the delivered snapshot before rebuilding it. The final byte-level records are kept in `04_integrity/` and the corresponding archive receipts.
+The helper verifies the source manifest and all nine dependency commits, prepares a separate build directory, compiles every local source with strict warnings, and repeats the selected and exhaustive public-interface audits. It leaves the delivered snapshot unchanged. `--lean-prefix` selects an installed toolchain and `--dependency-cache` reuses pinned external package sources; it does not reuse local project objects. `--prepare-only` validates preparation and does not report a build PASS.
+
+See the [source guide](05_formalization/source/README.md) and [final Lean report](05_formalization/source/audit/FREEZE-LEAN-REPORT-20261212.md) for the exact command order and scope. This is Lean kernel compilation and an axiom audit, not an additional independent-kernel verification.
+
+## Regenerate documents and archives
+
+The Markdown, generated TeX, vector figures, series layout, and rendering scripts are included. In a separate working copy, with Pandoc, XeTeX, fonts, Poppler, and PyMuPDF installed:
+
+```bash
+python3 scripts/prepare_publication_tex.py
+python3 scripts/render_publication.py
+python3 scripts/render_visual_review.py
+```
+
+The rendering receipt binds each PDF to its Markdown and layout inputs. The visual-review script creates contact sheets; a new rendering requires a new visual review. PDF metadata or logs can change on regeneration, so verify the delivered snapshot before rebuilding it.
+
+`03_reproducibility/make_release_archive.py` produces deterministic ZIP membership, byte hashes, and an extracted-copy verification. The integrity records distinguish the immutable source anchor from the completed distribution. The repository workflow binds the versioned release to its verified commit and asset hashes.

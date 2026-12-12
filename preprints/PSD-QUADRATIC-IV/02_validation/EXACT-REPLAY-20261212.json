@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "program": "verify_house_witness.py",
+      "program_sha256": "483dfeac833728f9b0e448056a72468cc3ac6378ba8f040843b4e617e40ac85c",
+      "exit_code": 0,
+      "log": "02_validation/verify_house_witness-20261212.log",
+      "log_sha256": "411388fd71c219aed1c0a32d2faf7457f4e3358b1a00865263301ddf7913278a"
+    },
+    {
+      "program": "verify_gem_chordal.py",
+      "program_sha256": "efd9916996b8b9e2dd73548a97d3e8f30833b84ac3f248e72b8c917a1e1487ac",
+      "exit_code": 0,
+      "log": "02_validation/verify_gem_chordal-20261212.log",
+      "log_sha256": "102a6eff4aaf2f218504673ec1710058cffa7b73ee9d5a1f20bf226c45e072bc"
+    },
+    {
+      "program": "verify_c4_power_curve.py",
+      "program_sha256": "d51b68fca12ecd2975af9f962dab282c54fa30026c12d88a93867ad82a238d6a",
+      "exit_code": 0,
+      "log": "02_validation/verify_c4_power_curve-20261212.log",
+      "log_sha256": "3a44cd80c4b9c452c86c692efa8d0fb8c97d3ea0ba179c30a2f55dd7fecd3c34"
+    }
+  ]
+}

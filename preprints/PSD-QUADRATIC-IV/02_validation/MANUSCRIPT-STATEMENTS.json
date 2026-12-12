@@ -1,0 +1,289 @@
+{
+  "source": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
+  "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+  "statement_headers_sha256": "bb3af45a037dddaa594d39fbe0ed4980dfdfaff5a44ba3155fb736438e43886a",
+  "count": 35,
+  "proved_count": 34,
+  "statements": [
+    {
+      "label": "Lemma 2.1",
+      "kind": "Lemma",
+      "number": "2.1",
+      "title": "Lemma 2.1 (allocation moments).",
+      "line": 108,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 2.2",
+      "kind": "Theorem",
+      "number": "2.2",
+      "title": "Theorem 2.2 (categorical composition).",
+      "line": 133,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 2.3",
+      "kind": "Corollary",
+      "number": "2.3",
+      "title": "Corollary 2.3 (homogeneous composition).",
+      "line": 167,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Lemma 2.5",
+      "kind": "Lemma",
+      "number": "2.5",
+      "title": "Lemma 2.5 (closure, thinning, and attained retention).",
+      "line": 223,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Lemma 2.6",
+      "kind": "Lemma",
+      "number": "2.6",
+      "title": "Lemma 2.6 (PSD splitting and the heterogeneous exponent adapter).",
+      "line": 259,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 2.7",
+      "kind": "Proposition",
+      "number": "2.7",
+      "title": "Proposition 2.7 (locality of universal rationality).",
+      "line": 339,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 2.8",
+      "kind": "Theorem",
+      "number": "2.8",
+      "title": "Theorem 2.8 (exact blockwise retention region).",
+      "line": 347,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 2.9",
+      "kind": "Corollary",
+      "number": "2.9",
+      "title": "Corollary 2.9 (exact locality of the uniform constant).",
+      "line": 380,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Lemma 3.1",
+      "kind": "Lemma",
+      "number": "3.1",
+      "title": "Lemma 3.1 (two-coordinate support).",
+      "line": 405,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 3.2",
+      "kind": "Proposition",
+      "number": "3.2",
+      "title": "Proposition 3.2 (rational book oracle and reconstruction).",
+      "line": 503,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 3.3",
+      "kind": "Proposition",
+      "number": "3.3",
+      "title": "Proposition 3.3 (affine elliptope hull and semidefinite lift).",
+      "line": 598,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 3.4",
+      "kind": "Theorem",
+      "number": "3.4",
+      "title": "Theorem 3.4 (exact rational optimization by blocks).",
+      "line": 640,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 3.5",
+      "kind": "Theorem",
+      "number": "3.5",
+      "title": "Theorem 3.5 (universal rationality on chordal graphs).",
+      "line": 773,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 3.6",
+      "kind": "Proposition",
+      "number": "3.6",
+      "title": "Proposition 3.6 (irrationality of the house).",
+      "line": 828,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 4.1",
+      "kind": "Proposition",
+      "number": "4.1",
+      "title": "Proposition 4.1 (exact book constants).",
+      "line": 882,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Lemma 4.2",
+      "kind": "Lemma",
+      "number": "4.2",
+      "title": "Lemma 4.2 (the weighted compatibility inequality).",
+      "line": 911,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 4.3",
+      "kind": "Theorem",
+      "number": "4.3",
+      "title": "Theorem 4.3 (exact pair-capacity criterion).",
+      "line": 923,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 4.4",
+      "kind": "Corollary",
+      "number": "4.4",
+      "title": "Corollary 4.4 (rational laws and homogeneous bounds).",
+      "line": 988,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 4.5",
+      "kind": "Corollary",
+      "number": "4.5",
+      "title": "Corollary 4.5 (the four-cycle capacity criterion).",
+      "line": 1003,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 4.6",
+      "kind": "Theorem",
+      "number": "4.6",
+      "title": "Theorem 4.6 (sharp retention on the square).",
+      "line": 1024,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Theorem 4.7",
+      "kind": "Theorem",
+      "number": "4.7",
+      "title": "Theorem 4.7 (the exact powered retention curve of the square).",
+      "line": 1057,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 4.8",
+      "kind": "Proposition",
+      "number": "4.8",
+      "title": "Proposition 4.8 (pentagon and width-two curves).",
+      "line": 1260,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 4.9",
+      "kind": "Corollary",
+      "number": "4.9",
+      "title": "Corollary 4.9 (triangle-free blocks of matching number at most two).",
+      "line": 1272,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 4.10",
+      "kind": "Corollary",
+      "number": "4.10",
+      "title": "Corollary 4.10 (Chernoff bound).",
+      "line": 1291,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 5.1",
+      "kind": "Proposition",
+      "number": "5.1",
+      "title": "Proposition 5.1 (finite threshold and exact locality).",
+      "line": 1322,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition 5.2",
+      "kind": "Proposition",
+      "number": "5.2",
+      "title": "Proposition 5.2 (local-minimum law and instance retention).",
+      "line": 1375,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 5.3",
+      "kind": "Corollary",
+      "number": "5.3",
+      "title": "Corollary 5.3 (optimization and retention by blocks).",
+      "line": 1447,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 5.4",
+      "kind": "Corollary",
+      "number": "5.4",
+      "title": "Corollary 5.4 (complete-graph constants).",
+      "line": 1472,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary 5.5",
+      "kind": "Corollary",
+      "number": "5.5",
+      "title": "Corollary 5.5 (clique-block graphs).",
+      "line": 1516,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Conjecture 7.1",
+      "kind": "Conjecture",
+      "number": "7.1",
+      "title": "Conjecture 7.1.",
+      "line": 1572,
+      "status": "OPEN"
+    },
+    {
+      "label": "Proposition A.1",
+      "kind": "Proposition",
+      "number": "A.1",
+      "title": "Proposition A.1 (exact gem optimum).",
+      "line": 1604,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Corollary A.2",
+      "kind": "Corollary",
+      "number": "A.2",
+      "title": "Corollary A.2 (the positive-root scalar endpoint).",
+      "line": 1802,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition B.1",
+      "kind": "Proposition",
+      "number": "B.1",
+      "title": "Proposition B.1 (certified threshold enclosure).",
+      "line": 1828,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Lemma C.1",
+      "kind": "Lemma",
+      "number": "C.1",
+      "title": "Lemma C.1 (diagonal-coupling support).",
+      "line": 1953,
+      "status": "PROVED_IN_MANUSCRIPT"
+    },
+    {
+      "label": "Proposition C.2",
+      "kind": "Proposition",
+      "number": "C.2",
+      "title": "Proposition C.2 (finite-branch identity).",
+      "line": 2026,
+      "status": "PROVED_IN_MANUSCRIPT"
+    }
+  ]
+}

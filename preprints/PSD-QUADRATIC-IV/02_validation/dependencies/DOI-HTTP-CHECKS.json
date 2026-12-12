@@ -1,0 +1,48 @@
+[
+  {
+    "label": "poisson-datacite",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.24954502",
+    "checked_utc": "2026-12-12T10:42:55.193993+00:00",
+    "status": 404,
+    "final_url": "https://api.datacite.org/dois/10.5281/zenodo.24954502",
+    "response_sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+    "response_bytes": 87,
+    "record": {}
+  },
+  {
+    "label": "poisson-zenodo",
+    "url": "https://zenodo.org/api/records/24954502",
+    "checked_utc": "2026-12-12T10:42:55.194989+00:00",
+    "status": 404,
+    "final_url": "https://zenodo.org/api/records/24954502",
+    "response_sha256": "f020857a9e3918cb9a9e74cd2e13aedbed18745ecd60081aab649ba8b957afaa",
+    "response_bytes": 74,
+    "record": {
+      "status": 404,
+      "message": "The persistent identifier is not registered."
+    }
+  },
+  {
+    "label": "paper-iv-datacite",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.25058093",
+    "checked_utc": "2026-12-12T10:42:55.195522+00:00",
+    "status": 404,
+    "final_url": "https://api.datacite.org/dois/10.5281/zenodo.25058093",
+    "response_sha256": "30b443bb0e590a597609b71b83a2424d39b6f050b18d234c6543cdd1f8791b6b",
+    "response_bytes": 87,
+    "record": {}
+  },
+  {
+    "label": "paper-iv-zenodo",
+    "url": "https://zenodo.org/api/records/25058093",
+    "checked_utc": "2026-12-12T10:42:55.195902+00:00",
+    "status": 404,
+    "final_url": "https://zenodo.org/api/records/25058093",
+    "response_sha256": "f020857a9e3918cb9a9e74cd2e13aedbed18745ecd60081aab649ba8b957afaa",
+    "response_bytes": 74,
+    "record": {
+      "status": 404,
+      "message": "The persistent identifier is not registered."
+    }
+  }
+]

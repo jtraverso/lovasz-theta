@@ -1,20 +1,25 @@
-# Paper IV · Preprint 1.0
+# Paper IV — Preprint 1.0.1
 
-**Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws**
+Edition date: December 12, 2026. Previous public edition: Preprint 1.0.
 
-This bilingual edition presents block allocation as the common mechanism behind exact locality of rational optimization and Poisson matching retention. It includes the chordal rationality classification, the exact irrational house obstruction, the retention curve for the four-cycle, full retention for the pentagon, and the reduction of complete bipartite blocks (K_{2,m}) to the four-cycle.
+## Mathematical and formal changes
 
-The release contains the English and Spanish manuscripts and formal companions, the complete portable source package, and checksums. The formal snapshot contains 259 audited declarations, including 195 theorems, using only `propext`, `Classical.choice` and `Quot.sound`. The manuscript and companion state the formalization boundary: the graph reductions and their global extraction arguments remain proofs in the text.
+This edition supplies the completed graph-level formalization: recursive extraction from an arbitrary supported PSD matrix, rationality and retention locality for the canonical blocks, signed rational optimization, and the instantiated polynomial binary Turing-machine optimizer. The selected manuscript interface contains 625 declarations (541 theorems and 84 definitions), preserving the 606 interfaces of the completed formal-closure baseline and adding 19 optimization interfaces.
 
-**Reserved DOI:** 10.5281/zenodo.25058093. The identifier has been reserved in Zenodo; at the time of this release-note preparation the deposit is not yet published and the DOI is not activated. This GitHub workflow does not create a second DOI.
+The denominator argument now counts auxiliary book values by C_B = 4(1 + ell_B + choose(ell_B,2)), with 2 C_B = e_B^2 + 7. Consequently 2 T(G) <= m^2 + 9m, and the common denominator satisfies D <= 2^(32(L+1)(m^2+9m)). The same denominator controls the actual dynamic-programming messages and the returned optimal value. Bounded book size gives T(G) <= m + 4km. These sharpen denominator estimates; the established polynomial running-time theorem continues to use its valid conservative numerator and operand bounds.
 
-The verification job checks the exact distribution against the repository package, verifies the package's integrity and bilingual mathematical parity, and recompiles the pinned Lean sources before the release assets are published. The package also contains the mathematical reviews, Certo certificates and their recorded verification evidence.
+Theorem 3.4 explains the masked-weight identity for selected induced subgraphs and identifies the formal endpoint behind the explicit oracle constant 64. The optimizer transports rational squared coordinates and a block assignment; its correctness theorem supplies the real PSD realization.
 
-## Assets
+Appendix D.1 includes the direct capacitated-flow reduction and doubled-cut rounding. The finite criteria produce one law satisfying every Poisson test. The full formal correspondence also covers the exact local curves, arithmetic classification, examples, appendices, and conditional structural assertions in Section 7.
 
-- `paper-iv-preprint-1.0-en.pdf` and `paper-iv-preprint-1.0-es.pdf`
-- `companion-en.pdf` and `companion-es.pdf`
-- `psd-quadratic-paper-iv-v1.0.zip`
-- `psd-quadratic-paper-iv-v1.0.zip.sha256` and `SHA256SUMS`
+## Editorial and reference changes
 
-The ZIP is the complete edition, including Markdown, TeX, figures, reproducibility scripts, formal sources and audit evidence.
+The English and Spanish manuscripts incorporate the final Section 6 wording, remove the private-review header, and use an absolute immutable public URL for the formal companion. The bibliographic entry for Poisson I identifies its already public v1.0 release and PDF. The final DOI identifiers are included in the manuscript header and the Poisson reference; the internal publication record tracks their registration separately.
+
+The checked thin spaces in Lemma 2.6, Lemma 3.1, Theorems 4.3 and 4.7, Appendix C, and Appendix D.1 are preserved. The bibliography and unnumbered raw-versus-convexified retention remark retain the agreed series style.
+
+## Verification and distribution
+
+The package provides separate records for all-source compilation, selected interfaces, semantic correspondence, the complete kernel declaration census, and public import clients. Only `propext`, `Classical.choice`, and `Quot.sound` occur in the audited axiom union. Exact certificates and bilingual mathematical parity are replayed independently.
+
+The source manifest, package checksums, standalone formal archive, and full distribution bind the delivered bytes. A clean reproduction helper builds in a new directory with the pinned toolchain and dependency commits. The original 1.0 tag and distribution are preserved.

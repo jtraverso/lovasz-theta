@@ -1,8 +1,8 @@
 # Positive semidefinite completion and graph optimization
 
-> **Paper IV — formal completion in progress.** Preprint 1.0 has a partial Lean companion and does not yet meet the author's complete-formalization requirement. [Status and correction](preprints/PAPER-IV-FORMAL-STATUS.md).
+> **Paper IV 1.0.1 — formal closure verified.** [Audit](preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md) · [Public manuscript API](preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md) · [Edition history](preprints/PAPER-IV-FORMAL-STATUS.md).
 >
-> **Paper IV — cierre formal en curso.** Preprint 1.0 tiene un companion Lean parcial y todavía no cumple el requisito de formalización completa del autor. [Estado y corrección](preprints/PAPER-IV-FORMAL-STATUS.md).
+> **Paper IV 1.0.1 — cierre formal verificado.** [Auditoría](preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md) · [API pública del manuscrito](preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md) · [Historial de versiones](preprints/PAPER-IV-FORMAL-STATUS.md).
 
 Author and maintainer: **Juan Pablo Traverso Gianini**.
 
@@ -12,16 +12,16 @@ Este repositorio reúne los cuatro artículos de la serie sobre completación se
 
 ## Papers I–IV / Artículos I–IV
 
-All four published editions are under `preprints/` and use the same five-part package layout. The [series index](preprints/README.md) provides manuscripts, bilingual formal companions, audits, identifiers, and release links for every paper.
+All four editions are under `preprints/` and use the same five-part package layout. The [series index](preprints/README.md) provides manuscripts, bilingual formal companions, audits, identifiers, and release links for every paper.
 
-Las cuatro ediciones publicadas están en `preprints/` y comparten la misma estructura de cinco carpetas. El [índice de la serie](preprints/README.md) reúne manuscritos, companions bilingües, auditorías, identificadores y releases.
+Las cuatro ediciones están en `preprints/` y comparten la misma estructura de cinco carpetas. El [índice de la serie](preprints/README.md) reúne manuscritos, companions bilingües, auditorías, identificadores y releases.
 
 | Paper | Title / Título | Version | English | Español |
 |---|---|---|---|---|
 | I | [Robust positive semidefinite completion: compatible reserves and attained duality in Lean](preprints/THETA-SDP/) | 1.0.1 | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-en.pdf) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-en.md) | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-es.pdf) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-es.md) |
 | II | [Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization](preprints/PSD-EDMONDS-II/) | 1.0 | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf) · [MD](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.md) | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf) · [MD](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.md) |
 | III | [Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity](preprints/PSD-QUADRATIC-III/) | 1.0 | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf) · [MD](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.md) | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf) · [MD](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.md) |
-| IV | [Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws](preprints/PSD-QUADRATIC-IV/) | 1.0 | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-en.md) | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0-es.md) |
+| IV | [Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws](preprints/PSD-QUADRATIC-IV/) | 1.0.1 | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.md) | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.md) |
 
 [Series index / Índice de la serie](preprints/README.md) · [Complete editions and checksums / Ediciones completas y hashes](distributions/README.md) · [Machine-readable catalogue / Catálogo estructurado](preprints/catalog.json)
 
