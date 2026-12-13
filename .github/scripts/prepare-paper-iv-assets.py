@@ -11,9 +11,6 @@ import sys
 from zipfile import ZipFile
 
 REPOSITORY = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPOSITORY / "scripts"))
-import series_paths  # noqa: E402  (released layout, see PATH_MIGRATION_2026-12-13.json)
-
 PAPER = Path("preprints/PAPER_IV")
 DIST = Path("archives/PSD-QUADRATIC-IV")
 STEM = "psd-quadratic-paper-iv-v1.0.1"
@@ -52,12 +49,10 @@ def prepare(output, repository=REPOSITORY):
     sidecar = archive_path.with_suffix(".zip.sha256")
     if sidecar.read_text() != checksum(archive_path):
         raise ValueError("Distribution ZIP checksum mismatch")
-    # The ZIP holds the released layout; members relocated on 2026-12-13 are
-    # read from their current paths.
-    view = series_paths.package_view("IV", repository)
-    if any(p.is_symlink() for p in [*paper.rglob("*"), *view.values()]):
+    members = list(paper.rglob("*"))
+    if any(p.is_symlink() for p in members):
         raise ValueError("A frozen package cannot contain symbolic links")
-    sources = {f"{STEM}/{rel}": p for rel, p in view.items()}
+    sources = {f"{STEM}/{p.relative_to(paper).as_posix()}": p for p in members if p.is_file()}
     if not sources:
         raise ValueError("Empty frozen package")
     with ZipFile(archive_path) as archive:
@@ -70,7 +65,7 @@ def prepare(output, repository=REPOSITORY):
             with archive.open(name) as packed, path.open("rb") as original:
                 if digest(packed) != digest(original):
                     raise ValueError(f"Distribution ZIP member differs: {name}")
-    assets = [archive_path, *(view[name] for name in DOCUMENTS), view[FORMAL_ARCHIVE], sidecar]
+    assets = [archive_path, *(paper / name for name in DOCUMENTS), paper / FORMAL_ARCHIVE, sidecar]
     if any(not p.is_file() or p.is_symlink() for p in assets):
         raise ValueError("Missing or nonregular release asset")
     if len({p.name for p in assets}) != len(assets):

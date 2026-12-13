@@ -284,21 +284,6 @@
       "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json",
       "palomar": {
         "status": "in_preparation"
-      },
-      "relocated_members": {
-        "RESPONSE-TO-REVIEW.md": "preprints/PAPER_IV/02_validation/RESPONSE-TO-REVIEW.md",
-        "VERSION.json": "publication/paper-iv/VERSION.json",
-        "release-links.json": "publication/paper-iv/release-links.json",
-        "scripts/apply_editorial_changes.py": "scripts/paper_iv_apply_editorial_changes.py",
-        "scripts/finalize_companions.py": "scripts/paper_iv_finalize_companions.py",
-        "scripts/prepare_publication_tex.py": "scripts/paper_iv_prepare_publication_tex.py",
-        "scripts/render_publication.py": "scripts/paper_iv_render_publication.py",
-        "scripts/render_visual_review.py": "scripts/paper_iv_render_visual_review.py",
-        "source-baseline/README.md": "archives/paper-iv-source-baseline/README.md",
-        "source-baseline/companion-en.md": "archives/paper-iv-source-baseline/companion-en.md",
-        "source-baseline/companion-es.md": "archives/paper-iv-source-baseline/companion-es.md",
-        "source-baseline/paper-iv-preprint-1.0.1-en.md": "archives/paper-iv-source-baseline/paper-iv-preprint-1.0.1-en.md",
-        "source-baseline/paper-iv-preprint-1.0.1-es.md": "archives/paper-iv-source-baseline/paper-iv-preprint-1.0.1-es.md"
       }
     }
   ],

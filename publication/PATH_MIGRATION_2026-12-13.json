@@ -1,28 +1,19 @@
 {
-  "schema": "lovasz-theta-path-migration-v1",
+  "schema": "lovasz-theta-path-migration-v2",
   "date": "2026-12-13",
   "repository": "https://github.com/jtraverso/lovasz-theta",
-  "description": "Repository paths before and after the 2026-12-13 restructuring to the series layout. Every move preserved the file bytes. Frozen manifests and verifiers inside the released editions keep their original package-relative paths; the scripts in scripts/ and .github/scripts/ resolve old paths through this table.",
+  "description": "Repository paths before and after the 2026-12-13 restructuring to the series layout. Every package directory moved whole and keeps the Git tree of its release tag, so the frozen manifests and verifiers work in place. The series indexes and READMEs that moved were then updated; every other moved file kept its bytes. The release scripts in .github/scripts/ resolve old paths recorded in frozen transport manifests through this table.",
   "resolution": "A path is looked up in 'files' first; otherwise the longest matching prefix in 'directories' is replaced. Unlisted paths are unchanged.",
   "directories": {
     "preprints/THETA-SDP": "preprints/PAPER_I",
     "preprints/PSD-EDMONDS-II": "preprints/PAPER_II",
     "preprints/PSD-QUADRATIC-III": "preprints/PAPER_III",
     "preprints/PSD-QUADRATIC-IV": "preprints/PAPER_IV",
-    "preprints/PSD-QUADRATIC-IV/source-baseline": "archives/paper-iv-source-baseline",
     "distributions": "archives"
   },
   "files": {
     "PUBLICATION_POLICY.md": "publication/PUBLICATION_POLICY.md",
     "preprints/PAPER-IV-FORMAL-STATUS.md": "publication/paper-iv/PAPER-IV-FORMAL-STATUS.md",
-    "preprints/PSD-QUADRATIC-IV/RESPONSE-TO-REVIEW.md": "preprints/PAPER_IV/02_validation/RESPONSE-TO-REVIEW.md",
-    "preprints/PSD-QUADRATIC-IV/VERSION.json": "publication/paper-iv/VERSION.json",
-    "preprints/PSD-QUADRATIC-IV/release-links.json": "publication/paper-iv/release-links.json",
-    "preprints/PSD-QUADRATIC-IV/scripts/apply_editorial_changes.py": "scripts/paper_iv_apply_editorial_changes.py",
-    "preprints/PSD-QUADRATIC-IV/scripts/finalize_companions.py": "scripts/paper_iv_finalize_companions.py",
-    "preprints/PSD-QUADRATIC-IV/scripts/prepare_publication_tex.py": "scripts/paper_iv_prepare_publication_tex.py",
-    "preprints/PSD-QUADRATIC-IV/scripts/render_publication.py": "scripts/paper_iv_render_publication.py",
-    "preprints/PSD-QUADRATIC-IV/scripts/render_visual_review.py": "scripts/paper_iv_render_visual_review.py",
     "preprints/catalog.json": "PUBLICATION_INDEX.json"
   },
   "packages": {
@@ -30,39 +21,25 @@
       "tag": "paper-i-v1.0.1",
       "released_path": "preprints/THETA-SDP",
       "path": "preprints/PAPER_I",
-      "relocated_members": {}
+      "package_tree": "4778724fd89818f75fcb92b9547f553ae8f69dad"
     },
     "II": {
       "tag": "paper-ii-v1.0",
       "released_path": "preprints/PSD-EDMONDS-II",
       "path": "preprints/PAPER_II",
-      "relocated_members": {}
+      "package_tree": "d97552429b5b13837b76ea32cc0b43fef17c5c23"
     },
     "III": {
       "tag": "paper-iii-v1.0",
       "released_path": "preprints/PSD-QUADRATIC-III",
       "path": "preprints/PAPER_III",
-      "relocated_members": {}
+      "package_tree": "656dc005a01207b60478444d84ca91be229da3df"
     },
     "IV": {
       "tag": "paper-iv-v1.0.1",
       "released_path": "preprints/PSD-QUADRATIC-IV",
       "path": "preprints/PAPER_IV",
-      "relocated_members": {
-        "RESPONSE-TO-REVIEW.md": "preprints/PAPER_IV/02_validation/RESPONSE-TO-REVIEW.md",
-        "VERSION.json": "publication/paper-iv/VERSION.json",
-        "release-links.json": "publication/paper-iv/release-links.json",
-        "scripts/apply_editorial_changes.py": "scripts/paper_iv_apply_editorial_changes.py",
-        "scripts/finalize_companions.py": "scripts/paper_iv_finalize_companions.py",
-        "scripts/prepare_publication_tex.py": "scripts/paper_iv_prepare_publication_tex.py",
-        "scripts/render_publication.py": "scripts/paper_iv_render_publication.py",
-        "scripts/render_visual_review.py": "scripts/paper_iv_render_visual_review.py",
-        "source-baseline/README.md": "archives/paper-iv-source-baseline/README.md",
-        "source-baseline/companion-en.md": "archives/paper-iv-source-baseline/companion-en.md",
-        "source-baseline/companion-es.md": "archives/paper-iv-source-baseline/companion-es.md",
-        "source-baseline/paper-iv-preprint-1.0.1-en.md": "archives/paper-iv-source-baseline/paper-iv-preprint-1.0.1-en.md",
-        "source-baseline/paper-iv-preprint-1.0.1-es.md": "archives/paper-iv-source-baseline/paper-iv-preprint-1.0.1-es.md"
-      }
+      "package_tree": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa"
     }
   },
   "moved_to_other_repository": {

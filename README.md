@@ -15,9 +15,9 @@ Este repositorio reúne los cuatro artículos de la serie sobre completación se
 
 [Series index, formal companions and audits / Índice de la serie, companions y auditorías](preprints/README.md) · [Complete editions and checksums / Ediciones completas y hashes](archives/README.md) · [Publication index](PUBLICATION_INDEX.json) · [Repository structure](REPOSITORY_STRUCTURE.md) · [Citations / Citas](CITATION.md)
 
-Run `python3 scripts/verify_series.py` to run each paper's own frozen verifier on its exact released file set, and `python3 scripts/verify_repository.py` to check the repository manifest, the path migration and the publication index. Paper IV first needs `python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .` and `pandoc`. These checks do not invoke Lean; each paper's `03_reproducibility/` describes the Lean rebuild with its pinned toolchain.
+Run `python3 scripts/verify_series.py` to run each paper's own frozen verifier in place and check that every package tree equals its release tag, and `python3 scripts/verify_repository.py` to check the repository manifest, the path migration and the publication index. Paper IV first needs `python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .` and `pandoc`. These checks do not invoke Lean; each paper's `03_reproducibility/` describes the Lean rebuild with its pinned toolchain.
 
-Ejecuta `python3 scripts/verify_series.py` para correr el verificador congelado de cada artículo sobre su conjunto exacto de archivos publicados, y `python3 scripts/verify_repository.py` para comprobar el manifiesto del repositorio, la migración de rutas y el índice de publicación. Estas comprobaciones no invocan Lean; la carpeta `03_reproducibility/` de cada artículo describe la recompilación con su toolchain fijado.
+Ejecuta `python3 scripts/verify_series.py` para correr en su sitio el verificador congelado de cada artículo y comprobar que cada paquete coincide con el árbol de su tag, y `python3 scripts/verify_repository.py` para comprobar el manifiesto del repositorio, la migración de rutas y el índice de publicación. Estas comprobaciones no invocan Lean; la carpeta `03_reproducibility/` de cada artículo describe la recompilación con su toolchain fijado.
 
 | Zenodo record | DOI | Status / Estado | Additional access / Acceso adicional |
 |---|---|---|---|

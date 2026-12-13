@@ -28,7 +28,6 @@ Paper IV 1.0.1 archive bytes are also preserved in [verified Git parts](PSD-QUAD
 |---|---|
 | [`PSD-QUADRATIC-III/`](PSD-QUADRATIC-III/) | Paper III complete-edition ZIP and its SHA-256, consumed by the Paper III release workflow. / ZIP de la edición completa de Paper III y su SHA-256. |
 | [`PSD-QUADRATIC-IV/`](PSD-QUADRATIC-IV/) | Paper IV 1.0 ZIP, 1.0.1 checksum, distribution records, transport validation and the 1.0.1 archive parts. / ZIP de Paper IV 1.0, checksum de 1.0.1, registros de distribución y partes del archivo 1.0.1. |
-| [`paper-iv-source-baseline/`](paper-iv-source-baseline/README.md) | Historical editorial inputs of Paper IV 1.0.1, formerly `preprints/PSD-QUADRATIC-IV/source-baseline/`. / Entradas editoriales históricas de Paper IV 1.0.1. |
 
 This directory was named `distributions/` until 13 December 2026. Its subdirectories keep their published names and every file keeps its bytes; the archive-parts manifest still records the old paths, which the materializer maps through [`publication/PATH_MIGRATION_2026-12-13.json`](../publication/PATH_MIGRATION_2026-12-13.json).
 

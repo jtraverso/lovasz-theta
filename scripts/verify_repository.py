@@ -85,11 +85,10 @@ def verify():
         if content != [stub]:
             errors.append(f"Old location {old} should contain only {stub}: {content[:5]}")
     for paper, record in migration["packages"].items():
-        for rel, target in record["relocated_members"].items():
-            if not (ROOT / target).is_file():
-                errors.append(f"Paper {paper} relocated member missing: {rel} -> {target}")
+        if not (ROOT / record["path"]).is_dir():
+            errors.append(f"Paper {paper} package missing: {record['path']}")
     checks["migrated_files"] = len(migration["files"])
-    checks["relocated_members"] = sum(len(r["relocated_members"]) for r in migration["packages"].values())
+    checks["packages"] = len(migration["packages"])
 
     # 3. Publication index: local paths of the current editions exist.
     index = json.loads((ROOT / "PUBLICATION_INDEX.json").read_text(encoding="utf-8"))
