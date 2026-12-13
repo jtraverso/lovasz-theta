@@ -1,109 +1,60 @@
 # Positive semidefinite completion and graph optimization
 
-> **Paper IV 1.0.1 — formal closure verified.** [Audit](preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md) · [Public manuscript API](preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md) · [Edition history](preprints/PAPER-IV-FORMAL-STATUS.md).
->
-> **Paper IV 1.0.1 — cierre formal verificado.** [Auditoría](preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md) · [API pública del manuscrito](preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md) · [Historial de versiones](preprints/PAPER-IV-FORMAL-STATUS.md).
+**Preprint series, Papers I–IV.** Paper I: Preprint 1.0.1 (8 December 2026); Papers II and III: Preprint 1.0 (8 December 2026); Paper IV: Preprint 1.0.1 (12 December 2026). Author and maintainer: **Juan Pablo Traverso Gianini** ([ORCID](https://orcid.org/0009-0003-6068-4096)).
 
-Author and maintainer: **Juan Pablo Traverso Gianini**.
+This repository contains the four-paper series on positive semidefinite completion and graph optimization. Each paper is a bilingual (English/Spanish) edition with its manuscript, formal companion, validation, reproduction instructions, integrity manifest and Lean sources.
 
-This repository contains the four-paper series on positive semidefinite completion and graph optimization, together with the original Lean formalization of Lovász's bound on Shannon capacity.
+Este repositorio reúne los cuatro artículos de la serie sobre completación semidefinida positiva y optimización en grafos. Cada artículo es una edición bilingüe (inglés/español) con su manuscrito, companion formal, validación, instrucciones de reproducción, manifiesto de integridad y fuentes Lean.
 
-Este repositorio reúne los cuatro artículos de la serie sobre completación semidefinida positiva y optimización en grafos, junto con la formalización original en Lean de la cota de Lovász para la capacidad de Shannon.
-
-## Papers I–IV / Artículos I–IV
-
-All four editions are under `preprints/` and use the same five-part package layout. The [series index](preprints/README.md) provides manuscripts, bilingual formal companions, audits, identifiers, and release links for every paper.
-
-Las cuatro ediciones están en `preprints/` y comparten la misma estructura de cinco carpetas. El [índice de la serie](preprints/README.md) reúne manuscritos, companions bilingües, auditorías, identificadores y releases.
-
-| Paper | Title / Título | Version | English | Español |
+| Paper | English title | Título en español | Manuscripts / Manuscritos | Version |
 |---|---|---|---|---|
-| I | [Robust positive semidefinite completion: compatible reserves and attained duality in Lean](preprints/THETA-SDP/) | 1.0.1 | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-en.pdf) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-en.md) | [PDF](preprints/THETA-SDP/01_manuscript/paper-i-es.pdf) · [MD](preprints/THETA-SDP/01_manuscript/paper-i-es.md) |
-| II | [Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization](preprints/PSD-EDMONDS-II/) | 1.0 | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf) · [MD](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.md) | [PDF](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf) · [MD](preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.md) |
-| III | [Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity](preprints/PSD-QUADRATIC-III/) | 1.0 | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf) · [MD](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.md) | [PDF](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf) · [MD](preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.md) |
-| IV | [Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws](preprints/PSD-QUADRATIC-IV/) | 1.0.1 | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.md) | [PDF](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf) · [MD](preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.md) |
+| I | Robust positive semidefinite completion: compatible reserves and attained duality in Lean | Completación semidefinida positiva robusta: reservas compatibles y dualidad con óptimo alcanzado en Lean | [EN](preprints/PAPER_I/01_manuscript/paper-i-en.pdf) · [ES](preprints/PAPER_I/01_manuscript/paper-i-es.pdf) | 1.0.1 |
+| II | Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization | Conos semidefinidos positivos dispersos y politopos de emparejamientos: optimización cuadrática exacta | [EN](preprints/PAPER_II/01_manuscript/paper-ii-en.pdf) · [ES](preprints/PAPER_II/01_manuscript/paper-ii-es.pdf) | 1.0 |
+| III | Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity | Imágenes por potencias de conos semidefinidos positivos dispersos: convexidad, descomposición en bloques y complejidad computacional | [EN](preprints/PAPER_III/01_manuscript/paper-iii-en.pdf) · [ES](preprints/PAPER_III/01_manuscript/paper-iii-es.pdf) | 1.0 |
+| IV | Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws | Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson | [EN](preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [ES](preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf) | 1.0.1 |
 
-[Series index / Índice de la serie](preprints/README.md) · [Complete editions and checksums / Ediciones completas y hashes](distributions/README.md) · [Machine-readable catalogue / Catálogo estructurado](preprints/catalog.json)
+[Series index, formal companions and audits / Índice de la serie, companions y auditorías](preprints/README.md) · [Complete editions and checksums / Ediciones completas y hashes](archives/README.md) · [Publication index](PUBLICATION_INDEX.json) · [Repository structure](REPOSITORY_STRUCTURE.md) · [Citations / Citas](CITATION.md)
 
-## Repository layout / Estructura del repositorio
+Run `python3 scripts/verify_series.py` to run each paper's own frozen verifier on its exact released file set, and `python3 scripts/verify_repository.py` to check the repository manifest, the path migration and the publication index. Paper IV first needs `python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .` and `pandoc`. These checks do not invoke Lean; each paper's `03_reproducibility/` describes the Lean rebuild with its pinned toolchain.
 
-| Location | Contents / Contenido |
-|---|---|
-| `preprints/` | Papers I–IV: manuscripts, validation, reproduction, integrity, and formal companions. / Artículos I–IV con manuscritos, validación, reproducción, integridad y companions formales. |
-| `distributions/` | Download index for all four complete editions and release archives used by the publication workflows. / Índice de descarga de las cuatro ediciones y archivos usados por los flujos de publicación. |
-| `ThetaLib/`, `Challenge.lean`, `Solution.lean` | Original Lovász–Shannon formalization, described below. / Formalización original de Lovász–Shannon, descrita más abajo. |
-| `.github/` | Repository verification and publication workflows. / Flujos de verificación y publicación. |
+Ejecuta `python3 scripts/verify_series.py` para correr el verificador congelado de cada artículo sobre su conjunto exacto de archivos publicados, y `python3 scripts/verify_repository.py` para comprobar el manifiesto del repositorio, la migración de rutas y el índice de publicación. Estas comprobaciones no invocan Lean; la carpeta `03_reproducibility/` de cada artículo describe la recompilación con su toolchain fijado.
 
-Each paper's `05_formalization/` directory contains its formal companion and frozen-source documentation. Use that edition's `03_reproducibility/` instructions and pinned toolchain to reproduce it. The build instructions below apply to the original Lovász–Shannon project at the repository root.
+| Zenodo record | DOI | Status / Estado | Additional access / Acceso adicional |
+|---|---|---|---|
+| Paper I, robust PSD completion | [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117) | Reserved; not yet resolving (checked 13 December 2026) / Reservado; aún no resuelve | [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean) |
+| Paper II, matching polytopes | [10.5281/zenodo.24988172](https://doi.org/10.5281/zenodo.24988172) | Reserved; not yet resolving (checked 13 December 2026) / Reservado; aún no resuelve | [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes) |
+| Paper III, powered images | [10.5281/zenodo.24989840](https://doi.org/10.5281/zenodo.24989840) | Reserved; not yet resolving (checked 13 December 2026) / Reservado; aún no resuelve | — |
+| Paper IV, block allocation | [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) | **Active**; published 12 December 2026 / **Activo** | [Publication receipt / Recibo](publication/paper-iv-v1.0.1/README.md) |
 
-Cada artículo conserva su companion y la documentación de sus fuentes congeladas en `05_formalization/`. Para reproducir una edición, consulta su carpeta `03_reproducibility/` y la versión de herramientas allí indicada. Las instrucciones de compilación de esta portada corresponden al proyecto Lovász–Shannon de la raíz.
+## Palomar registry / Registro Palomar
 
-The root [Apache-2.0 license](LICENSE) covers the original formalization. Each preprint package includes its own licensing and attribution files.
+The Lean formalizations of Papers I and II are registered in [Palomar](https://palomar-registry.org), a registry of Lean-verified results that rebuilds the sources, checks the stated theorems against a Mathlib-only challenge file and replays the proofs in independent kernels. The registered Lean projects live outside the paper packages.
 
-## The Lovász–Shannon formalization / Formalización de Lovász–Shannon
+| Work | Palomar | Lean source |
+|---|---|---|
+| Paper I | **Registered** as [PALOMAR-2026-12-10-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1) (version 1) | [jtraverso/lovasz-theta @ 54f32df](https://github.com/jtraverso/lovasz-theta/tree/54f32df8929f24c850c5f6b92bad048e86b07b05/palomar/paper-i-1.0), project `palomar/paper-i-1.0` (branch `palomar/paper-i`) |
+| Paper II | **Registered** as [PALOMAR-2026-12-10-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000051&version=1) (version 1) | [jtraverso/lovasz-theta @ 004c8b8](https://github.com/jtraverso/lovasz-theta/tree/004c8b8d43a70e8b0f8d710a47a144626b53b986/palomar/paper-ii-1.0), project `palomar/paper-ii-1.0` (branch `palomar/paper-ii`) |
+| Paper III | Submitted, registration pending | [jtraverso/psd-powered-images @ a4b5512](https://github.com/jtraverso/psd-powered-images/tree/a4b5512f4b55731ec05b8b7f3dda31c9183bbffe) |
+| Paper IV | In preparation | — |
 
-The *strong power* `G^⊠k` (`ShannonCapacity.strongPow G k`) has vertex set `Fin k → V`, two
-distinct tuples being adjacent when every coordinate is equal or adjacent in `G`. An *orthonormal
-representation* of `G` in `ℝ^d` (`ShannonCapacity.IsOrthonormalRep`) assigns unit vectors to the
-vertices so that distinct non-adjacent vertices get orthogonal vectors. The *Shannon capacity* is
-`Θ(G) = sup_{k ≥ 1} α(G^⊠k)^{1/k}` (`ShannonCapacity.shannonCapacity`), with `α` Mathlib's
-`SimpleGraph.indepNum`. All statements are in the namespace `ShannonCapacity`:
+*En español:* las formalizaciones en Lean de los Artículos I y II están registradas en Palomar (Artículo I: PALOMAR-2026-12-10-000054; Artículo II: PALOMAR-2026-12-10-000051). La del Artículo III fue enviada y su registro está pendiente; la del Artículo IV está en preparación.
 
-1. `indepNum_le`, **Lovász (1979)**. If `u` is an orthonormal representation, `c` a unit vector
-   and `1 ≤ t (c · uᵢ)²` for every vertex (with `t ≥ 0`), then `α(G) ≤ t`.
-2. `indepNum_strongPow_le`, **multiplicativity**. Under the same hypotheses `α(G^⊠k) ≤ t^k`.
-3. `indepNum_strongPow_cycle_five`. For the 5-cycle, `α(C₅^⊠k)² ≤ 5^k` for every `k`.
-4. `indepNum_strongPow_cycle_five_two`, **Shannon (1956)**. `α(C₅^⊠2) = 5`.
-5. `shannonCapacity_cycle_five`, **Lovász (1979)**. The Shannon capacity of the pentagon is `√5`.
+**Related formalization / Formalización relacionada.** The Lean formalization of Lovász's bound on the Shannon capacity (Θ(C₅) = √5), formerly at the root of this repository, is now [jtraverso/lovasz-shannon-capacity](https://github.com/jtraverso/lovasz-shannon-capacity), registered as [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1). / La formalización de la cota de Lovász para la capacidad de Shannon, antes en la raíz de este repositorio, está ahora en ese repositorio.
 
-The definitions are stated in `Challenge.lean`; `comparator.json` selects only the theorems, and
-the definitions enter the check only as part of the theorem statements that use them. Mathlib has
-independence numbers and the cycle graphs, but neither strong products nor the Shannon capacity.
+## Editions and notes / Ediciones y notas
 
-## Files
+**Paper IV 1.0.1** supplies the complete graph-level formalization: 1,136 local Lean modules compiled from source, 625 public manuscript interfaces, and only the axioms `propext`, `Classical.choice` and `Quot.sound`. [Audit](preprints/PAPER_IV/02_validation/AUDIT.md) · [Public manuscript API](preprints/PAPER_IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md) · [Edition history](publication/paper-iv/PAPER-IV-FORMAL-STATUS.md) · [Publication record](publication/paper-iv-v1.0.1/README.md). The historical Preprint 1.0 (`paper-iv-v1.0`) had a partial Lean companion; its tag and assets are unchanged.
 
-- [`Challenge.lean`](Challenge.lean): the definitions and the audited statements. It imports only
-  Mathlib.
-- [`Solution.lean`](Solution.lean) and [`ThetaLib/`](ThetaLib): the proofs.
-- [`comparator.json`](comparator.json): the theorems that are compared.
-- [`MATHLIB_DEFINITIONS.md`](MATHLIB_DEFINITIONS.md): verbatim copies of the Mathlib definitions
-  used.
-- [`formalization.yaml`](formalization.yaml): provenance, sources and process.
+**Paper IV 1.0.1** cierra la formalización sobre grafos: 1.136 módulos Lean locales compilados desde la fuente, 625 interfaces públicas del manuscrito y solo los axiomas `propext`, `Classical.choice` y `Quot.sound`. La edición histórica 1.0 tenía un companion Lean parcial; su tag y sus archivos se conservan.
 
-## How the proofs go
+Every release is frozen: the files inside `preprints/PAPER_*` are byte-identical to their release tags (`paper-i-v1.0.1`, `paper-ii-v1.0`, `paper-iii-v1.0`, `paper-iv-v1.0.1`). On 13 December 2026 the packages moved from `THETA-SDP`, `PSD-EDMONDS-II`, `PSD-QUADRATIC-III` and `PSD-QUADRATIC-IV` to `PAPER_I`–`PAPER_IV`; the [path migration table](publication/PATH_MIGRATION_2026-12-13.json) maps every old path, and links inside the frozen editions that use the old paths are served by stubs at the old locations. The [publication requirements](publication/PUBLICATION_POLICY.md) apply to every edition.
 
-* **The bound.** The vectors of a maximum independent set are orthonormal, so by Bessel's
-  inequality (proved directly from `0 ≤ ‖c − Σ (c·uᵢ) uᵢ‖²`) the squares `(c·uᵢ)²` sum to at most
-  `‖c‖² = 1`; each is at least `1/t`.
-* **Multiplicativity.** The tensor products of the vectors, indexed by `Fin k → Fin d`, form an
-  orthonormal representation of the strong power with handle `c^{⊗k}`, because the dot product of
-  tensors is the product of the coordinate dot products and two distinct non-adjacent tuples
-  differ in a coordinate where they are distinct and non-adjacent.
-* **The pentagon.** Lovász's umbrella `uᵢ = (s cos(2πi/5), s sin(2πi/5), h)` with `h² = 1/√5`,
-  `s² = 1 − 1/√5` and handle `(0, 0, 1)` is an orthonormal representation of `C₅` (orthogonality
-  uses `cos(4π/5) = −(1 + √5)/4`), with `t = √5`. Shannon's independent set `{(i, 2i)}` of
-  `C₅ ⊠ C₅` gives `α(C₅^⊠2) ≥ 5`, so every term of the supremum is at most `√5` and the term
-  `k = 2` equals `√5`.
+Cada edición está congelada: los archivos de `preprints/PAPER_*` son idénticos byte a byte a sus tags. El 13 de diciembre de 2026 los paquetes pasaron de `THETA-SDP`, `PSD-EDMONDS-II`, `PSD-QUADRATIC-III` y `PSD-QUADRATIC-IV` a `PAPER_I`–`PAPER_IV`; la tabla de migración registra todas las rutas anteriores.
 
-## Sources
+## Citation and licenses / Cita y licencias
 
-* L. Lovász, *On the Shannon capacity of a graph*, IEEE Trans. Inform. Theory 25 (1979) 1–7,
-  doi:10.1109/TIT.1979.1055985.
-* C. E. Shannon, *The zero error capacity of a noisy channel*, IRE Trans. Inform. Theory 2 (1956)
-  8–19, doi:10.1109/TIT.1956.1056798.
+[Suggested citations and BibTeX](CITATION.md) · [Citation metadata](CITATION.cff) · [Licenses](LICENSE.md).
 
-## Authorship and use of AI
+The manuscripts, translations, formal companions and original figures are available under [CC BY 4.0](LICENSE.md). The author's original Lean and Python code is licensed under Apache-2.0; third-party Lean sources retain their upstream licenses. Each paper package carries its own `LICENSE.md` and `NOTICE.md`.
 
-The author chose the result. The statements and proof plan were written with Claude in Claude
-Code (the umbrella's orthogonality was first checked numerically). Harmonic's Aristotle produced
-the proofs, which were audited and rebuilt locally. Lean checks everything mechanically. See
-`formalization.yaml`.
-
-## Building
-
-Lean `v4.35.0-rc3`, Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e`:
-
-```bash
-lake exe cache get
-lake build
-```
+Los manuscritos, traducciones, companions formales y figuras originales se distribuyen bajo CC BY 4.0. El código original en Lean y Python del autor se distribuye bajo Apache-2.0; las fuentes de terceros conservan sus licencias.
