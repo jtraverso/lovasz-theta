@@ -58,7 +58,7 @@
         "sha256": "c3cdd9434253eca43ae0ceaddb72ac860bc3f0ddd62bd9dd86f79590fbc60b8a",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip.sha256"
       },
-      "doi_status": "not_resolving_2026-12-13",
+      "doi_status": "published",
       "palomar": {
         "status": "registered",
         "id": "PALOMAR-2026-12-10-000054",
@@ -114,7 +114,7 @@
         "sha256": "0eb2e9743644d3347d9b76cd04c7fa4759df5260df181a16fbf2c1dd1642d3d0",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-ii-v1.0/psd-edmonds-paper-ii-v1.0.zip.sha256"
       },
-      "doi_status": "not_resolving_2026-12-13",
+      "doi_status": "published",
       "palomar": {
         "status": "registered",
         "id": "PALOMAR-2026-12-10-000051",
@@ -169,7 +169,7 @@
         "sha256": "5ee037ba142d22fdcfc2e35e97ac146ba27363ea44eb440fa0ea58488311cd4c",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iii-v1.0/psd-quadratic-paper-iii-v1.0.zip.sha256"
       },
-      "doi_status": "not_resolving_2026-12-13",
+      "doi_status": "published",
       "palomar": {
         "status": "submitted_registration_pending",
         "repository": "https://github.com/jtraverso/psd-powered-images",

@@ -21,9 +21,9 @@ Ejecuta `python3 scripts/verify_series.py` para correr en su sitio el verificado
 
 | Zenodo record | DOI | Status / Estado | Additional access / Acceso adicional |
 |---|---|---|---|
-| Paper I, robust PSD completion | [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117) | Reserved; not yet resolving (checked 13 December 2026) / Reservado; aún no resuelve | [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean) |
-| Paper II, matching polytopes | [10.5281/zenodo.24988172](https://doi.org/10.5281/zenodo.24988172) | Reserved; not yet resolving (checked 13 December 2026) / Reservado; aún no resuelve | [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes) |
-| Paper III, powered images | [10.5281/zenodo.24989840](https://doi.org/10.5281/zenodo.24989840) | Reserved; not yet resolving (checked 13 December 2026) / Reservado; aún no resuelve | — |
+| Paper I, robust PSD completion | [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117) | **Active**; published 13 December 2026 / **Activo** | [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean) |
+| Paper II, matching polytopes | [10.5281/zenodo.24988172](https://doi.org/10.5281/zenodo.24988172) | **Active**; published 13 December 2026 / **Activo** | [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes) |
+| Paper III, powered images | [10.5281/zenodo.24989840](https://doi.org/10.5281/zenodo.24989840) | **Active**; published 13 December 2026 / **Activo** | — |
 | Paper IV, block allocation | [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) | **Active**; published 12 December 2026 / **Activo** | [Publication receipt / Recibo](publication/paper-iv-v1.0.1/README.md) |
 
 ## Palomar registry / Registro Palomar
