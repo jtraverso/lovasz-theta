@@ -1,38 +1,8 @@
 name: Verify and release Paper IV Preprint 1.0.1
 
+# Manual runs only: the author has no GitHub Actions minutes, so neither a
+# push, a pull request nor a merge starts this workflow (2026-12-13).
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'preprints/PAPER_IV/**'
-      - 'archives/PSD-QUADRATIC-IV/**'
-      - 'archives/paper-iv-source-baseline/**'
-      - 'publication/paper-iv/**'
-      - 'publication/PATH_MIGRATION_2026-12-13.json'
-      - 'scripts/paper_iv_*.py'
-      - 'scripts/series_paths.py'
-      - 'scripts/verify_series.py'
-      - '.github/workflows/paper-iv-release.yml'
-      - '.github/scripts/prepare-paper-iv-assets.py'
-      - '.github/scripts/publish-paper-iv-release.py'
-      - '.github/scripts/materialize-paper-iv-archives.py'
-      - '.github/scripts/prepare-paper-iv-archive-parts.py'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'preprints/PAPER_IV/**'
-      - 'archives/PSD-QUADRATIC-IV/**'
-      - 'archives/paper-iv-source-baseline/**'
-      - 'publication/paper-iv/**'
-      - 'publication/PATH_MIGRATION_2026-12-13.json'
-      - 'scripts/paper_iv_*.py'
-      - 'scripts/series_paths.py'
-      - 'scripts/verify_series.py'
-      - '.github/workflows/paper-iv-release.yml'
-      - '.github/scripts/prepare-paper-iv-assets.py'
-      - '.github/scripts/publish-paper-iv-release.py'
-      - '.github/scripts/materialize-paper-iv-archives.py'
-      - '.github/scripts/prepare-paper-iv-archive-parts.py'
   workflow_dispatch:
 
 permissions:
@@ -65,7 +35,7 @@ jobs:
           sudo apt-get install --no-install-recommends -y pandoc
       - name: Verify the manifest and the exact distribution archive
         run: |
-          python3 scripts/verify_series.py --paper IV
+          python3 "$PAPER/03_reproducibility/verify_package.py"
           python3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"
       - name: Set up the pinned Lean toolchain
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
@@ -120,8 +90,8 @@ jobs:
           print(json.dumps(summary, indent=2))
           (output / "verification-summary.json").write_text(json.dumps(summary, indent=2) + "\n")
           PY
-          python3 scripts/verify_series.py --paper IV
-          git diff --exit-code -- "$PAPER" publication/paper-iv archives/paper-iv-source-baseline 'scripts/paper_iv_*.py'
+          python3 "$PAPER/03_reproducibility/verify_package.py"
+          git diff --exit-code -- "$PAPER"
           {
             echo "Verified Paper IV 1.0.1 at $(git rev-parse HEAD)"
             echo 'Every supplied local Lean module was compiled from source.'
