@@ -1,26 +1,8 @@
 name: Verify and release Paper IV Preprint 1.0.1
 
+# Manual runs only: the author has no GitHub Actions minutes, so neither a
+# push, a pull request nor a merge starts this workflow (2026-12-13).
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'preprints/PSD-QUADRATIC-IV/**'
-      - 'distributions/PSD-QUADRATIC-IV/**'
-      - '.github/workflows/paper-iv-release.yml'
-      - '.github/scripts/prepare-paper-iv-assets.py'
-      - '.github/scripts/publish-paper-iv-release.py'
-      - '.github/scripts/materialize-paper-iv-archives.py'
-      - '.github/scripts/prepare-paper-iv-archive-parts.py'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'preprints/PSD-QUADRATIC-IV/**'
-      - 'distributions/PSD-QUADRATIC-IV/**'
-      - '.github/workflows/paper-iv-release.yml'
-      - '.github/scripts/prepare-paper-iv-assets.py'
-      - '.github/scripts/publish-paper-iv-release.py'
-      - '.github/scripts/materialize-paper-iv-archives.py'
-      - '.github/scripts/prepare-paper-iv-archive-parts.py'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PAPER: preprints/PSD-QUADRATIC-IV
+  PAPER: preprints/PAPER_IV
   TAG: paper-iv-v1.0.1
   PYTHONDONTWRITEBYTECODE: "1"
   PAPERIV_EXPORT_TIMEOUT: "7200"
@@ -58,7 +40,7 @@ jobs:
       - name: Set up the pinned Lean toolchain
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
-          lake-package-directory: preprints/PSD-QUADRATIC-IV/05_formalization/source/lean
+          lake-package-directory: preprints/PAPER_IV/05_formalization/source/lean
           auto-config: "false"
           build: "false"
           test: "false"
@@ -127,7 +109,7 @@ jobs:
             echo 'Publication is blocked. A timeout, memory limit, dependency-download error or failing proof is not a pass.'
             echo 'Reproduce with the same frozen package and toolchain:'
             echo '~~~bash'
-            echo 'python3 preprints/PSD-QUADRATIC-IV/03_reproducibility/rebuild_formal.py --get-cache --jobs 2 --output-dir /tmp/paper-iv-fresh'
+            echo 'python3 preprints/PAPER_IV/03_reproducibility/rebuild_formal.py --get-cache --jobs 2 --output-dir /tmp/paper-iv-fresh'
             echo '~~~'
             echo 'The failed build logs are under the output directory in reproduction-logs/ and source/logs/.'
             echo 'If runner resources are insufficient, rerun these same gates on a sufficiently sized runner before publication; do not bypass them.'

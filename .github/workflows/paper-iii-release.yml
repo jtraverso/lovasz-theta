@@ -1,13 +1,8 @@
 name: Release Paper III Preprint 1.0
 
+# Manual runs only: the author has no GitHub Actions minutes, so neither a
+# push, a pull request nor a merge starts this workflow (2026-12-13).
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'preprints/PSD-QUADRATIC-III/**'
-      - 'distributions/PSD-QUADRATIC-III/**'
-      - '.github/workflows/paper-iii-release.yml'
-      - '.github/scripts/prepare-paper-iii-assets.py'
   workflow_dispatch:
 
 permissions:
@@ -18,7 +13,12 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PAPER: preprints/PSD-QUADRATIC-III
+  PAPER: preprints/PAPER_III
+  DIST: archives/PSD-QUADRATIC-III
+  # Paths at the release tag, before the 2026-12-13 restructuring
+  # (publication/PATH_MIGRATION_2026-12-13.json).
+  RELEASED_PAPER: preprints/PSD-QUADRATIC-III
+  RELEASED_DIST: distributions/PSD-QUADRATIC-III
   TAG: paper-iii-v1.0
   PYTHONDONTWRITEBYTECODE: "1"
 
@@ -39,7 +39,7 @@ jobs:
       - name: Set up the pinned Lean toolchain
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
-          lake-package-directory: preprints/PSD-QUADRATIC-III/05_formalization/lean
+          lake-package-directory: preprints/PAPER_III/05_formalization/lean
           auto-config: "false"
           use-github-cache: "false"
           use-mathlib-cache: "false"
@@ -92,7 +92,8 @@ jobs:
                 echo "Tag already targets a different commit: $tagged" >&2
                 exit 1
               fi
-              git diff --exit-code "$tagged" "$GITHUB_SHA" -- "$PAPER" distributions/PSD-QUADRATIC-III
+              git diff --exit-code "$tagged:$RELEASED_PAPER" "$GITHUB_SHA:$PAPER"
+              git diff --exit-code "$tagged:$RELEASED_DIST" "$GITHUB_SHA:$DIST"
             fi
           elif [[ -n "$id" && "$draft" == false ]]; then
             echo "Published release is missing its tag" >&2
@@ -118,5 +119,6 @@ jobs:
           fi
           test "$(gh release view "$TAG" --json isDraft --jq '.isDraft')" = false
           git fetch --quiet --no-tags --depth=1 origin "refs/tags/$TAG"
-          git diff --exit-code FETCH_HEAD "$GITHUB_SHA" -- "$PAPER" distributions/PSD-QUADRATIC-III
+          git diff --exit-code "FETCH_HEAD:$RELEASED_PAPER" "$GITHUB_SHA:$PAPER"
+          git diff --exit-code "FETCH_HEAD:$RELEASED_DIST" "$GITHUB_SHA:$DIST"
           gh release view "$TAG" --json tagName,url,isDraft,assets

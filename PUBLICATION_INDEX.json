@@ -1,7 +1,11 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "jtraverso/lovasz-theta",
+  "series": "Positive semidefinite completion and graph optimization",
+  "series_es": "Completación semidefinida positiva y optimización en grafos",
   "path_base": "repository root",
+  "layout_date": "2026-12-13",
+  "path_migration": "publication/PATH_MIGRATION_2026-12-13.json",
   "package_directories": [
     "01_manuscript",
     "02_validation",
@@ -14,8 +18,10 @@
       "number": 1,
       "label": "I",
       "title": "Robust positive semidefinite completion: compatible reserves and attained duality in Lean",
+      "title_es": "Completación semidefinida positiva robusta: reservas compatibles y dualidad con óptimo alcanzado en Lean",
       "version": "1.0.1",
-      "path": "preprints/THETA-SDP",
+      "path": "preprints/PAPER_I",
+      "released_path": "preprints/THETA-SDP",
       "tag": "paper-i-v1.0.1",
       "published_commit": "6abeba9fd29febb63a0d9e260be50c7e3a1e712b",
       "published_tree": "4778724fd89818f75fcb92b9547f553ae8f69dad",
@@ -23,42 +29,55 @@
       "alphaxiv": "https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean",
       "manuscript": {
         "en": {
-          "md": "preprints/THETA-SDP/01_manuscript/paper-i-en.md",
-          "tex": "preprints/THETA-SDP/01_manuscript/paper-i-en.tex",
-          "pdf": "preprints/THETA-SDP/01_manuscript/paper-i-en.pdf"
+          "md": "preprints/PAPER_I/01_manuscript/paper-i-en.md",
+          "tex": "preprints/PAPER_I/01_manuscript/paper-i-en.tex",
+          "pdf": "preprints/PAPER_I/01_manuscript/paper-i-en.pdf"
         },
         "es": {
-          "md": "preprints/THETA-SDP/01_manuscript/paper-i-es.md",
-          "tex": "preprints/THETA-SDP/01_manuscript/paper-i-es.tex",
-          "pdf": "preprints/THETA-SDP/01_manuscript/paper-i-es.pdf"
+          "md": "preprints/PAPER_I/01_manuscript/paper-i-es.md",
+          "tex": "preprints/PAPER_I/01_manuscript/paper-i-es.tex",
+          "pdf": "preprints/PAPER_I/01_manuscript/paper-i-es.pdf"
         }
       },
       "companion": {
         "en": {
-          "md": "preprints/THETA-SDP/05_formalization/companion-en.md",
-          "tex": "preprints/THETA-SDP/05_formalization/companion-en.tex",
-          "pdf": "preprints/THETA-SDP/05_formalization/companion-en.pdf"
+          "md": "preprints/PAPER_I/05_formalization/companion-en.md",
+          "tex": "preprints/PAPER_I/05_formalization/companion-en.tex",
+          "pdf": "preprints/PAPER_I/05_formalization/companion-en.pdf"
         },
         "es": {
-          "md": "preprints/THETA-SDP/05_formalization/companion-es.md",
-          "tex": "preprints/THETA-SDP/05_formalization/companion-es.tex",
-          "pdf": "preprints/THETA-SDP/05_formalization/companion-es.pdf"
+          "md": "preprints/PAPER_I/05_formalization/companion-es.md",
+          "tex": "preprints/PAPER_I/05_formalization/companion-es.tex",
+          "pdf": "preprints/PAPER_I/05_formalization/companion-es.pdf"
         }
       },
-      "audit": "preprints/THETA-SDP/02_validation/AUDIT.md",
+      "audit": "preprints/PAPER_I/02_validation/AUDIT.md",
       "release": {
         "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-i-v1.0.1",
         "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip",
         "sha256": "c3cdd9434253eca43ae0ceaddb72ac860bc3f0ddd62bd9dd86f79590fbc60b8a",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-i-v1.0.1/psd-completion-paper-i-v1.0.1.zip.sha256"
+      },
+      "doi_status": "not_resolving_2026-12-13",
+      "palomar": {
+        "status": "registered",
+        "id": "PALOMAR-2026-12-10-000054",
+        "version": 1,
+        "entry": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1",
+        "repository": "https://github.com/jtraverso/lovasz-theta",
+        "commit": "54f32df8929f24c850c5f6b92bad048e86b07b05",
+        "project_path": "palomar/paper-i-1.0",
+        "branch": "palomar/paper-i"
       }
     },
     {
       "number": 2,
       "label": "II",
       "title": "Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization",
+      "title_es": "Conos semidefinidos positivos dispersos y politopos de emparejamientos: optimización cuadrática exacta",
       "version": "1.0",
-      "path": "preprints/PSD-EDMONDS-II",
+      "path": "preprints/PAPER_II",
+      "released_path": "preprints/PSD-EDMONDS-II",
       "tag": "paper-ii-v1.0",
       "published_commit": "507d3a011fc6b6df4869d0366bdb773551510584",
       "published_tree": "d97552429b5b13837b76ea32cc0b43fef17c5c23",
@@ -66,122 +85,143 @@
       "alphaxiv": "https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes",
       "manuscript": {
         "en": {
-          "md": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.md",
-          "tex": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.tex",
-          "pdf": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-en.pdf"
+          "md": "preprints/PAPER_II/01_manuscript/paper-ii-en.md",
+          "tex": "preprints/PAPER_II/01_manuscript/paper-ii-en.tex",
+          "pdf": "preprints/PAPER_II/01_manuscript/paper-ii-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.md",
-          "tex": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.tex",
-          "pdf": "preprints/PSD-EDMONDS-II/01_manuscript/paper-ii-es.pdf"
+          "md": "preprints/PAPER_II/01_manuscript/paper-ii-es.md",
+          "tex": "preprints/PAPER_II/01_manuscript/paper-ii-es.tex",
+          "pdf": "preprints/PAPER_II/01_manuscript/paper-ii-es.pdf"
         }
       },
       "companion": {
         "en": {
-          "md": "preprints/PSD-EDMONDS-II/05_formalization/companion-en.md",
-          "tex": "preprints/PSD-EDMONDS-II/05_formalization/companion-en.tex",
-          "pdf": "preprints/PSD-EDMONDS-II/05_formalization/companion-en.pdf"
+          "md": "preprints/PAPER_II/05_formalization/companion-en.md",
+          "tex": "preprints/PAPER_II/05_formalization/companion-en.tex",
+          "pdf": "preprints/PAPER_II/05_formalization/companion-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-EDMONDS-II/05_formalization/companion-es.md",
-          "tex": "preprints/PSD-EDMONDS-II/05_formalization/companion-es.tex",
-          "pdf": "preprints/PSD-EDMONDS-II/05_formalization/companion-es.pdf"
+          "md": "preprints/PAPER_II/05_formalization/companion-es.md",
+          "tex": "preprints/PAPER_II/05_formalization/companion-es.tex",
+          "pdf": "preprints/PAPER_II/05_formalization/companion-es.pdf"
         }
       },
-      "audit": "preprints/PSD-EDMONDS-II/02_validation/AUDIT.md",
+      "audit": "preprints/PAPER_II/02_validation/AUDIT.md",
       "release": {
         "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-ii-v1.0",
         "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-ii-v1.0/psd-edmonds-paper-ii-v1.0.zip",
         "sha256": "0eb2e9743644d3347d9b76cd04c7fa4759df5260df181a16fbf2c1dd1642d3d0",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-ii-v1.0/psd-edmonds-paper-ii-v1.0.zip.sha256"
+      },
+      "doi_status": "not_resolving_2026-12-13",
+      "palomar": {
+        "status": "registered",
+        "id": "PALOMAR-2026-12-10-000051",
+        "version": 1,
+        "entry": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000051&version=1",
+        "repository": "https://github.com/jtraverso/lovasz-theta",
+        "commit": "004c8b8d43a70e8b0f8d710a47a144626b53b986",
+        "project_path": "palomar/paper-ii-1.0",
+        "branch": "palomar/paper-ii"
       }
     },
     {
       "number": 3,
       "label": "III",
       "title": "Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity",
+      "title_es": "Imágenes por potencias de conos semidefinidos positivos dispersos: convexidad, descomposición en bloques y complejidad computacional",
       "version": "1.0",
-      "path": "preprints/PSD-QUADRATIC-III",
+      "path": "preprints/PAPER_III",
+      "released_path": "preprints/PSD-QUADRATIC-III",
       "tag": "paper-iii-v1.0",
       "published_commit": "dccdab705f88e41f621b47f4124913842c1272f1",
       "published_tree": "656dc005a01207b60478444d84ca91be229da3df",
       "doi": "10.5281/zenodo.24989840",
       "manuscript": {
         "en": {
-          "md": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.md",
-          "tex": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.tex",
-          "pdf": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-en.pdf"
+          "md": "preprints/PAPER_III/01_manuscript/paper-iii-en.md",
+          "tex": "preprints/PAPER_III/01_manuscript/paper-iii-en.tex",
+          "pdf": "preprints/PAPER_III/01_manuscript/paper-iii-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.md",
-          "tex": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.tex",
-          "pdf": "preprints/PSD-QUADRATIC-III/01_manuscript/paper-iii-es.pdf"
+          "md": "preprints/PAPER_III/01_manuscript/paper-iii-es.md",
+          "tex": "preprints/PAPER_III/01_manuscript/paper-iii-es.tex",
+          "pdf": "preprints/PAPER_III/01_manuscript/paper-iii-es.pdf"
         }
       },
       "companion": {
         "en": {
-          "md": "preprints/PSD-QUADRATIC-III/05_formalization/companion-en.md",
-          "tex": "preprints/PSD-QUADRATIC-III/05_formalization/companion-en.tex",
-          "pdf": "preprints/PSD-QUADRATIC-III/05_formalization/companion-en.pdf"
+          "md": "preprints/PAPER_III/05_formalization/companion-en.md",
+          "tex": "preprints/PAPER_III/05_formalization/companion-en.tex",
+          "pdf": "preprints/PAPER_III/05_formalization/companion-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-QUADRATIC-III/05_formalization/companion-es.md",
-          "tex": "preprints/PSD-QUADRATIC-III/05_formalization/companion-es.tex",
-          "pdf": "preprints/PSD-QUADRATIC-III/05_formalization/companion-es.pdf"
+          "md": "preprints/PAPER_III/05_formalization/companion-es.md",
+          "tex": "preprints/PAPER_III/05_formalization/companion-es.tex",
+          "pdf": "preprints/PAPER_III/05_formalization/companion-es.pdf"
         }
       },
-      "audit": "preprints/PSD-QUADRATIC-III/02_validation/AUDIT.md",
+      "audit": "preprints/PAPER_III/02_validation/AUDIT.md",
       "release": {
         "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iii-v1.0",
         "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iii-v1.0/psd-quadratic-paper-iii-v1.0.zip",
         "sha256": "5ee037ba142d22fdcfc2e35e97ac146ba27363ea44eb440fa0ea58488311cd4c",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iii-v1.0/psd-quadratic-paper-iii-v1.0.zip.sha256"
+      },
+      "doi_status": "not_resolving_2026-12-13",
+      "palomar": {
+        "status": "submitted_registration_pending",
+        "repository": "https://github.com/jtraverso/psd-powered-images",
+        "commit": "a4b5512f4b55731ec05b8b7f3dda31c9183bbffe"
       }
     },
     {
       "number": 4,
       "label": "IV",
       "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
+      "title_es": "Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson",
       "version": "1.0.1",
-      "path": "preprints/PSD-QUADRATIC-IV",
+      "path": "preprints/PAPER_IV",
+      "released_path": "preprints/PSD-QUADRATIC-IV",
       "tag": "paper-iv-v1.0.1",
       "doi": "10.5281/zenodo.25058093",
       "manuscript": {
         "en": {
-          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.md",
-          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.tex",
-          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf"
+          "md": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.md",
+          "tex": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.tex",
+          "pdf": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.md",
-          "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.tex",
-          "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf"
+          "md": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-es.md",
+          "tex": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-es.tex",
+          "pdf": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf"
         }
       },
       "companion": {
         "en": {
-          "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md",
-          "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.tex",
-          "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.pdf"
+          "md": "preprints/PAPER_IV/05_formalization/companion-en.md",
+          "tex": "preprints/PAPER_IV/05_formalization/companion-en.tex",
+          "pdf": "preprints/PAPER_IV/05_formalization/companion-en.pdf"
         },
         "es": {
-          "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md",
-          "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.tex",
-          "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.pdf"
+          "md": "preprints/PAPER_IV/05_formalization/companion-es.md",
+          "tex": "preprints/PAPER_IV/05_formalization/companion-es.tex",
+          "pdf": "preprints/PAPER_IV/05_formalization/companion-es.pdf"
         }
       },
-      "audit": "preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md",
+      "audit": "preprints/PAPER_IV/02_validation/AUDIT.md",
       "release": {
         "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
         "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip",
-        "repository_archive_parts": "distributions/PSD-QUADRATIC-IV/archive-parts/manifest.json",
+        "repository_archive_parts": "archives/PSD-QUADRATIC-IV/archive-parts/manifest.json",
         "repository_archive_materializer": ".github/scripts/materialize-paper-iv-archives.py",
         "formal_zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-iv-formal-preprint-1.0.1.zip",
         "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
         "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip.sha256"
       },
       "formal_coverage_status": "complete_for_proved_manuscript_claims",
-      "formal_status_notice": "preprints/PAPER-IV-FORMAL-STATUS.md",
+      "formal_status_notice": "publication/paper-iv/PAPER-IV-FORMAL-STATUS.md",
       "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
       "previous_editions": [
         {
@@ -228,11 +268,12 @@
           },
           "formal_coverage_status": "incomplete",
           "publication_gate": "blocked_pending_complete_formalization",
-          "source_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0/preprints/PSD-QUADRATIC-IV"
+          "source_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0/preprints/PSD-QUADRATIC-IV",
+          "paths_relative_to_tag": "paper-iv-v1.0"
         }
       ],
       "public_manuscript_interfaces": 625,
-      "formal_api": "preprints/PSD-QUADRATIC-IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md",
+      "formal_api": "preprints/PAPER_IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md",
       "publication_status": "published",
       "published_commit": "ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c",
       "published_tree": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa",
@@ -240,7 +281,21 @@
       "doi_status": "published",
       "doi_concept": "10.5281/zenodo.25058092",
       "zenodo_record_url": "https://zenodo.org/records/25058093",
-      "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json"
+      "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json",
+      "palomar": {
+        "status": "in_preparation"
+      }
     }
+  ],
+  "related_formalization": {
+    "title": "Lovász's bound on the Shannon capacity (Theta(C5) = sqrt 5)",
+    "repository": "https://github.com/jtraverso/lovasz-shannon-capacity",
+    "palomar_id": "PALOMAR-2026-10-21-000003",
+    "palomar_entry": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1",
+    "note": "Formerly the Lean project at the root of this repository (until 2026-12-13)."
+  },
+  "license": [
+    "CC-BY-4.0",
+    "Apache-2.0"
   ]
 }

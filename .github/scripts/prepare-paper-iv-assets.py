@@ -11,8 +11,8 @@ import sys
 from zipfile import ZipFile
 
 REPOSITORY = Path(__file__).resolve().parents[2]
-PAPER = Path("preprints/PSD-QUADRATIC-IV")
-DIST = Path("distributions/PSD-QUADRATIC-IV")
+PAPER = Path("preprints/PAPER_IV")
+DIST = Path("archives/PSD-QUADRATIC-IV")
 STEM = "psd-quadratic-paper-iv-v1.0.1"
 FORMAL_ARCHIVE = "05_formalization/psd-iv-formal-preprint-1.0.1.zip"
 DOCUMENTS = (

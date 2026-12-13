@@ -1,10 +1,7 @@
 name: Release Paper II Preprint 1.0
+# Manual runs only: the author has no GitHub Actions minutes, so neither a
+# push, a pull request nor a merge starts this workflow (2026-12-13).
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/paper-ii-release.yml'
-      - 'preprints/PSD-EDMONDS-II/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +12,7 @@ jobs:
   publish:
     runs-on: ubuntu-24.04
     env:
-      PAPER: preprints/PSD-EDMONDS-II
+      PAPER: preprints/PAPER_II
       PYTHONDONTWRITEBYTECODE: "1"
       GH_TOKEN: ${{ github.token }}
     steps:

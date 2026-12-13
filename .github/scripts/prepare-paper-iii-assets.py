@@ -5,8 +5,8 @@ import shutil
 import sys
 from zipfile import ZipFile
 
-PAPER = Path("preprints/PSD-QUADRATIC-III")
-DIST = Path("distributions/PSD-QUADRATIC-III")
+PAPER = Path("preprints/PAPER_III")
+DIST = Path("archives/PSD-QUADRATIC-III")
 STEM = "psd-quadratic-paper-iii-v1.0"
 ZIP = DIST / (STEM + ".zip")
 DOCUMENTS = (
