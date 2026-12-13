@@ -18,14 +18,17 @@ import secrets
 import stat
 
 ROOT = Path(__file__).resolve().parents[2]
-PARTS = PurePosixPath("distributions/PSD-QUADRATIC-IV/archive-parts")
+PARTS = PurePosixPath("archives/PSD-QUADRATIC-IV/archive-parts")
 MANIFEST = PARTS / "manifest.json"
 SCHEMA = "paper-iv-archive-parts-v1"
 MAX_PART_BYTES = 8 * 1024 * 1024
 DESTINATIONS = {
-    "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
-    "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+    "archives/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
+    "preprints/PAPER_IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
 }
+# The frozen transport manifest records the paths used before the 2026-12-13
+# restructuring; they are mapped through the repository's path migration table.
+MIGRATION = "publication/PATH_MIGRATION_2026-12-13.json"
 DIRECTORY_FLAGS = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
 
 
@@ -109,7 +112,24 @@ def copy_checked(root_fd, record, name, output=None, aggregate=None):
     return size
 
 
+def read_migration(root_fd):
+    with regular_file(root_fd, MIGRATION) as stream:
+        table = json.load(stream)
+    files, directories = table["files"], table["directories"]
+
+    def migrate(name):
+        relative_path(name)
+        if name in files:
+            return files[name]
+        for old in sorted(directories, key=len, reverse=True):
+            if name == old or name.startswith(old + "/"):
+                return directories[old] + name[len(old):]
+        return name
+    return migrate
+
+
 def read_plan(root_fd):
+    migrate = read_migration(root_fd)
     with regular_file(root_fd, str(MANIFEST)) as stream:
         manifest = json.load(stream)
     if not isinstance(manifest, dict) or manifest.get("schema") != SCHEMA:
@@ -120,7 +140,8 @@ def read_plan(root_fd):
     destinations, all_parts = set(), set()
     for artifact in artifacts:
         validate_record(artifact, "archive")
-        destination = artifact.get("destination")
+        destination = migrate(artifact.get("destination"))
+        artifact["destination"] = destination
         relative_path(destination)
         if destination not in DESTINATIONS or destination in destinations:
             raise ValueError("Unexpected or duplicate archive destination")
@@ -130,7 +151,8 @@ def read_plan(root_fd):
             raise ValueError("Missing archive parts")
         for index, part in enumerate(parts, 1):
             validate_record(part, "part")
-            name = part.get("path")
+            name = migrate(part.get("path"))
+            part["path"] = name
             relative_path(name)
             expected = str(PARTS / f"{PurePosixPath(destination).name}.part{index:03d}")
             if name != expected or name in all_parts or part["bytes"] > MAX_PART_BYTES:

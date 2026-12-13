@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/paper-ii-release.yml'
-      - 'preprints/PSD-EDMONDS-II/**'
+      - 'preprints/PAPER_II/**'
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,7 @@ jobs:
   publish:
     runs-on: ubuntu-24.04
     env:
-      PAPER: preprints/PSD-EDMONDS-II
+      PAPER: preprints/PAPER_II
       PYTHONDONTWRITEBYTECODE: "1"
       GH_TOKEN: ${{ github.token }}
     steps:

@@ -4,8 +4,14 @@ on:
   push:
     branches: [main]
     paths:
-      - 'preprints/PSD-QUADRATIC-IV/**'
-      - 'distributions/PSD-QUADRATIC-IV/**'
+      - 'preprints/PAPER_IV/**'
+      - 'archives/PSD-QUADRATIC-IV/**'
+      - 'archives/paper-iv-source-baseline/**'
+      - 'publication/paper-iv/**'
+      - 'publication/PATH_MIGRATION_2026-12-13.json'
+      - 'scripts/paper_iv_*.py'
+      - 'scripts/series_paths.py'
+      - 'scripts/verify_series.py'
       - '.github/workflows/paper-iv-release.yml'
       - '.github/scripts/prepare-paper-iv-assets.py'
       - '.github/scripts/publish-paper-iv-release.py'
@@ -14,8 +20,14 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - 'preprints/PSD-QUADRATIC-IV/**'
-      - 'distributions/PSD-QUADRATIC-IV/**'
+      - 'preprints/PAPER_IV/**'
+      - 'archives/PSD-QUADRATIC-IV/**'
+      - 'archives/paper-iv-source-baseline/**'
+      - 'publication/paper-iv/**'
+      - 'publication/PATH_MIGRATION_2026-12-13.json'
+      - 'scripts/paper_iv_*.py'
+      - 'scripts/series_paths.py'
+      - 'scripts/verify_series.py'
       - '.github/workflows/paper-iv-release.yml'
       - '.github/scripts/prepare-paper-iv-assets.py'
       - '.github/scripts/publish-paper-iv-release.py'
@@ -31,7 +43,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PAPER: preprints/PSD-QUADRATIC-IV
+  PAPER: preprints/PAPER_IV
   TAG: paper-iv-v1.0.1
   PYTHONDONTWRITEBYTECODE: "1"
   PAPERIV_EXPORT_TIMEOUT: "7200"
@@ -53,12 +65,12 @@ jobs:
           sudo apt-get install --no-install-recommends -y pandoc
       - name: Verify the manifest and the exact distribution archive
         run: |
-          python3 "$PAPER/03_reproducibility/verify_package.py"
+          python3 scripts/verify_series.py --paper IV
           python3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"
       - name: Set up the pinned Lean toolchain
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
-          lake-package-directory: preprints/PSD-QUADRATIC-IV/05_formalization/source/lean
+          lake-package-directory: preprints/PAPER_IV/05_formalization/source/lean
           auto-config: "false"
           build: "false"
           test: "false"
@@ -108,8 +120,8 @@ jobs:
           print(json.dumps(summary, indent=2))
           (output / "verification-summary.json").write_text(json.dumps(summary, indent=2) + "\n")
           PY
-          python3 "$PAPER/03_reproducibility/verify_package.py"
-          git diff --exit-code -- "$PAPER"
+          python3 scripts/verify_series.py --paper IV
+          git diff --exit-code -- "$PAPER" publication/paper-iv archives/paper-iv-source-baseline 'scripts/paper_iv_*.py'
           {
             echo "Verified Paper IV 1.0.1 at $(git rev-parse HEAD)"
             echo 'Every supplied local Lean module was compiled from source.'
@@ -127,7 +139,7 @@ jobs:
             echo 'Publication is blocked. A timeout, memory limit, dependency-download error or failing proof is not a pass.'
             echo 'Reproduce with the same frozen package and toolchain:'
             echo '~~~bash'
-            echo 'python3 preprints/PSD-QUADRATIC-IV/03_reproducibility/rebuild_formal.py --get-cache --jobs 2 --output-dir /tmp/paper-iv-fresh'
+            echo 'python3 preprints/PAPER_IV/03_reproducibility/rebuild_formal.py --get-cache --jobs 2 --output-dir /tmp/paper-iv-fresh'
             echo '~~~'
             echo 'The failed build logs are under the output directory in reproduction-logs/ and source/logs/.'
             echo 'If runner resources are insufficient, rerun these same gates on a sufficiently sized runner before publication; do not bypass them.'
