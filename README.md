@@ -28,16 +28,16 @@ Ejecuta `python3 scripts/verify_series.py` para correr en su sitio el verificado
 
 ## Palomar registry / Registro Palomar
 
-The Lean formalizations of Papers I and II are registered in [Palomar](https://palomar-registry.org), a registry of Lean-verified results that rebuilds the sources, checks the stated theorems against a Mathlib-only challenge file and replays the proofs in independent kernels. The registered Lean projects live outside the paper packages.
+The Lean formalizations of Papers I–IV are registered in [Palomar](https://palomar-registry.org), a registry of Lean-verified results that rebuilds the sources, checks the stated theorems against a Mathlib-only challenge file and replays the proofs in independent kernels. The registered Lean projects live outside the paper packages.
 
 | Work | Palomar | Lean source |
 |---|---|---|
 | Paper I | **Registered** as [PALOMAR-2026-12-10-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1) (version 1) | [jtraverso/lovasz-theta @ 54f32df](https://github.com/jtraverso/lovasz-theta/tree/54f32df8929f24c850c5f6b92bad048e86b07b05/palomar/paper-i-1.0), project `palomar/paper-i-1.0` (branch `palomar/paper-i`) |
 | Paper II | **Registered** as [PALOMAR-2026-12-10-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000051&version=1) (version 1) | [jtraverso/lovasz-theta @ 004c8b8](https://github.com/jtraverso/lovasz-theta/tree/004c8b8d43a70e8b0f8d710a47a144626b53b986/palomar/paper-ii-1.0), project `palomar/paper-ii-1.0` (branch `palomar/paper-ii`) |
 | Paper III | **Registered** as [PALOMAR-2026-12-13-000018](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000018&version=1) (version 1) | [jtraverso/psd-powered-images @ a4b5512](https://github.com/jtraverso/psd-powered-images/tree/a4b5512f4b55731ec05b8b7f3dda31c9183bbffe) |
-| Paper IV | Submitted, registration pending | [jtraverso/psd-block-allocation @ 7218a0c](https://github.com/jtraverso/psd-block-allocation/tree/7218a0c6cee61b4b67bac2534e3c2e27a2aede51) |
+| Paper IV | **Registered** as [PALOMAR-2026-12-19-000289](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000289&version=1) (version 1) | [jtraverso/psd-block-allocation @ 7218a0c](https://github.com/jtraverso/psd-block-allocation/tree/7218a0c6cee61b4b67bac2534e3c2e27a2aede51) |
 
-*En español:* las formalizaciones en Lean de los Artículos I y II están registradas en Palomar (Artículo I: PALOMAR-2026-12-10-000054; Artículo II: PALOMAR-2026-12-10-000051). La del Artículo III está registrada (PALOMAR-2026-12-13-000018); la del Artículo IV fue enviada y su registro está pendiente.
+*En español:* las formalizaciones en Lean de los Artículos I a IV están registradas en Palomar (Artículo I: PALOMAR-2026-12-10-000054; Artículo II: PALOMAR-2026-12-10-000051; Artículo III: PALOMAR-2026-12-13-000018; Artículo IV: PALOMAR-2026-12-19-000289).
 
 **Related formalization / Formalización relacionada.** The Lean formalization of Lovász's bound on the Shannon capacity (Θ(C₅) = √5), formerly at the root of this repository, is now [jtraverso/lovasz-shannon-capacity](https://github.com/jtraverso/lovasz-shannon-capacity), registered as [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1). / La formalización de la cota de Lovász para la capacidad de Shannon, antes en la raíz de este repositorio, está ahora en ese repositorio.
 

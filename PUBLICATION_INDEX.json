@@ -171,7 +171,10 @@
       },
       "doi_status": "published",
       "palomar": {
-        "status": "submitted_registration_pending",
+        "status": "registered",
+        "id": "PALOMAR-2026-12-13-000018",
+        "version": 1,
+        "entry": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000018&version=1",
         "repository": "https://github.com/jtraverso/psd-powered-images",
         "commit": "a4b5512f4b55731ec05b8b7f3dda31c9183bbffe"
       }
@@ -335,8 +338,12 @@
       "zenodo_record_url": "https://zenodo.org/records/25412164",
       "publication_receipt": "publication/paper-iv-v1.0.2/README.md",
       "palomar": {
-        "status": "submitted",
-        "repository": "https://github.com/jtraverso/psd-block-allocation"
+        "status": "registered",
+        "id": "PALOMAR-2026-12-19-000289",
+        "version": 1,
+        "entry": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000289&version=1",
+        "repository": "https://github.com/jtraverso/psd-block-allocation",
+        "commit": "7218a0c6cee61b4b67bac2534e3c2e27a2aede51"
       }
     }
   ],
