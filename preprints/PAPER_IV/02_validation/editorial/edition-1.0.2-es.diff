@@ -11,17 +11,3 @@
  
  **Clasificación MSC 2020.** Primarias 05C50, 90C22; secundarias 05C70, 60C05, 68V20.
  
-@@ -1476,7 +1476,7 @@
- 
- Para la clase de bloques del Corolario 5.3 y $r=2$, una construcción efectiva separada calcula tablas locales racionales a partir de una matriz de correlación racional soportada y produce una ley compacta de matching. El companion verifica la computabilidad de esta extracción sin acotar su tiempo de ejecución.
- 
--El [companion formal](https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md) proporciona el mapa completo de declaraciones, las hipótesis exactas y los comandos de reproducción. Su auditoría admite únicamente `propext`, `Classical.choice` y `Quot.sound`, y registra los hashes de las fuentes y los objetos compilados.
-+El [companion formal](https://github.com/jtraverso/lovasz-theta/blob/421b958c86c7c7ad810e9d55140829788dfb008a/preprints/PAPER_IV/05_formalization/companion-es.md) proporciona el mapa completo de declaraciones, las hipótesis exactas y los comandos de reproducción. Su auditoría admite únicamente `propext`, `Classical.choice` y `Quot.sound`, y registra los hashes de las fuentes y los objetos compilados. Cuatro módulos del companion adaptan código Lean de openai/math [21] (licencia Apache 2.0) y llevan su aviso de autoría y licencia.
- 
- ## 7. Preguntas adicionales
- 
-@@ -2221,3 +2221,4 @@
- 18. P. Nuti and J. Vondrák. Towards an optimal contention resolution scheme for matchings. *Mathematical Programming* **210**(1) (2025), 761–792. [DOI: 10.1007/s10107-024-02178-w](https://doi.org/10.1007/s10107-024-02178-w). [arXiv:2211.03599v2](https://arxiv.org/abs/2211.03599v2).
- 19. H. Finner. A generalization of Hölder's inequality and some probability inequalities. *Annals of Probability* **20**(4) (1992), 1893–1901. [DOI: 10.1214/aop/1176989534](https://doi.org/10.1214/aop/1176989534).
- 20. H.-J. Schmidt. *Theory of ground states for classical Heisenberg spin systems III*. [arXiv:1707.06512v2](https://arxiv.org/abs/1707.06512v2) (2017).
-+21. OpenAI. *openai/math*. Repositorio de fuentes Lean, commit `d8a83e95f2784780115951f4e26343f0de305676`. Licencia Apache 2.0. [Repositorio](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676).

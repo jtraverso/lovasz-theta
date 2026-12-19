@@ -10,6 +10,7 @@ parser.add_argument('package', type=Path)
 args = parser.parse_args()
 root = args.package.resolve()
 formal = root / '05_formalization/source/audit'
+anchor = json.loads((root / 'release-links.json').read_text())['freeze_commit']
 
 def read(path):
     return json.loads(path.read_text())
@@ -70,12 +71,16 @@ evidence.extend([root / '02_validation/SEMANTIC-DELTA-REVIEW.md',
                  root / '02_validation/PUBLICATION-PRESENTATION-DECISION.md',
                  root / '02_validation/PUBLICATION-IDENTIFIERS.json',
                  root / '05_formalization/source/SOURCE-MANIFEST.json'])
-audit = '''# Paper IV 1.0.1 — internal release audit
+audit = '''# Paper IV 1.0.2 — internal release audit
 
 **Decision: PASS for the frozen candidate and author review.**
 
-Edition date: December 12, 2026. Official release target: `paper-iv-v1.0.1`.
+Edition date: December 19, 2026. Official release target: `paper-iv-v1.0.2`.
 The author requested a branch candidate and reserved the merge to main for explicit approval.
+
+## Edition 1.0.2
+
+Preprint 1.0.2 incorporates the corrections recorded for the 1.0.1 release texts: the openai/math notice at the top of `BinaryOddMincut.lean`, `BinaryTerminalMincut.lean`, `BinaryRecursiveEval.lean` and `BinaryRecursiveInvariant.lean`; the two `BinaryBookPadded` declarations in the coverage row of Proposition 3.2; the vendor-licenses README pointing to the file headers and `NOTICE.md`; and the edition metadata in the manuscript headers (edition, date, DOI line, repository link). The manuscript text after the header, the companion link and the formal companions are unchanged from 1.0.1. No statement, proof, equation, numbering or Lean declaration changes. The compile receipts of the four modules and of the modules that import them were refreshed from a clean CI compilation of every local source; the counts and gates below are unchanged from 1.0.1.
 
 ## Formal and semantic gates
 
@@ -100,7 +105,7 @@ The semantic review preserves the complete closure's statement bodies and checks
 
 All three supplementary exact programs passed. All nine Certo certificates passed using Certo 0.40.0. The three generated Lean identities match the compiled source byte for byte. These calculations supplement the Lean proofs; they are recorded separately in the exact-replay and Certo receipts.
 
-Both manuscripts contain the same 1,517 mathematical expressions in the same order and the same 84 equation tags. The editorial checks preserve all mathematical tokens, the named statement headings, and the author sections. They verify the requested thin spaces and final Section 6 wording. Companion links are absolute public URLs at source commit `6b69e4838e5e7d8d45680404d9a174fc4eefe6a1`.
+Both manuscripts contain the same 1,517 mathematical expressions in the same order and the same 84 equation tags. The editorial checks preserve all mathematical tokens, the named statement headings, and the author sections. They verify the requested thin spaces and final Section 6 wording. Companion links are absolute public URLs at source commit `''' + anchor + '''`.
 
 The four final PDFs passed compilation and visual review. Their Markdown, TeX, figures, layout inputs, link checks, page counts, and hashes are recorded in [the rendering receipt](PDF-RENDER-RECEIPT.json) and [visual QA](PDF-VISUAL-QA.json).
 
@@ -120,7 +125,7 @@ The [reproduction and CI review](REPRODUCTION-AND-CI-REVIEW.md) covers the compl
 
 Publication is restricted to a verified push to main after the author's approved merge. Pull requests and manual verification dispatches cannot publish. The publisher rejects conflicting tags or assets and never replaces old release files. The prior `paper-iv-v1.0` edition remains unchanged as a historical publication.
 '''
-(root / '02_validation/AUDIT.md').write_text(audit)
+(root / '02_validation/AUDIT.md').write_text(audit, encoding='utf-8', newline='\n')
 documents = []
 for folder in ['01_manuscript', '05_formalization']:
     for path in (root / folder).iterdir():
@@ -128,9 +133,9 @@ for folder in ['01_manuscript', '05_formalization']:
             documents.append(path)
 documents.extend([root / 'README.md', root / 'RELEASE_NOTES.md', root / 'RESPONSE-TO-REVIEW.md',
                   root / 'CITATION.cff', root / 'VERSION.json', root / 'NOTICE.md', root / '02_validation/AUDIT.md'])
-result = {'schema': 'paper-iv-release-gates-v1', 'status': 'PASS', 'version': '1.0.1',
+result = {'schema': 'paper-iv-release-gates-v1', 'status': 'PASS', 'version': '1.0.2',
           'decision': 'Frozen candidate ready for author review; official merge and release are separate',
-          'source_anchor_commit': '6b69e4838e5e7d8d45680404d9a174fc4eefe6a1',
+          'source_anchor_commit': anchor,
           'selected_endpoints': selected['unique_endpoints'], 'selected_kinds': selected['endpoint_kinds'],
           'public_manuscript_endpoints': public['public_endpoints'],
           'public_proof_client': export['public_proofs'], 'local_lean_sources': export['source_files'],
@@ -139,5 +144,5 @@ result = {'schema': 'paper-iv-release-gates-v1', 'status': 'PASS', 'version': '1
           'document_sha256': {p.relative_to(root).as_posix(): sha(p) for p in documents},
           'remote_ci_status': 'Recorded by the separate GitHub Actions run; not inferred from local evidence',
           'publication_authorization_at_freeze': 'Reserved for the author-approved merge; not performed by this freeze'}
-(root / '02_validation/RELEASE-GATES.json').write_text(json.dumps(result, indent=2) + '\n')
+(root / '02_validation/RELEASE-GATES.json').write_text(json.dumps(result, indent=2) + '\n', encoding='utf-8', newline='\n')
 print(json.dumps({k: v for k, v in result.items() if k not in ['evidence_sha256', 'document_sha256']}, indent=2))

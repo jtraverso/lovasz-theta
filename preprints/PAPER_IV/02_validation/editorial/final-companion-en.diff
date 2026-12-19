@@ -1,0 +1,54 @@
+--- private-review/companion-en.md
++++ publication/companion-en.md
+@@ -1,27 +1,29 @@
+ # Paper IV — formal companion to Preprint 1.0.1
+ 
+-**Private author review · December 12, 2026.**
++**Preprint 1.0.1 · December 12, 2026.**
+ 
+-**Draft status: the new optimization and export gates are pending.** The verified historical baseline is commit `233c05b73ec9a1133dd8772bc888ac7ec5dc1032`; the fields below will be populated from the new receipts.
++**Formal freeze verified.** The selected audit, complete declaration export, and independent public-import client pass on the pinned sources. The receipts below identify their exact scope and artifacts.
+ 
+-This edition covers the proved statements of the bilingual manuscript, including the auxiliary structural assertions in Section 7. Conjecture 7.1 and the explicitly open research questions remain open. The nonnegative-orthant wording of Lemma 2.5 and the flow-and-cut proof in Appendix D.1 follow the verified closure edition. The historical public manuscript remains archived unchanged.
++This edition covers the proved statements of the bilingual manuscript, including the auxiliary structural assertions in Section 7. The nonnegative-orthant wording of Lemma 2.5 and the flow-and-cut proof in Appendix D.1 follow the verified closure edition. The historical public manuscript remains archived unchanged.
+ 
+ ## Exact evidence
+ 
+-The selected audit checks **{{SELECTED_ENDPOINTS}} named endpoints** (**{{SELECTED_THEOREMS}} theorems**, **{{SELECTED_DEFINITIONS}} definitions**) in a dependency closure of **{{LOCAL_MODULES}} local Lean modules**. The original **200** endpoints retain their historical identities; the additional **{{ADDITIONAL_ENDPOINTS}}** are recorded separately. These counts describe named interfaces and include reused material. They are not counts of independent new mathematical theorems.
++The selected audit checks **625 named endpoints** (**541 theorems**, **84 definitions**) in a dependency closure of **1017 local Lean modules**. The original **200** endpoints retain their historical identities; the additional **425** are recorded separately. These counts describe named interfaces and include reused material. They are not counts of independent new mathematical theorems.
+ 
+-The exhaustive kernel catalog contains **{{CATALOG_DECLARATIONS}} declarations**, including **{{CATALOG_THEOREMS}} declarations of theorem kind** and **{{CATALOG_PROOFS}} proposition-valued declarations**. Of the latter, **{{PUBLIC_PROOFS}}** are public and **{{PRIVATE_PROOFS}}** are private. The catalog includes full kernel types, universes, direct dependencies, transitive axioms, source-module ownership, and visibility. Reused libraries and generated helpers are included in this census.
++The exhaustive kernel catalog contains **35526 declarations**, including **24464 declarations of theorem kind** and **24774 proposition-valued declarations**. Of the latter, **18513** are public and **6261** are private. The catalog includes full kernel types, universes, direct dependencies, transitive axioms, source-module ownership, and visibility. The export scope comprises 1129 local source modules, including reused libraries and generated helpers.
+ 
+ Every checked proof is safe and total. The permitted transitive axioms are exactly the subset of `propext`, `Classical.choice`, and `Quot.sound` recorded by its receipt. Source scans reject `sorry`, `admit`, and added `axiom` declarations. The receipts bind sources, compiled objects, direct dependencies, the compiler, and the pinned package versions.
+ 
+-- [Selected audit receipt](../../audit/FINAL-FREEZE-RECEIPT.json)
+-- [Exact selected endpoint types](../../audit/FINAL-ENDPOINTS.json)
+-- [Source and dependency provenance](../../audit/FINAL-SOURCE-PROVENANCE.json)
+-- [Full proof index](../../audit/export/THEOREMS.md)
+-- [Machine-readable proof index](../../audit/export/all-proofs-index.jsonl)
+-- [Complete kernel catalog: verified part index](../../audit/export/catalog-parts.json)
+-- [Exhaustive export verification](../../audit/export/EXPORT-VERIFICATION.json)
+-- [Independent public-import client](../../audit/export/public-client-receipt.json)
++- [Selected audit receipt](source/audit/FINAL-FREEZE-RECEIPT.json)
++- [Exact selected endpoint types](source/audit/FINAL-ENDPOINTS.json)
++- [Manuscript public-export receipt](source/audit/MANUSCRIPT-EXPORT-RECEIPT.json)
++- [Complete manuscript API after public import](source/audit/export/MANUSCRIPT-EXPORTED-API.md)
++- [Source and dependency provenance](source/audit/FINAL-SOURCE-PROVENANCE.json)
++- [Full proof index](source/audit/export/THEOREMS.md)
++- [Machine-readable proof index](source/audit/export/all-proofs-index.jsonl)
++- [Complete kernel catalog: verified part index](source/audit/export/catalog-parts.json)
++- [Exhaustive export verification](source/audit/export/EXPORT-VERIFICATION.json)
++- [Independent public-import client](source/audit/export/public-client-receipt.json)
+ - [Reproduction guide](source/README.md)
+ 
+ ## Public import and complete export
+@@ -38,7 +40,7 @@
+ 
+ `run_computes` supplies a concrete polynomial binary-machine implementation, and `run_tm2` transports that implementation to Mathlib's `Turing.TM2ComputableInPolyTime` class. The preprocessing, book routine, exact weighted matching, allocation, and reconstruction are all instantiated. The theorem has no local optimizer, separation oracle, schedule, numerical height bound, or real matrix as input.
+ 
+-For the block class of Corollary 5.3, at $r=2$ and for a rational supported correlation matrix, the effective compact-law construction computes rational coefficient tables. Its input consists of rational matrix entries, not an arbitrary vector of squared entries. Its computability is formalized; no polynomial extraction bound is asserted for that separate construction.
++For the block class of Corollary 5.3, at $r=2$ and for a rational supported correlation matrix, the effective compact-law construction computes rational coefficient tables. Its input consists of rational matrix entries, not an arbitrary vector of squared entries. The companion verifies computability of this extraction without bounding its running time.
+ 
+ ## Mathematical optimization and retained height bounds
+ 

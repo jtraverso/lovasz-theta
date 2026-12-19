@@ -1,6 +1,6 @@
-# Paper IV — companion formal del Preprint 1.0.2
+# Paper IV — companion formal del Preprint 1.0.1
 
-**Preprint 1.0.2 · 19 de diciembre de 2026.**
+**Preprint 1.0.1 · 12 de diciembre de 2026.**
 
 **Freeze formal verificado.** La auditoría seleccionada, la exportación completa de declaraciones y el cliente independiente de importación pública pasan sobre las fuentes fijadas. Los recibos siguientes identifican su alcance y sus artefactos exactos.
 
@@ -13,8 +13,6 @@ La auditoría seleccionada comprueba **625 endpoints con nombre** (**541 teorema
 El catálogo exhaustivo del kernel contiene **35526 declaraciones**, incluidas **24464 declaraciones de tipo teorema** y **24774 declaraciones cuyo tipo es una proposición**. De estas últimas, **18513** son públicas y **6261** son privadas. El catálogo incluye los tipos completos del kernel, los universos, las dependencias directas, los axiomas transitivos, el módulo de origen y la visibilidad. El alcance de exportación comprende 1129 módulos fuente locales, incluidas las bibliotecas reutilizadas y los auxiliares generados.
 
 Cada prueba comprobada es segura y total. Los axiomas transitivos permitidos son exactamente el subconjunto de `propext`, `Classical.choice` y `Quot.sound` registrado por su recibo. Los análisis de fuentes rechazan `sorry`, `admit` y declaraciones `axiom` añadidas. Los recibos vinculan las fuentes, los objetos compilados, las dependencias directas, el compilador y las versiones fijadas de los paquetes.
-
-Cuatro módulos, `BinaryOddMincut`, `BinaryTerminalMincut`, `BinaryRecursiveEval` y `BinaryRecursiveInvariant`, adaptan código Lean de [openai/math](https://github.com/openai/math) (commit `d8a83e95f2784780115951f4e26343f0de305676`; autores originales: OpenAI; licencia Apache 2.0). Cada uno lleva en la cabecera de su fuente el aviso de autoría y licencia de origen.
 
 - [Recibo de la auditoría seleccionada](source/audit/FINAL-FREEZE-RECEIPT.json)
 - [Tipos exactos de los endpoints seleccionados](source/audit/FINAL-ENDPOINTS.json)
@@ -40,7 +38,7 @@ El proyecto utiliza el formato tradicional de módulos Lean. Un consumidor debe 
 
 `BinaryGraphOptimizer.run` opera sobre una palabra binaria finita que codifica la matriz de adyacencia del grafo y sus pesos racionales con signo. Cuando cada bloque es un libro o es libre de triángulos, `run_correct` identifica el óptimo devuelto, los cuadrados racionales y la asignación factible por bloques. La interfaz `checked` reconoce esa clase antes de devolver una etiqueta de éxito. La matriz de correlación real soportada es un testigo existencial de la conclusión. El programa no reconstruye esa matriz real que realiza las coordenadas.
 
-`run_computes` proporciona una implementación concreta en una máquina binaria con cota polinomial, y `run_tm2` la transporta a la clase `Turing.TM2ComputableInPolyTime` de Mathlib. El preprocesamiento, la rutina de libros, el matching ponderado exacto, la asignación y la reconstrucción están todos instanciados. El teorema no recibe un optimizador local, un oráculo de separación, un schedule, una cota numérica de altura ni una matriz real. Para la Proposición 3.2, el oráculo de libros tiene además una demostración propia en el modelo `Turing.TM2` de Mathlib mediante los programas `PolyComputes` de openai/math: `BinaryBookPadded.run_computes` da su computabilidad en tiempo polinomial y `BinaryBookPadded.run_realized` muestra que, sobre la codificación binaria de datos racionales del libro, su salida registra un par de las coordenadas con doble relleno realizado por una matriz de correlación soportada que alcanza el máximo del objetivo del libro.
+`run_computes` proporciona una implementación concreta en una máquina binaria con cota polinomial, y `run_tm2` la transporta a la clase `Turing.TM2ComputableInPolyTime` de Mathlib. El preprocesamiento, la rutina de libros, el matching ponderado exacto, la asignación y la reconstrucción están todos instanciados. El teorema no recibe un optimizador local, un oráculo de separación, un schedule, una cota numérica de altura ni una matriz real.
 
 Para la clase de bloques del Corolario 5.3, con $r=2$ y una matriz de correlación racional soportada, la construcción efectiva de ley compacta calcula tablas de coeficientes racionales. Recibe entradas matriciales racionales, no un vector arbitrario de entradas al cuadrado. El companion verifica la computabilidad de esta extracción sin acotar su tiempo de ejecución.
 

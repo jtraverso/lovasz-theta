@@ -10,7 +10,7 @@
       "source": "source-baseline/paper-iv-preprint-1.0.1-en.md",
       "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
       "output": "01_manuscript/paper-iv-preprint-1.0.2-en.md",
-      "output_sha256": "399f48a057a87f42218f79b595cd158e1949eedf96c2e45b16090101a3e42468",
+      "output_sha256": "2edcdba0c56976aa5fb0923c6c0c91d36f1e9f1f75b1c219961e7badd2e2f382",
       "equation_tags": 84,
       "mathematical_expressions": 1517,
       "math_tokens_unchanged": true,
@@ -18,7 +18,8 @@
       "named_statement_headers_unchanged": true,
       "equation_tags_unchanged": true,
       "author_sections_unchanged": true,
-      "previous_references_unchanged": true,
+      "references_unchanged": true,
+      "text_after_header_unchanged": true,
       "spacing_checks": [
         {
           "location": "Lemma 2.6",
@@ -67,7 +68,7 @@
       "source": "source-baseline/paper-iv-preprint-1.0.1-es.md",
       "source_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
       "output": "01_manuscript/paper-iv-preprint-1.0.2-es.md",
-      "output_sha256": "94b2a9f8d4f579feb01a1a18a69bb09f779f66a9f841952714ba56fe65b8283d",
+      "output_sha256": "ce9da9024975a6d4bbc5943e752490304b76e29870d0793cb8a92baa0fb6ad5c",
       "equation_tags": 84,
       "mathematical_expressions": 1517,
       "math_tokens_unchanged": true,
@@ -75,7 +76,8 @@
       "named_statement_headers_unchanged": true,
       "equation_tags_unchanged": true,
       "author_sections_unchanged": true,
-      "previous_references_unchanged": true,
+      "references_unchanged": true,
+      "text_after_header_unchanged": true,
       "spacing_checks": [
         {
           "location": "Lemma 2.6",
@@ -122,17 +124,15 @@
   ],
   "bilingual_mathematics": "IDENTICAL",
   "pandoc": "pandoc 3.9.0.2",
-  "script_sha256": "b32bc6889e89fafac2240ef70c176e27762e15a6fca46e2beec3aa5eab5e1922",
-  "links_config_sha256": "9347e0a5d76eb970eff2cca7280026aafeb7ac7ac5d252208bd8db939fe3868a",
+  "script_sha256": "7804a20b5c2a71cd684fdb047496a325177fb67a66f517e0e9816f066006b4ee",
+  "links_config_sha256": "fe71df2632ea6bd0faae42e0b433cd96af8710e51b39df8364a8170a92e8df57",
   "changes": [
     "Edition header: Preprint 1.0.2, December 19, 2026",
     "DOI: concept DOI 10.5281/zenodo.25058092 (all versions), with the version DOI 10.5281/zenodo.25412164 as a secondary identifier",
     "Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV",
-    "Companion link pinned to the immutable commit of the 1.0.2 formal companion",
-    "Section 6: one sentence on the four modules adapted from openai/math",
-    "References: entry 21 (openai/math) appended; entries 1-20 unchanged"
+    "Companion link, text and references unchanged from 1.0.1"
   ],
-  "public_links_scope": "Absolute companion URLs pinned to the immutable 1.0.2 companion commit; Repository header URL configured for the final version tag.",
+  "public_links_scope": "Absolute companion URLs pinned to the immutable 1.0.1 source commit, unchanged; Repository header URL configured for the 1.0.2 version tag.",
   "doi_metadata": {
     "paper_iv": "10.5281/zenodo.25412164",
     "paper_iv_concept": "10.5281/zenodo.25058092",

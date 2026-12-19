@@ -1,0 +1,54 @@
+--- private-review/companion-es.md
++++ publication/companion-es.md
+@@ -1,27 +1,29 @@
+ # Paper IV — companion formal del Preprint 1.0.1
+ 
+-**Revisión privada del autor · 12 de diciembre de 2026.**
++**Preprint 1.0.1 · 12 de diciembre de 2026.**
+ 
+-**Estado del borrador: los nuevos controles de optimización y exportación están pendientes.** La base histórica verificada es el commit `233c05b73ec9a1133dd8772bc888ac7ec5dc1032`; los campos siguientes se completarán desde los nuevos recibos.
++**Freeze formal verificado.** La auditoría seleccionada, la exportación completa de declaraciones y el cliente independiente de importación pública pasan sobre las fuentes fijadas. Los recibos siguientes identifican su alcance y sus artefactos exactos.
+ 
+-Esta edición cubre los enunciados demostrados del manuscrito bilingüe, incluidas las afirmaciones estructurales auxiliares de la Sección 7. La Conjetura 7.1 y las preguntas de investigación expresamente abiertas permanecen abiertas. La formulación del ortante no negativo en el Lema 2.5 y la demostración mediante flujo y corte del Apéndice D.1 siguen la edición de cierre verificada. El manuscrito público histórico permanece archivado sin modificaciones.
++Esta edición cubre los enunciados demostrados del manuscrito bilingüe, incluidas las afirmaciones estructurales auxiliares de la Sección 7. La formulación del ortante no negativo en el Lema 2.5 y la demostración mediante flujo y corte del Apéndice D.1 siguen la edición de cierre verificada. El manuscrito público histórico permanece archivado sin modificaciones.
+ 
+ ## Evidencia exacta
+ 
+-La auditoría seleccionada comprueba **{{SELECTED_ENDPOINTS}} endpoints con nombre** (**{{SELECTED_THEOREMS}} teoremas**, **{{SELECTED_DEFINITIONS}} definiciones**) en una clausura de dependencias de **{{LOCAL_MODULES}} módulos Lean locales**. Los **200** endpoints originales conservan sus identidades históricas; los **{{ADDITIONAL_ENDPOINTS}}** adicionales se registran por separado. Estas cifras describen interfaces con nombre e incluyen material reutilizado. No cuentan teoremas matemáticos nuevos e independientes.
++La auditoría seleccionada comprueba **625 endpoints con nombre** (**541 teoremas**, **84 definiciones**) en una clausura de dependencias de **1017 módulos Lean locales**. Los **200** endpoints originales conservan sus identidades históricas; los **425** adicionales se registran por separado. Estas cifras describen interfaces con nombre e incluyen material reutilizado. No cuentan teoremas matemáticos nuevos e independientes.
+ 
+-El catálogo exhaustivo del kernel contiene **{{CATALOG_DECLARATIONS}} declaraciones**, incluidas **{{CATALOG_THEOREMS}} declaraciones de tipo teorema** y **{{CATALOG_PROOFS}} declaraciones cuyo tipo es una proposición**. De estas últimas, **{{PUBLIC_PROOFS}}** son públicas y **{{PRIVATE_PROOFS}}** son privadas. El catálogo incluye los tipos completos del kernel, los universos, las dependencias directas, los axiomas transitivos, el módulo de origen y la visibilidad. El censo incluye las bibliotecas reutilizadas y los auxiliares generados.
++El catálogo exhaustivo del kernel contiene **35526 declaraciones**, incluidas **24464 declaraciones de tipo teorema** y **24774 declaraciones cuyo tipo es una proposición**. De estas últimas, **18513** son públicas y **6261** son privadas. El catálogo incluye los tipos completos del kernel, los universos, las dependencias directas, los axiomas transitivos, el módulo de origen y la visibilidad. El alcance de exportación comprende 1129 módulos fuente locales, incluidas las bibliotecas reutilizadas y los auxiliares generados.
+ 
+ Cada prueba comprobada es segura y total. Los axiomas transitivos permitidos son exactamente el subconjunto de `propext`, `Classical.choice` y `Quot.sound` registrado por su recibo. Los análisis de fuentes rechazan `sorry`, `admit` y declaraciones `axiom` añadidas. Los recibos vinculan las fuentes, los objetos compilados, las dependencias directas, el compilador y las versiones fijadas de los paquetes.
+ 
+-- [Recibo de la auditoría seleccionada](../../audit/FINAL-FREEZE-RECEIPT.json)
+-- [Tipos exactos de los endpoints seleccionados](../../audit/FINAL-ENDPOINTS.json)
+-- [Procedencia de fuentes y dependencias](../../audit/FINAL-SOURCE-PROVENANCE.json)
+-- [Índice completo de pruebas](../../audit/export/THEOREMS.md)
+-- [Índice de pruebas legible por máquina](../../audit/export/all-proofs-index.jsonl)
+-- [Catálogo completo del kernel: índice de partes verificadas](../../audit/export/catalog-parts.json)
+-- [Verificación de la exportación exhaustiva](../../audit/export/EXPORT-VERIFICATION.json)
+-- [Cliente independiente de importación pública](../../audit/export/public-client-receipt.json)
++- [Recibo de la auditoría seleccionada](source/audit/FINAL-FREEZE-RECEIPT.json)
++- [Tipos exactos de los endpoints seleccionados](source/audit/FINAL-ENDPOINTS.json)
++- [Recibo de exportación pública del manuscrito](source/audit/MANUSCRIPT-EXPORT-RECEIPT.json)
++- [API completa del manuscrito tras importación pública](source/audit/export/MANUSCRIPT-EXPORTED-API.md)
++- [Procedencia de fuentes y dependencias](source/audit/FINAL-SOURCE-PROVENANCE.json)
++- [Índice completo de pruebas](source/audit/export/THEOREMS.md)
++- [Índice de pruebas legible por máquina](source/audit/export/all-proofs-index.jsonl)
++- [Catálogo completo del kernel: índice de partes verificadas](source/audit/export/catalog-parts.json)
++- [Verificación de la exportación exhaustiva](source/audit/export/EXPORT-VERIFICATION.json)
++- [Cliente independiente de importación pública](source/audit/export/public-client-receipt.json)
+ - [Guía de reproducción](source/README.md)
+ 
+ ## Importación pública y exportación completa
+@@ -38,7 +40,7 @@
+ 
+ `run_computes` proporciona una implementación concreta en una máquina binaria con cota polinomial, y `run_tm2` la transporta a la clase `Turing.TM2ComputableInPolyTime` de Mathlib. El preprocesamiento, la rutina de libros, el matching ponderado exacto, la asignación y la reconstrucción están todos instanciados. El teorema no recibe un optimizador local, un oráculo de separación, un schedule, una cota numérica de altura ni una matriz real.
+ 
+-Para la clase de bloques del Corolario 5.3, con $r=2$ y una matriz de correlación racional soportada, la construcción efectiva de ley compacta calcula tablas de coeficientes racionales. Recibe entradas matriciales racionales, no un vector arbitrario de entradas al cuadrado. Su computabilidad está formalizada; no se afirma una cota polinomial de extracción para esa construcción separada.
++Para la clase de bloques del Corolario 5.3, con $r=2$ y una matriz de correlación racional soportada, la construcción efectiva de ley compacta calcula tablas de coeficientes racionales. Recibe entradas matriciales racionales, no un vector arbitrario de entradas al cuadrado. El companion verifica la computabilidad de esta extracción sin acotar su tiempo de ejecución.
+ 
+ ## Optimización matemática y cotas de altura conservadas
+ 

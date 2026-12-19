@@ -210,7 +210,7 @@ def main():
                 'Private review header remains')
         companion_links = re.findall(r'\]\(([^)]+companion-(?:en|es)\.md)\)', text)
         require(companion_links and all(re.fullmatch(
-            r'https://github\.com/jtraverso/lovasz-theta/blob/[0-9a-f]{40}/preprints/PAPER_IV/05_formalization/companion-(?:en|es)\.md', link)
+            r'https://github\.com/jtraverso/lovasz-theta/blob/[0-9a-f]{40}/preprints/PSD-QUADRATIC-IV/05_formalization/companion-(?:en|es)\.md', link)
             for link in companion_links), 'Companion link is not pinned and public')
         for target in re.findall(r'\]\(([^)]+)\)', text):
             if not re.match(r'https?:|mailto:|#', target):

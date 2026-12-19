@@ -2,9 +2,9 @@
 """Apply the Preprint 1.0.2 editorial changes to the 1.0.1 texts without changing mathematical tokens.
 
 The inputs in source-baseline/ are byte copies of the published 1.0.1 manuscripts
-(tag paper-iv-v1.0.1). The 1.0.2 edition changes only the edition header, the
-DOI, the repository and companion links, one attribution sentence in Section 6
-and one appended reference. The 1.0.1 transformation from the private review
+(tag paper-iv-v1.0.1). The 1.0.2 edition changes only the edition metadata in the
+header: edition number and date, the DOI line and the repository link. The text,
+the companion link and the references are those of 1.0.1. The 1.0.1 transformation from the private review
 texts is preserved in the paper-iv-v1.0.1 tag.
 """
 import argparse
@@ -21,7 +21,6 @@ OUT = ROOT / '01_manuscript'
 AUDIT = ROOT / '02_validation/editorial'
 PREVIOUS = '1.0.1'
 EDITION = '1.0.2'
-OPENAI_COMMIT = 'd8a83e95f2784780115951f4e26343f0de305676'
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -57,7 +56,7 @@ def main():
     args = parser.parse_args()
     cfg = json.loads(read(ROOT / 'release-links.json'))
     base = f'https://github.com/{cfg["github_repository"]}/blob/'
-    final_links = all(cfg.get('companion_urls', {}).get(lang, '').startswith(base + (cfg.get('freeze_commit') or '-') + '/' + cfg['repo_preprint_path'] + '/05_formalization/companion-') for lang in ['en', 'es'])
+    final_links = all(cfg.get('companion_urls', {}).get(lang, '').startswith(base + (cfg.get('freeze_commit') or '-') + '/' + cfg.get('companion_repo_preprint_path', cfg['repo_preprint_path']) + '/05_formalization/companion-') for lang in ['en', 'es'])
     final_links = final_links and bool(re.fullmatch(r'[0-9a-f]{40}', cfg.get('freeze_commit') or ''))
     repository_url = cfg.get('repository_public_url')
     expected_repository_url = f'https://github.com/{cfg["github_repository"]}/tree/{cfg.get("target_tag")}/{cfg["repo_preprint_path"]}'
@@ -78,10 +77,6 @@ def main():
     doi = cfg['paper_iv_version_doi']
     concept = cfg['paper_iv_concept_doi']
     old_repository_url = 'https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV'
-    reference = {
-        'en': f'21. OpenAI. *openai/math*. Lean source repository, commit `{OPENAI_COMMIT}`. Apache License 2.0. [Repository](https://github.com/openai/math/tree/{OPENAI_COMMIT}).\n',
-        'es': f'21. OpenAI. *openai/math*. Repositorio de fuentes Lean, commit `{OPENAI_COMMIT}`. Licencia Apache 2.0. [Repositorio](https://github.com/openai/math/tree/{OPENAI_COMMIT}).\n',
-    }
     rows = []
     seq = []
     for lang in ['en', 'es']:
@@ -91,23 +86,18 @@ def main():
         text = source
         if lang == 'en':
             text = once(text, 'Preprint 1.0.1 · December 12, 2026  \n', 'Preprint 1.0.2 · December 19, 2026  \n')
-            text = once(text, 'and records source and compiled-object hashes.\n',
-                        'and records source and compiled-object hashes. Four modules of the companion adapt Lean code from openai/math [21] (Apache License 2.0) and carry its authorship and license notice.\n')
             old_link = 'https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md'
         else:
             text = once(text, 'Preprint 1.0.1 · 12 de diciembre de 2026  \n', 'Preprint 1.0.2 · 19 de diciembre de 2026  \n')
-            text = once(text, 'y registra los hashes de las fuentes y los objetos compilados.\n',
-                        'y registra los hashes de las fuentes y los objetos compilados. Cuatro módulos del companion adaptan código Lean de openai/math [21] (licencia Apache 2.0) y llevan su aviso de autoría y licencia.\n')
             old_link = 'https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md'
         url = cfg.get('companion_urls', {}).get(lang)
-        if url:
-            text = once(text, f']({old_link})', f']({url})')
+        assert url == old_link, 'The 1.0.2 manuscripts keep the 1.0.1 companion link'
+        assert text.count(f']({old_link})') == 1
         versions, this_version = ('all versions', 'this version') if lang == 'en' else ('todas las versiones', 'esta versión')
         text = once(text, f'DOI: [{old_doi}](https://doi.org/{old_doi}) · ', f'DOI: [{concept}](https://doi.org/{concept}) ({versions}) · {this_version}: [{doi}](https://doi.org/{doi}) · ')
         if repository_url:
             text = once(text, old_repository_url, repository_url)
         assert text.endswith('(2017).\n')
-        text += reference[lang]
         path = OUT / name
         write(path, text)
         m0, m1 = math_nodes(source), math_nodes(text)
@@ -120,7 +110,9 @@ def main():
         ack = '## Acknowledgments' if lang == 'en' else '## Agradecimientos'
         references = '## References' if lang == 'en' else '## Referencias'
         assert text[text.index(ack):text.index(references)] == source[source.index(ack):source.index(references)]
-        assert text[text.index(references):].startswith(source[source.index(references):])
+        assert text[text.index(references):] == source[source.index(references):]
+        body = '## Abstract' if lang == 'en' else '## Resumen'
+        assert text[text.index(body):] == source[source.index(body):], 'Only the header may change'
         spacing = [{'location': label, 'literal': literal, 'matches': text.count(literal)} for label, literal in checks]
         assert all(row['matches'] > 0 for row in spacing), spacing
         assert '**Remark (raw and convexified retention).**' in text if lang == 'en' else '**Observación (retención no convexificada y convexificada).**' in text
@@ -128,12 +120,12 @@ def main():
         assert not re.search(r'(?<!\\)&#\d+;', text)
         assert '{{' not in text
         write(AUDIT / f'edition-1.0.2-{lang}.diff', ''.join(difflib.unified_diff(source.splitlines(True), text.splitlines(True), fromfile=f'1.0.1/{source_path.name}', tofile=f'1.0.2/{name}')))
-        rows.append({'language': lang, 'source': str(source_path.relative_to(ROOT).as_posix()), 'source_sha256': sha(source_path), 'output': str(path.relative_to(ROOT).as_posix()), 'output_sha256': sha(path), 'equation_tags': len(tags), 'mathematical_expressions': len(m1), 'math_tokens_unchanged': True, 'math_token_comparison': 'pandoc --from=markdown+tex_math_dollars+raw_tex+autolink_bare_uris-smart --to=json; ordered list of Math nodes of 1.0.1 and 1.0.2 is identical', 'named_statement_headers_unchanged': True, 'equation_tags_unchanged': True, 'author_sections_unchanged': True, 'previous_references_unchanged': True, 'spacing_checks': spacing})
+        rows.append({'language': lang, 'source': str(source_path.relative_to(ROOT).as_posix()), 'source_sha256': sha(source_path), 'output': str(path.relative_to(ROOT).as_posix()), 'output_sha256': sha(path), 'equation_tags': len(tags), 'mathematical_expressions': len(m1), 'math_tokens_unchanged': True, 'math_token_comparison': 'pandoc --from=markdown+tex_math_dollars+raw_tex+autolink_bare_uris-smart --to=json; ordered list of Math nodes of 1.0.1 and 1.0.2 is identical', 'named_statement_headers_unchanged': True, 'equation_tags_unchanged': True, 'author_sections_unchanged': True, 'references_unchanged': True, 'text_after_header_unchanged': True, 'spacing_checks': spacing})
         seq.append(m1)
     assert seq[0] == seq[1], 'Bilingual mathematical expressions disagree.'
     receipt = {'status': 'PASS', 'public_links_status': 'PASS' if final_links else 'PENDING', 'edition': EDITION, 'previous_edition': PREVIOUS, 'publication_status': 'PREPARED_UNPUBLISHED_AWAITING_AUTHOR_MERGE', 'outputs': rows, 'bilingual_mathematics': 'IDENTICAL', 'pandoc': subprocess.run(['pandoc', '--version'], capture_output=True, text=True, check=True).stdout.splitlines()[0], 'script_sha256': sha(Path(__file__)), 'links_config_sha256': sha(ROOT / 'release-links.json')}
-    receipt['changes'] = ['Edition header: Preprint 1.0.2, December 19, 2026', 'DOI: concept DOI ' + concept + ' (all versions), with the version DOI ' + doi + ' as a secondary identifier', 'Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV', 'Companion link pinned to the immutable commit of the 1.0.2 formal companion', 'Section 6: one sentence on the four modules adapted from openai/math', 'References: entry 21 (openai/math) appended; entries 1-20 unchanged']
-    receipt['public_links_scope'] = 'Absolute companion URLs pinned to the immutable 1.0.2 companion commit; Repository header URL configured for the final version tag.'
+    receipt['changes'] = ['Edition header: Preprint 1.0.2, December 19, 2026', 'DOI: concept DOI ' + concept + ' (all versions), with the version DOI ' + doi + ' as a secondary identifier', 'Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV', 'Companion link, text and references unchanged from 1.0.1']
+    receipt['public_links_scope'] = 'Absolute companion URLs pinned to the immutable 1.0.1 source commit, unchanged; Repository header URL configured for the 1.0.2 version tag.'
     receipt['doi_metadata'] = {'paper_iv': doi, 'paper_iv_concept': cfg.get('paper_iv_concept_doi'), 'paper_iv_previous_version': cfg.get('paper_iv_previous_version_doi'), 'poisson': cfg.get('poisson_doi')}
     receipt['doi_activation_asserted'] = False
     write(AUDIT / 'EDITORIAL-VERIFICATION.json', json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')
