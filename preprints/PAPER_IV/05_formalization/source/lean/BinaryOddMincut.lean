@@ -1,3 +1,11 @@
+/-
+Contains declarations and proofs adapted from openai/math
+(https://github.com/openai/math, commit d8a83e95f2784780115951f4e26343f0de305676):
+lean/OAI/Computability/MatchingCount/OddMincut.lean.
+Upstream authors: OpenAI. Released under the Apache License 2.0; see audit/vendor-licenses/openai-math-LICENSE.txt.
+
+Modifications: Copyright (c) 2026 Juan Pablo Traverso Gianini, released under the same license.
+-/
 import OAI.Computability.MatchingCount.OddCutUncross
 import BinaryTerminalMincut
 

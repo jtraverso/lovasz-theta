@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Fill companion figures only from matching complete audit/export receipts."""
+"""Apply the Preprint 1.0.2 companion changes, checking figures against the complete audit/export receipts.
+
+The inputs in source-baseline/ are byte copies of the published 1.0.1 companions
+(tag paper-iv-v1.0.1); the 1.0.1 placeholder filling is preserved in that tag.
+"""
 import argparse
 import difflib
 import json
@@ -8,6 +12,14 @@ import re
 from apply_editorial_changes import math_nodes, once, sha
 
 ROOT = Path(__file__).resolve().parent.parent
+ATTRIBUTION = {
+    'en': 'Four modules, `BinaryOddMincut`, `BinaryTerminalMincut`, `BinaryRecursiveEval`, and `BinaryRecursiveInvariant`, adapt Lean code from [openai/math](https://github.com/openai/math) (commit `d8a83e95f2784780115951f4e26343f0de305676`; upstream authors: OpenAI; Apache License 2.0). Each carries the upstream authorship and license notice in its source header.',
+    'es': 'Cuatro módulos, `BinaryOddMincut`, `BinaryTerminalMincut`, `BinaryRecursiveEval` y `BinaryRecursiveInvariant`, adaptan código Lean de [openai/math](https://github.com/openai/math) (commit `d8a83e95f2784780115951f4e26343f0de305676`; autores originales: OpenAI; licencia Apache 2.0). Cada uno lleva en la cabecera de su fuente el aviso de autoría y licencia de origen.',
+}
+BOOK = {
+    'en': "For Proposition 3.2, the book oracle also has its own proof in Mathlib's `Turing.TM2` model through the `PolyComputes` programs of openai/math: `BinaryBookPadded.run_computes` gives its polynomial-time computability, and `BinaryBookPadded.run_realized` shows that, on the binary encoding of rational book data, its output records one pair of the two-padded coordinates realized by a supported correlation matrix that attains the maximum of the book objective.",
+    'es': 'Para la Proposición 3.2, el oráculo de libros tiene además una demostración propia en el modelo `Turing.TM2` de Mathlib mediante los programas `PolyComputes` de openai/math: `BinaryBookPadded.run_computes` da su computabilidad en tiempo polinomial y `BinaryBookPadded.run_realized` muestra que, sobre la codificación binaria de datos racionales del libro, su salida registra un par de las coordenadas con doble relleno realizado por una matriz de correlación soportada que alcanza el máximo del objetivo del libro.',
+}
 
 def main():
     parser = argparse.ArgumentParser()
@@ -44,6 +56,7 @@ def main():
         'UnifiedPSD.ConcreteGraphExecutionScale.optimize_value_denominator_sharp',
         'UnifiedPSD.BinaryGraphOptimizer.run_correct',
         'UnifiedPSD.BookValueScale.value_bits',
+        'UnifiedPSD.BinaryBookPadded.run_realized',
     }
     assert required <= proof_names, required - proof_names
     values = {
@@ -62,29 +75,21 @@ def main():
     rows = []
     for lang in ['en','es']:
         baseline = ROOT / f'source-baseline/companion-{lang}.md'
-        source = baseline.read_text()
+        source = baseline.read_text(encoding='utf-8')
         text = source
         for key, value in values.items():
             if '{{' + key + '}}' in text:
                 text = once(text, '{{' + key + '}}', str(value))
         if lang == 'en':
-            text = once(text, '**Private author review · December 12, 2026.**', '**Preprint 1.0.1 · December 12, 2026.**')
-            old = '**Draft status: the new optimization and export gates are pending.** The verified historical baseline is commit `233c05b73ec9a1133dd8772bc888ac7ec5dc1032`; the fields below will be populated from the new receipts.'
-            new = '**Formal freeze verified.** The selected audit, complete declaration export, and independent public-import client pass on the pinned sources. The receipts below identify their exact scope and artifacts.'
-            text = once(text, old, new)
-            text = once(text, ' Conjecture 7.1 and the explicitly open research questions remain open.', '')
-            text = once(text, 'Its computability is formalized; no polynomial extraction bound is asserted for that separate construction.', 'The companion verifies computability of this extraction without bounding its running time.')
-            text = once(text, 'Reused libraries and generated helpers are included in this census.', f'The export scope comprises {catalog["module_count"]} local source modules, including reused libraries and generated helpers.')
-            text = once(text, '- [Exact selected endpoint types](../../audit/FINAL-ENDPOINTS.json)', '- [Exact selected endpoint types](../../audit/FINAL-ENDPOINTS.json)\n- [Manuscript public-export receipt](../../audit/MANUSCRIPT-EXPORT-RECEIPT.json)\n- [Complete manuscript API after public import](../../audit/export/MANUSCRIPT-EXPORTED-API.md)')
+            text = once(text, '# Paper IV — formal companion to Preprint 1.0.1\n', '# Paper IV — formal companion to Preprint 1.0.2\n')
+            text = once(text, '**Preprint 1.0.1 · December 12, 2026.**', '**Preprint 1.0.2 · December 19, 2026.**')
+            text = once(text, 'the compiler, and the pinned package versions.\n', 'the compiler, and the pinned package versions.\n\n' + ATTRIBUTION['en'] + '\n')
+            text = once(text, 'numerical height bound, or real matrix as input.\n', 'numerical height bound, or real matrix as input. ' + BOOK['en'] + '\n')
         else:
-            text = once(text, '**Revisión privada del autor · 12 de diciembre de 2026.**', '**Preprint 1.0.1 · 12 de diciembre de 2026.**')
-            old = '**Estado del borrador: los nuevos controles de optimización y exportación están pendientes.** La base histórica verificada es el commit `233c05b73ec9a1133dd8772bc888ac7ec5dc1032`; los campos siguientes se completarán desde los nuevos recibos.'
-            new = '**Freeze formal verificado.** La auditoría seleccionada, la exportación completa de declaraciones y el cliente independiente de importación pública pasan sobre las fuentes fijadas. Los recibos siguientes identifican su alcance y sus artefactos exactos.'
-            text = once(text, old, new)
-            text = once(text, ' La Conjetura 7.1 y las preguntas de investigación expresamente abiertas permanecen abiertas.', '')
-            text = once(text, 'Su computabilidad está formalizada; no se afirma una cota polinomial de extracción para esa construcción separada.', 'El companion verifica la computabilidad de esta extracción sin acotar su tiempo de ejecución.')
-            text = once(text, 'El censo incluye las bibliotecas reutilizadas y los auxiliares generados.', f'El alcance de exportación comprende {catalog["module_count"]} módulos fuente locales, incluidas las bibliotecas reutilizadas y los auxiliares generados.')
-            text = once(text, '- [Tipos exactos de los endpoints seleccionados](../../audit/FINAL-ENDPOINTS.json)', '- [Tipos exactos de los endpoints seleccionados](../../audit/FINAL-ENDPOINTS.json)\n- [Recibo de exportación pública del manuscrito](../../audit/MANUSCRIPT-EXPORT-RECEIPT.json)\n- [API completa del manuscrito tras importación pública](../../audit/export/MANUSCRIPT-EXPORTED-API.md)')
+            text = once(text, '# Paper IV — companion formal del Preprint 1.0.1\n', '# Paper IV — companion formal del Preprint 1.0.2\n')
+            text = once(text, '**Preprint 1.0.1 · 12 de diciembre de 2026.**', '**Preprint 1.0.2 · 19 de diciembre de 2026.**')
+            text = once(text, 'el compilador y las versiones fijadas de los paquetes.\n', 'el compilador y las versiones fijadas de los paquetes.\n\n' + ATTRIBUTION['es'] + '\n')
+            text = once(text, 'una cota numérica de altura ni una matriz real.\n', 'una cota numérica de altura ni una matriz real. ' + BOOK['es'] + '\n')
         text = text.replace('](../../audit/', '](source/audit/')
         assert '{{' not in text
         assert math_nodes(source) == math_nodes(text)
@@ -93,10 +98,10 @@ def main():
             if url.startswith('source/audit/'):
                 assert (formal / url.removeprefix('source/')).is_file(), url
         destination = ROOT / f'05_formalization/companion-{lang}.md'
-        destination.write_text(text)
-        (ROOT / f'02_validation/editorial/final-companion-{lang}.diff').write_text(''.join(difflib.unified_diff(source.splitlines(True), text.splitlines(True), fromfile=f'private-review/companion-{lang}.md', tofile=f'publication/companion-{lang}.md')))
-        rows.append({'language':lang,'source':str(baseline.relative_to(ROOT)),'source_sha256':sha(baseline),'output':str(destination.relative_to(ROOT)),'output_sha256':sha(destination),'mathematical_tokens_unchanged':True})
-    receipt = {'status':'PASS','values':values,'source_receipts':{name:{'path':str(path.relative_to(formal)),'sha256':sha(path)} for name,path in paths.items()},'outputs':rows,'script_sha256':sha(Path(__file__))}
+        destination.write_text(text, encoding='utf-8', newline='\n')
+        (ROOT / f'02_validation/editorial/edition-1.0.2-companion-{lang}.diff').write_text(''.join(difflib.unified_diff(source.splitlines(True), text.splitlines(True), fromfile=f'1.0.1/companion-{lang}.md', tofile=f'1.0.2/companion-{lang}.md')), encoding='utf-8', newline='\n')
+        rows.append({'language':lang,'source':baseline.relative_to(ROOT).as_posix(),'source_sha256':sha(baseline),'output':destination.relative_to(ROOT).as_posix(),'output_sha256':sha(destination),'mathematical_tokens_unchanged':True})
+    receipt = {'status':'PASS','edition':'1.0.2','previous_edition':'1.0.1','values':values,'source_receipts':{name:{'path':path.relative_to(formal).as_posix(),'sha256':sha(path)} for name,path in paths.items()},'outputs':rows,'script_sha256':sha(Path(__file__))}
     (ROOT / '02_validation/editorial/COMPANION-VERIFICATION.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps({'status':'PASS','values':values}))
 

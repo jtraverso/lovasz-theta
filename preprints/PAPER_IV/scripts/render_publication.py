@@ -161,9 +161,9 @@ def build(md):
     (RECORDS / (md.stem + "-pdfinfo.txt")).write_text(info)
     result = {
         "status": "PASS" if not issues else "LAYOUT_REVIEW_REQUIRED",
-        "document": str(md.relative_to(ROOT)), "language": language,
-        "source": str(md.relative_to(ROOT)),
-        "pdf": str((md.parent / pdf.name).relative_to(ROOT)),
+        "document": md.relative_to(ROOT).as_posix(), "language": language,
+        "source": md.relative_to(ROOT).as_posix(),
+        "pdf": (md.parent / pdf.name).relative_to(ROOT).as_posix(),
         "source_sha256": sha(md), "tex_sha256": sha(path), "pdf_sha256": sha(pdf),
         "pdf_bytes": pdf.stat().st_size,
         "equation_tags": tags, "math_expressions_preserved": len(expressions),
@@ -193,14 +193,14 @@ def main():
     documents=[]
     for lang in ([args.language] if args.language else ['en','es']):
         if args.kind in ['manuscript','all']:
-            documents.append(MANUSCRIPTS / f'paper-iv-preprint-1.0.1-{lang}.md')
+            documents.append(MANUSCRIPTS / f'paper-iv-preprint-1.0.2-{lang}.md')
         if args.kind in ['companion','all']:
             documents.append(FORMAL / f'companion-{lang}.md')
     for md in documents:
         results.append(build(md))
     inputs = [Path(__file__)] + sorted(LAYOUT.glob('*.tex')) + sorted((MANUSCRIPTS/'figures').glob('*'))
-    receipt={'status':'PASS' if all(x['status']=='PASS' for x in results) else 'LAYOUT_REVIEW_REQUIRED', 'edition':'1.0.1','publication_status':'PUBLICATION_CANDIDATE_AWAITING_AUTHOR_MERGE','outputs':results,
-        'layout_sources':{str(p.relative_to(ROOT)):sha(p) for p in inputs if p.is_file()}}
+    receipt={'status':'PASS' if all(x['status']=='PASS' for x in results) else 'LAYOUT_REVIEW_REQUIRED', 'edition':'1.0.2','publication_status':'PREPARED_UNPUBLISHED_AWAITING_AUTHOR_MERGE','outputs':results,
+        'layout_sources':{p.relative_to(ROOT).as_posix():sha(p) for p in inputs if p.is_file()}}
     (ROOT/'02_validation/PDF-RENDER-RECEIPT.json').write_text(json.dumps(receipt,indent=2)+'\n')
 
 if __name__=='__main__':main()

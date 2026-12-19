@@ -1,25 +1,35 @@
-# Paper IV — Preprint 1.0.1
+# Paper IV — Preprint 1.0.2
 
-Edition date: December 12, 2026. Previous public edition: Preprint 1.0.
+Edition date: December 19, 2026. DOI: 10.5281/zenodo.25058092 (all versions); this version: 10.5281/zenodo.25412164. Previous public edition: Preprint 1.0.1 (DOI 10.5281/zenodo.25058093).
 
-## Mathematical and formal changes
+This edition incorporates the corrections recorded on December 19, 2026 in `publication/paper-iv/PAPER-IV-1.0.1-ERRATA.md` of the series repository. They concern attribution notices and one row of the coverage map. No mathematical statement, proof, equation, numbering or Lean declaration changes.
 
-This edition supplies the completed graph-level formalization: recursive extraction from an arbitrary supported PSD matrix, rationality and retention locality for the canonical blocks, signed rational optimization, and the instantiated polynomial binary Turing-machine optimizer. The selected manuscript interface contains 625 declarations (541 theorems and 84 definitions), preserving the 606 interfaces of the completed formal-closure baseline and adding 19 optimization interfaces.
+## Changelog
 
-The denominator argument now counts auxiliary book values by C_B = 4(1 + ell_B + choose(ell_B,2)), with 2 C_B = e_B^2 + 7. Consequently 2 T(G) <= m^2 + 9m, and the common denominator satisfies D <= 2^(32(L+1)(m^2+9m)). The same denominator controls the actual dynamic-programming messages and the returned optimal value. Bounded book size gives T(G) <= m + 4km. These sharpen denominator estimates; the established polynomial running-time theorem continues to use its valid conservative numerator and operand bounds.
+1. **Attribution of modules adapted from openai/math.** `BinaryOddMincut.lean`, `BinaryTerminalMincut.lean`, `BinaryRecursiveEval.lean` and `BinaryRecursiveInvariant.lean` now begin with a comment naming the upstream file in [openai/math](https://github.com/openai/math) (commit `d8a83e95f2784780115951f4e26343f0de305676`), its authors (OpenAI), its license (Apache 2.0) and the modifications. No other line of these files changes. The four modules were recompiled with the pinned Lean 4.35.0-rc3 toolchain and dependencies; their source, object and receipt hashes are updated in the provenance records.
+2. **Recompilation evidence.** The compiled objects of the four modules change only because source positions move. The 1.0.2 header receipt compares the declaration names, kinds, types and values of the old and new objects and records that they are identical.
+3. **Port records.** `05_formalization/source/audit/vendor-licenses/README.md` cited four port records that were not shipped (`oai-ellipsoid-geometry-ports.json`, `oai-flow-core-port.json`, `binary-cut-port.json`, `ALGORITHM-CONTINUATION.md`). The sentence now points to the file headers and to `NOTICE.md`.
+4. **Notice.** `NOTICE.md` names the four modules adapted from openai/math and states that they carry the upstream notice.
+5. **Coverage map, Proposition 3.2.** The row now also cites `UnifiedPSD.BinaryBookPadded.run_computes` and `UnifiedPSD.BinaryBookPadded.run_realized`, which prove the padded binary book oracle in Mathlib's `Turing.TM2` model through the `PolyComputes` programs of openai/math. Both declarations were already in the public API of Preprint 1.0.1.
+6. **Manuscripts.** Edition header (Preprint 1.0.2, December 19, 2026), concept DOI 10.5281/zenodo.25058092 (all versions) with the version DOI 10.5281/zenodo.25412164, repository link to the tag `paper-iv-v1.0.2` and the path `preprints/PAPER_IV`, and the link to the formal companion. Section 6 adds one sentence on the four adapted modules, and reference [21] (openai/math) is appended; references [1]–[20] are unchanged. The mathematical expressions of both languages are identical to those of 1.0.1.
+7. **Formal companions.** Edition header, the same attribution sentence, and one sentence on the two `BinaryBookPadded` declarations for Proposition 3.2.
+8. **Metadata.** Version records, citation file, identifiers, release workflow, checksums and archives for 1.0.2.
 
-Theorem 3.4 explains the masked-weight identity for selected induced subgraphs and identifies the formal endpoint behind the explicit oracle constant 64. The optimizer transports rational squared coordinates and a block assignment; its correctness theorem supplies the real PSD realization.
+No mathematical statement, proof, equation, equation number or Lean declaration changes. The declaration census, the 625 public manuscript interfaces, the axiom audit and the exact certificates are those of Preprint 1.0.1.
 
-Appendix D.1 includes the direct capacitated-flow reduction and doubled-cut rounding. The finite criteria produce one law satisfying every Poisson test. The full formal correspondence also covers the exact local curves, arithmetic classification, examples, appendices, and conditional structural assertions in Section 7.
+## Registro de cambios
 
-## Editorial and reference changes
+1. **Atribución de los módulos adaptados de openai/math.** `BinaryOddMincut.lean`, `BinaryTerminalMincut.lean`, `BinaryRecursiveEval.lean` y `BinaryRecursiveInvariant.lean` comienzan ahora con un comentario que indica el archivo de origen en [openai/math](https://github.com/openai/math) (commit `d8a83e95f2784780115951f4e26343f0de305676`), sus autores (OpenAI), su licencia (Apache 2.0) y las modificaciones. Ninguna otra línea de estos archivos cambia. Los cuatro módulos se recompilaron con la cadena Lean 4.35.0-rc3 y las dependencias fijadas; los hashes de fuente, objeto y recibo se actualizaron en los registros de procedencia.
+2. **Evidencia de recompilación.** Los objetos compilados de los cuatro módulos cambian solo porque se desplazan las posiciones en la fuente. El recibo de cabeceras de 1.0.2 compara nombres, clases, tipos y valores de las declaraciones de los objetos antiguos y nuevos, y registra que son idénticos.
+3. **Registros de portado.** `05_formalization/source/audit/vendor-licenses/README.md` citaba cuatro registros de portado que no se incluían (`oai-ellipsoid-geometry-ports.json`, `oai-flow-core-port.json`, `binary-cut-port.json`, `ALGORITHM-CONTINUATION.md`). La frase remite ahora a las cabeceras de los archivos y a `NOTICE.md`.
+4. **Aviso.** `NOTICE.md` nombra los cuatro módulos adaptados de openai/math e indica que llevan el aviso de origen.
+5. **Mapa de cobertura, Proposición 3.2.** La fila cita también `UnifiedPSD.BinaryBookPadded.run_computes` y `UnifiedPSD.BinaryBookPadded.run_realized`, que demuestran el oráculo binario de libros con relleno en el modelo `Turing.TM2` de Mathlib mediante los programas `PolyComputes` de openai/math. Ambas declaraciones ya estaban en la API pública del Preprint 1.0.1.
+6. **Manuscritos.** Encabezado de edición (Preprint 1.0.2, 19 de diciembre de 2026), DOI de concepto 10.5281/zenodo.25058092 (todas las versiones) con el DOI de la versión 10.5281/zenodo.25412164, enlace del repositorio a la etiqueta `paper-iv-v1.0.2` y a la ruta `preprints/PAPER_IV`, y enlace al companion formal. La Sección 6 añade una frase sobre los cuatro módulos adaptados y se agrega la referencia [21] (openai/math); las referencias [1]–[20] no cambian. Las expresiones matemáticas de ambos idiomas son idénticas a las de 1.0.1.
+7. **Companions formales.** Encabezado de edición, la misma frase de atribución y una frase sobre las dos declaraciones de `BinaryBookPadded` para la Proposición 3.2.
+8. **Metadatos.** Registros de versión, archivo de citación, identificadores, workflow de publicación, sumas de verificación y archivos para 1.0.2.
 
-The English and Spanish manuscripts incorporate the final Section 6 wording, remove the private-review header, and use an absolute immutable public URL for the formal companion. The bibliographic entry for Poisson I identifies its already public v1.0 release and PDF. The final DOI identifiers are included in the manuscript header and the Poisson reference; the internal publication record tracks their registration separately.
-
-The checked thin spaces in Lemma 2.6, Lemma 3.1, Theorems 4.3 and 4.7, Appendix C, and Appendix D.1 are preserved. The bibliography and unnumbered raw-versus-convexified retention remark retain the agreed series style.
+No cambia ningún enunciado matemático, demostración, ecuación, numeración ni declaración Lean. El censo de declaraciones, las 625 interfaces públicas del manuscrito, la auditoría de axiomas y los certificados exactos son los del Preprint 1.0.1.
 
 ## Verification and distribution
 
-The package provides separate records for all-source compilation, selected interfaces, semantic correspondence, the complete kernel declaration census, and public import clients. Only `propext`, `Classical.choice`, and `Quot.sound` occur in the audited axiom union. Exact certificates and bilingual mathematical parity are replayed independently.
-
-The source manifest, package checksums, standalone formal archive, and full distribution bind the delivered bytes. A clean reproduction helper builds in a new directory with the pinned toolchain and dependency commits. The original 1.0 tag and distribution are preserved.
+The package verifier checks the frozen bytes, the source and compiler-receipt bindings, the catalog, the public interfaces, the semantic-review inputs, the bilingual mathematical parity and the recorded exact-certificate evidence. The source manifest, package checksums, standalone formal archive and full distribution bind the delivered bytes. The tags `paper-iv-v1.0` and `paper-iv-v1.0.1` and their distributions are preserved unchanged.

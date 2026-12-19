@@ -1,8 +1,8 @@
 {
   "schema": "paper-iv-source-manifest-v1",
   "status": "FROZEN",
-  "edition": "1.0.1",
-  "date": "2026-12-12",
+  "edition": "1.0.2",
+  "date": "2026-12-19",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "files": [
     {
@@ -343,7 +343,7 @@
     {
       "path": "audit/export/module-scope.json",
       "bytes": 268077,
-      "sha256": "b396beaa69792aea6f81bf3e00836f9f68458b57c8a1f0d88a8925b761efa2ca"
+      "sha256": "d76cd0b8bb0f0b684b04ccee0e55a2fa856388a4dde630fd552003019b73e2f6"
     },
     {
       "path": "audit/export/public-client-receipt.json",
@@ -497,8 +497,8 @@
     },
     {
       "path": "audit/vendor-licenses/README.md",
-      "bytes": 584,
-      "sha256": "d7ce5ffdf04019142b21000449e7f97993f179cc22537ac07c1893bbf13074e2"
+      "bytes": 780,
+      "sha256": "7bd71eb65dfaef84c8cd00efb598f9c0cc85add81919be083fcaa82cec0dac57"
     },
     {
       "path": "audit/vendor-licenses/openai-math-LICENSE.txt",
@@ -892,8 +892,8 @@
     },
     {
       "path": "lean/BinaryOddMincut.lean",
-      "bytes": 9476,
-      "sha256": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522"
+      "bytes": 9889,
+      "sha256": "1db37fe49f2fb74bef06497ba5936ff5a23171b0ae5e18dd07a1b255439a2e0e"
     },
     {
       "path": "lean/BinaryOddRecursion.lean",
@@ -1017,13 +1017,13 @@
     },
     {
       "path": "lean/BinaryRecursiveEval.lean",
-      "bytes": 2915,
-      "sha256": "c3548097a543c7d660169d94e1125f9aafc3714dcb6c1c8b8526c3d45679ff30"
+      "bytes": 3392,
+      "sha256": "bde3f9a32a3d2b1b2daad8b246d4038bec31e374c3d1adf9889b6aa7cc718928"
     },
     {
       "path": "lean/BinaryRecursiveInvariant.lean",
-      "bytes": 4334,
-      "sha256": "386fc52d11c17e9a3e0bbbe62eff822708f1a078a8947f0259675c9bd88b05a5"
+      "bytes": 4864,
+      "sha256": "ede10393b05922c22a576d61936bc5e2e563c8daa70603c1c9baff7728448482"
     },
     {
       "path": "lean/BinaryRecursiveMachine.lean",
@@ -1077,8 +1077,8 @@
     },
     {
       "path": "lean/BinaryTerminalMincut.lean",
-      "bytes": 3465,
-      "sha256": "b943c78a8c977966dbd9812e4aee81e79bb70772a21be7e07d2c812dd47572f6"
+      "bytes": 3883,
+      "sha256": "2ebf5c94bc2c5a0686ce3e4d800955f9dfb2a3b0b6b46a6826b6c69e9f16b701"
     },
     {
       "path": "lean/BinaryThresholdSearch.lean",

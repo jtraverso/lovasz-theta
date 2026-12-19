@@ -6,8 +6,8 @@ import json
 from pathlib import Path
 
 TARGETS = (
-    'archives/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip',
-    'preprints/PAPER_IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip',
+    'archives/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.2.zip',
+    'preprints/PAPER_IV/05_formalization/psd-iv-formal-preprint-1.0.2.zip',
 )
 PART_DIR = Path('archives/PSD-QUADRATIC-IV/archive-parts')
 PART_SIZE = 8 * 1024 * 1024

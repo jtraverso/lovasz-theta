@@ -51,15 +51,15 @@ def main():
                 canvas.paste(image,(x+(310-image.width)//2,y+25))
             p = CONTACT/f'{pdf.stem}-pages-{start+1}-{min(start+16,len(doc))}.png'
             canvas.save(p)
-            sheets.append({'path':str(p.relative_to(ROOT)),'sha256':sha(p)})
+            sheets.append({'path':p.relative_to(ROOT).as_posix(),'sha256':sha(p)})
         images=[]
         for i in sorted(critical):
             p=TMP/f'{pdf.stem}-page-{i+1}.png'
             doc[i].get_pixmap(matrix=fitz.Matrix(1.4,1.4)).save(p)
-            images.append({'page':i+1,'path':str(p.relative_to(ROOT)),'sha256':sha(p)})
+            images.append({'page':i+1,'path':p.relative_to(ROOT).as_posix(),'sha256':sha(p)})
         assert not link_issues,link_issues
-        rows.append({'pdf':str(pdf.relative_to(ROOT)),'pdf_sha256':sha(pdf),'source':output['source'],'source_sha256':output['source_sha256'],'pages':len(doc),'contact_sheets':sheets,'critical_pages':images,'external_link_check':'PASS','visual_review':'PENDING'})
-    data={'status':'PENDING_VISUAL_REVIEW','edition':'1.0.1','render_receipt_sha256':sha(ROOT/'02_validation/PDF-RENDER-RECEIPT.json'),'outputs':rows,'render_script_sha256':sha(Path(__file__))}
+        rows.append({'pdf':pdf.relative_to(ROOT).as_posix(),'pdf_sha256':sha(pdf),'source':output['source'],'source_sha256':output['source_sha256'],'pages':len(doc),'contact_sheets':sheets,'critical_pages':images,'external_link_check':'PASS','visual_review':'PENDING'})
+    data={'status':'PENDING_VISUAL_REVIEW','edition':'1.0.2','render_receipt_sha256':sha(ROOT/'02_validation/PDF-RENDER-RECEIPT.json'),'outputs':rows,'render_script_sha256':sha(Path(__file__))}
     (ROOT/'02_validation/PDF-VISUAL-QA.json').write_text(json.dumps(data,indent=2)+'\n')
     print(json.dumps({'status':data['status'],'documents':[{'pdf':x['pdf'],'pages':x['pages'],'critical_pages':[p['page'] for p in x['critical_pages']],'contact_sheets':len(x['contact_sheets'])} for x in rows]}))
 

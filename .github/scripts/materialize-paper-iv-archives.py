@@ -23,8 +23,8 @@ MANIFEST = PARTS / "manifest.json"
 SCHEMA = "paper-iv-archive-parts-v1"
 MAX_PART_BYTES = 8 * 1024 * 1024
 DESTINATIONS = {
-    "archives/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
-    "preprints/PAPER_IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
+    "archives/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.2.zip",
+    "preprints/PAPER_IV/05_formalization/psd-iv-formal-preprint-1.0.2.zip",
 }
 # The frozen transport manifest records the paths used before the 2026-12-13
 # restructuring; they are mapped through the repository's path migration table.

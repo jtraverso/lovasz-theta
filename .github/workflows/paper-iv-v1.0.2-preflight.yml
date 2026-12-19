@@ -1,0 +1,135 @@
+name: Preflight Paper IV Preprint 1.0.2 (verification only)
+
+# Manual runs only. Verification only: no secrets, no release, no tag, no Zenodo.
+# Compiles every local Lean module from source exactly like the verify job of the
+# release workflow and uploads the compile receipts and object hashes it produces,
+# even when a later consistency check fails.
+on:
+  workflow_dispatch:
+    inputs:
+      package_checks:
+        description: "Also materialize the archives and run the package and document checks"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-iv-v1.0.2-preflight
+  cancel-in-progress: false
+
+env:
+  PAPER: preprints/PAPER_IV
+  PYTHONDONTWRITEBYTECODE: "1"
+  PAPERIV_EXPORT_TIMEOUT: "7200"
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - name: Check out the candidate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install the document verifier dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y pandoc
+      - name: Materialize the archive parts
+        if: inputs.package_checks
+        run: python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .
+      - name: Verify the manifest and the exact distribution archive
+        if: inputs.package_checks
+        run: |
+          python3 "$PAPER/03_reproducibility/verify_package.py"
+          python3 .github/scripts/prepare-paper-iv-assets.py "$RUNNER_TEMP/assets"
+      - name: Set up the pinned Lean toolchain
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: preprints/PAPER_IV/05_formalization/source/lean
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+      - name: Recompile every local module and verify both public-import clients
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/paper-iv-lean"
+          python3 "$PAPER/03_reproducibility/rebuild_formal.py" \
+            --get-cache --jobs 2 --output-dir "$output"
+      - name: Compare the fresh reproduction with the frozen gate results
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/paper-iv-lean"
+          python3 - "$PAPER" "$output" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+          paper, output = map(Path, sys.argv[1:])
+          frozen = paper / "05_formalization/source/audit"
+          result = json.loads((output / "verification-receipt.json").read_text())
+          all_sources = json.loads((frozen / "ALL-SOURCE-COMPILE-RECEIPT.json").read_text())
+          selected = json.loads((frozen / "FINAL-FREEZE-RECEIPT.json").read_text())
+          exported = json.loads((frozen / "EXPORT-CLOSURE-RECEIPT.json").read_text())
+          manuscript = json.loads((frozen / "MANUSCRIPT-EXPORT-RECEIPT.json").read_text())
+          checks = [
+              result["status"] == "PASS",
+              result["all_local_project_modules_compiled_from_source"] is True,
+              result["local_object_cache_present_before_build"] is False,
+              result["compiled_local_modules"] == exported["source_files"],
+              result["compiled_local_modules"] == all_sources["local_source_modules"],
+              result["all_source_strict_passes"] == all_sources["strict_passes"],
+              result["selected_endpoints"] == selected["unique_endpoints"],
+              result["selected_kinds"] == selected["endpoint_kinds"],
+              result["manuscript_public_endpoints"] == manuscript["public_endpoints"],
+              result["manuscript_public_endpoints"] == result["selected_endpoints"],
+              result["axiom_union"] == ["Classical.choice", "Quot.sound", "propext"],
+              result["standard_axioms_only"] is True,
+              result["native_or_external_kernel_replay"] is False,
+          ]
+          checks.extend(result["full_export"][key] == exported[key]
+                        for key in result["full_export"])
+          if not all(checks):
+              raise SystemExit("Fresh reproduction differs from the frozen gate results")
+          summary = {key: result[key] for key in [
+              "status", "compiled_local_modules", "selected_endpoints", "selected_kinds",
+              "full_export", "manuscript_public_endpoints", "axiom_union"]}
+          print(json.dumps(summary, indent=2))
+          (output / "verification-summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+          PY
+      - name: Recheck the package after the reproduction
+        if: inputs.package_checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 "$PAPER/03_reproducibility/verify_package.py"
+          git diff --exit-code -- "$PAPER"
+      - name: Record compiled-object hashes
+        if: always()
+        shell: bash
+        run: |
+          output="$RUNNER_TEMP/paper-iv-lean"
+          objects="$output/source/lean/.lake/build/lib/lean"
+          if [ -d "$objects" ]; then
+            (cd "$objects" && find . -type f -name '*.olean' -print0 | sort -z | xargs -0 sha256sum) > "$output/olean-sha256.txt"
+          fi
+          echo "commit: $(git rev-parse HEAD)" > "$output/preflight-commit.txt"
+      - name: Upload compile receipts, logs and object hashes
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: paper-iv-v1.0.2-preflight-${{ github.run_id }}
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            ${{ runner.temp }}/paper-iv-lean/*.json
+            ${{ runner.temp }}/paper-iv-lean/*.txt
+            ${{ runner.temp }}/paper-iv-lean/reproduction-logs/
+            ${{ runner.temp }}/paper-iv-lean/source/logs/
+            ${{ runner.temp }}/paper-iv-lean/source/audit/
