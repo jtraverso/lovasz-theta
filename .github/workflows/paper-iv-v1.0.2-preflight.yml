@@ -16,7 +16,7 @@ on:
         type: boolean
         default: true
       render_documents:
-        description: "Render the manuscripts and companions (Debian TeX Live, Pandoc 3.1.11.1)"
+        description: "Render the manuscripts and companions (Debian TeX Live, Pandoc 3.1.11.1); companions stay byte-identical to 1.0.1"
         type: boolean
         default: false
 
@@ -167,7 +167,7 @@ jobs:
           set -euo pipefail
           cd "$PAPER"
           python3 scripts/prepare_publication_tex.py
-          python3 scripts/render_publication.py
+          python3 scripts/render_publication.py --kind manuscript
           python3 scripts/render_visual_review.py
           python3 -c "import json; r = json.load(open('02_validation/PDF-RENDER-RECEIPT.json')); print(json.dumps([{k: o[k] for k in ('document', 'status', 'pages', 'engine', 'pandoc', 'tex_issues')} for o in r['outputs']], indent=2))"
       - name: Upload the rendered documents and receipts
