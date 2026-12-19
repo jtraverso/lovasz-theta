@@ -1,20 +1,24 @@
 {
   "status": "PASS",
   "public_links_status": "PASS",
-  "edition": "1.0.1",
-  "publication_status": "PUBLICATION_CANDIDATE_AWAITING_AUTHOR_MERGE",
+  "edition": "1.0.2",
+  "previous_edition": "1.0.1",
+  "publication_status": "PREPARED_UNPUBLISHED_AWAITING_AUTHOR_MERGE",
   "outputs": [
     {
       "language": "en",
       "source": "source-baseline/paper-iv-preprint-1.0.1-en.md",
-      "source_sha256": "51a54d4204d771ef887d21ba712d9d663b0d6a1ebb4e0bda0c83ea142dc1b2c8",
-      "output": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
-      "output_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+      "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+      "output": "01_manuscript/paper-iv-preprint-1.0.2-en.md",
+      "output_sha256": "399f48a057a87f42218f79b595cd158e1949eedf96c2e45b16090101a3e42468",
       "equation_tags": 84,
       "mathematical_expressions": 1517,
       "math_tokens_unchanged": true,
+      "math_token_comparison": "pandoc --from=markdown+tex_math_dollars+raw_tex+autolink_bare_uris-smart --to=json; ordered list of Math nodes of 1.0.1 and 1.0.2 is identical",
       "named_statement_headers_unchanged": true,
+      "equation_tags_unchanged": true,
       "author_sections_unchanged": true,
+      "previous_references_unchanged": true,
       "spacing_checks": [
         {
           "location": "Lemma 2.6",
@@ -61,14 +65,17 @@
     {
       "language": "es",
       "source": "source-baseline/paper-iv-preprint-1.0.1-es.md",
-      "source_sha256": "c1ad23f60e63e6f6745b43a9077c2b358c08d66e80b0bf5ce16dcf1562c1f726",
-      "output": "01_manuscript/paper-iv-preprint-1.0.1-es.md",
-      "output_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+      "source_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
+      "output": "01_manuscript/paper-iv-preprint-1.0.2-es.md",
+      "output_sha256": "94b2a9f8d4f579feb01a1a18a69bb09f779f66a9f841952714ba56fe65b8283d",
       "equation_tags": 84,
       "mathematical_expressions": 1517,
       "math_tokens_unchanged": true,
+      "math_token_comparison": "pandoc --from=markdown+tex_math_dollars+raw_tex+autolink_bare_uris-smart --to=json; ordered list of Math nodes of 1.0.1 and 1.0.2 is identical",
       "named_statement_headers_unchanged": true,
+      "equation_tags_unchanged": true,
       "author_sections_unchanged": true,
+      "previous_references_unchanged": true,
       "spacing_checks": [
         {
           "location": "Lemma 2.6",
@@ -114,11 +121,22 @@
     }
   ],
   "bilingual_mathematics": "IDENTICAL",
-  "script_sha256": "fc7d491ab35471d9bf2b3dfffdaa305e87c074bf60f2bc79a9724d80d57dabd6",
-  "links_config_sha256": "3c1892fa4cfeff3b0155cc66a679c5a6d920d00cc7f031c7d532e4d41f76dfbf",
-  "public_links_scope": "Absolute companion URLs pinned to the immutable source commit; Repository header URL configured for the final version tag.",
+  "pandoc": "pandoc 3.9.0.2",
+  "script_sha256": "b32bc6889e89fafac2240ef70c176e27762e15a6fca46e2beec3aa5eab5e1922",
+  "links_config_sha256": "9347e0a5d76eb970eff2cca7280026aafeb7ac7ac5d252208bd8db939fe3868a",
+  "changes": [
+    "Edition header: Preprint 1.0.2, December 19, 2026",
+    "DOI: concept DOI 10.5281/zenodo.25058092 (all versions), with the version DOI 10.5281/zenodo.25412164 as a secondary identifier",
+    "Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV",
+    "Companion link pinned to the immutable commit of the 1.0.2 formal companion",
+    "Section 6: one sentence on the four modules adapted from openai/math",
+    "References: entry 21 (openai/math) appended; entries 1-20 unchanged"
+  ],
+  "public_links_scope": "Absolute companion URLs pinned to the immutable 1.0.2 companion commit; Repository header URL configured for the final version tag.",
   "doi_metadata": {
-    "paper_iv": "10.5281/zenodo.25058093",
+    "paper_iv": "10.5281/zenodo.25412164",
+    "paper_iv_concept": "10.5281/zenodo.25058092",
+    "paper_iv_previous_version": "10.5281/zenodo.25058093",
     "poisson": "10.5281/zenodo.24954502"
   },
   "doi_activation_asserted": false

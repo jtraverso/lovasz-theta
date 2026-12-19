@@ -11,6 +11,14 @@ on:
         description: "Also materialize the archives and run the package and document checks"
         type: boolean
         default: true
+      run_lean:
+        description: "Recompile every local Lean module and run the formal gates"
+        type: boolean
+        default: true
+      render_documents:
+        description: "Render the manuscripts and companions (Debian TeX Live, Pandoc 3.1.11.1)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -26,6 +34,7 @@ env:
 
 jobs:
   verify:
+    if: inputs.run_lean
     runs-on: ubuntu-24.04
     timeout-minutes: 360
     steps:
@@ -133,3 +142,47 @@ jobs:
             ${{ runner.temp }}/paper-iv-lean/reproduction-logs/
             ${{ runner.temp }}/paper-iv-lean/source/logs/
             ${{ runner.temp }}/paper-iv-lean/source/audit/
+
+  render:
+    # Renders the 1.0.2 manuscripts and companions with the toolchain recorded for
+    # 1.0.1 (Debian TeX Live and Pandoc 3.1.11.1) and uploads them for review.
+    if: inputs.render_documents
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 120
+    steps:
+      - name: Install the document toolchain
+        run: |
+          apt-get update
+          apt-get install --no-install-recommends -y git ca-certificates python3 python3-pil python3-fitz \
+            pandoc poppler-utils texlive-xetex texlive-latex-recommended texlive-latex-extra \
+            texlive-lang-spanish texlive-fonts-recommended fonts-lmodern lmodern
+      - name: Check out the candidate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Render manuscripts and companions
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$PAPER"
+          python3 scripts/prepare_publication_tex.py
+          python3 scripts/render_publication.py
+          python3 scripts/render_visual_review.py
+          python3 -c "import json; r = json.load(open('02_validation/PDF-RENDER-RECEIPT.json')); print(json.dumps([{k: o[k] for k in ('document', 'status', 'pages', 'engine', 'pandoc', 'tex_issues')} for o in r['outputs']], indent=2))"
+      - name: Upload the rendered documents and receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: paper-iv-v1.0.2-documents-${{ github.run_id }}
+          if-no-files-found: warn
+          retention-days: 30
+          path: |
+            preprints/PAPER_IV/01_manuscript/*.pdf
+            preprints/PAPER_IV/01_manuscript/*.tex
+            preprints/PAPER_IV/05_formalization/companion-*.pdf
+            preprints/PAPER_IV/05_formalization/companion-*.tex
+            preprints/PAPER_IV/02_validation/PDF-RENDER-RECEIPT.json
+            preprints/PAPER_IV/02_validation/PDF-VISUAL-QA.json
+            preprints/PAPER_IV/02_validation/layout/receipts/
+            preprints/PAPER_IV/02_validation/visual/

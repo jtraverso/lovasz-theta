@@ -1,0 +1,27 @@
+--- 1.0.1/paper-iv-preprint-1.0.1-en.md
++++ 1.0.2/paper-iv-preprint-1.0.2-en.md
+@@ -4,8 +4,8 @@
+ Independent researcher, Santiago, Chile  
+ [jtraverso@gmail.com](mailto:jtraverso@gmail.com) · [ORCID: 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)  
+ **Paper IV of Positive semidefinite completion and graph optimization**  
+-Preprint 1.0.1 · December 12, 2026  
+-DOI: [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Repository](https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV)
++Preprint 1.0.2 · December 19, 2026  
++DOI: [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092) (all versions) · this version: [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164) · [Repository](https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.2/preprints/PAPER_IV)
+ 
+ **2020 Mathematics Subject Classification.** Primary 05C50, 90C22; Secondary 05C70, 60C05, 68V20.
+ 
+@@ -1561,7 +1561,7 @@
+ 
+ For the block class of Corollary 5.3 at $r=2$, a separate effective construction computes rational local tables from a rational supported correlation matrix and produces a compact matching law. The companion verifies computability of this extraction without bounding its running time.
+ 
+-The [formal companion](https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md) gives the complete declaration map, exact hypotheses, and reproduction commands. Its audit permits only `propext`, `Classical.choice`, and `Quot.sound`, and records source and compiled-object hashes.
++The [formal companion](https://github.com/jtraverso/lovasz-theta/blob/421b958c86c7c7ad810e9d55140829788dfb008a/preprints/PAPER_IV/05_formalization/companion-en.md) gives the complete declaration map, exact hypotheses, and reproduction commands. Its audit permits only `propext`, `Classical.choice`, and `Quot.sound`, and records source and compiled-object hashes. Four modules of the companion adapt Lean code from openai/math [21] (Apache License 2.0) and carry its authorship and license notice.
+ 
+ ## 7. Further questions
+ 
+@@ -2332,3 +2332,4 @@
+ 18. P. Nuti and J. Vondrák. Towards an optimal contention resolution scheme for matchings. *Mathematical Programming* **210**(1) (2025), 761–792. [DOI: 10.1007/s10107-024-02178-w](https://doi.org/10.1007/s10107-024-02178-w). [arXiv:2211.03599v2](https://arxiv.org/abs/2211.03599v2).
+ 19. H. Finner. A generalization of Hölder's inequality and some probability inequalities. *Annals of Probability* **20**(4) (1992), 1893–1901. [DOI: 10.1214/aop/1176989534](https://doi.org/10.1214/aop/1176989534).
+ 20. H.-J. Schmidt. *Theory of ground states for classical Heisenberg spin systems III*. [arXiv:1707.06512v2](https://arxiv.org/abs/1707.06512v2) (2017).
++21. OpenAI. *openai/math*. Lean source repository, commit `d8a83e95f2784780115951f4e26343f0de305676`. Apache License 2.0. [Repository](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676).

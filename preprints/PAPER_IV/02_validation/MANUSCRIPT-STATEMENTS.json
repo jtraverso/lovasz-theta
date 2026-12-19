@@ -1,6 +1,6 @@
 {
-  "source": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
-  "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
+  "source": "01_manuscript/paper-iv-preprint-1.0.2-en.md",
+  "source_sha256": "399f48a057a87f42218f79b595cd158e1949eedf96c2e45b16090101a3e42468",
   "statement_headers_sha256": "bb3af45a037dddaa594d39fbe0ed4980dfdfaff5a44ba3155fb736438e43886a",
   "count": 35,
   "proved_count": 34,
