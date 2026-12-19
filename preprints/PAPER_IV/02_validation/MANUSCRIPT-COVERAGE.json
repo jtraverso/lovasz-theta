@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "edition": "1.0.1",
+  "edition": "1.0.2",
   "proved_entries": 38,
   "open_entries": 1,
   "baseline_statement_bodies_preserved": true,
@@ -11,8 +11,14 @@
     "02_validation/semantic-baseline/formal-closure-en.md": "7347d6829869030968ac8f865cbcef19738a0681712b4ddb2375924751e7b5f8",
     "02_validation/semantic-baseline/FINAL-MANUSCRIPT-COVERAGE-20261211.md": "82012334d28bc50828f7206638a8e67fae10564a5d60d191999a76d2468a0f69",
     "02_validation/SEMANTIC-DELTA-REVIEW.md": "490b90cc0be836b6bb5531094242efb5a7da4c677948315c8e431f783cdd5a34",
-    "05_formalization/source/audit/OPTIMIZATION-COMPATIBILITY.json": "c336de368df434fdd7410ed11fbcd7dfe042a6038ad6bbd54893f263540dbdd1",
-    "05_formalization/source/audit/MANUSCRIPT-EXPORT-RECEIPT.json": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961"
+    "05_formalization/source/audit/OPTIMIZATION-COMPATIBILITY.json": "60271d4a7c9fd49e14d14d625cc018facc303a99fe59cb08a5af4f94df579694",
+    "05_formalization/source/audit/MANUSCRIPT-EXPORT-RECEIPT.json": "ac074a9035a4a805c0844abb268ce32a84463c79215133c1f4f2b2272e5212e2"
+  },
+  "row_additions_1_0_2": {
+    "Proposición 3.2": {
+      "after": "`BookPairInputMachineAudit` |",
+      "replacement": "`BookPairInputMachineAudit`; `BinaryBookPadded.run_computes`, `run_realized` (modelo `Turing.TM2` de Mathlib mediante `PolyComputes` de openai/math) |"
+    }
   },
   "statements": [
     {
@@ -125,7 +131,7 @@
       "body": "**Proposition 3.2 (rational book oracle and reconstruction).** Extend $a,b$ by two zero entries. For every $m\\ge0$ and every real choice of coefficients,\n\n$$\n\\Phi_{B_m}(a,b,c)\n=\\max_{1\\le i<j\\le m+2}\n\\frac{a_i+a_j+b_i+b_j+c+h(a_i-a_j,b_i-b_j,c)}2.\\tag{3.3}\n$$\n\nFor rational input, the value and a maximizing vector in $\\mathcal Q_2(B_m)\\cap\\mathbb Q^{E(B_m)}$ are computable using $\\binom{m+2}{2}$ fixed-size rational oracle calls and polynomial bit time.",
       "body_normalized_sha256": "da8d35cd09734758598be93a1e1ec120118528f98e74bae09a56ff4acf28dbe4",
       "open": false,
-      "coverage_reference": "| Proposición 3.2 | `BookRealOracle.real_book_formula`; `BookRationalOracle.rational_graph_maximum`; `BookOracleEvaluation.support_eq_oracle`, `pairValue_eq_oracle`; auditorías `BookPairMachineAudit`, `BookPairGraphMachineAudit`, `BookPairInputMachineAudit` | Fórmula para todos los coeficientes reales; para datos racionales, valor y cuadrados racionales realizables por una misma matriz, incluidos ceros y el libro sin hojas. La complejidad binaria local tiene una máquina formal y un transporte al grafo. La implementación directa nueva se audita por separado en `ConcreteOptimizerAudit`. |"
+      "coverage_reference": "| Proposición 3.2 | `BookRealOracle.real_book_formula`; `BookRationalOracle.rational_graph_maximum`; `BookOracleEvaluation.support_eq_oracle`, `pairValue_eq_oracle`; auditorías `BookPairMachineAudit`, `BookPairGraphMachineAudit`, `BookPairInputMachineAudit`; `BinaryBookPadded.run_computes`, `run_realized` (modelo `Turing.TM2` de Mathlib mediante `PolyComputes` de openai/math) | Fórmula para todos los coeficientes reales; para datos racionales, valor y cuadrados racionales realizables por una misma matriz, incluidos ceros y el libro sin hojas. La complejidad binaria local tiene una máquina formal y un transporte al grafo. La implementación directa nueva se audita por separado en `ConcreteOptimizerAudit`. |"
     },
     {
       "id": "3.3",

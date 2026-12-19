@@ -11,8 +11,8 @@
   "catalog_declarations": 35526,
   "comparison": "Exact ordered endpoint names, types, kinds, modules, and transitive axiom sets after independent public import",
   "anchors": {
-    "audit/FINAL-FREEZE-RECEIPT.json": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e",
-    "audit/EXPORT-CLOSURE-RECEIPT.json": "75c752c21d4cab064083f06173ccd70fe8eaf8ae65a627bee1cbf182073569d5",
+    "audit/FINAL-FREEZE-RECEIPT.json": "4807d862aef5fa98fde5789c380a9362e8784c9988c7086dc9501509d06fba11",
+    "audit/EXPORT-CLOSURE-RECEIPT.json": "8ab3c5ab8351dfc26f033f37df0572574216a98c44bcd057fd589c68b8a97405",
     "audit/FINAL-ENDPOINTS.json": "ab0a49646f46634c4a2dd06e69204bbd53c89ba0221124f63d619f54258153d7",
     "audit/export/kernel-declarations.jsonl.gz": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053",
     "lean/PaperIV.lean": "f96a275676a6a4ffcbf9d060046d9f6780d3ebaea89e2550bc7233b602459aa0",

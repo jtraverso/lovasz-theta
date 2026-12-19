@@ -13,5 +13,13 @@
   "github_repository": "jtraverso/lovasz-theta",
   "paper_iv_omit_unpublished_doi": false,
   "target_tag": "paper-iv-v1.0.1",
-  "repository_public_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV"
+  "repository_public_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV",
+  "edition_1_0_2": {
+    "note": "Preprint 1.0.2 changes only the formal package; the manuscripts and companions are byte-identical to 1.0.1, so the keys above still describe how those 1.0.1 documents were generated.",
+    "target_tag": "paper-iv-v1.0.2",
+    "concept_doi": "10.5281/zenodo.25058092",
+    "version_doi": "10.5281/zenodo.25412164",
+    "previous_version_doi": "10.5281/zenodo.25058093",
+    "repository_public_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.2/preprints/PAPER_IV"
+  }
 }

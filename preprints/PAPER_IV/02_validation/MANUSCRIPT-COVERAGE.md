@@ -1,4 +1,4 @@
-# Manuscript statement coverage — Preprint 1.0.1
+# Manuscript statement coverage — Preprint 1.0.2
 
 The 38 proved entries include three main-theorem summaries and one numbered example; they are not a count of independent new results. Conjecture 7.1 is listed separately. The preserved baseline map also covers unnumbered examples, tables, structural facts in Section 7, and the appendices.
 
@@ -21,7 +21,7 @@ See the [independent delta review](SEMANTIC-DELTA-REVIEW.md) and [historical ful
 | Theorem 2.8 (exact blockwise retention region). | COVERED / PUBLIC | `lean/GraphLocalityTheorems.lean`: `heterogeneous_retention_iff_induced` |
 | Corollary 2.9 (exact locality of the uniform constant). | COVERED / PUBLIC | `GraphLocalityTheorems.kappa_eq_min_induced_blocks`; `GraphBlockLocality.kappa_eq_one_of_no_blocks` |
 | Lemma 3.1 (two-coordinate support). | COVERED / PUBLIC | `lean/DiagonalCouplingMaximum.lean`: `exists_two_coordinate_matrix_maximum` |
-| Proposition 3.2 (rational book oracle and reconstruction). | COVERED / PUBLIC | `BookRealOracle.real_book_formula`; `BookRationalOracle.rational_graph_maximum`; `BookOracleEvaluation.support_eq_oracle`, `pairValue_eq_oracle`; auditorías `BookPairMachineAudit`, `BookPairGraphMachineAudit`, `BookPairInputMachineAudit` |
+| Proposition 3.2 (rational book oracle and reconstruction). | COVERED / PUBLIC | `BookRealOracle.real_book_formula`; `BookRationalOracle.rational_graph_maximum`; `BookOracleEvaluation.support_eq_oracle`, `pairValue_eq_oracle`; auditorías `BookPairMachineAudit`, `BookPairGraphMachineAudit`, `BookPairInputMachineAudit`; `BinaryBookPadded.run_computes`, `run_realized` (modelo `Turing.TM2` de Mathlib mediante `PolyComputes` de openai/math) |
 | Proposition 3.3 (affine elliptope hull and semidefinite lift). | COVERED / PUBLIC | `lean/BookElliptopeHull.lean`: `convexImage_eq_elliptope_hull`, `number_of_pairs`; `lean/BookSemidefiniteLift.lean`: `convexImage_iff_lift`, `scalar_variable_count`, `scalar_variable_quadratic_bound` |
 | Theorem 3.4 (exact rational optimization by blocks). | COVERED / PUBLIC | `ConcreteGraphOptimizer.optimize_correct`; `BinaryGraphOptimizer.run_computes`, `run_tm2`, `run_correct`, `recognize_correct`, `checked_computes`, `checked_correct` |
 | Theorem 3.5 (universal rationality on chordal graphs). | COVERED / PUBLIC | `lean/GraphChordalRationality.lean`: `chordal_four_conditions`, `ternary_irrational_of_not_bookBlocks` |

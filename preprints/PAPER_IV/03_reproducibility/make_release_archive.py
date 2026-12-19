@@ -11,8 +11,8 @@ import tempfile
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-TOP = 'psd-quadratic-paper-iv-v1.0.1'
-STAMP = (2026, 12, 12, 12, 0, 0)
+TOP = 'psd-quadratic-paper-iv-v1.0.2'
+STAMP = (2026, 12, 19, 12, 0, 0)
 
 
 def sha(path):
@@ -58,8 +58,8 @@ def main():
         raise ValueError('Archive output must be outside the package')
     output.mkdir(parents=True, exist_ok=True)
     source = ROOT / '05_formalization/source'
-    source_zip = ROOT / '05_formalization/psd-iv-formal-preprint-1.0.1.zip'
-    archive(source, files_under(source), source_zip, 'psd-iv-formal-preprint-1.0.1')
+    source_zip = ROOT / '05_formalization/psd-iv-formal-preprint-1.0.2.zip'
+    archive(source, files_under(source), source_zip, 'psd-iv-formal-preprint-1.0.2')
     provenance_path = ROOT / '04_integrity/PROVENANCE.json'
     provenance = json.loads(provenance_path.read_text())
     provenance['formal_archive'] = {'path': source_zip.relative_to(ROOT).as_posix(),
@@ -72,7 +72,7 @@ def main():
     paths = files_under(ROOT)
     target = output / (TOP + '.zip')
     archive(ROOT, paths, target, TOP)
-    with tempfile.TemporaryDirectory(prefix='paper-iv-101-extraction-') as tmp:
+    with tempfile.TemporaryDirectory(prefix='paper-iv-102-extraction-') as tmp:
         with zipfile.ZipFile(target) as z:
             if z.testzip() is not None:
                 raise RuntimeError('ZIP CRC validation failed')
@@ -88,12 +88,12 @@ def main():
             raise RuntimeError('Extracted verification differs from the original package')
     digest = sha(target)
     (output / (target.name + '.sha256')).write_text(digest + '  ' + target.name + '\n')
-    result = {'status': 'PASS', 'version': '1.0.1', 'archive': target.name,
+    result = {'status': 'PASS', 'version': '1.0.2', 'archive': target.name,
               'bytes': target.stat().st_size, 'sha256': digest, 'entries': len(paths),
               'byte_exact_fresh_extraction': True, 'verification': original_result,
               'publication_trigger': 'Author-approved merge to main; verified release workflow',
               'source_anchor_commit': provenance['source_anchor_commit']}
-    (output / 'paper-iv-preprint-1.0.1-distribution.json').write_text(json.dumps(result, indent=2) + '\n')
+    (output / 'paper-iv-preprint-1.0.2-distribution.json').write_text(json.dumps(result, indent=2) + '\n')
     print(json.dumps(result, indent=2))
 
 

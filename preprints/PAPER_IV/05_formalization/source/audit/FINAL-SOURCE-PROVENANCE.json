@@ -3708,14 +3708,14 @@
   {
     "module": "BinaryTerminalMincut",
     "source": "lean/BinaryTerminalMincut.lean",
-    "source_sha256": "b943c78a8c977966dbd9812e4aee81e79bb70772a21be7e07d2c812dd47572f6",
-    "olean_sha256": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a",
+    "source_sha256": "2ebf5c94bc2c5a0686ce3e4d800955f9dfb2a3b0b6b46a6826b6c69e9f16b701",
+    "olean_sha256": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b",
     "dependencies": {
       "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e",
       "OAI.Computability.MatchingCount.TerminalMincut": "f47f9f7ed611036e18c06e391422c72c6eb73a7ecfa3fd76fd0f0541963db731"
     },
     "receipt": "logs/BinaryTerminalMincut-strict-direct-receipt.json",
-    "receipt_sha256": "e0bda748804363fab76f7d7159269ad068c064982db4eca8fb4176f08cf579bd",
+    "receipt_sha256": "db183dff916001c1f000e3f617b4f8bec108767fe721adc18fb95ce1d565f926",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -3745,14 +3745,14 @@
   {
     "module": "BinaryOddMincut",
     "source": "lean/BinaryOddMincut.lean",
-    "source_sha256": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522",
-    "olean_sha256": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+    "source_sha256": "1db37fe49f2fb74bef06497ba5936ff5a23171b0ae5e18dd07a1b255439a2e0e",
+    "olean_sha256": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
     "dependencies": {
       "OAI.Computability.MatchingCount.OddCutUncross": "7d694f262ddbc9b8eb13ea2777bddfac1182204cd00d0f6afd38c1bb21e39ca5",
-      "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a"
+      "BinaryTerminalMincut": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b"
     },
     "receipt": "logs/BinaryOddMincut-strict-direct-receipt.json",
-    "receipt_sha256": "c3cab25616c4e2acba4a0bb14b88ed147bb4acd97140e1364255c155a2ac1a28",
+    "receipt_sha256": "5cad9c0c2de0f388e0f8dc321f97371a0dbb87afc8d682495a07dbed263d4649",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -3795,12 +3795,12 @@
       "SelectedValueScale": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e",
       "GraphFastAllocationDP": "597a442919324895c8ced1d38d4770a9723d0aa498bcd3d4ac811d9060bef2d4",
       "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e",
-      "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a",
-      "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+      "BinaryTerminalMincut": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b",
+      "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
       "SortedMatchingDoubling": "e61df425fabaaf2917fb61a3f0aec3fd980aea28d09725a2d964ab6f3c86e7d3"
     },
     "receipt": "logs/AlgorithmContinuationAudit-strict-direct-receipt.json",
-    "receipt_sha256": "1686614475d3082d35d40500caf47ce1a798f688face4214dbd38217928ab234",
+    "receipt_sha256": "b068fc66fa30c5f9f5194e8979ce363c5178101d18caec5dd6f4ec8505e50b31",
     "compiler_log_sha256": "088cb496af00887581609d5175847f0ed6906f7a45a6f908be48867b03152168"
   },
   {
@@ -3809,11 +3809,11 @@
     "source_sha256": "ede0bc76f8a5f983a990128676e2a8c9173d7228b318e007b943ee12377e6fe5",
     "olean_sha256": "8eed6514e28c7c3dce3f5e7555b759bdc2eb57b9015e816642c98d4249c1a7fe",
     "dependencies": {
-      "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+      "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
       "CommonDenominatorBounds": "752538751024205024583f935ba3414b3c7d769773533d763cc3bc75e19640a3"
     },
     "receipt": "logs/RationalOddSeparation-strict-direct-receipt.json",
-    "receipt_sha256": "f3e67e0af1c76540d2c7f78f189c26171ef4d81b3caedaaf6731c02ddae4b7f9",
+    "receipt_sha256": "f3bfbc84191f5baf77c401a93e5ae0849072de374309be209614ed71a9a6ef64",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -11905,10 +11905,10 @@
     "olean_sha256": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a",
     "dependencies": {
       "MaterializedScalingFlow": "573c7c8c813af6662014929c673925b45996ec9da0d05c7fad64724b39e5894b",
-      "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+      "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d"
     },
     "receipt": "logs/MaterializedOddMincut-strict-direct-receipt.json",
-    "receipt_sha256": "2dcc7b9ca7e0261aa9ecd67843fade4edc6c0a88aa25b018e3ec11536dc610ed",
+    "receipt_sha256": "d5276a1a939ec69a4f2ee0823d8dafac95465da35f635519ddb410c2855dda3c",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -12010,10 +12010,10 @@
       "BinaryCutCapacity": "38e2d4e1ec31b8b12b1774d9cb000d0aaabb9156b76cf1418c527a235184ca51",
       "BinaryRationalArgmax": "af36dc8d52751c8c9f4ed2f6ee963076126fbcd8e7e968b8cb8498bfe2ddffdd",
       "BinaryWordLists": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91",
-      "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a"
+      "BinaryTerminalMincut": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b"
     },
     "receipt": "logs/BinaryTerminalCutMachine-strict-direct-receipt.json",
-    "receipt_sha256": "f3c2ca973a1dd3feef5e45e3da6cde7ac07fad50464897a7f671b650babefe29",
+    "receipt_sha256": "77098fb3b5c22b7e50c367ace16799ced3fb9a3606ee62584dfb9cc43d0d9489",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -12024,11 +12024,11 @@
     "dependencies": {
       "BinaryGraphMask": "fa269d03fa9882ee1d4a3ed7db4a116de8071f46aa00f0e9a2cf82752de62f68",
       "BinaryWordLists": "36859a638af434706167097e13627811281014d1fe1ff81883578839d9cf1d91",
-      "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+      "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
       "OAI.Combinatorics.KMedianRecovery.Branching.CopyComputes": "f023fb0e5717a7726fe340d14bd6f497b867bf5d2b0502ef03ed40d2f8ee4e49"
     },
     "receipt": "logs/BinaryGraphMaskOps-strict-direct-receipt.json",
-    "receipt_sha256": "affb25a3a769b68e8d9ac4e27735648324fd70528230b5598f62396ddd96ea43",
+    "receipt_sha256": "cbb0344b43731de79d96febe48e90bf39443334808a243314576dd089f6766f5",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -12047,25 +12047,25 @@
   {
     "module": "BinaryRecursiveEval",
     "source": "lean/BinaryRecursiveEval.lean",
-    "source_sha256": "c3548097a543c7d660169d94e1125f9aafc3714dcb6c1c8b8526c3d45679ff30",
-    "olean_sha256": "8b8ac4df20bfb5f8667056198cc6cfe1020f670a53d1f23ea35508a6177d7ed2",
+    "source_sha256": "bde3f9a32a3d2b1b2daad8b246d4038bec31e374c3d1adf9889b6aa7cc718928",
+    "olean_sha256": "41baf75ba2871004407298b9b9baa5d96de39cbeb126e2a2404839034e3df4b3",
     "dependencies": {
       "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
     },
     "receipt": "logs/BinaryRecursiveEval-strict-direct-receipt.json",
-    "receipt_sha256": "5e70be713c7f16281015431b8b57c32b4f79144558474090d58dc50a871a5946",
+    "receipt_sha256": "6f86680150e99af1737df5dbf516edf8f0bab342c9698caef2055ed4eec32080",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
     "module": "BinaryRecursiveInvariant",
     "source": "lean/BinaryRecursiveInvariant.lean",
-    "source_sha256": "386fc52d11c17e9a3e0bbbe62eff822708f1a078a8947f0259675c9bd88b05a5",
-    "olean_sha256": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a",
+    "source_sha256": "ede10393b05922c22a576d61936bc5e2e563c8daa70603c1c9baff7728448482",
+    "olean_sha256": "c35c635090af42ba37053afb2a73df322a68eb235063499c5931631cb34263c2",
     "dependencies": {
-      "BinaryRecursiveEval": "8b8ac4df20bfb5f8667056198cc6cfe1020f670a53d1f23ea35508a6177d7ed2"
+      "BinaryRecursiveEval": "41baf75ba2871004407298b9b9baa5d96de39cbeb126e2a2404839034e3df4b3"
     },
     "receipt": "logs/BinaryRecursiveInvariant-strict-direct-receipt.json",
-    "receipt_sha256": "9cbbf1a2b3b59bd26be3f0f4fef54b2ba549e5a44116dc7265d99b0705ff16db",
+    "receipt_sha256": "0447e1157ea9f710364db69ed2032f1fb40b308784fc5e3e10f48e3b098a8438",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -12074,12 +12074,12 @@
     "source_sha256": "98b31f7f5ece762ccc9210484e8c94736c95ee7a1537ce2b43d2c6e9ee792c05",
     "olean_sha256": "a0dfc013b239b46b066c120a5615271b432e0a5aea7733d338fbc48377cc4f1b",
     "dependencies": {
-      "BinaryRecursiveInvariant": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a",
-      "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+      "BinaryRecursiveInvariant": "c35c635090af42ba37053afb2a73df322a68eb235063499c5931631cb34263c2",
+      "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
       "MaterializedOddMincut": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a"
     },
     "receipt": "logs/BinaryOddRecursion-strict-direct-receipt.json",
-    "receipt_sha256": "badc9ff4b718352475482628cf480143dad916d4ac19720b1ccb992adb37c3b0",
+    "receipt_sha256": "8746b66e134c590697411cae72fb18f61525f54350bd5b686a3e0f504d3a69f9",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -12088,11 +12088,11 @@
     "source_sha256": "e0cf4d5efed30d025a5b128a0803174d8e2215e3aa4004d0239f25b3a1e9d674",
     "olean_sha256": "4a7a5ad3d099b6d1399467075f9274f4004bd53a83526e26abd96dea33ba1649",
     "dependencies": {
-      "BinaryRecursiveInvariant": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a",
+      "BinaryRecursiveInvariant": "c35c635090af42ba37053afb2a73df322a68eb235063499c5931631cb34263c2",
       "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
     },
     "receipt": "logs/BinaryRecursiveMachine-strict-direct-receipt.json",
-    "receipt_sha256": "18af390261819a7ff847b8922e7b13fbcf9b67d5e4564e8aac2b02962f795118",
+    "receipt_sha256": "2d404ba7b5c3ee7d4b57c4a3460f69fdee1aaef439a8e1dce64ab1ef51469c5c",
     "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

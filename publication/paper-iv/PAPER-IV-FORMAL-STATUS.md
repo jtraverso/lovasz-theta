@@ -16,6 +16,12 @@ The source anchor, verification receipts, and versioned release have separate im
 
 Fe de erratas del 19 de diciembre de 2026: atribución a openai/math de cuatro módulos, dos declaraciones de `BinaryBookPadded` en la fila de la Proposición 3.2 y registros de portado citados y ausentes. La edición publicada no se modifica.
 
+## Preprint 1.0.2 (prepared, not published)
+
+Preprint 1.0.2 incorporates these three corrections and nothing else: the openai/math notice at the top of the four adapted modules, the two `BinaryBookPadded` declarations in the row of Proposition 3.2, and the vendor-licenses README pointing to the file headers and `NOTICE.md`. No statement, proof, equation or Lean declaration changes; the manuscripts and formal companions are byte-identical to 1.0.1. It is prepared on the branch `paper-iv-v1.0.2` with reserved DOI `10.5281/zenodo.25412164` (concept DOI `10.5281/zenodo.25058092`); it is not tagged or published.
+
+Preprint 1.0.2, preparada en la rama `paper-iv-v1.0.2` y no publicada, incorpora solo estas tres correcciones; no cambia ningún enunciado, demostración ni declaración Lean, y los manuscritos y companions son idénticos a los de 1.0.1.
+
 ## Historical Preprint 1.0
 
 Preprint 1.0 (`paper-iv-v1.0`) was released with a partial Lean companion. Its compilation, axiom audit, certificates, and integrity checks passed for the included source, but did not establish complete coverage of the manuscript. The December 10 correction recorded that discrepancy with the author's complete-formalization requirement.

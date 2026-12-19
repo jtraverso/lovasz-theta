@@ -13,8 +13,8 @@ from zipfile import ZipFile
 REPOSITORY = Path(__file__).resolve().parents[2]
 PAPER = Path("preprints/PAPER_IV")
 DIST = Path("archives/PSD-QUADRATIC-IV")
-STEM = "psd-quadratic-paper-iv-v1.0.1"
-FORMAL_ARCHIVE = "05_formalization/psd-iv-formal-preprint-1.0.1.zip"
+STEM = "psd-quadratic-paper-iv-v1.0.2"
+FORMAL_ARCHIVE = "05_formalization/psd-iv-formal-preprint-1.0.2.zip"
 DOCUMENTS = (
     "01_manuscript/paper-iv-preprint-1.0.1-en.pdf",
     "01_manuscript/paper-iv-preprint-1.0.1-es.pdf",

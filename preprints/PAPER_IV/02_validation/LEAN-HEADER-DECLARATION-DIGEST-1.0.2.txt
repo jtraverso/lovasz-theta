@@ -1,0 +1,260 @@
+## BinaryTerminalMincut.olean constants=12
+const UnifiedPSD.BinaryTerminalMincut.mem_pairCuts theorem [] 3458492829 2511569535
+const UnifiedPSD.BinaryTerminalMincut.mem_pairCuts._simp_1_2 theorem [u_1, u_2] 1312591297 1690592057
+const UnifiedPSD.BinaryTerminalMincut.mem_pairCuts._simp_1_3 theorem [u_1] 2303927082 652254238
+const UnifiedPSD.BinaryTerminalMincut.mincut def [] 1938348022 775859529
+const UnifiedPSD.BinaryTerminalMincut.mincut_correct theorem [] 4219418300 2546123816
+const UnifiedPSD.BinaryTerminalMincut.pairCuts def [] 1476501290 3025326248
+const UnifiedPSD.BinaryTerminalMincut.pairCuts.eq_1 theorem [] 1065795259 3058550532
+const UnifiedPSD.BinaryTerminalMincut.pairCuts_length_le theorem [] 3273757175 807140184
+const UnifiedPSD.BinaryTerminalMincut.pairCuts_nonempty theorem [] 1683947427 3913466371
+const UnifiedPSD.BinaryTerminalMincut.terminalCut def [] 1158724817 3574297133
+const UnifiedPSD.BinaryTerminalMincut.terminalCut_correct theorem [] 1797148199 2725097275
+const UnifiedPSD.BinaryTerminalMincut.terminalCut_mem theorem [] 4180800210 3671529186
+ext Lean.Compiler.LCNF.UnreachableBranches.functionSummariesExt 5
+ext Lean.Compiler.LCNF.baseExt 4
+ext Lean.Compiler.LCNF.impureSigExt 5
+ext Lean.Compiler.LCNF.monoExt 5
+ext Lean.Compiler.LCNF.specExtension 1
+ext Lean.Compiler.inlineAttrs 1
+ext Lean.IR.declMapExt 5
+ext Lean.backwardDefeqAttr 1
+ext Lean.declRangeExt 9
+ext Lean.deprecatedModuleExt 1
+ext Lean.docStringExt 1
+ext _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt 1
+ext _private.Lean.Compiler.ModPkgExt.0.Lean.modPkgExt 1
+ext _private.Lean.ExtraModUses.0.Lean.extraModUses 26
+ext _private.Lean.Namespace.0.Lean.namespacesExt 2
+ext _private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt 12
+ext reducibilityCore 1
+imports #[Init, Init, BinaryCapacityScaling, OAI.Computability.MatchingCount.TerminalMincut]
+## BinaryOddMincut.olean constants=54
+const UnifiedPSD.BinaryOddMincut.cheaper def [] 2146140382 3204474792
+const UnifiedPSD.BinaryOddMincut.cheaper_le_left theorem [] 1231727205 867601192
+const UnifiedPSD.BinaryOddMincut.cheaper_le_left._proof_1_1 theorem [] 2816951169 3770854374
+const UnifiedPSD.BinaryOddMincut.cheaper_le_left._proof_1_2 theorem [] 3137462309 2255699958
+const UnifiedPSD.BinaryOddMincut.cheaper_le_right theorem [] 1388941246 2856150712
+const UnifiedPSD.BinaryOddMincut.cheaper_le_right._proof_1_1 theorem [] 1730334078 3985886188
+const UnifiedPSD.BinaryOddMincut.cheaper_odd theorem [] 2179513847 2001568242
+const UnifiedPSD.BinaryOddMincut.countedRecurse def [] 592697428 3185168767
+const UnifiedPSD.BinaryOddMincut.countedRecurse._f def [] 3679808676 2219306285
+const UnifiedPSD.BinaryOddMincut.countedRecurse._sunfold def [] 592697428 468206053
+const UnifiedPSD.BinaryOddMincut.countedRecurse._unsafe_rec def [] 592697428 846013582
+const UnifiedPSD.BinaryOddMincut.countedRecurse.eq_1 theorem [] 1761545753 417669734
+const UnifiedPSD.BinaryOddMincut.countedRecurse.eq_2 theorem [] 2172338206 3893058453
+const UnifiedPSD.BinaryOddMincut.countedRecurse.eq_def theorem [] 4192074382 3041295266
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls theorem [] 1430420758 4265338083
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_1 theorem [] 2237637224 3907357390
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_10 theorem [] 2991639136 2263403587
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_11 theorem [] 1157941449 162848673
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_12 theorem [] 3690638669 2840550681
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_5 theorem [] 769830243 833687123
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_7 theorem [] 887735704 4236900367
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_8 theorem [] 2303247256 480772085
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._proof_1_9 theorem [] 1320846507 1875520279
+const UnifiedPSD.BinaryOddMincut.countedRecurse_calls._simp_1_6 theorem [] 1607465901 2872037787
+const UnifiedPSD.BinaryOddMincut.countedRecurse_fst theorem [] 2348779351 1716148136
+const UnifiedPSD.BinaryOddMincut.oddCut def [] 1158724817 63211911
+const UnifiedPSD.BinaryOddMincut.oddCut_correct theorem [] 3952440098 2752093380
+const UnifiedPSD.BinaryOddMincut.outside def [] 486306735 2967613236
+const UnifiedPSD.BinaryOddMincut.outside_some theorem [] 2848811660 3136950602
+const UnifiedPSD.BinaryOddMincut.recurse def [] 3732218416 4205818512
+const UnifiedPSD.BinaryOddMincut.recurse._f def [] 3348781770 2634326725
+const UnifiedPSD.BinaryOddMincut.recurse._sparseCasesOn_1 def [u_1, u] 2334663261 1385501301
+const UnifiedPSD.BinaryOddMincut.recurse._sparseCasesOn_1.else_eq theorem [u_1, u] 2232723627 4263085868
+const UnifiedPSD.BinaryOddMincut.recurse._sunfold def [] 3732218416 4070896989
+const UnifiedPSD.BinaryOddMincut.recurse._unsafe_rec def [] 3732218416 1408625165
+const UnifiedPSD.BinaryOddMincut.recurse.eq_1 theorem [] 461087037 2394021916
+const UnifiedPSD.BinaryOddMincut.recurse.eq_2 theorem [] 41510021 4172780352
+const UnifiedPSD.BinaryOddMincut.recurse.eq_def theorem [] 2381718505 1299151451
+const UnifiedPSD.BinaryOddMincut.recurse.match_1 def [u_1] 1174678292 1823130858
+const UnifiedPSD.BinaryOddMincut.recurse.match_4 def [u_1] 1844434002 2451465613
+const UnifiedPSD.BinaryOddMincut.recurse_correct theorem [] 2049334661 2401286874
+const UnifiedPSD.BinaryOddMincut.recurse_correct._proof_1_1 theorem [] 2237637224 3907357390
+const UnifiedPSD.BinaryOddMincut.recurse_correct._proof_1_10 theorem [] 1157941449 162848673
+const UnifiedPSD.BinaryOddMincut.recurse_correct._proof_1_6 theorem [] 887735704 4236900367
+const UnifiedPSD.BinaryOddMincut.recurse_correct._proof_1_7 theorem [] 2303247256 480772085
+const UnifiedPSD.BinaryOddMincut.recurse_correct._proof_1_8 theorem [] 1320846507 1875520279
+const UnifiedPSD.BinaryOddMincut.recurse_correct._proof_1_9 theorem [] 2991639136 2263403587
+const UnifiedPSD.BinaryOddMincut.recurse_correct._simp_1_5 theorem [] 1607465901 2872037787
+const _private.BinaryOddMincut.0.UnifiedPSD.BinaryOddMincut.recurse.match_1.eq_1 theorem [u_1] 1876241348 2171863026
+const _private.BinaryOddMincut.0.UnifiedPSD.BinaryOddMincut.recurse.match_1.eq_2 theorem [u_1] 421554840 564920460
+const _private.BinaryOddMincut.0.UnifiedPSD.BinaryOddMincut.recurse.match_1.splitter def [u_1] 1358355811 3228309088
+const _private.BinaryOddMincut.0.UnifiedPSD.BinaryOddMincut.recurse.match_4.eq_1 theorem [u_1] 1006530086 354894279
+const _private.BinaryOddMincut.0.UnifiedPSD.BinaryOddMincut.recurse.match_4.eq_2 theorem [u_1] 3175135487 753687069
+const _private.BinaryOddMincut.0.UnifiedPSD.BinaryOddMincut.recurse.match_4.splitter def [u_1] 1844434002 2810377997
+ext Lean.Compiler.LCNF.UnreachableBranches.functionSummariesExt 18
+ext Lean.Compiler.LCNF.baseExt 11
+ext Lean.Compiler.LCNF.impureSigExt 28
+ext Lean.Compiler.LCNF.monoExt 20
+ext Lean.Compiler.LCNF.specExtension 1
+ext Lean.Compiler.inlineAttrs 4
+ext Lean.Elab.Structural.eqnInfoExt 2
+ext Lean.IR.declMapExt 28
+ext Lean.Meta.Match.Extension.extension 2
+ext Lean.backwardDefeqAttr 4
+ext Lean.declRangeExt 13
+ext Lean.deprecatedModuleExt 1
+ext Lean.docStringExt 2
+ext _private.Lean.AuxRecursor.0.Lean.sparseCasesOnExt 1
+ext _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt 4
+ext _private.Lean.Compiler.ModPkgExt.0.Lean.modPkgExt 1
+ext _private.Lean.ExtraModUses.0.Lean.extraModUses 38
+ext _private.Lean.Meta.Constructions.SparseCasesOn.0.Lean.Meta.sparseCasesOnInfoExt 1
+ext _private.Lean.Namespace.0.Lean.namespacesExt 3
+ext _private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt 54
+ext recExt 2
+ext reducibilityCore 5
+imports #[Init, Init, OAI.Computability.MatchingCount.OddCutUncross, BinaryTerminalMincut]
+## BinaryRecursiveEval.olean constants=87
+const UnifiedPSD.BinaryRecursiveEval.Branch inductive [] 707537510 0
+const UnifiedPSD.BinaryRecursiveEval.Branch._sizeOf_1 def [] 2148660789 3313266864
+const UnifiedPSD.BinaryRecursiveEval.Branch._sizeOf_inst def [] 375048248 537602290
+const UnifiedPSD.BinaryRecursiveEval.Branch.casesOn def [u] 2855375512 789431483
+const UnifiedPSD.BinaryRecursiveEval.Branch.ctorElim def [u] 2096227143 3469393388
+const UnifiedPSD.BinaryRecursiveEval.Branch.ctorElimType def [u] 3008096556 4248534531
+const UnifiedPSD.BinaryRecursiveEval.Branch.ctorIdx def [] 4086582867 3024574254
+const UnifiedPSD.BinaryRecursiveEval.Branch.fork ctor [] 1741270879 0
+const UnifiedPSD.BinaryRecursiveEval.Branch.fork.elim def [u] 972800156 851952944
+const UnifiedPSD.BinaryRecursiveEval.Branch.fork.inj theorem [] 1324357798 3764430859
+const UnifiedPSD.BinaryRecursiveEval.Branch.fork.injEq theorem [] 1073357613 1745524545
+const UnifiedPSD.BinaryRecursiveEval.Branch.fork.noConfusion def [u] 3903050330 518376051
+const UnifiedPSD.BinaryRecursiveEval.Branch.fork.sizeOf_spec theorem [] 2738731046 1324105764
+const UnifiedPSD.BinaryRecursiveEval.Branch.leaf ctor [] 1466656454 0
+const UnifiedPSD.BinaryRecursiveEval.Branch.leaf.elim def [u] 3241188572 1125848655
+const UnifiedPSD.BinaryRecursiveEval.Branch.leaf.inj theorem [] 2309036802 4109562359
+const UnifiedPSD.BinaryRecursiveEval.Branch.leaf.injEq theorem [] 3563375275 1355436907
+const UnifiedPSD.BinaryRecursiveEval.Branch.leaf.noConfusion def [u] 891082234 4221020872
+const UnifiedPSD.BinaryRecursiveEval.Branch.leaf.sizeOf_spec theorem [] 3516811827 3415368109
+const UnifiedPSD.BinaryRecursiveEval.Branch.noConfusion def [u] 3396333225 534571311
+const UnifiedPSD.BinaryRecursiveEval.Branch.noConfusionType def [u] 1031813574 2549914792
+const UnifiedPSD.BinaryRecursiveEval.Branch.rec rec [u] 2531629420 0
+const UnifiedPSD.BinaryRecursiveEval.Branch.recOn def [u] 2855375512 1284980748
+const UnifiedPSD.BinaryRecursiveEval.Command inductive [] 2301245127 0
+const UnifiedPSD.BinaryRecursiveEval.Command._sizeOf_1 def [] 860561143 2757898878
+const UnifiedPSD.BinaryRecursiveEval.Command._sizeOf_inst def [] 3309117346 906123099
+const UnifiedPSD.BinaryRecursiveEval.Command.call ctor [] 3552181588 0
+const UnifiedPSD.BinaryRecursiveEval.Command.call.elim def [u] 612364330 4158622072
+const UnifiedPSD.BinaryRecursiveEval.Command.call.inj theorem [] 3684274859 1895209868
+const UnifiedPSD.BinaryRecursiveEval.Command.call.injEq theorem [] 4199914614 2700192031
+const UnifiedPSD.BinaryRecursiveEval.Command.call.noConfusion def [u] 101115008 3963722658
+const UnifiedPSD.BinaryRecursiveEval.Command.call.sizeOf_spec theorem [] 953888013 861317101
+const UnifiedPSD.BinaryRecursiveEval.Command.casesOn def [u] 2502145610 1550607733
+const UnifiedPSD.BinaryRecursiveEval.Command.ctorElim def [u] 51227708 149955498
+const UnifiedPSD.BinaryRecursiveEval.Command.ctorElimType def [u] 3772558795 1551853298
+const UnifiedPSD.BinaryRecursiveEval.Command.ctorIdx def [] 321672304 133289656
+const UnifiedPSD.BinaryRecursiveEval.Command.join ctor [] 775870565 0
+const UnifiedPSD.BinaryRecursiveEval.Command.join.elim def [u] 3684696268 1873748643
+const UnifiedPSD.BinaryRecursiveEval.Command.join.inj theorem [] 3185432824 3711161410
+const UnifiedPSD.BinaryRecursiveEval.Command.join.injEq theorem [] 337470895 2912966303
+const UnifiedPSD.BinaryRecursiveEval.Command.join.noConfusion def [u] 772028456 2273674567
+const UnifiedPSD.BinaryRecursiveEval.Command.join.sizeOf_spec theorem [] 1874987192 138652574
+const UnifiedPSD.BinaryRecursiveEval.Command.noConfusion def [u] 590171599 676282729
+const UnifiedPSD.BinaryRecursiveEval.Command.noConfusionType def [u] 1728588493 3533056395
+const UnifiedPSD.BinaryRecursiveEval.Command.rec rec [u] 3473823679 0
+const UnifiedPSD.BinaryRecursiveEval.Command.recOn def [u] 2502145610 2966523341
+const UnifiedPSD.BinaryRecursiveEval.State def [] 707537510 3371007936
+const UnifiedPSD.BinaryRecursiveEval.calls def [] 3318760205 354747954
+const UnifiedPSD.BinaryRecursiveEval.calls._f def [] 1692890821 2050843815
+const UnifiedPSD.BinaryRecursiveEval.calls._sunfold def [] 3318760205 1894931064
+const UnifiedPSD.BinaryRecursiveEval.calls._unsafe_rec def [] 3318760205 3875877658
+const UnifiedPSD.BinaryRecursiveEval.calls.eq_1 theorem [] 2127243233 4195773009
+const UnifiedPSD.BinaryRecursiveEval.calls.eq_2 theorem [] 3165394024 3582503682
+const UnifiedPSD.BinaryRecursiveEval.calls.eq_def theorem [] 691367296 2126390778
+const UnifiedPSD.BinaryRecursiveEval.cost def [] 3318760205 797492629
+const UnifiedPSD.BinaryRecursiveEval.cost._f def [] 1692890821 2433093067
+const UnifiedPSD.BinaryRecursiveEval.cost._sunfold def [] 3318760205 212605868
+const UnifiedPSD.BinaryRecursiveEval.cost._unsafe_rec def [] 3318760205 2271513215
+const UnifiedPSD.BinaryRecursiveEval.cost.eq_1 theorem [] 807192386 1002710228
+const UnifiedPSD.BinaryRecursiveEval.cost.eq_2 theorem [] 2221250148 3136216609
+const UnifiedPSD.BinaryRecursiveEval.cost.eq_def theorem [] 807749217 935215467
+const UnifiedPSD.BinaryRecursiveEval.cost_le_calls theorem [] 1172952966 1041596921
+const UnifiedPSD.BinaryRecursiveEval.cost_le_calls._proof_1_7 theorem [] 1718150967 2605564762
+const UnifiedPSD.BinaryRecursiveEval.runs theorem [] 2419400826 563243259
+const UnifiedPSD.BinaryRecursiveEval.runs._proof_1_8 theorem [] 3566074231 1352683257
+const UnifiedPSD.BinaryRecursiveEval.runs_extra theorem [] 977209502 3807904318
+const UnifiedPSD.BinaryRecursiveEval.runs_extra._proof_1_1 theorem [] 2089626000 1884922717
+const UnifiedPSD.BinaryRecursiveEval.step def [] 634221599 1267867894
+const UnifiedPSD.BinaryRecursiveEval.step._sparseCasesOn_1 def [u_1, u] 232071730 1208867370
+const UnifiedPSD.BinaryRecursiveEval.step.eq_1 theorem [] 3557727500 361747330
+const UnifiedPSD.BinaryRecursiveEval.step.match_1 def [u_1] 41618886 1938023046
+const UnifiedPSD.BinaryRecursiveEval.step.match_4 def [u_1] 2943552773 2618028384
+const UnifiedPSD.BinaryRecursiveEval.value def [] 2362171978 3350711673
+const UnifiedPSD.BinaryRecursiveEval.value._f def [] 4205936034 104002670
+const UnifiedPSD.BinaryRecursiveEval.value._sunfold def [] 2362171978 3899324088
+const UnifiedPSD.BinaryRecursiveEval.value._unsafe_rec def [] 2362171978 3104450155
+const UnifiedPSD.BinaryRecursiveEval.value.eq_1 theorem [] 1765534645 250570840
+const UnifiedPSD.BinaryRecursiveEval.value.eq_2 theorem [] 3657127793 1597728584
+const UnifiedPSD.BinaryRecursiveEval.value.eq_def theorem [] 2310754063 947038494
+const UnifiedPSD.BinaryRecursiveEval.value.match_1 def [u_1] 471235865 3771922620
+const UnifiedPSD.BinaryRecursiveEval.value.match_3 def [u_1] 3922650577 1005502055
+const _private.BinaryRecursiveEval.0.UnifiedPSD.BinaryRecursiveEval.value.match_1.eq_1 theorem [u_1] 68031062 3877016087
+const _private.BinaryRecursiveEval.0.UnifiedPSD.BinaryRecursiveEval.value.match_1.eq_2 theorem [u_1] 3255712204 3284884593
+const _private.BinaryRecursiveEval.0.UnifiedPSD.BinaryRecursiveEval.value.match_1.splitter def [u_1] 471235865 1896975912
+const _private.BinaryRecursiveEval.0.UnifiedPSD.BinaryRecursiveEval.value.match_3.eq_1 theorem [u_1] 467348021 840435913
+const _private.BinaryRecursiveEval.0.UnifiedPSD.BinaryRecursiveEval.value.match_3.eq_2 theorem [u_1] 3138229833 2962430274
+const _private.BinaryRecursiveEval.0.UnifiedPSD.BinaryRecursiveEval.value.match_3.splitter def [u_1] 3922650577 1802660683
+ext Lean.Compiler.LCNF.UnreachableBranches.functionSummariesExt 28
+ext Lean.Compiler.LCNF.baseExt 14
+ext Lean.Compiler.LCNF.impureSigExt 42
+ext Lean.Compiler.LCNF.monoExt 28
+ext Lean.Compiler.LCNF.monoTypeExt 6
+ext Lean.Compiler.inlineAttrs 7
+ext Lean.Elab.Structural.eqnInfoExt 3
+ext Lean.Elab.Term.elabAsElim 4
+ext Lean.IR.declMapExt 42
+ext Lean.Meta.Grind.grindExt 4
+ext Lean.Meta.Match.Extension.extension 4
+ext Lean.Meta.completionBlackListExt 12
+ext Lean.Meta.instanceExtension 2
+ext Lean.Meta.simpExtension 8
+ext Lean.auxRecExt 10
+ext Lean.backwardDefeqAttr 7
+ext Lean.declRangeExt 14
+ext Lean.deprecatedModuleExt 1
+ext Lean.noConfusionExt 6
+ext Lean.protectedExt 16
+ext _private.Lean.AuxRecursor.0.Lean.sparseCasesOnExt 5
+ext _private.Lean.Compiler.LCNF.MonoTypes.0.Lean.Compiler.LCNF.trivialStructureInfoExt 2
+ext _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.ctorLayoutExt 4
+ext _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.impureTrivialStructureInfoExt 2
+ext _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.impureTypeExt 2
+ext _private.Lean.Compiler.ModPkgExt.0.Lean.modPkgExt 1
+ext _private.Lean.DocString.Extension.0.Lean.moduleDocExt 1
+ext _private.Lean.ExtraModUses.0.Lean.extraModUses 16
+ext _private.Lean.Meta.Constructions.SparseCasesOn.0.Lean.Meta.sparseCasesOnInfoExt 1
+ext _private.Lean.Namespace.0.Lean.namespacesExt 10
+ext _private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt 87
+ext recExt 3
+ext reducibilityCore 31
+imports #[Init, Init, OAI.MatchingDependencies]
+## BinaryRecursiveInvariant.olean constants=16
+const UnifiedPSD.BinaryRecursiveEval.CommandGood def [] 2957897748 1091700500
+const UnifiedPSD.BinaryRecursiveEval.CommandGood.match_1 def [u_1] 1156626873 1416636299
+const UnifiedPSD.BinaryRecursiveEval.StateGood def [] 488404723 3726440048
+const UnifiedPSD.BinaryRecursiveEval.StateGood.eq_1 theorem [] 4161458266 2410411023
+const UnifiedPSD.BinaryRecursiveEval.iterate_good theorem [] 168233309 1213082801
+const UnifiedPSD.BinaryRecursiveEval.iterate_length theorem [] 1372786845 2996172545
+const UnifiedPSD.BinaryRecursiveEval.iterate_length._proof_1_1 theorem [] 1390038094 4093019696
+const UnifiedPSD.BinaryRecursiveEval.step_good theorem [] 4226769155 1238461604
+const UnifiedPSD.BinaryRecursiveEval.step_good._proof_1_4 theorem [] 3731047858 3936156495
+const UnifiedPSD.BinaryRecursiveEval.step_good._simp_1_1 theorem [u_1] 997207568 473641260
+const UnifiedPSD.BinaryRecursiveEval.step_good._simp_1_2 theorem [u_1] 4195576358 2389113665
+const UnifiedPSD.BinaryRecursiveEval.step_good.match_1 def [u_1] 471235865 3771922620
+const UnifiedPSD.BinaryRecursiveEval.step_length theorem [] 2066471799 3511737483
+const UnifiedPSD.BinaryRecursiveEval.step_length._proof_1_1 theorem [] 4091454567 1078944360
+const UnifiedPSD.BinaryRecursiveEval.step_length._proof_1_2 theorem [] 1431628398 3365077072
+const UnifiedPSD.BinaryRecursiveEval.step_length._proof_1_3 theorem [] 2124671508 1317074870
+ext Lean.Compiler.inlineAttrs 2
+ext Lean.Meta.Match.Extension.extension 2
+ext Lean.backwardDefeqAttr 1
+ext Lean.declRangeExt 6
+ext Lean.deprecatedModuleExt 1
+ext _private.Lean.Compiler.ModPkgExt.0.Lean.modPkgExt 1
+ext _private.Lean.DocString.Extension.0.Lean.moduleDocExt 1
+ext _private.Lean.ExtraModUses.0.Lean.extraModUses 33
+ext _private.Lean.Namespace.0.Lean.namespacesExt 4
+ext _private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt 16
+ext reducibilityCore 2
+imports #[Init, Init, BinaryRecursiveEval]

@@ -27,6 +27,6 @@
   "endpoint_inventory_sha256": "df158db77aa5d6a8b5121f2eb0bda1d5ce02fe2bb0c95f448222ad7dae426bf8",
   "historical_endpoint_snapshot_sha256": "eb429c52880c93607ec606136c81ba76eeab86d65b77e42ef8d8b191904a2083",
   "reproduction": "python3 audit/build_selected.py --jobs 1 PaperIVFinalAudit; python3 audit/verify_final_freeze.py",
-  "provenance_sha256": "58e121aa434bc9eb1e28c38e59c770061b6650401ddded84aca8dea7836b8c67",
+  "provenance_sha256": "40d5d2f06a218337c598dbd486216dbaab2c259971dd3b3a2d0d2a592a55f4a2",
   "endpoints_sha256": "ab0a49646f46634c4a2dd06e69204bbd53c89ba0221124f63d619f54258153d7"
 }

@@ -284,6 +284,15 @@
       "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json",
       "palomar": {
         "status": "in_preparation"
+      },
+      "edition_in_preparation": {
+        "version": "1.0.2",
+        "tag": "paper-iv-v1.0.2",
+        "doi": "10.5281/zenodo.25412164",
+        "doi_concept": "10.5281/zenodo.25058092",
+        "edition_date": "2026-12-19",
+        "status": "prepared_unpublished",
+        "note": "Formal-package-only edition: the manuscripts and formal companions are byte-identical to 1.0.1 and keep their 1.0.1 file names."
       }
     }
   ],

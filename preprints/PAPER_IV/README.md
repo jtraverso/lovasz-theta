@@ -1,14 +1,16 @@
-# Paper IV — Preprint 1.0.1
+# Paper IV — Preprint 1.0.2
 
-**Preprint 1.0.1 · December 12, 2026**
+**Preprint 1.0.2 · December 19, 2026**
 
-**DOI:** [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Versioned release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1)
+**DOI:** [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092) (all versions) · This version: [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164) · [Versioned release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.2)
 
 Juan Pablo Traverso Gianini
 
 *Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws*
 
 This edition completes the graph-level Lean formalization, sharpens the common-denominator bound for the concrete rational optimizer, and incorporates the final bilingual editorial review. The frozen source, public interface, manuscript correspondence, exact certificates, and integrity evidence are supplied together.
+
+Preprint 1.0.2 corrects the release texts of Preprint 1.0.1 ([DOI 10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093)): it adds the openai/math attribution notice to four adapted Lean modules, cites two `BinaryBookPadded` declarations in the coverage row of Proposition 3.2, and replaces a reference to port records that were not shipped with a pointer to the file headers. The manuscripts and formal companions are unchanged from Preprint 1.0.1 (byte-identical; their headers still read 1.0.1); this edition corrects attribution notices in the formal package. No mathematical statement, proof or Lean declaration changes; see the [changelog](RELEASE_NOTES.md).
 
 ## Read and review
 
@@ -21,7 +23,7 @@ This edition completes the graph-level Lean formalization, sharpens the common-d
 - [Internal release audit](02_validation/AUDIT.md) · [Independent semantic review](02_validation/SEMANTIC-DELTA-REVIEW.md)
 - [Release notes](RELEASE_NOTES.md) · [Response to final observations](RESPONSE-TO-REVIEW.md)
 
-Download the [complete distribution](https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip) or the [standalone formal-source archive](https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-iv-formal-preprint-1.0.1.zip) from the versioned release. The complete distribution has top-level directory `psd-quadratic-paper-iv-v1.0.1` and contains both manuscripts, companions, sources, and verification evidence. The previous [Preprint 1.0 release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0) remains the historical record of that edition.
+Download the [complete distribution](https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.2/psd-quadratic-paper-iv-v1.0.2.zip) or the [standalone formal-source archive](https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.2/psd-iv-formal-preprint-1.0.2.zip) from the versioned release. The complete distribution has top-level directory `psd-quadratic-paper-iv-v1.0.2` and contains both manuscripts, companions, sources, and verification evidence. The previous [Preprint 1.0.1 release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1) and [Preprint 1.0 release](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0) remain the historical records of those editions.
 
 ## Mathematical changes
 
@@ -64,7 +66,7 @@ The semantic inventory covers 38 proved printed entries, including three introdu
 
 Reference [12] points to the already public [Poisson v1.0 release](https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0) and its PDF. The Paper IV source supplies the general contact and transcendence proofs used by Corollaries 5.4 and 5.5. The [dependency audit](02_validation/dependencies/DEPENDENCY-AUDIT.md) records the publication and formal-source checks.
 
-The versioned citation identifiers are [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) for this edition and [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502) for the cited Poisson preprint. The immutable source anchor and the distribution hashes are recorded in `04_integrity/PROVENANCE.json`.
+The citation identifiers are the concept DOI [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092), which resolves to the latest edition, [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164) for this edition, [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) for Preprint 1.0.1 and [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502) for the cited Poisson preprint. The immutable source anchor and the distribution hashes are recorded in `04_integrity/PROVENANCE.json`.
 
 ## Verify the delivered package
 

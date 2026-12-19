@@ -15,12 +15,12 @@
     "SelectedValueScale": "88ad6b62806a167cd9d8600ae9967e35808ac93338a960e384f8e6319e3f623e",
     "GraphFastAllocationDP": "597a442919324895c8ced1d38d4770a9723d0aa498bcd3d4ac811d9060bef2d4",
     "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e",
-    "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a",
-    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+    "BinaryTerminalMincut": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b",
+    "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
     "SortedMatchingDoubling": "e61df425fabaaf2917fb61a3f0aec3fd980aea28d09725a2d964ab6f3c86e7d3"
   },
   "exit_code": 0,
-  "elapsed_seconds": 66.624,
+  "elapsed_seconds": 2.841,
   "log": "logs/AlgorithmContinuationAudit-strict-direct.log",
   "olean_sha256": "aae595ea34bf5894f5fba1c3fa97de905d9995c5c86d225c49f7e5e3018a5c64"
 }

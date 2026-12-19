@@ -1163,8 +1163,8 @@
     "propext"
   ],
   "catalog_sha256": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053",
-  "export_receipt_sha256": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b",
-  "scope_sha256": "b396beaa69792aea6f81bf3e00836f9f68458b57c8a1f0d88a8925b761efa2ca",
+  "export_receipt_sha256": "2b5fe223dabd8eee00646d290a7e8ca4580ec927d7218634b708463c0a082d8f",
+  "scope_sha256": "d76cd0b8bb0f0b684b04ccee0e55a2fa856388a4dde630fd552003019b73e2f6",
   "public_name_sequence_sha256": "56f1bb27a2f4eb6d1d95fb965c548f815e80f795241f6d05392c3f6700e28782",
   "proof_index_sha256": "7a44ebcc918ad493d552d4ef1f7da2211a55180934da478624051c41c97e409d",
   "human_index_sha256": "93ab68e086708daf6dd1d6ddd0870161038277db92f8441fba846aacc0a194fb",

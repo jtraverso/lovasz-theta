@@ -1,12 +1,12 @@
 {
   "schema": "paper-iv-release-provenance-v1",
-  "version": "1.0.1",
-  "edition_date": "2026-12-12",
+  "version": "1.0.2",
+  "edition_date": "2026-12-19",
   "repository": "jtraverso/lovasz-theta",
-  "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
-  "source_anchor_tree": "f102c208935744f20ed65ef38f10b056a19f5324",
-  "source_anchor_parent": "7ae469a93a9990c6697fcb7516320654beb049ec",
-  "source_manifest_sha256": "ae64c51bbcba3ad057f67ee58f4a76a62380a33999ecd49095f858280dcc8dc0",
+  "source_anchor_commit": "64a6fdd22ad04ea72f83e66777cf6f17bf20c789",
+  "source_anchor_tree": "82f404c87e8b979a08686cee03654e4bbba2fdc9",
+  "source_anchor_parent": "0d27daa3735a07ff90f82d337573a970ccc1167b",
+  "source_manifest_sha256": "2b1a64e722f79dcb218cbe13ed983d252476eaef9a9b4436bf354932f022db53",
   "lean_toolchain": "leanprover/lean4:v4.35.0-rc3",
   "lean_commit": "470d5ce1400764999581fd26d5d72b00d990b0f4",
   "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
@@ -24,9 +24,10 @@
     "propext"
   ],
   "previous_public_edition": {
-    "version": "1.0",
-    "tag": "paper-iv-v1.0",
-    "formal_scope": "Partial; retained as historical publication"
+    "version": "1.0.1",
+    "tag": "paper-iv-v1.0.1",
+    "doi": "10.5281/zenodo.25058093",
+    "formal_scope": "Complete; superseded only in attribution notices and one coverage row"
   },
   "recovered_completed_baseline": {
     "commit": "233c05b73ec9a1133dd8772bc888ac7ec5dc1032",
@@ -34,10 +35,23 @@
     "manuscript_baseline_location": "02_validation/semantic-baseline"
   },
   "publication_policy": "Branch freeze for author review. Merge to main and official release await explicit author approval and successful verifying workflow.",
-  "doi_status": "Reserved and not publicly registered in the recorded 2026-12-12 checks; no active DOI asserted.",
+  "doi_status": {
+    "version_doi": "10.5281/zenodo.25412164",
+    "concept_doi": "10.5281/zenodo.25058092",
+    "state": "Reserved Zenodo new-version draft; publication is a separate approved step"
+  },
   "formal_archive": {
-    "path": "05_formalization/psd-iv-formal-preprint-1.0.1.zip",
-    "bytes": 13402112,
-    "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362"
-  }
+    "path": "05_formalization/psd-iv-formal-preprint-1.0.2.zip",
+    "bytes": 13222370,
+    "sha256": "ddc3d00c56d0ca36ad9f2c00c57e3a246611bd4415d4da231ae107fc841aada2"
+  },
+  "earlier_public_edition": {
+    "version": "1.0",
+    "tag": "paper-iv-v1.0",
+    "formal_scope": "Partial; retained as historical publication"
+  },
+  "ci_runs": {
+    "lean_compilation": "https://github.com/jtraverso/lovasz-theta/actions/runs/50474332192"
+  },
+  "documents": "Manuscripts and formal companions unchanged from 1.0.1 (byte-identical)"
 }

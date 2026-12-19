@@ -66,8 +66,8 @@ def verify_hash_list(root, manifest):
 def main():
     checks = {}
     version = data(ROOT / 'VERSION.json')
-    require(version['version'] == '1.0.1', 'Wrong release edition')
-    require(version['tag'] == 'paper-iv-v1.0.1', 'Wrong release tag')
+    require(version['version'] == '1.0.2', 'Wrong release edition')
+    require(version['tag'] == 'paper-iv-v1.0.2', 'Wrong release tag')
     source_manifest = data(SOURCE / 'SOURCE-MANIFEST.json')
     verify_hash_list(SOURCE, source_manifest['files'])
     stored = {row['path'] for row in source_manifest['files']}

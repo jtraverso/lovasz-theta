@@ -5,7 +5,10 @@ Exact revisions and source/port hashes are in the corresponding audit pin
 manifests. The vendored LeanPool, OAI, Poisson and Paper II files retain
 those terms; this continuation makes no additional rights claim.
 
-OAI compatibility edits and copied/adapted proofs are identified in
-oai-ellipsoid-geometry-ports.json, oai-flow-core-port.json,
-binary-cut-port.json and ALGORITHM-CONTINUATION.md. The generalized
-PairMatrixBridge proof identifies its original CompletePairs.lean source.
+The openai/math sources are distributed under lean/OAI/ with this
+license (openai-math-LICENSE.txt). The four modules adapted from them,
+lean/BinaryOddMincut.lean, lean/BinaryTerminalMincut.lean,
+lean/BinaryRecursiveEval.lean and lean/BinaryRecursiveInvariant.lean,
+identify their upstream file, commit, authors and license in their headers;
+the package NOTICE.md lists them. The generalized PairMatrixBridge proof
+identifies its original CompletePairs.lean source.

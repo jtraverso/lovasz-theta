@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "edition": "1.0.2",
+  "change": "A comment block with the openai/math authorship and license notice was added at the top of four modules; no other line changed.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3 (commit 470d5ce1400764999581fd26d5d72b00d990b0f4), Mathlib c55e6e786f49471c72fbddbec5415808896aec1e and the pinned lake-manifest dependencies",
+  "local_check": {
+    "platform": "x86_64-w64-windows-gnu, one lean process per module, -j1 -DwarningAsError=true (the command of audit/build_selected.py)",
+    "reproduction_of_recorded_objects": "The 13 modules of the import closure of the four modules and the 3 additional modules of RationalOddSeparation, compiled from the unchanged 1.0.1 sources, reproduced every recorded olean_sha256 byte for byte.",
+    "modules": [
+      {
+        "module": "BinaryTerminalMincut",
+        "source_sha256_1_0_1": "b943c78a8c977966dbd9812e4aee81e79bb70772a21be7e07d2c812dd47572f6",
+        "source_sha256_1_0_2": "2ebf5c94bc2c5a0686ce3e4d800955f9dfb2a3b0b6b46a6826b6c69e9f16b701",
+        "olean_sha256_1_0_1": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a",
+        "olean_sha256_1_0_2_local": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b",
+        "local_dependency_olean_sha256_1_0_2": {
+          "BinaryCapacityScaling": "6fa45697c71c535151a535e1f56beeb91b99a5ae4f1dbf481929a7ebea7e5c1e",
+          "OAI.Computability.MatchingCount.TerminalMincut": "f47f9f7ed611036e18c06e391422c72c6eb73a7ecfa3fd76fd0f0541963db731"
+        },
+        "status": "PASS",
+        "exit_code": 0,
+        "compiler_output_bytes": 0
+      },
+      {
+        "module": "BinaryOddMincut",
+        "source_sha256_1_0_1": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522",
+        "source_sha256_1_0_2": "1db37fe49f2fb74bef06497ba5936ff5a23171b0ae5e18dd07a1b255439a2e0e",
+        "olean_sha256_1_0_1": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f",
+        "olean_sha256_1_0_2_local": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d",
+        "local_dependency_olean_sha256_1_0_2": {
+          "OAI.Computability.MatchingCount.OddCutUncross": "7d694f262ddbc9b8eb13ea2777bddfac1182204cd00d0f6afd38c1bb21e39ca5",
+          "BinaryTerminalMincut": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b"
+        },
+        "status": "PASS",
+        "exit_code": 0,
+        "compiler_output_bytes": 0
+      },
+      {
+        "module": "BinaryRecursiveEval",
+        "source_sha256_1_0_1": "c3548097a543c7d660169d94e1125f9aafc3714dcb6c1c8b8526c3d45679ff30",
+        "source_sha256_1_0_2": "bde3f9a32a3d2b1b2daad8b246d4038bec31e374c3d1adf9889b6aa7cc718928",
+        "olean_sha256_1_0_1": "8b8ac4df20bfb5f8667056198cc6cfe1020f670a53d1f23ea35508a6177d7ed2",
+        "olean_sha256_1_0_2_local": "41baf75ba2871004407298b9b9baa5d96de39cbeb126e2a2404839034e3df4b3",
+        "local_dependency_olean_sha256_1_0_2": {
+          "OAI.MatchingDependencies": "efb3b6dcac41abd5fa50a5ff4c0090f18e44bf8daa7626623f245e2bac530e6d"
+        },
+        "status": "PASS",
+        "exit_code": 0,
+        "compiler_output_bytes": 0
+      },
+      {
+        "module": "BinaryRecursiveInvariant",
+        "source_sha256_1_0_1": "386fc52d11c17e9a3e0bbbe62eff822708f1a078a8947f0259675c9bd88b05a5",
+        "source_sha256_1_0_2": "ede10393b05922c22a576d61936bc5e2e563c8daa70603c1c9baff7728448482",
+        "olean_sha256_1_0_1": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a",
+        "olean_sha256_1_0_2_local": "c35c635090af42ba37053afb2a73df322a68eb235063499c5931631cb34263c2",
+        "local_dependency_olean_sha256_1_0_2": {
+          "BinaryRecursiveEval": "41baf75ba2871004407298b9b9baa5d96de39cbeb126e2a2404839034e3df4b3"
+        },
+        "status": "PASS",
+        "exit_code": 0,
+        "compiler_output_bytes": 0
+      }
+    ],
+    "declaration_digest": {
+      "path": "02_validation/LEAN-HEADER-DECLARATION-DIGEST-1.0.2.txt",
+      "sha256": "5527ec36de57487986eb90574bbd6268e3f2c9271541ebe9bed6e1e5c01c84d8",
+      "tool": "Lean readModuleData over the 1.0.1 and 1.0.2 objects: every constant (name, kind, universe parameters, structural type hash, value hash) and every environment-extension entry count",
+      "result": "IDENTICAL for the four modules; the objects differ only in recorded source positions"
+    },
+    "dependent_check": "RationalOddSeparation, a direct importer of BinaryOddMincut, compiled against the 1.0.2 object of BinaryOddMincut reproduced its recorded 1.0.1 olean_sha256."
+  },
+  "note": "The release compile receipts of the four modules and of their importers are those produced by the clean CI compilation recorded in the 1.0.2 release gates."
+}

@@ -6,10 +6,10 @@
   "local_dependencies_unchanged_during_check": true,
   "local_dependency_olean_sha256": {
     "MaterializedScalingFlow": "573c7c8c813af6662014929c673925b45996ec9da0d05c7fad64724b39e5894b",
-    "BinaryOddMincut": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+    "BinaryOddMincut": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d"
   },
   "exit_code": 0,
-  "elapsed_seconds": 19.432,
+  "elapsed_seconds": 2.081,
   "log": "logs/MaterializedOddMincut-strict-direct.log",
   "olean_sha256": "b3b3793d2e5d09b103ffbf33c59b752809b986d46079bb0806cba7d6b46c0c5a"
 }

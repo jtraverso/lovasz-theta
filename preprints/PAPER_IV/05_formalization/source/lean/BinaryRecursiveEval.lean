@@ -1,3 +1,13 @@
+/-
+From openai/math (https://github.com/openai/math, commit d8a83e95f2784780115951f4e26343f0de305676),
+file lean/OAI/Computability/MatchingCount/RecursiveEval.lean.
+Upstream authors: OpenAI.
+Released under the Apache License 2.0; see audit/vendor-licenses/openai-math-LICENSE.txt.
+
+MODIFIED FILE: import and namespace isolation only;
+definitions and proof bodies are unchanged.
+Modifications: Copyright (c) 2026 Juan Pablo Traverso Gianini, released under the same license.
+-/
 import OAI.MatchingDependencies
 
 /-! # Generic recursive evaluation on an explicit command stack

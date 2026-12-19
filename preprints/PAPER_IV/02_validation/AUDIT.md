@@ -1,9 +1,13 @@
-# Paper IV 1.0.1 — internal release audit
+# Paper IV 1.0.2 — internal release audit
 
 **Decision: PASS for the frozen candidate and author review.**
 
-Edition date: December 12, 2026. Official release target: `paper-iv-v1.0.1`.
+Edition date: December 19, 2026. Official release target: `paper-iv-v1.0.2`.
 The author requested a branch candidate and reserved the merge to main for explicit approval.
+
+## Edition 1.0.2
+
+Preprint 1.0.2 incorporates the corrections recorded for the 1.0.1 release texts: the openai/math notice at the top of `BinaryOddMincut.lean`, `BinaryTerminalMincut.lean`, `BinaryRecursiveEval.lean` and `BinaryRecursiveInvariant.lean`; the two `BinaryBookPadded` declarations in the coverage row of Proposition 3.2; the vendor-licenses README pointing to the file headers and `NOTICE.md`; and the edition metadata. The manuscripts and formal companions are unchanged from Preprint 1.0.1 (byte-identical; their headers still read 1.0.1), so the document, rendering and bilingual checks below are those of 1.0.1. No statement, proof, equation, numbering or Lean declaration changes. The compile receipts of the four modules and of the modules that import them were refreshed from a clean CI compilation of every local source; the counts and gates below are unchanged from 1.0.1.
 
 ## Formal and semantic gates
 
