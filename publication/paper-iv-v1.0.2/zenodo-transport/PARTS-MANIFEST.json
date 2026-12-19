@@ -1,0 +1,38 @@
+{
+  "schema": "paper-iv-zenodo-transport-v1",
+  "filename": "psd-quadratic-paper-iv-v1.0.2.zip",
+  "bytes": 37514858,
+  "sha256": "b3d99d87dd39428bc039e34911a36d7c9b3a34950ed0a5b3d571bfcf5a407d4c",
+  "parts": [
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.2.zip.part001",
+      "bytes": 8388608,
+      "sha256": "621fb083ba25240fe2e06c6032107aa7acd8aa1897751bbad609180ae6423901",
+      "md5": "8144acc102f9f8a7b36f21293e29f13c"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.2.zip.part002",
+      "bytes": 8388608,
+      "sha256": "a0edc0c7236a7adad72bc39702c55028e56b0c89b826655e17f05f8a394eff60",
+      "md5": "ec4603fd19e5259005a924309d3b08b9"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.2.zip.part003",
+      "bytes": 8388608,
+      "sha256": "c07cf0a4e06026346c05071a92fc0b371ad7cf3c3410f435c821e6baf6fb7432",
+      "md5": "823bce0881017dd59e468c633df561ff"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.2.zip.part004",
+      "bytes": 8388608,
+      "sha256": "719ccb1b10a3c84403b4f624100d351761ac3f847965e37f0d02506d48b9fe3d",
+      "md5": "1447704372e509dab8e3cee1f8ce6eb8"
+    },
+    {
+      "name": "psd-quadratic-paper-iv-v1.0.2.zip.part005",
+      "bytes": 3960426,
+      "sha256": "2cc9f013675624e440ef9ff7df324c1bd8b9703d8b86499fcb728e7ad840de89",
+      "md5": "a076c721492c13a17907624651354334"
+    }
+  ]
+}

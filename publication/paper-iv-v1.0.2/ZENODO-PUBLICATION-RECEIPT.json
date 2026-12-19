@@ -1,0 +1,103 @@
+{
+ "status": "PUBLISHED_PUBLIC_API_VERIFIED",
+ "record_id": 25412164,
+ "version": "1.0.2",
+ "doi": "10.5281/zenodo.25412164",
+ "doi_url": "https://doi.org/10.5281/zenodo.25412164",
+ "concept_doi": "10.5281/zenodo.25058092",
+ "record_url": "https://zenodo.org/records/25412164",
+ "published_record_created_at": "2026-12-19T11:43:23.051080+00:00",
+ "files_match_prepared_bytes": true,
+ "files": [
+  {
+   "name": "PARTS-MANIFEST.json",
+   "bytes": 1356,
+   "md5": "7c428c56949e0496afa40b17b863c59d",
+   "sha256": "ba3a3a2e734a03874062a83f5d62928e2002fd7c3947df05d4f3199e04e70427"
+  },
+  {
+   "name": "README-DISTRIBUTION.md",
+   "bytes": 2309,
+   "md5": "6986dc445a87678caec8c3ecb9ddda0f",
+   "sha256": "9b57c9627fa1a08e7e780679bb396fcc6d9660f20f27a8724a57b4a5e6cb3f15"
+  },
+  {
+   "name": "SHA256SUMS",
+   "bytes": 666,
+   "md5": "48b71983a6484ca9419dbff11dd57881",
+   "sha256": "76fceda198c2b500ad94f8dd78bc8b88d84ca3a14b1a493794975a5977ea4fe3"
+  },
+  {
+   "name": "companion-en.pdf",
+   "bytes": 42828,
+   "md5": "1cb6d452005875cf5acfac7027d439ac",
+   "sha256": "deea9b2a3e9fa6c66bdcd09ed15683b5f798ba2202784a4e1f2bf6bb5e8f1402"
+  },
+  {
+   "name": "companion-es.pdf",
+   "bytes": 44055,
+   "md5": "42a2a511e6137fd795753ecf399d79fc",
+   "sha256": "2f056883158c3b804ba1976eb13527794abffb31e5fb30f420dc9ff126300937"
+  },
+  {
+   "name": "paper-iv-preprint-1.0.1-en.pdf",
+   "bytes": 288201,
+   "md5": "9fca2168b00859ef118f63d34989e879",
+   "sha256": "f46b8dfc5e0c40bcf2f1d34ebadd1fe9e3eaa4fc372c062f7b260cc166fcfb25"
+  },
+  {
+   "name": "paper-iv-preprint-1.0.1-es.pdf",
+   "bytes": 298037,
+   "md5": "9971f56a4da3ef6126f930682f796008",
+   "sha256": "67edb78db3da1ead0c72f04a1de9528c3aa0090bcad21e4dd67986b9a2b1d38f"
+  },
+  {
+   "name": "psd-iv-formal-preprint-1.0.2.zip",
+   "bytes": 13222370,
+   "md5": "bcc207103f1096cb0bb9fa4d3d580021",
+   "sha256": "ddc3d00c56d0ca36ad9f2c00c57e3a246611bd4415d4da231ae107fc841aada2"
+  },
+  {
+   "name": "psd-quadratic-paper-iv-v1.0.2.zip.part001",
+   "bytes": 8388608,
+   "md5": "8144acc102f9f8a7b36f21293e29f13c",
+   "sha256": "621fb083ba25240fe2e06c6032107aa7acd8aa1897751bbad609180ae6423901"
+  },
+  {
+   "name": "psd-quadratic-paper-iv-v1.0.2.zip.part002",
+   "bytes": 8388608,
+   "md5": "ec4603fd19e5259005a924309d3b08b9",
+   "sha256": "a0edc0c7236a7adad72bc39702c55028e56b0c89b826655e17f05f8a394eff60"
+  },
+  {
+   "name": "psd-quadratic-paper-iv-v1.0.2.zip.part003",
+   "bytes": 8388608,
+   "md5": "823bce0881017dd59e468c633df561ff",
+   "sha256": "c07cf0a4e06026346c05071a92fc0b371ad7cf3c3410f435c821e6baf6fb7432"
+  },
+  {
+   "name": "psd-quadratic-paper-iv-v1.0.2.zip.part004",
+   "bytes": 8388608,
+   "md5": "1447704372e509dab8e3cee1f8ce6eb8",
+   "sha256": "719ccb1b10a3c84403b4f624100d351761ac3f847965e37f0d02506d48b9fe3d"
+  },
+  {
+   "name": "psd-quadratic-paper-iv-v1.0.2.zip.part005",
+   "bytes": 3960426,
+   "md5": "a076c721492c13a17907624651354334",
+   "sha256": "2cc9f013675624e440ef9ff7df324c1bd8b9703d8b86499fcb728e7ad840de89"
+  },
+  {
+   "name": "psd-quadratic-paper-iv-v1.0.2.zip.sha256",
+   "bytes": 101,
+   "md5": "2b8d5845810f26d74cfaa9757a4f1e70",
+   "sha256": "67ad895d73637f545ae487a3b5dd43892c9de3f7ce852cc64b9cbf200fe0a24c"
+  },
+  {
+   "name": "reassemble-paper-iv.py",
+   "bytes": 2549,
+   "md5": "88370e8dd084a90e57f9a4489831cd91",
+   "sha256": "80068e38ea25f4e8a9c19dc6f23c3d9c232bcbac7f3d2556982caba806883621"
+  }
+ ]
+}

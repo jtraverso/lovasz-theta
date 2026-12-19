@@ -36,10 +36,10 @@
       "package_tree": "656dc005a01207b60478444d84ca91be229da3df"
     },
     "IV": {
-      "tag": "paper-iv-v1.0.1",
-      "released_path": "preprints/PSD-QUADRATIC-IV",
+      "tag": "paper-iv-v1.0.2",
+      "released_path": "preprints/PAPER_IV",
       "path": "preprints/PAPER_IV",
-      "package_tree": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa"
+      "package_tree": "892f5f01fdf7f06af18bec9b2c1bc38a6e42d4c3"
     }
   },
   "moved_to_other_repository": {

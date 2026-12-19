@@ -181,11 +181,11 @@
       "label": "IV",
       "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
       "title_es": "Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "preprints/PAPER_IV",
-      "released_path": "preprints/PSD-QUADRATIC-IV",
-      "tag": "paper-iv-v1.0.1",
-      "doi": "10.5281/zenodo.25058093",
+      "released_path": "preprints/PAPER_IV",
+      "tag": "paper-iv-v1.0.2",
+      "doi": "10.5281/zenodo.25412164",
       "manuscript": {
         "en": {
           "md": "preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.md",
@@ -212,18 +212,70 @@
       },
       "audit": "preprints/PAPER_IV/02_validation/AUDIT.md",
       "release": {
-        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
-        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip",
+        "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.2",
+        "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.2/psd-quadratic-paper-iv-v1.0.2.zip",
         "repository_archive_parts": "archives/PSD-QUADRATIC-IV/archive-parts/manifest.json",
         "repository_archive_materializer": ".github/scripts/materialize-paper-iv-archives.py",
-        "formal_zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-iv-formal-preprint-1.0.1.zip",
-        "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
-        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip.sha256"
+        "formal_zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.2/psd-iv-formal-preprint-1.0.2.zip",
+        "sha256": "b3d99d87dd39428bc039e34911a36d7c9b3a34950ed0a5b3d571bfcf5a407d4c",
+        "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.2/psd-quadratic-paper-iv-v1.0.2.zip.sha256"
       },
       "formal_coverage_status": "complete_for_proved_manuscript_claims",
       "formal_status_notice": "publication/paper-iv/PAPER-IV-FORMAL-STATUS.md",
-      "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+      "source_anchor_commit": "64a6fdd22ad04ea72f83e66777cf6f17bf20c789",
       "previous_editions": [
+        {
+          "number": 4,
+          "label": "IV",
+          "title": "Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws",
+          "version": "1.0.1",
+          "path": "preprints/PSD-QUADRATIC-IV",
+          "released_path": "preprints/PSD-QUADRATIC-IV",
+          "tag": "paper-iv-v1.0.1",
+          "doi": "10.5281/zenodo.25058093",
+          "manuscript": {
+            "en": {
+              "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf"
+            },
+            "es": {
+              "md": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf"
+            }
+          },
+          "companion": {
+            "en": {
+              "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-en.pdf"
+            },
+            "es": {
+              "md": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md",
+              "tex": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.tex",
+              "pdf": "preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.pdf"
+            }
+          },
+          "audit": "preprints/PSD-QUADRATIC-IV/02_validation/AUDIT.md",
+          "release": {
+            "url": "https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1",
+            "zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip",
+            "formal_zip": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-iv-formal-preprint-1.0.1.zip",
+            "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
+            "checksum": "https://github.com/jtraverso/lovasz-theta/releases/download/paper-iv-v1.0.1/psd-quadratic-paper-iv-v1.0.1.zip.sha256"
+          },
+          "formal_coverage_status": "complete_for_proved_manuscript_claims",
+          "source_anchor_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+          "published_commit": "ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c",
+          "published_tree": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa",
+          "publication_date": "2026-12-12",
+          "doi_status": "published",
+          "zenodo_record_url": "https://zenodo.org/records/25058093",
+          "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json",
+          "paths_relative_to_tag": "paper-iv-v1.0.1",
+          "source_url": "https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV"
+        },
         {
           "number": 4,
           "label": "IV",
@@ -275,24 +327,16 @@
       "public_manuscript_interfaces": 625,
       "formal_api": "preprints/PAPER_IV/05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md",
       "publication_status": "published",
-      "published_commit": "ef9f5ba3219f28aa57434b7831ffdf3b8350fb9c",
-      "published_tree": "adbb8e999dccaa6ef7c17ef80fb1b623c227e7aa",
-      "publication_date": "2026-12-12",
+      "published_commit": "e180108965e4ea78e1346083568c1ca5a0046104",
+      "published_tree": "892f5f01fdf7f06af18bec9b2c1bc38a6e42d4c3",
+      "publication_date": "2026-12-19",
       "doi_status": "published",
       "doi_concept": "10.5281/zenodo.25058092",
-      "zenodo_record_url": "https://zenodo.org/records/25058093",
-      "publication_receipt": "publication/paper-iv-v1.0.1/PUBLICATION-RECEIPT.json",
+      "zenodo_record_url": "https://zenodo.org/records/25412164",
+      "publication_receipt": "publication/paper-iv-v1.0.2/README.md",
       "palomar": {
-        "status": "in_preparation"
-      },
-      "edition_in_preparation": {
-        "version": "1.0.2",
-        "tag": "paper-iv-v1.0.2",
-        "doi": "10.5281/zenodo.25412164",
-        "doi_concept": "10.5281/zenodo.25058092",
-        "edition_date": "2026-12-19",
-        "status": "prepared_unpublished",
-        "note": "Formal-package-only edition: the manuscripts and formal companions are byte-identical to 1.0.1 and keep their 1.0.1 file names."
+        "status": "submitted",
+        "repository": "https://github.com/jtraverso/psd-block-allocation"
       }
     }
   ],

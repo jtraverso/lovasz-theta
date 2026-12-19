@@ -1,6 +1,6 @@
 # Positive semidefinite completion and graph optimization
 
-**Preprint series, Papers I–IV.** Paper I: Preprint 1.0.1 (8 December 2026); Papers II and III: Preprint 1.0 (8 December 2026); Paper IV: Preprint 1.0.1 (12 December 2026). Author and maintainer: **Juan Pablo Traverso Gianini** ([ORCID](https://orcid.org/0009-0003-6068-4096)).
+**Preprint series, Papers I–IV.** Paper I: Preprint 1.0.1 (8 December 2026); Papers II and III: Preprint 1.0 (8 December 2026); Paper IV: Preprint 1.0.2 (19 December 2026; formal-package attribution edition, manuscripts unchanged from 1.0.1). Author and maintainer: **Juan Pablo Traverso Gianini** ([ORCID](https://orcid.org/0009-0003-6068-4096)).
 
 This repository contains the four-paper series on positive semidefinite completion and graph optimization. Each paper is a bilingual (English/Spanish) edition with its manuscript, formal companion, validation, reproduction instructions, integrity manifest and Lean sources.
 
@@ -11,7 +11,7 @@ Este repositorio reúne los cuatro artículos de la serie sobre completación se
 | I | Robust positive semidefinite completion: compatible reserves and attained duality in Lean | Completación semidefinida positiva robusta: reservas compatibles y dualidad con óptimo alcanzado en Lean | [EN](preprints/PAPER_I/01_manuscript/paper-i-en.pdf) · [ES](preprints/PAPER_I/01_manuscript/paper-i-es.pdf) | 1.0.1 |
 | II | Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization | Conos semidefinidos positivos dispersos y politopos de emparejamientos: optimización cuadrática exacta | [EN](preprints/PAPER_II/01_manuscript/paper-ii-en.pdf) · [ES](preprints/PAPER_II/01_manuscript/paper-ii-es.pdf) | 1.0 |
 | III | Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity | Imágenes por potencias de conos semidefinidos positivos dispersos: convexidad, descomposición en bloques y complejidad computacional | [EN](preprints/PAPER_III/01_manuscript/paper-iii-en.pdf) · [ES](preprints/PAPER_III/01_manuscript/paper-iii-es.pdf) | 1.0 |
-| IV | Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws | Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson | [EN](preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [ES](preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf) | 1.0.1 |
+| IV | Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws | Asignación por bloques para imágenes semidefinidas dispersas: optimización racional y leyes de matchings de Poisson | [EN](preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [ES](preprints/PAPER_IV/01_manuscript/paper-iv-preprint-1.0.1-es.pdf) | 1.0.2 |
 
 [Series index, formal companions and audits / Índice de la serie, companions y auditorías](preprints/README.md) · [Complete editions and checksums / Ediciones completas y hashes](archives/README.md) · [Publication index](PUBLICATION_INDEX.json) · [Repository structure](REPOSITORY_STRUCTURE.md) · [Citations / Citas](CITATION.md)
 
@@ -24,7 +24,7 @@ Ejecuta `python3 scripts/verify_series.py` para correr en su sitio el verificado
 | Paper I, robust PSD completion | [10.5281/zenodo.24973117](https://doi.org/10.5281/zenodo.24973117) | **Active**; published 13 December 2026 / **Activo** | [alphaXiv](https://www.alphaxiv.org/abs/2612.robust-psd-completion-duality-lean) |
 | Paper II, matching polytopes | [10.5281/zenodo.24988172](https://doi.org/10.5281/zenodo.24988172) | **Active**; published 13 December 2026 / **Activo** | [alphaXiv](https://www.alphaxiv.org/abs/2612.sparse-psd-cones-matching-polytopes) |
 | Paper III, powered images | [10.5281/zenodo.24989840](https://doi.org/10.5281/zenodo.24989840) | **Active**; published 13 December 2026 / **Activo** | — |
-| Paper IV, block allocation | [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) | **Active**; published 12 December 2026 / **Activo** | [Publication receipt / Recibo](publication/paper-iv-v1.0.1/README.md) |
+| Paper IV, block allocation | [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092) (all versions); 1.0.2: [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164); 1.0.1: [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) | **Active**; 1.0.2 published 19 December 2026 / **Activo** | [1.0.2 record](publication/paper-iv-v1.0.2/README.md) · [1.0.1 receipt / Recibo](publication/paper-iv-v1.0.1/README.md) |
 
 ## Palomar registry / Registro Palomar
 
@@ -34,10 +34,10 @@ The Lean formalizations of Papers I and II are registered in [Palomar](https://p
 |---|---|---|
 | Paper I | **Registered** as [PALOMAR-2026-12-10-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1) (version 1) | [jtraverso/lovasz-theta @ 54f32df](https://github.com/jtraverso/lovasz-theta/tree/54f32df8929f24c850c5f6b92bad048e86b07b05/palomar/paper-i-1.0), project `palomar/paper-i-1.0` (branch `palomar/paper-i`) |
 | Paper II | **Registered** as [PALOMAR-2026-12-10-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000051&version=1) (version 1) | [jtraverso/lovasz-theta @ 004c8b8](https://github.com/jtraverso/lovasz-theta/tree/004c8b8d43a70e8b0f8d710a47a144626b53b986/palomar/paper-ii-1.0), project `palomar/paper-ii-1.0` (branch `palomar/paper-ii`) |
-| Paper III | Submitted, registration pending | [jtraverso/psd-powered-images @ a4b5512](https://github.com/jtraverso/psd-powered-images/tree/a4b5512f4b55731ec05b8b7f3dda31c9183bbffe) |
-| Paper IV | In preparation | — |
+| Paper III | **Registered** as [PALOMAR-2026-12-13-000018](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000018&version=1) (version 1) | [jtraverso/psd-powered-images @ a4b5512](https://github.com/jtraverso/psd-powered-images/tree/a4b5512f4b55731ec05b8b7f3dda31c9183bbffe) |
+| Paper IV | Submitted, registration pending | [jtraverso/psd-block-allocation @ 7218a0c](https://github.com/jtraverso/psd-block-allocation/tree/7218a0c6cee61b4b67bac2534e3c2e27a2aede51) |
 
-*En español:* las formalizaciones en Lean de los Artículos I y II están registradas en Palomar (Artículo I: PALOMAR-2026-12-10-000054; Artículo II: PALOMAR-2026-12-10-000051). La del Artículo III fue enviada y su registro está pendiente; la del Artículo IV está en preparación.
+*En español:* las formalizaciones en Lean de los Artículos I y II están registradas en Palomar (Artículo I: PALOMAR-2026-12-10-000054; Artículo II: PALOMAR-2026-12-10-000051). La del Artículo III está registrada (PALOMAR-2026-12-13-000018); la del Artículo IV fue enviada y su registro está pendiente.
 
 **Related formalization / Formalización relacionada.** The Lean formalization of Lovász's bound on the Shannon capacity (Θ(C₅) = √5), formerly at the root of this repository, is now [jtraverso/lovasz-shannon-capacity](https://github.com/jtraverso/lovasz-shannon-capacity), registered as [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1). / La formalización de la cota de Lovász para la capacidad de Shannon, antes en la raíz de este repositorio, está ahora en ese repositorio.
 
@@ -47,7 +47,7 @@ The Lean formalizations of Papers I and II are registered in [Palomar](https://p
 
 **Paper IV 1.0.1** cierra la formalización sobre grafos: 1.136 módulos Lean locales compilados desde la fuente, 625 interfaces públicas del manuscrito y solo los axiomas `propext`, `Classical.choice` y `Quot.sound`. La edición histórica 1.0 tenía un companion Lean parcial; su tag y sus archivos se conservan.
 
-Every release is frozen: the files inside `preprints/PAPER_*` are byte-identical to their release tags (`paper-i-v1.0.1`, `paper-ii-v1.0`, `paper-iii-v1.0`, `paper-iv-v1.0.1`). On 13 December 2026 the packages moved from `THETA-SDP`, `PSD-EDMONDS-II`, `PSD-QUADRATIC-III` and `PSD-QUADRATIC-IV` to `PAPER_I`–`PAPER_IV`; the [path migration table](publication/PATH_MIGRATION_2026-12-13.json) maps every old path, and links inside the frozen editions that use the old paths are served by stubs at the old locations. The [publication requirements](publication/PUBLICATION_POLICY.md) apply to every edition.
+Every release is frozen: the files inside `preprints/PAPER_*` are byte-identical to their release tags (`paper-i-v1.0.1`, `paper-ii-v1.0`, `paper-iii-v1.0`, `paper-iv-v1.0.2`). On 13 December 2026 the packages moved from `THETA-SDP`, `PSD-EDMONDS-II`, `PSD-QUADRATIC-III` and `PSD-QUADRATIC-IV` to `PAPER_I`–`PAPER_IV`; the [path migration table](publication/PATH_MIGRATION_2026-12-13.json) maps every old path, and links inside the frozen editions that use the old paths are served by stubs at the old locations. The [publication requirements](publication/PUBLICATION_POLICY.md) apply to every edition.
 
 Cada edición está congelada: los archivos de `preprints/PAPER_*` son idénticos byte a byte a sus tags. El 13 de diciembre de 2026 los paquetes pasaron de `THETA-SDP`, `PSD-EDMONDS-II`, `PSD-QUADRATIC-III` y `PSD-QUADRATIC-IV` a `PAPER_I`–`PAPER_IV`; la tabla de migración registra todas las rutas anteriores.
 

@@ -6,7 +6,7 @@ Juan Pablo Traverso Gianini (2026). *Sparse positive semidefinite cones and matc
 
 Juan Pablo Traverso Gianini (2026). *Powered images of sparse positive semidefinite cones: convexity, block decompositions, and computational complexity*. Paper III of *Positive semidefinite completion and graph optimization*. Preprint 1.0. <https://doi.org/10.5281/zenodo.24989840>.
 
-Juan Pablo Traverso Gianini (2026). *Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws*. Paper IV of *Positive semidefinite completion and graph optimization*. Preprint 1.0.1. <https://doi.org/10.5281/zenodo.25058093>.
+Juan Pablo Traverso Gianini (2026). *Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws*. Paper IV of *Positive semidefinite completion and graph optimization*. Preprint 1.0.2. <https://doi.org/10.5281/zenodo.25058092> (all versions; this version: <https://doi.org/10.5281/zenodo.25412164>).
 
 The DOIs of Papers I–III are reserved and did not yet resolve on 13 December 2026; until they do, the release tags below identify the editions. The DOI of Paper IV is active.
 
@@ -48,9 +48,9 @@ The entries below are derived from each paper's `CITATION.cff`. They are collect
   author       = {Traverso Gianini, Juan Pablo},
   title        = {Block allocation for sparse semidefinite images: rational optimization and {Poisson} matching laws},
   year         = {2026},
-  howpublished = {Preprint 1.0.1, Paper IV of Positive semidefinite completion and graph optimization},
+  howpublished = {Preprint 1.0.2, Paper IV of Positive semidefinite completion and graph optimization},
   doi          = {10.5281/zenodo.25058093},
-  url          = {https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.1}
+  url          = {https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.2}
 }
 ```
 

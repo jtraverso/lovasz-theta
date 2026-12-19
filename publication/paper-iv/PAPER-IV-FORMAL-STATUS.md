@@ -16,11 +16,11 @@ The source anchor, verification receipts, and versioned release have separate im
 
 Fe de erratas del 19 de diciembre de 2026: atribución a openai/math de cuatro módulos, dos declaraciones de `BinaryBookPadded` en la fila de la Proposición 3.2 y registros de portado citados y ausentes. La edición publicada no se modifica.
 
-## Preprint 1.0.2 (prepared, not published)
+## Preprint 1.0.2 (published December 19, 2026)
 
-Preprint 1.0.2 incorporates these three corrections and nothing else: the openai/math notice at the top of the four adapted modules, the two `BinaryBookPadded` declarations in the row of Proposition 3.2, and the vendor-licenses README pointing to the file headers and `NOTICE.md`. No statement, proof, equation or Lean declaration changes; the manuscripts and formal companions are byte-identical to 1.0.1. It is prepared on the branch `paper-iv-v1.0.2` with reserved DOI `10.5281/zenodo.25412164` (concept DOI `10.5281/zenodo.25058092`); it is not tagged or published.
+Preprint 1.0.2 incorporates these three corrections and nothing else: the openai/math notice at the top of the four adapted modules, the two `BinaryBookPadded` declarations in the row of Proposition 3.2, and the vendor-licenses README pointing to the file headers and `NOTICE.md`. No statement, proof, equation or Lean declaration changes; the manuscripts and formal companions are byte-identical to 1.0.1. It was published on December 19, 2026: [release `paper-iv-v1.0.2`](https://github.com/jtraverso/lovasz-theta/releases/tag/paper-iv-v1.0.2) (merge commit `e180108965e4ea78e1346083568c1ca5a0046104`, source anchor `64a6fdd22ad04ea72f83e66777cf6f17bf20c789`), DOI [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164), concept DOI [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092). [Publication record](../paper-iv-v1.0.2/README.md).
 
-Preprint 1.0.2, preparada en la rama `paper-iv-v1.0.2` y no publicada, incorpora solo estas tres correcciones; no cambia ningún enunciado, demostración ni declaración Lean, y los manuscritos y companions son idénticos a los de 1.0.1.
+Preprint 1.0.2, publicada el 19 de diciembre de 2026 (DOI 10.5281/zenodo.25412164), incorpora solo estas tres correcciones; no cambia ningún enunciado, demostración ni declaración Lean, y los manuscritos y companions son idénticos a los de 1.0.1.
 
 ## Historical Preprint 1.0
 
