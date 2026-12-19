@@ -10,6 +10,12 @@ The [statement correspondence](../../preprints/PAPER_IV/02_validation/MANUSCRIPT
 
 The source anchor, verification receipts, and versioned release have separate immutable records. The publication workflow verifies every local source and public interface before releasing the edition.
 
+## Corrections to the 1.0.1 release texts
+
+[PAPER-IV-1.0.1-ERRATA.md](PAPER-IV-1.0.1-ERRATA.md) (December 19, 2026) records three corrections that leave the frozen edition unchanged: the openai/math attribution of four adapted modules, two `BinaryBookPadded` declarations missing from the coverage row of Proposition 3.2, and port records cited but not shipped. No statement, proof or verification result changes.
+
+Fe de erratas del 19 de diciembre de 2026: atribución a openai/math de cuatro módulos, dos declaraciones de `BinaryBookPadded` en la fila de la Proposición 3.2 y registros de portado citados y ausentes. La edición publicada no se modifica.
+
 ## Historical Preprint 1.0
 
 Preprint 1.0 (`paper-iv-v1.0`) was released with a partial Lean companion. Its compilation, axiom audit, certificates, and integrity checks passed for the included source, but did not establish complete coverage of the manuscript. The December 10 correction recorded that discrepancy with the author's complete-formalization requirement.
