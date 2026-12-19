@@ -93,8 +93,14 @@ def main():
         url = cfg.get('companion_urls', {}).get(lang)
         assert url == old_link, 'The 1.0.2 manuscripts keep the 1.0.1 companion link'
         assert text.count(f']({old_link})') == 1
-        versions, this_version = ('all versions', 'this version') if lang == 'en' else ('todas las versiones', 'esta versión')
-        text = once(text, f'DOI: [{old_doi}](https://doi.org/{old_doi}) · ', f'DOI: [{concept}](https://doi.org/{concept}) ({versions}) · {this_version}: [{doi}](https://doi.org/{doi}) · ')
+        # The header line must not wrap (page 1 keeps the 1.0.1 layout): the concept DOI is
+        # primary and the version DOI follows on the same line; 'concept_only' drops the latter.
+        this_version = 'this version' if lang == 'en' else 'esta versión'
+        if cfg.get('manuscript_header_doi_style', 'concept_and_version') == 'concept_only':
+            new_doi = f'DOI: [{concept}](https://doi.org/{concept}) · '
+        else:
+            new_doi = f'DOI: [{concept}](https://doi.org/{concept}) · {this_version}: [{doi}](https://doi.org/{doi}) · '
+        text = once(text, f'DOI: [{old_doi}](https://doi.org/{old_doi}) · ', new_doi)
         if repository_url:
             text = once(text, old_repository_url, repository_url)
         assert text.endswith('(2017).\n')
@@ -124,7 +130,7 @@ def main():
         seq.append(m1)
     assert seq[0] == seq[1], 'Bilingual mathematical expressions disagree.'
     receipt = {'status': 'PASS', 'public_links_status': 'PASS' if final_links else 'PENDING', 'edition': EDITION, 'previous_edition': PREVIOUS, 'publication_status': 'PREPARED_UNPUBLISHED_AWAITING_AUTHOR_MERGE', 'outputs': rows, 'bilingual_mathematics': 'IDENTICAL', 'pandoc': subprocess.run(['pandoc', '--version'], capture_output=True, text=True, check=True).stdout.splitlines()[0], 'script_sha256': sha(Path(__file__)), 'links_config_sha256': sha(ROOT / 'release-links.json')}
-    receipt['changes'] = ['Edition header: Preprint 1.0.2, December 19, 2026', 'DOI: concept DOI ' + concept + ' (all versions), with the version DOI ' + doi + ' as a secondary identifier', 'Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV', 'Companion link, text and references unchanged from 1.0.1']
+    receipt['changes'] = ['Edition header: Preprint 1.0.2, December 19, 2026', 'DOI line: concept DOI ' + concept + (', then the version DOI ' + doi if cfg.get('manuscript_header_doi_style', 'concept_and_version') != 'concept_only' else '') + ', on the single 1.0.1 header line', 'Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV', 'Companion link, text and references unchanged from 1.0.1']
     receipt['public_links_scope'] = 'Absolute companion URLs pinned to the immutable 1.0.1 source commit, unchanged; Repository header URL configured for the 1.0.2 version tag.'
     receipt['doi_metadata'] = {'paper_iv': doi, 'paper_iv_concept': cfg.get('paper_iv_concept_doi'), 'paper_iv_previous_version': cfg.get('paper_iv_previous_version_doi'), 'poisson': cfg.get('poisson_doi')}
     receipt['doi_activation_asserted'] = False

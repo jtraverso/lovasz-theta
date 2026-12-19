@@ -5,7 +5,7 @@ Investigador independiente, Santiago, Chile
 [jtraverso@gmail.com](mailto:jtraverso@gmail.com) · [ORCID: 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)  
 **Paper IV de Completación semidefinida positiva y optimización en grafos**  
 Preprint 1.0.2 · 19 de diciembre de 2026  
-DOI: [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092) (todas las versiones) · esta versión: [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164) · [Repositorio](https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.2/preprints/PAPER_IV)
+DOI: [10.5281/zenodo.25058092](https://doi.org/10.5281/zenodo.25058092) · esta versión: [10.5281/zenodo.25412164](https://doi.org/10.5281/zenodo.25412164) · [Repositorio](https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.2/preprints/PAPER_IV)
 
 **Clasificación MSC 2020.** Primarias 05C50, 90C22; secundarias 05C70, 60C05, 68V20.
 

@@ -198,6 +198,17 @@ def main():
             documents.append(FORMAL / f'companion-{lang}.md')
     for md in documents:
         results.append(build(md))
+    # A partial run keeps the previous receipt rows of documents it did not rebuild,
+    # provided their Markdown and PDF bytes are unchanged (1.0.2 keeps the 1.0.1 companions).
+    built = {row['document'] for row in results}
+    previous_path = ROOT/'02_validation/PDF-RENDER-RECEIPT.json'
+    if previous_path.is_file():
+        for row in json.loads(previous_path.read_text())['outputs']:
+            if row['document'] not in built and (ROOT/row['document']).is_file() and (ROOT/row['pdf']).is_file() \
+                    and sha(ROOT/row['document']) == row['source_sha256'] and sha(ROOT/row['pdf']) == row['pdf_sha256']:
+                results.append(row)
+    order = [p.relative_to(ROOT).as_posix() for lang in ['en', 'es'] for p in [MANUSCRIPTS / f'paper-iv-preprint-1.0.2-{lang}.md', FORMAL / f'companion-{lang}.md']]
+    results.sort(key=lambda row: order.index(row['document']) if row['document'] in order else len(order))
     inputs = [Path(__file__)] + sorted(LAYOUT.glob('*.tex')) + sorted((MANUSCRIPTS/'figures').glob('*'))
     receipt={'status':'PASS' if all(x['status']=='PASS' for x in results) else 'LAYOUT_REVIEW_REQUIRED', 'edition':'1.0.2','publication_status':'PREPARED_UNPUBLISHED_AWAITING_AUTHOR_MERGE','outputs':results,
         'layout_sources':{p.relative_to(ROOT).as_posix():sha(p) for p in inputs if p.is_file()}}

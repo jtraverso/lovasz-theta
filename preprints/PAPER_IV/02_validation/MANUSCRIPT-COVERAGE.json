@@ -7,7 +7,7 @@
   "method": "Independent delta review; exact preservation of printed statement bodies; preserved baseline interface types and public client verification",
   "counts_are_not_distinct_result_counts": true,
   "inputs": {
-    "01_manuscript/paper-iv-preprint-1.0.2-en.md": "2edcdba0c56976aa5fb0923c6c0c91d36f1e9f1f75b1c219961e7badd2e2f382",
+    "01_manuscript/paper-iv-preprint-1.0.2-en.md": "9464a2604ab3a0a42fbdc0f6990d551b05a30c06c2ab15907f8c743be1022ada",
     "02_validation/semantic-baseline/formal-closure-en.md": "7347d6829869030968ac8f865cbcef19738a0681712b4ddb2375924751e7b5f8",
     "02_validation/semantic-baseline/FINAL-MANUSCRIPT-COVERAGE-20261211.md": "82012334d28bc50828f7206638a8e67fae10564a5d60d191999a76d2468a0f69",
     "02_validation/SEMANTIC-DELTA-REVIEW.md": "490b90cc0be836b6bb5531094242efb5a7da4c677948315c8e431f783cdd5a34",
