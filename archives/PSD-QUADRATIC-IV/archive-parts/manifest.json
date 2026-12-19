@@ -2,60 +2,60 @@
   "schema": "paper-iv-archive-parts-v1",
   "artifacts": [
     {
-      "destination": "distributions/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.1.zip",
-      "bytes": 37637437,
-      "sha256": "2d8bbee019a125925e86a2e887376a8cc175e3e57bd2d2576a3a0d6a51b494a5",
-      "git_blob_sha": "6f9e5100f898f9569535d13d166ca897a5575ce4",
+      "destination": "archives/PSD-QUADRATIC-IV/psd-quadratic-paper-iv-v1.0.2.zip",
+      "bytes": 37514858,
+      "sha256": "b3d99d87dd39428bc039e34911a36d7c9b3a34950ed0a5b3d571bfcf5a407d4c",
+      "git_blob_sha": "62fe4b06a39ae657982df08b3368adfde37b6b8e",
       "parts": [
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part001",
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.2.zip.part001",
           "bytes": 8388608,
-          "sha256": "aac3d2c695506c1d4e6b3395a310db7a265ae326a9ca5c8a5b988a59899576bb",
-          "git_blob_sha": "6dc797a627d094bd1b9ce6a557d74b887525b51b"
+          "sha256": "621fb083ba25240fe2e06c6032107aa7acd8aa1897751bbad609180ae6423901",
+          "git_blob_sha": "7f8cf8bbcdf1b2452650dee67863438d560c95c8"
         },
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part002",
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.2.zip.part002",
           "bytes": 8388608,
-          "sha256": "4ce88e57f786e6fd7cd5316b656fd2a4f9a9495fc1a656b137b657239ff3d2ec",
-          "git_blob_sha": "3b295313e9c3beaf8981757554360adf6077bcb2"
+          "sha256": "a0edc0c7236a7adad72bc39702c55028e56b0c89b826655e17f05f8a394eff60",
+          "git_blob_sha": "315aba26280b16c30499bdff2ad860c29f98b4f1"
         },
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part003",
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.2.zip.part003",
           "bytes": 8388608,
-          "sha256": "1f0a689e8c046d8973cbde9a04f58a7b3791511fccb8c94e4a4fca0cb41079ad",
-          "git_blob_sha": "a50e12aa51ebac6b9120170a1ad857983658a451"
+          "sha256": "c07cf0a4e06026346c05071a92fc0b371ad7cf3c3410f435c821e6baf6fb7432",
+          "git_blob_sha": "cfa246a9aab34fa07f67e3ba0a3ebd63b47cd345"
         },
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part004",
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.2.zip.part004",
           "bytes": 8388608,
-          "sha256": "a1d04b0df61bfd1cd9942145a9733d4082715639dd77d4b4725bfb52f44bb84e",
-          "git_blob_sha": "284538ab1f9e68a1776f70103744b1f1d2053697"
+          "sha256": "719ccb1b10a3c84403b4f624100d351761ac3f847965e37f0d02506d48b9fe3d",
+          "git_blob_sha": "cdf8bdab193416a8b8e0f7e530ddeff62b639c43"
         },
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.1.zip.part005",
-          "bytes": 4083005,
-          "sha256": "4398bb7d88767272343943d3a397cc2452969b41e09bb4cc8fe4e5aa303927bd",
-          "git_blob_sha": "5c8e7864711c016b9495f51ff357adfa2dbe737d"
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-quadratic-paper-iv-v1.0.2.zip.part005",
+          "bytes": 3960426,
+          "sha256": "2cc9f013675624e440ef9ff7df324c1bd8b9703d8b86499fcb728e7ad840de89",
+          "git_blob_sha": "ad5330452a4ed6f7aa8920a50c1bcc8cd2f695ac"
         }
       ]
     },
     {
-      "destination": "preprints/PSD-QUADRATIC-IV/05_formalization/psd-iv-formal-preprint-1.0.1.zip",
-      "bytes": 13402112,
-      "sha256": "8574d4df1e93ce81d405a7cea0b77658455b49d7faa1dfc6e9f225772852c362",
-      "git_blob_sha": "7bb0ec424608b3a81dc3943f86a34aa8efa5bdcb",
+      "destination": "preprints/PAPER_IV/05_formalization/psd-iv-formal-preprint-1.0.2.zip",
+      "bytes": 13222370,
+      "sha256": "ddc3d00c56d0ca36ad9f2c00c57e3a246611bd4415d4da231ae107fc841aada2",
+      "git_blob_sha": "4192f826235f8114f891be6c9a7bb86f9d2f7c0d",
       "parts": [
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-iv-formal-preprint-1.0.1.zip.part001",
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-iv-formal-preprint-1.0.2.zip.part001",
           "bytes": 8388608,
-          "sha256": "144e55d03d841d9156ba6f45b9587a7b6ef9af492a0fc6fb9e6e33a93a239870",
-          "git_blob_sha": "0729697a53701a1d5466eaccfeb0642ebf67477e"
+          "sha256": "7f0f29675b6d893c8b14cb831009180273bfa5f498f18750f03235821d834eb8",
+          "git_blob_sha": "0bc0d46fade360f82a40b151ad5b7d61b94b274f"
         },
         {
-          "path": "distributions/PSD-QUADRATIC-IV/archive-parts/psd-iv-formal-preprint-1.0.1.zip.part002",
-          "bytes": 5013504,
-          "sha256": "4947453bc48d112cf90a0ad6039242cf71d8bb85a136e1bc2dd8725e12fadba4",
-          "git_blob_sha": "060b67fda0a03740a6e10061d71f79e28dabd9b3"
+          "path": "archives/PSD-QUADRATIC-IV/archive-parts/psd-iv-formal-preprint-1.0.2.zip.part002",
+          "bytes": 4833762,
+          "sha256": "29bd1d5bec6e4dd29ef7e99ec4c51defc8158aad9cc2df1021b0c7c70feef711",
+          "git_blob_sha": "1c2775f8400ac7994430df2642aea3e4bb5b3903"
         }
       ]
     }

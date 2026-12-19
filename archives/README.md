@@ -20,7 +20,7 @@ Exact release URLs and ZIP hashes are listed in the [publication index](../PUBLI
 
 [Series index / Índice de la serie](../preprints/README.md) · [Repository / Repositorio](../README.md)
 
-Paper IV 1.0.1 archive bytes are also preserved in [verified Git parts](PSD-QUADRATIC-IV/archive-parts/manifest.json). From the repository root, run `python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .` to reconstruct both ZIPs. The release downloads above are complete archives.
+Paper IV archive bytes are also preserved in verified Git parts. On the branch `paper-iv-v1.0.2`, [`manifest.json`](PSD-QUADRATIC-IV/archive-parts/manifest.json) lists the prepared (unpublished) 1.0.2 ZIPs and [`manifest-1.0.1.json`](PSD-QUADRATIC-IV/archive-parts/manifest-1.0.1.json) keeps the 1.0.1 record; the 1.0.1 parts remain in place. From the repository root, run `python3 .github/scripts/materialize-paper-iv-archives.py --repo-root .` to reconstruct the ZIPs listed in `manifest.json`. The release downloads above are complete archives.
 
 ## Contents of this directory / Contenido de esta carpeta
 

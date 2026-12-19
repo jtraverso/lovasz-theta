@@ -135,7 +135,7 @@ documents.extend([root / 'README.md', root / 'RELEASE_NOTES.md', root / 'RESPONS
                   root / 'CITATION.cff', root / 'VERSION.json', root / 'NOTICE.md', root / '02_validation/AUDIT.md'])
 result = {'schema': 'paper-iv-release-gates-v1', 'status': 'PASS', 'version': '1.0.2',
           'decision': 'Frozen candidate ready for author review; official merge and release are separate',
-          'source_anchor_commit': anchor,
+          'source_anchor_commit': json.loads((root / '04_integrity/PROVENANCE.json').read_text())['source_anchor_commit'],
           'selected_endpoints': selected['unique_endpoints'], 'selected_kinds': selected['endpoint_kinds'],
           'public_manuscript_endpoints': public['public_endpoints'],
           'public_proof_client': export['public_proofs'], 'local_lean_sources': export['source_files'],
