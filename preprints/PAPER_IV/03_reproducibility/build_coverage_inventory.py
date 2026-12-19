@@ -52,7 +52,7 @@ def expected_label(statement):
 
 
 def main():
-    manuscript = ROOT / '01_manuscript/paper-iv-preprint-1.0.2-en.md'
+    manuscript = ROOT / '01_manuscript/paper-iv-preprint-1.0.1-en.md'
     baseline = BASE / 'formal-closure-en.md'
     mapping = BASE / 'FINAL-MANUSCRIPT-COVERAGE-20261211.md'
     rows = [line for line in mapping.read_text().splitlines() if line.startswith('| ')]

@@ -10,12 +10,12 @@ Juan Pablo Traverso Gianini
 
 This edition completes the graph-level Lean formalization, sharpens the common-denominator bound for the concrete rational optimizer, and incorporates the final bilingual editorial review. The frozen source, public interface, manuscript correspondence, exact certificates, and integrity evidence are supplied together.
 
-Preprint 1.0.2 corrects the release texts of Preprint 1.0.1 ([DOI 10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093)): it adds the openai/math attribution notice to four adapted Lean modules, cites two `BinaryBookPadded` declarations in the coverage row of Proposition 3.2, and replaces a reference to port records that were not shipped with a pointer to the file headers. No mathematical statement, proof or Lean declaration changes; see the [changelog](RELEASE_NOTES.md).
+Preprint 1.0.2 corrects the release texts of Preprint 1.0.1 ([DOI 10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093)): it adds the openai/math attribution notice to four adapted Lean modules, cites two `BinaryBookPadded` declarations in the coverage row of Proposition 3.2, and replaces a reference to port records that were not shipped with a pointer to the file headers. The manuscripts and formal companions are unchanged from Preprint 1.0.1 (byte-identical; their headers still read 1.0.1); this edition corrects attribution notices in the formal package. No mathematical statement, proof or Lean declaration changes; see the [changelog](RELEASE_NOTES.md).
 
 ## Read and review
 
-- [English manuscript (PDF)](01_manuscript/paper-iv-preprint-1.0.2-en.pdf) · [Markdown](01_manuscript/paper-iv-preprint-1.0.2-en.md)
-- [Spanish manuscript (PDF)](01_manuscript/paper-iv-preprint-1.0.2-es.pdf) · [Markdown](01_manuscript/paper-iv-preprint-1.0.2-es.md)
+- [English manuscript (PDF)](01_manuscript/paper-iv-preprint-1.0.1-en.pdf) · [Markdown](01_manuscript/paper-iv-preprint-1.0.1-en.md)
+- [Spanish manuscript (PDF)](01_manuscript/paper-iv-preprint-1.0.1-es.pdf) · [Markdown](01_manuscript/paper-iv-preprint-1.0.1-es.md)
 - [English formal companion](05_formalization/companion-en.pdf) · [Spanish formal companion](05_formalization/companion-es.pdf)
 - [Manuscript statement correspondence](02_validation/MANUSCRIPT-COVERAGE.md)
 - [Public manuscript API: all 625 interfaces](05_formalization/source/audit/export/MANUSCRIPT-EXPORTED-API.md)
@@ -90,7 +90,7 @@ The supplementary exact checks can be repeated with:
 
 ```bash
 python3 03_reproducibility/verify_house_witness.py
-python3 03_reproducibility/verify_gem_chordal.py --manuscript 01_manuscript/paper-iv-preprint-1.0.2-en.md
+python3 03_reproducibility/verify_gem_chordal.py --manuscript 01_manuscript/paper-iv-preprint-1.0.1-en.md
 python3 03_reproducibility/verify_c4_power_curve.py
 python3 03_reproducibility/verify_certo.py --certo /path/to/certo
 ```

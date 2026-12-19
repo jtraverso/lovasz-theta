@@ -1,25 +1,20 @@
 {
   "status": "PASS",
   "public_links_status": "PASS",
-  "edition": "1.0.2",
-  "previous_edition": "1.0.1",
-  "publication_status": "PREPARED_UNPUBLISHED_AWAITING_AUTHOR_MERGE",
+  "edition": "1.0.1",
+  "publication_status": "PUBLICATION_CANDIDATE_AWAITING_AUTHOR_MERGE",
   "outputs": [
     {
       "language": "en",
       "source": "source-baseline/paper-iv-preprint-1.0.1-en.md",
-      "source_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
-      "output": "01_manuscript/paper-iv-preprint-1.0.2-en.md",
-      "output_sha256": "9464a2604ab3a0a42fbdc0f6990d551b05a30c06c2ab15907f8c743be1022ada",
+      "source_sha256": "51a54d4204d771ef887d21ba712d9d663b0d6a1ebb4e0bda0c83ea142dc1b2c8",
+      "output": "01_manuscript/paper-iv-preprint-1.0.1-en.md",
+      "output_sha256": "861d5e905894546bf39919b3da2380deda83be7332eb59100156edd26c465625",
       "equation_tags": 84,
       "mathematical_expressions": 1517,
       "math_tokens_unchanged": true,
-      "math_token_comparison": "pandoc --from=markdown+tex_math_dollars+raw_tex+autolink_bare_uris-smart --to=json; ordered list of Math nodes of 1.0.1 and 1.0.2 is identical",
       "named_statement_headers_unchanged": true,
-      "equation_tags_unchanged": true,
       "author_sections_unchanged": true,
-      "references_unchanged": true,
-      "text_after_header_unchanged": true,
       "spacing_checks": [
         {
           "location": "Lemma 2.6",
@@ -66,18 +61,14 @@
     {
       "language": "es",
       "source": "source-baseline/paper-iv-preprint-1.0.1-es.md",
-      "source_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
-      "output": "01_manuscript/paper-iv-preprint-1.0.2-es.md",
-      "output_sha256": "82f648d10bef140db1dd3147474732d814d9e8fb1ce94c8caae0690e0c6bf83e",
+      "source_sha256": "c1ad23f60e63e6f6745b43a9077c2b358c08d66e80b0bf5ce16dcf1562c1f726",
+      "output": "01_manuscript/paper-iv-preprint-1.0.1-es.md",
+      "output_sha256": "2d6de495ed7820e5633104ac506af712b255674994cd37caf496c9d0a9ef1d57",
       "equation_tags": 84,
       "mathematical_expressions": 1517,
       "math_tokens_unchanged": true,
-      "math_token_comparison": "pandoc --from=markdown+tex_math_dollars+raw_tex+autolink_bare_uris-smart --to=json; ordered list of Math nodes of 1.0.1 and 1.0.2 is identical",
       "named_statement_headers_unchanged": true,
-      "equation_tags_unchanged": true,
       "author_sections_unchanged": true,
-      "references_unchanged": true,
-      "text_after_header_unchanged": true,
       "spacing_checks": [
         {
           "location": "Lemma 2.6",
@@ -123,20 +114,11 @@
     }
   ],
   "bilingual_mathematics": "IDENTICAL",
-  "pandoc": "pandoc 3.9.0.2",
-  "script_sha256": "1eb10401ddfde6e720467282a1eb2f458b30ba59eb8f7ce7ed6737bcff3913af",
-  "links_config_sha256": "fe71df2632ea6bd0faae42e0b433cd96af8710e51b39df8364a8170a92e8df57",
-  "changes": [
-    "Edition header: Preprint 1.0.2, December 19, 2026",
-    "DOI line: concept DOI 10.5281/zenodo.25058092, then the version DOI 10.5281/zenodo.25412164, on the single 1.0.1 header line",
-    "Repository link: tag paper-iv-v1.0.2, path preprints/PAPER_IV",
-    "Companion link, text and references unchanged from 1.0.1"
-  ],
-  "public_links_scope": "Absolute companion URLs pinned to the immutable 1.0.1 source commit, unchanged; Repository header URL configured for the 1.0.2 version tag.",
+  "script_sha256": "fc7d491ab35471d9bf2b3dfffdaa305e87c074bf60f2bc79a9724d80d57dabd6",
+  "links_config_sha256": "3c1892fa4cfeff3b0155cc66a679c5a6d920d00cc7f031c7d532e4d41f76dfbf",
+  "public_links_scope": "Absolute companion URLs pinned to the immutable source commit; Repository header URL configured for the final version tag.",
   "doi_metadata": {
-    "paper_iv": "10.5281/zenodo.25412164",
-    "paper_iv_concept": "10.5281/zenodo.25058092",
-    "paper_iv_previous_version": "10.5281/zenodo.25058093",
+    "paper_iv": "10.5281/zenodo.25058093",
     "poisson": "10.5281/zenodo.24954502"
   },
   "doi_activation_asserted": false

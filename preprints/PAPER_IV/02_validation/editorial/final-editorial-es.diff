@@ -1,0 +1,44 @@
+--- private-review/paper-iv-preprint-1.0.1-es.md
++++ publication/paper-iv-preprint-1.0.1-es.md
+@@ -4,8 +4,8 @@
+ Investigador independiente, Santiago, Chile  
+ [jtraverso@gmail.com](mailto:jtraverso@gmail.com) · [ORCID: 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096)  
+ **Paper IV de Completación semidefinida positiva y optimización en grafos**  
+-Preprint 1.0.1 · 12 de diciembre de 2026 · Revisión privada del autor  
+-[DOI del Preprint 1.0 publicado: 10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Repositorio](https://github.com/jtraverso/lovasz-theta/tree/main/preprints/PSD-QUADRATIC-IV)
++Preprint 1.0.1 · 12 de diciembre de 2026  
++DOI: [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) · [Repositorio](https://github.com/jtraverso/lovasz-theta/tree/paper-iv-v1.0.1/preprints/PSD-QUADRATIC-IV)
+ 
+ **Clasificación MSC 2020.** Primarias 05C50, 90C22; secundarias 05C70, 60C05, 68V20.
+ 
+@@ -741,7 +741,7 @@
+ 
+ Si cada bloque libro tiene a lo sumo $k$ aristas, entonces $C_B\le4ke_B$ también da $T(G)\le m+4km$.
+ 
+-El oráculo racional de libros acota cada denominador de $\mathcal K$ por $2^{64(L+1)}$. Elijamos
++El oráculo racional de libros acota cada denominador de $\mathcal K$ por $2^{64(L+1)}$. Esta cota se deduce de las fórmulas racionales fijas del oráculo de dos hojas, como registra `UnifiedPSD.BookValueScale.value_bits`. Elijamos
+ 
+ $$
+ D=\prod_{q\in\mathcal K}\operatorname{den}(q).
+@@ -1474,9 +1474,9 @@
+ 
+ El optimizador calcula coordenadas cuadradas racionales junto con una asignación factible de vértices a bloques. Su teorema de corrección proporciona la realización PSD real. La rutina de libros se aplica a los subgrafos inducidos seleccionados mediante el enmascaramiento de los pesos del objetivo, incluidos los negativos; la rutina libre de triángulos es un algoritmo concreto de matching ponderado exacto. Un argumento de denominador común controla cada mensaje del programa dinámico, y cotas separadas tratan los numeradores, los pesos modificados, los cálculos locales de matching y las coordenadas de salida. El enunciado computacional final es una cota polinomial para una máquina de Turing binaria con todas las rutinas instanciadas.
+ 
+-Para la clase de bloques del Corolario 5.3 y $r=2$, una construcción efectiva separada calcula tablas locales racionales a partir de una matriz de correlación racional soportada y produce una ley compacta de matching. Su computabilidad está verificada; no se afirma aquí una cota polinomial para esa extracción.
+-
+-El [companion formal](companion-es.md) proporciona el mapa completo de declaraciones, las hipótesis exactas y los comandos de reproducción. Su auditoría admite únicamente `propext`, `Classical.choice` y `Quot.sound`, y registra los hashes de las fuentes y los objetos compilados. La Conjetura 7.1 y las preguntas que la Sección 7 deja expresamente abiertas permanecen abiertas.
++Para la clase de bloques del Corolario 5.3 y $r=2$, una construcción efectiva separada calcula tablas locales racionales a partir de una matriz de correlación racional soportada y produce una ley compacta de matching. El companion verifica la computabilidad de esta extracción sin acotar su tiempo de ejecución.
++
++El [companion formal](https://github.com/jtraverso/lovasz-theta/blob/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/companion-es.md) proporciona el mapa completo de declaraciones, las hipótesis exactas y los comandos de reproducción. Su auditoría admite únicamente `propext`, `Classical.choice` y `Quot.sound`, y registra los hashes de las fuentes y los objetos compilados.
+ 
+ ## 7. Preguntas adicionales
+ 
+@@ -2212,7 +2212,7 @@
+ 9. C. Ling, J. Nie, L. Qi, and Y. Ye. Biquadratic optimization over unit spheres and semidefinite programming relaxations. *SIAM Journal on Optimization* **20**(3) (2009), 1286–1310. [DOI: 10.1137/080729104](https://doi.org/10.1137/080729104). [Manuscrito institucional](https://ira.lib.polyu.edu.hk/bitstream/10397/4766/1/Ling_Biquadratic_optimization_unit.pdf).
+ 10. K. Joag-Dev and F. Proschan. Negative association of random variables, with applications. *The Annals of Statistics* **11**(1) (1983), 286–295. [DOI: 10.1214/aos/1176346079](https://doi.org/10.1214/aos/1176346079).
+ 11. Y. Yang and Q. Yang. On solving biquadratic optimization via semidefinite relaxation. *Computational Optimization and Applications* **53**(3) (2012), 845–867. [DOI: 10.1007/s10589-012-9462-2](https://doi.org/10.1007/s10589-012-9462-2). [Manuscrito cargado por los autores](https://www.researchgate.net/publication/257549040_On_solving_biquadratic_optimization_via_semidefinite_relaxation).
+-12. J. P. Traverso Gianini. *Poisson bounds for marked matchings and the optimal retained mass*. Preprint 1.0, 7 de diciembre de 2026. [Manuscrito versionado](https://github.com/jtraverso/poisson-matchings/blob/v1.0/preprints/POISSON/01_manuscript/poisson-matchings-en.md).
++12. J. P. Traverso Gianini. *Poisson bounds for marked matchings and the optimal retained mass*. Preprint 1.0, 7 de diciembre de 2026. DOI: [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502). [PDF publicado](https://github.com/jtraverso/poisson-matchings/releases/download/v1.0/poisson-matchings-en.pdf). [Publicación](https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0).
+ 13. L. Lovász. On the Shannon capacity of a graph. *IEEE Transactions on Information Theory* **25**(1) (1979), 1–7. [Artículo original](https://people.orie.cornell.edu/miketodd/cornellonly/or637/lovshannon.pdf).
+ 14. L. Lovász, M. Saks, and A. Schrijver. Orthogonal representations and connectivity of graphs. *Linear Algebra and its Applications* **114–115** (1989), 439–454. [DOI: 10.1016/0024-3795(89)90475-8](https://doi.org/10.1016/0024-3795(89)90475-8). [Artículo original](https://ir.cwi.nl/pub/10069/10069D.pdf).
+ 15. U. Feige and J. Vondrák. Approximation algorithms for allocation problems: Improving the factor of $1-1/e$. *Proceedings of the 47th IEEE Symposium on Foundations of Computer Science (FOCS)*, 2006, 667–676. [Manuscrito de los autores](https://theory.stanford.edu/~jvondrak/data/alloc-focs.pdf).

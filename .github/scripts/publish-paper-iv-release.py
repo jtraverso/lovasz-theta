@@ -21,7 +21,7 @@ STEM = "psd-quadratic-paper-iv-v1.0.2"
 TITLE = "Block allocation for sparse semidefinite images — Paper IV, Preprint 1.0.2"
 EXPECTED = {
     STEM + ".zip", STEM + ".zip.sha256",
-    "paper-iv-preprint-1.0.2-en.pdf", "paper-iv-preprint-1.0.2-es.pdf",
+    "paper-iv-preprint-1.0.1-en.pdf", "paper-iv-preprint-1.0.1-es.pdf",
     "companion-en.pdf", "companion-es.pdf", "SHA256SUMS",
     "psd-iv-formal-preprint-1.0.2.zip",
 }

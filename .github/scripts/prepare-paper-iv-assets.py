@@ -16,8 +16,8 @@ DIST = Path("archives/PSD-QUADRATIC-IV")
 STEM = "psd-quadratic-paper-iv-v1.0.2"
 FORMAL_ARCHIVE = "05_formalization/psd-iv-formal-preprint-1.0.2.zip"
 DOCUMENTS = (
-    "01_manuscript/paper-iv-preprint-1.0.2-en.pdf",
-    "01_manuscript/paper-iv-preprint-1.0.2-es.pdf",
+    "01_manuscript/paper-iv-preprint-1.0.1-en.pdf",
+    "01_manuscript/paper-iv-preprint-1.0.1-es.pdf",
     "05_formalization/companion-en.pdf",
     "05_formalization/companion-es.pdf",
 )

@@ -197,8 +197,8 @@ def main():
     checks['proved_statement_entries'] = coverage['proved_entries']
     checks['open_statement_entries'] = coverage['open_entries']
 
-    en = ROOT / '01_manuscript/paper-iv-preprint-1.0.2-en.md'
-    es = ROOT / '01_manuscript/paper-iv-preprint-1.0.2-es.md'
+    en = ROOT / '01_manuscript/paper-iv-preprint-1.0.1-en.md'
+    es = ROOT / '01_manuscript/paper-iv-preprint-1.0.1-es.md'
     men, mes = math_nodes(en), math_nodes(es)
     require(men == mes, 'Bilingual manuscript mathematics differs')
     tags = re.findall(r'\\tag\{([^}]+)\}', en.read_text())
