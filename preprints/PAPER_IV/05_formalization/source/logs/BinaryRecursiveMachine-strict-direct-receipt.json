@@ -5,11 +5,11 @@
   "source_unchanged_during_check": true,
   "local_dependencies_unchanged_during_check": true,
   "local_dependency_olean_sha256": {
-    "BinaryRecursiveInvariant": "e2b4cfc62017f3609955276f0b3250580084ced5541c1fa45775f0db0f24528a",
+    "BinaryRecursiveInvariant": "c35c635090af42ba37053afb2a73df322a68eb235063499c5931631cb34263c2",
     "OAI.Combinatorics.KMedianRecovery.Encoding.OptionEncode": "d6cc145d52be315528d21eb3cc42bc700f6e7ff5e864f4594c70c5f77beb33e6"
   },
   "exit_code": 0,
-  "elapsed_seconds": 4.03,
+  "elapsed_seconds": 1.826,
   "log": "logs/BinaryRecursiveMachine-strict-direct.log",
   "olean_sha256": "4a7a5ad3d099b6d1399467075f9274f4004bd53a83526e26abd96dea33ba1649"
 }

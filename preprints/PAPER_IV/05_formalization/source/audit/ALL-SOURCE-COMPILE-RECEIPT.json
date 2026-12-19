@@ -21,7 +21,7 @@
     "lean/lakefile.toml": "f8373c4f5f19ac7b5c9cfad9809273bbf34ecb4bfcfa30723f2740370165928b",
     "lean/lake-manifest.json": "a5387c0963a5a522ac515fd1963b72123f8afbe8f8e218605f5db6f52bf82f69"
   },
-  "provenance_sha256": "6af97ff15eb41d687845fbfad5736a21da6f170d51ad803d7576a0dbc8282032",
+  "provenance_sha256": "193ac5dc2ef798bd6933ea903dc8ec0850cc3d1f6076e614877c2d1cfbd650dc",
   "verifier_sha256": "19f876b9b97d5220b362c837ca8bbda5c7d7cd39f75cc52c1c0097caa178b476",
   "modules": [
     "ActivityCompression",

@@ -13,7 +13,7 @@
     {
       "path": "audit/ALL-SOURCE-COMPILE-RECEIPT.json",
       "bytes": 64897,
-      "sha256": "246321181102cf64138e21412bb8790a4039dfa39c55834ac24eb792ff5214cf"
+      "sha256": "3f877b1719f5047c409a69417e1dc24d465aa999359898cdd9463c20ced3a6ef"
     },
     {
       "path": "audit/ALL-SOURCE-IMPORT-REPAIR-VERIFICATION.json",
@@ -28,7 +28,7 @@
     {
       "path": "audit/ALL-SOURCE-PROVENANCE.json",
       "bytes": 1603727,
-      "sha256": "6af97ff15eb41d687845fbfad5736a21da6f170d51ad803d7576a0dbc8282032"
+      "sha256": "193ac5dc2ef798bd6933ea903dc8ec0850cc3d1f6076e614877c2d1cfbd650dc"
     },
     {
       "path": "audit/CHORDAL-SOURCE-PROVENANCE.md",
@@ -58,7 +58,7 @@
     {
       "path": "audit/EXPORT-CLOSURE-RECEIPT.json",
       "bytes": 3946,
-      "sha256": "75c752c21d4cab064083f06173ccd70fe8eaf8ae65a627bee1cbf182073569d5"
+      "sha256": "8ab3c5ab8351dfc26f033f37df0572574216a98c44bcd057fd589c68b8a97405"
     },
     {
       "path": "audit/EXPORT-IMPORT-REPAIRS.json",
@@ -73,7 +73,7 @@
     {
       "path": "audit/EXPORT-SOURCE-PROVENANCE.json",
       "bytes": 1599490,
-      "sha256": "91332953b44dc2c4b758928c9aaad885d13e68642efc2d166e5a71dda5ef260c"
+      "sha256": "d33b469de82c1f814013be95aa378051c161aa6e18d6235eb050697048a3fa45"
     },
     {
       "path": "audit/FINAL-ENDPOINTS.json",
@@ -83,7 +83,7 @@
     {
       "path": "audit/FINAL-FREEZE-RECEIPT.json",
       "bytes": 1511,
-      "sha256": "438dee1134385954c4a06350e9749a86841d2d14b6dae507bf9e3f2dc72d319e"
+      "sha256": "4807d862aef5fa98fde5789c380a9362e8784c9988c7086dc9501509d06fba11"
     },
     {
       "path": "audit/FINAL-MANUSCRIPT-COVERAGE-20261211.md",
@@ -93,12 +93,12 @@
     {
       "path": "audit/FINAL-SOURCE-PROVENANCE.json",
       "bytes": 931602,
-      "sha256": "58e121aa434bc9eb1e28c38e59c770061b6650401ddded84aca8dea7836b8c67"
+      "sha256": "40d5d2f06a218337c598dbd486216dbaab2c259971dd3b3a2d0d2a592a55f4a2"
     },
     {
       "path": "audit/FREEZE-GATE-SUMMARY-20261212.json",
       "bytes": 2738,
-      "sha256": "c96cd7902d08e339121e7b5ccef4befdfa5061e5323f3ba6177538196ba4e32a"
+      "sha256": "4b2fac26b4c440eeb9e07dda6699d536eda90e7676ac8cab95dc2ca77f3abfd8"
     },
     {
       "path": "audit/FREEZE-LEAN-REPORT-20261212.md",
@@ -118,12 +118,12 @@
     {
       "path": "audit/MANUSCRIPT-EXPORT-RECEIPT.json",
       "bytes": 1593,
-      "sha256": "374ad2f1f63c22e2971144aaf39958fd0718da6752258d85703a40f0ed135961"
+      "sha256": "ac074a9035a4a805c0844abb268ce32a84463c79215133c1f4f2b2272e5212e2"
     },
     {
       "path": "audit/OPTIMIZATION-COMPATIBILITY.json",
       "bytes": 1871,
-      "sha256": "c336de368df434fdd7410ed11fbcd7dfe042a6038ad6bbd54893f263540dbdd1"
+      "sha256": "60271d4a7c9fd49e14d14d625cc018facc303a99fe59cb08a5af4f94df579694"
     },
     {
       "path": "audit/OPTIMIZATION-ENDPOINTS-20261212.json",
@@ -268,7 +268,7 @@
     {
       "path": "audit/export/EXPORT-VERIFICATION.json",
       "bytes": 68892,
-      "sha256": "fef28cad35dd2aec69782221cd9bbdb2d2ce5e36084ac2076ca51b64b0d0310d"
+      "sha256": "6658efe05432f953ece2018ac993442f57248caea559257f5cb542e4638d11be"
     },
     {
       "path": "audit/export/MANUSCRIPT-EXPORTED-API.json",
@@ -303,7 +303,7 @@
     {
       "path": "audit/export/catalog-parts.json",
       "bytes": 686,
-      "sha256": "1706a1d227f8a5875af0be8731a6532a152673238035242c1109558f03189089"
+      "sha256": "674363ec89483b7ca4f2bc216d81a61fe37249d43535a4a29609b387c77e0163"
     },
     {
       "path": "audit/export/export-tool-build-receipt.json",
@@ -323,7 +323,7 @@
     {
       "path": "audit/export/kernel-export-receipt.json",
       "bytes": 750692,
-      "sha256": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b"
+      "sha256": "2b5fe223dabd8eee00646d290a7e8ca4580ec927d7218634b708463c0a082d8f"
     },
     {
       "path": "audit/export/kernel-export-stderr.log",
@@ -348,7 +348,7 @@
     {
       "path": "audit/export/public-client-receipt.json",
       "bytes": 750868,
-      "sha256": "7edb6f30c78b79e6d6ce968baa0799f0babf78c0bdb0d0761dd09d38bbe06c3d"
+      "sha256": "a719908b1d3a0dae613da1d7b70177d9e0e4fe8638e89b919b4c6c37555ed43e"
     },
     {
       "path": "audit/export/public-client-stderr.log",
@@ -6252,8 +6252,8 @@
     },
     {
       "path": "logs/AlgorithmContinuationAudit-strict-direct-receipt.json",
-      "bytes": 1741,
-      "sha256": "1686614475d3082d35d40500caf47ce1a798f688face4214dbd38217928ab234"
+      "bytes": 1740,
+      "sha256": "b068fc66fa30c5f9f5194e8979ce363c5178101d18caec5dd6f4ec8505e50b31"
     },
     {
       "path": "logs/AlgorithmContinuationAudit-strict-direct.log",
@@ -6723,7 +6723,7 @@
     {
       "path": "logs/BinaryGraphMaskOps-strict-direct-receipt.json",
       "bytes": 870,
-      "sha256": "affb25a3a769b68e8d9ac4e27735648324fd70528230b5598f62396ddd96ea43"
+      "sha256": "cbb0344b43731de79d96febe48e90bf39443334808a243314576dd089f6766f5"
     },
     {
       "path": "logs/BinaryGraphMaskOps-strict-direct.log",
@@ -6933,7 +6933,7 @@
     {
       "path": "logs/BinaryOddMincut-strict-direct-receipt.json",
       "bytes": 676,
-      "sha256": "c3cab25616c4e2acba4a0bb14b88ed147bb4acd97140e1364255c155a2ac1a28"
+      "sha256": "5cad9c0c2de0f388e0f8dc321f97371a0dbb87afc8d682495a07dbed263d4649"
     },
     {
       "path": "logs/BinaryOddMincut-strict-direct.log",
@@ -6943,7 +6943,7 @@
     {
       "path": "logs/BinaryOddRecursion-strict-direct-receipt.json",
       "bytes": 753,
-      "sha256": "badc9ff4b718352475482628cf480143dad916d4ac19720b1ccb992adb37c3b0"
+      "sha256": "8746b66e134c590697411cae72fb18f61525f54350bd5b686a3e0f504d3a69f9"
     },
     {
       "path": "logs/BinaryOddRecursion-strict-direct.log",
@@ -7182,8 +7182,8 @@
     },
     {
       "path": "logs/BinaryRecursiveEval-strict-direct-receipt.json",
-      "bytes": 568,
-      "sha256": "5e70be713c7f16281015431b8b57c32b4f79144558474090d58dc50a871a5946"
+      "bytes": 567,
+      "sha256": "6f86680150e99af1737df5dbf516edf8f0bab342c9698caef2055ed4eec32080"
     },
     {
       "path": "logs/BinaryRecursiveEval-strict-direct.log",
@@ -7192,8 +7192,8 @@
     },
     {
       "path": "logs/BinaryRecursiveInvariant-strict-direct-receipt.json",
-      "bytes": 573,
-      "sha256": "9cbbf1a2b3b59bd26be3f0f4fef54b2ba549e5a44116dc7265d99b0705ff16db"
+      "bytes": 571,
+      "sha256": "0447e1157ea9f710364db69ed2032f1fb40b308784fc5e3e10f48e3b098a8438"
     },
     {
       "path": "logs/BinaryRecursiveInvariant-strict-direct.log",
@@ -7202,8 +7202,8 @@
     },
     {
       "path": "logs/BinaryRecursiveMachine-strict-direct-receipt.json",
-      "bytes": 703,
-      "sha256": "18af390261819a7ff847b8922e7b13fbcf9b67d5e4564e8aac2b02962f795118"
+      "bytes": 704,
+      "sha256": "2d404ba7b5c3ee7d4b57c4a3460f69fdee1aaef439a8e1dce64ab1ef51469c5c"
     },
     {
       "path": "logs/BinaryRecursiveMachine-strict-direct.log",
@@ -7293,7 +7293,7 @@
     {
       "path": "logs/BinaryTerminalCutMachine-strict-direct-receipt.json",
       "bytes": 941,
-      "sha256": "f3c2ca973a1dd3feef5e45e3da6cde7ac07fad50464897a7f671b650babefe29"
+      "sha256": "77098fb3b5c22b7e50c367ace16799ced3fb9a3606ee62584dfb9cc43d0d9489"
     },
     {
       "path": "logs/BinaryTerminalCutMachine-strict-direct.log",
@@ -7303,7 +7303,7 @@
     {
       "path": "logs/BinaryTerminalMincut-strict-direct-receipt.json",
       "bytes": 688,
-      "sha256": "e0bda748804363fab76f7d7159269ad068c064982db4eca8fb4176f08cf579bd"
+      "sha256": "db183dff916001c1f000e3f617b4f8bec108767fe721adc18fb95ce1d565f926"
     },
     {
       "path": "logs/BinaryTerminalMincut-strict-direct.log",
@@ -13952,8 +13952,8 @@
     },
     {
       "path": "logs/MaterializedOddMincut-strict-direct-receipt.json",
-      "bytes": 662,
-      "sha256": "2dcc7b9ca7e0261aa9ecd67843fade4edc6c0a88aa25b018e3ec11536dc610ed"
+      "bytes": 661,
+      "sha256": "d5276a1a939ec69a4f2ee0823d8dafac95465da35f635519ddb410c2855dda3c"
     },
     {
       "path": "logs/MaterializedOddMincut-strict-direct.log",
@@ -16913,7 +16913,7 @@
     {
       "path": "logs/RationalOddSeparation-strict-direct-receipt.json",
       "bytes": 661,
-      "sha256": "f3e67e0af1c76540d2c7f78f189c26171ef4d81b3caedaaf6731c02ddae4b7f9"
+      "sha256": "f3bfbc84191f5baf77c401a93e5ae0849072de374309be209614ed71a9a6ef64"
     },
     {
       "path": "logs/RationalOddSeparation-strict-direct.log",

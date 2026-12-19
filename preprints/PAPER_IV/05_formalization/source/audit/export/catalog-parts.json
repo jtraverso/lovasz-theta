@@ -15,6 +15,6 @@
       "sha256": "286d473ba50e0fcb3704a6c4d73871a712caf86fcfb731cc58b3c87096350053"
     }
   ],
-  "kernel_export_receipt_sha256": "62161eb4cbb42af8e8bd397dc00ed8aae994fbf1de5d86c0306b3c39b6f2b12b",
+  "kernel_export_receipt_sha256": "2b5fe223dabd8eee00646d290a7e8ca4580ec927d7218634b708463c0a082d8f",
   "assembly_command": "python3 audit/assemble_export_catalog.py"
 }

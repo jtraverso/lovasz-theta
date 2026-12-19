@@ -1,15 +1,15 @@
 {
   "module": "BinaryOddMincut",
   "status": "PASS",
-  "source_sha256": "ef27948617ad9daaeb819b3c7aa783111e1bb57f913a1982c991703edcfe2522",
+  "source_sha256": "1db37fe49f2fb74bef06497ba5936ff5a23171b0ae5e18dd07a1b255439a2e0e",
   "source_unchanged_during_check": true,
   "local_dependencies_unchanged_during_check": true,
   "local_dependency_olean_sha256": {
     "OAI.Computability.MatchingCount.OddCutUncross": "7d694f262ddbc9b8eb13ea2777bddfac1182204cd00d0f6afd38c1bb21e39ca5",
-    "BinaryTerminalMincut": "371342444d0f190e7f58a76714afd7fed0a602749695bc3945880a701a7df69a"
+    "BinaryTerminalMincut": "e38a26094753b64476983775aed91c72ca43cb0eac6365afbbe2fb077213681b"
   },
   "exit_code": 0,
-  "elapsed_seconds": 2.144,
+  "elapsed_seconds": 2.154,
   "log": "logs/BinaryOddMincut-strict-direct.log",
-  "olean_sha256": "115cb3ba9826055e5d53162a2fb9273256699e9ebad18de39693a934f7af665f"
+  "olean_sha256": "57324b649ad24e910d8af305fa1bd5b3a6686578b2350ed804f260f41b33629d"
 }
